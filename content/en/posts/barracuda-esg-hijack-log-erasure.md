@@ -1,13 +1,13 @@
 ---
 title: "Attackers exploited a critical Barracuda flaw to hijack email security gateways, gain root access, and erase logs, the company says"
-date: 2026-12-18T12:00:00+07:00
-lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/barracuda-esg-hijack-log-erasure-800.webp"]
+date: 2026-12-17T15:36:28+07:00
+lastmod: 2026-12-17T15:36:28+07:00
+images: ["images/barracuda-esg-hijack-log-erasure-480.webp", "images/barracuda-esg-hijack-log-erasure-800.webp", "images/barracuda-esg-hijack-log-erasure-900.webp"]
 image_credit:
-  description: "Hero image accompanying The Hacker News article \"Attackers exploited a critical Barracuda flaw to hijack email security gateways, gain root access, and erase logs, the company says\" (source file Barracuda.jpg)."
-  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  description: "News illustration from The Hacker News, modified with a Thai-language headline overlay"
+  credit: "Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder"
   terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
-  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  made: "Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP"
   source: "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
 categories: ["Technology"]
 tags: ["Barracuda", "Email Security Gateway", "CVE-2026-151754", "command injection", "email security", "Mandiant", "log erasure", "patching"]
@@ -46,6 +46,6 @@ CVE-2026-151754 is separate from the two ESG flaws Barracuda disclosed on Novemb
 
 This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
 
-Published: December 18, 2026 · Last updated: December 18, 2026
+Published: December 17, 2026 · Last updated: December 17, 2026
 
-**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels: [devilpooh@gmail.com](mailto:devilpooh@gmail.com).
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).

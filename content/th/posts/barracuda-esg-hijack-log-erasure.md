@@ -1,13 +1,13 @@
 ---
 title: "Barracuda เผย ผู้โจมตีใช้ช่องโหว่ร้ายแรงตัวหนึ่งยึดอุปกรณ์ email security gateway จนได้ root ติดตั้งไฟล์ร้าย และลบ log"
-date: 2026-12-18T12:00:00+07:00
-lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/barracuda-esg-hijack-log-erasure-800.webp"]
+date: 2026-12-17T15:36:28+07:00
+lastmod: 2026-12-17T15:36:28+07:00
+images: ["images/barracuda-esg-hijack-log-erasure-480.webp", "images/barracuda-esg-hijack-log-erasure-800.webp", "images/barracuda-esg-hijack-log-erasure-900.webp"]
 image_credit:
-  description: "Hero image accompanying The Hacker News article \"Attackers exploited a critical Barracuda flaw to hijack email security gateways, gain root access, and erase logs, the company says\" (source file Barracuda.jpg)."
-  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
-  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
-  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  description: "ภาพประกอบข่าวจาก The Hacker News ดัดแปลงโดยเพิ่มหัวข้อภาษาไทย"
+  credit: "ภาพต้นฉบับ: The Hacker News; ดัดแปลงโดย meerkatupdates (เพิ่มแถบหัวข้อภาษาไทย); license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ดัดแปลงจากภาพต้นฉบับของ The Hacker News: เพิ่มแถบข้อความหัวข้อภาษาไทยด้านล่าง ไม่เปลี่ยนเนื้อหาภาพส่วนอื่น ย่อขนาดและแปลงเป็น WebP"
   source: "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
 categories: ["เทคโนโลยี"]
 tags: ["Barracuda", "Email Security Gateway", "CVE-2026-151754", "command injection", "email security", "Mandiant", "log erasure", "patching"]
@@ -58,6 +58,6 @@ CVE-2026-151754 แยกจากช่องโหว่ ESG สองตั�
 
 บทความนี้เรียบเรียงด้วยความช่วยจาก AI (AI-assisted) โดยสรุปและแปลจากแหล่งข้อมูลต้นทางที่ลิงก์ไว้ข้างต้น ข้อเท็จจริงและตัวเลขทั้งหมดอ้างอิงจากรายงานต้นทางเหล่านั้น
 
-เผยแพร่: 18 ธันวาคม 2026 · อัพเดตล่าสุด: 18 ธันวาคม 2026
+เผยแพร่: 17 ธันวาคม 2026 · อัพเดตล่าสุด: 17 ธันวาคม 2026
 
-**แจ้งแก้ไข:** หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ เมียร์แคท อัพเดต ผ่านช่องทางติดต่อของเว็บไซต์: [devilpooh@gmail.com](mailto:devilpooh@gmail.com)
+**แจ้งแก้ไข:** หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ Meerkat Updates ผ่านช่องทางติดต่อของเว็บไซต์ (อีเมลรับแจ้งแก้ไข: กำลังเตรียมการโดยทีม)

@@ -1,13 +1,13 @@
 ---
 title: "New Pendlock backdoor written in Rust runs only on attacker-approved computers"
-date: 2026-12-18T12:00:00+07:00
-lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/pendlock-rust-backdoor-800.webp"]
+date: 2026-12-16T22:16:11+07:00
+lastmod: 2026-12-16T22:16:11+07:00
+images: ["images/pendlock-rust-backdoor-480.webp", "images/pendlock-rust-backdoor-800.webp", "images/pendlock-rust-backdoor-900.webp"]
 image_credit:
-  description: "Hero image accompanying The Hacker News article \"New Pendlock backdoor written in Rust runs only on attacker-approved computers\" (source file rust-malware.jpg)."
-  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  description: "News illustration from The Hacker News, modified with a Thai-language headline overlay"
+  credit: "Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder"
   terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
-  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  made: "Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP"
   source: "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
 categories: ["Technology"]
 tags: ["Pendlock", "Rust", "backdoor", "Bitdefender", "environmental keying", "OpsAgent", "AuditTeam", "AhsayCBS"]
@@ -46,6 +46,6 @@ Pendlock supports 40 commands covering interactive shells, file management, scre
 
 This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
 
-Published: December 18, 2026 · Last updated: December 18, 2026
+Published: December 16, 2026 · Last updated: December 16, 2026
 
-**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels: [devilpooh@gmail.com](mailto:devilpooh@gmail.com).
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).

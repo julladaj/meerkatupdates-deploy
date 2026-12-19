@@ -1,13 +1,13 @@
 ---
 title: "A new Linux exploit called Dirty Wrap lets unprivileged users gain root across major distributions, and the proof-of-concept code is public"
-date: 2026-12-18T12:00:00+07:00
-lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/linux-dirty-wrap-root-800.webp"]
+date: 2026-12-17T02:26:51+07:00
+lastmod: 2026-12-17T02:26:51+07:00
+images: ["images/linux-dirty-wrap-root-480.webp", "images/linux-dirty-wrap-root-800.webp", "images/linux-dirty-wrap-root-900.webp"]
 image_credit:
-  description: "Hero image accompanying The Hacker News article \"A new Linux exploit called Dirty Wrap lets unprivileged users gain root across major distributions, and the proof-of-concept code is public\" (source file dirty-linux.jpg)."
-  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  description: "News illustration from The Hacker News, modified with a Thai-language headline overlay"
+  credit: "Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder"
   terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
-  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  made: "Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP"
   source: "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
 categories: ["Technology"]
 tags: ["Linux", "kernel", "kTLS", "CVE-2026-145930", "Dirty Wrap", "privilege escalation", "page cache", "Docker", "container escape"]
@@ -48,6 +48,6 @@ Until a fixed kernel is in place, the researcher's advice is to stop the kTLS mo
 
 This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
 
-Published: December 18, 2026 · Last updated: December 18, 2026
+Published: December 17, 2026 · Last updated: December 17, 2026
 
-**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels: [devilpooh@gmail.com](mailto:devilpooh@gmail.com).
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).

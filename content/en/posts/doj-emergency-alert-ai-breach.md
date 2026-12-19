@@ -1,13 +1,13 @@
 ---
 title: "Hackers breached the U.S. Justice Department's emergency alert system using AI-assisted attack tools, researchers say"
-date: 2026-12-18T04:00:00+07:00
-lastmod: 2026-12-18T04:00:00+07:00
-images: ["images/doj-emergency-alert-ai-breach-800.webp"]
+date: 2026-12-17T15:01:26+07:00
+lastmod: 2026-12-17T15:01:26+07:00
+images: ["images/doj-emergency-alert-ai-breach-480.webp", "images/doj-emergency-alert-ai-breach-800.webp", "images/doj-emergency-alert-ai-breach-900.webp"]
 image_credit:
-  description: "Hero image accompanying The Hacker News article \"Hackers breached the U.S. Justice Department's emergency alert system using AI-assisted attack tools, researchers say\" (source file usdept.jpg)."
-  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  description: "News illustration from The Hacker News, modified with a Thai-language headline overlay"
+  credit: "Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder"
   terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
-  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  made: "Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP"
   source: "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
 categories: ["AI"]
 tags: ["cybersecurity", "government", "AI attack tools", "ARTEX", "NemesIIS", "CVE-2026-142748", "data breach", "Gambit Security"]
@@ -57,6 +57,6 @@ Microsoft's guidance for the attacks is to install the December 8 .NET Framework
 
 This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
 
-Published: December 18, 2026 · Last updated: December 18, 2026
+Published: December 17, 2026 · Last updated: December 17, 2026
 
-**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels: [devilpooh@gmail.com](mailto:devilpooh@gmail.com).
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).

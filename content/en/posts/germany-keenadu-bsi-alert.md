@@ -1,13 +1,13 @@
 ---
 title: "Germany's security agency is now warning Keenadu-infected tablets on their own screens, using the backdoor itself"
-date: 2026-12-18T12:00:00+07:00
-lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/germany-keenadu-bsi-alert-800.webp"]
+date: 2026-12-17T00:00:55+07:00
+lastmod: 2026-12-17T00:00:55+07:00
+images: ["images/germany-keenadu-bsi-alert-480.webp", "images/germany-keenadu-bsi-alert-800.webp", "images/germany-keenadu-bsi-alert-900.webp"]
 image_credit:
-  description: "Hero image accompanying The Hacker News article \"Germany's security agency is now warning Keenadu-infected tablets on their own screens, using the backdoor itself\" (source file germany-malware.jpg)."
-  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  description: "News illustration from The Hacker News, modified with a Thai-language headline overlay"
+  credit: "Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder"
   terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
-  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  made: "Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP"
   source: "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
 categories: ["Technology"]
 tags: ["BSI", "Keenadu", "Android", "backdoor", "sinkholing", "firmware", "supply chain", "tablet"]
@@ -47,6 +47,6 @@ The agency's advice is to turn off Wi-Fi and mobile data, enter no passwords, ba
 
 This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
 
-Published: December 18, 2026 · Last updated: December 18, 2026
+Published: December 17, 2026 · Last updated: December 17, 2026
 
-**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels: [devilpooh@gmail.com](mailto:devilpooh@gmail.com).
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).
