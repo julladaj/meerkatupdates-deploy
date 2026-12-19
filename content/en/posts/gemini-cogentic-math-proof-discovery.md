@@ -1,0 +1,65 @@
+---
+title: "Google Research says its Gemini-powered Cogentic system has produced new proofs breaking decades-old barriers in number theory, game theory, learning theory and combinatorics"
+date: 2026-12-18T07:00:00+07:00
+lastmod: 2026-12-18T07:00:00+07:00
+categories: ["AI"]
+tags: ["Google Research", "Cogentic", "Gemini", "mathematical proofs", "number theory", "Cohen-Lenstra heuristics", "Nash equilibrium", "Erdős-Hajnal conjecture", "log-rank conjecture", "Lean 4"]
+description: "Google Research published on December 18, 2026 that Cogentic, its multi-agent proof-discovery system built on Gemini models, has produced research-level results across mathematics and theoretical computer science over the past few months: the first new exact case of the Cohen-Lenstra heuristics since 1971, a proven integer-factoring algorithm matching the Number Field Sieve's LN[1/3] exponent where the best provable bound had been stuck at LN[1/2] since 1992, a 1/5-approximate Nash equilibrium algorithm called the largest improvement in nearly 20 years, a proof of the Erdős-Hajnal conjecture for all paths, a break of the 49-year-old graph edge reconstruction density barrier, an improvement past the square-root barrier for the log-rank conjecture, and a near-quadratic polynomial sample compression bound settling the polynomial version of the Floyd-Warmuth conjecture. Results are verified by domain experts or formally machine-checked in Lean 4, all figures are Google's own."
+summary: "Google Research published a post on December 18, 2026 titled \"Mathematical proof discovery with Gemini\" by Aranyak Mehta for the Cogentic team, sharing milestones from its multi-agent system Cogentic, built with Gemini 4 Argon, Gemini 4 Carbon and Gemini 4 Neon models. In number theory, working with number theorist Carlo Pagano, the system proved the first new exact case of the Cohen-Lenstra heuristics since 1971, pinning down the average 5-torsion to exactly 2, and closed the gap between the best provable integer-factoring running time, stuck at LN[1/2] since 1992, and the LN[1/3] exponent the Number Field Sieve is heuristically believed to run in, with the first proven algorithm matching that exponent, a first subexponential deterministic algorithm at LN[3/4], and a break of a 12-year theoretical barrier for discrete logarithms in small-characteristic finite fields. In game theory, the system found a polynomial-time algorithm computing a 1/5-approximate equilibrium of any two-player game, the largest improvement in nearly 20 years over the previous 1/3 guarantee, and proved that fictitious play converges dramatically slower as games grow, settling a 1959 conjecture of Samuel Karlin. In learning theory, combinatorics and complexity, it proved the Erdős-Hajnal conjecture for all paths beyond the previously solved 5-vertex path, broke Vladimír Müller's 1977 density barrier for graph edge reconstruction down to linearly many edges, improved the exponent for the log-rank conjecture past the square-root barrier to 1/2 minus a small epsilon, and reached a near-quadratic O(d squared log squared d) sample compression bound settling the polynomial version of the 1995 Floyd-Warmuth conjecture. Cogentic, described in a September 30, 2026 arXiv paper, coordinates a population of independent provers across competing proof directions with adversarial verification and a persistent verified ledger; results are verified by human experts or formally checked end-to-end in Lean 4, and the team credits concurrent human work explicitly, as with Tung H. Nguyen's proof of Erdős-Hajnal for all paths."
+images: ["images/gemini-cogentic-math-proof-discovery-480.webp", "images/gemini-cogentic-math-proof-discovery-800.webp", "images/gemini-cogentic-math-proof-discovery-900.webp"]
+image_credit:
+  description: "News illustration from research.google: original image from the source article page"
+  credit: "Original image: Google Research (article-page illustration on research.google); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with Google Research"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+---
+
+Google Research published a post on December 18, 2026 titled "Mathematical proof discovery with Gemini" by Aranyak Mehta for the Cogentic team, sharing several recent milestones its multi-agent system Cogentic, built with Gemini models, has reached across number theory, algorithmic economics, game theory, learning theory, combinatorics and complexity. The post says AI is playing a growing role in mathematical research, increasingly contributing to open problems across the field, and that over the past few months Cogentic has progressed from solving narrower open questions in its authors' own areas of expertise to breaking decades-old barriers.
+
+## Results in number theory
+
+For the Cohen-Lenstra heuristics, class groups that trace back to Gauss's Disquisitiones Arithmeticae of 1801 and measure how unique prime factorization fails in larger number systems, Cohen and Lenstra predicted their average behavior in 1984 but almost none of those predictions has been proved. Working with number theorist Carlo Pagano, the system built with Gemini proved the first new exact case since 1971, pinning down a key average, the 5-torsion, to exactly 2, and bounding how much a second case, the 3-torsion, can vary, according to the post.
+
+On integer factoring and discrete logarithms, the best provable running time for splitting a whole number into its prime factors had been stuck at LN[1/2] since 1992, while the Number Field Sieve is heuristically believed to run in LN[1/3]. Gemini closed that theoretical gap by giving the first proven algorithm matching the LN[1/3] exponent, albeit much slower than existing factoring methods in practice, the post says. It also gives the first subexponential deterministic algorithm, at LN[3/4], and breaks a 12-year theoretical barrier for discrete logarithms in small-characteristic finite fields.
+
+## Game theory and algorithmic economics
+
+John Nash proved in 1950 that equilibria always exist, but computing one is known to be computationally hard, and the best polynomial-time guarantee for approximate equilibria had only reached one third, and very recently about 0.31. The system found an algorithm to compute a 1/5-approximate equilibrium of any two-player game in polynomial time, the largest improvement in nearly 20 years, the post states.
+
+On fictitious play, the classic model of players learning an equilibrium by reacting to their opponent's past play, proposed by George Brown and proved to converge by Julia Robinson in 1951, researchers could not settle since Samuel Karlin's 1959 conjecture how quickly it converges. The system proved that convergence degrades dramatically as games grow, taking exponentially more rounds to reach equilibrium, a result concurrent with work by Abernethy, Lazarsfeld and Wibisono.
+
+## Learning theory, combinatorics and complexity
+
+Paul Erdős and András Hajnal conjectured in 1977 that excluding any fixed induced subgraph makes the guaranteed clique or independent set exponentially larger, a problem where even the 5-vertex path was only solved in 2023. The system first proved the case for the 6-vertex path, verified by Junehyuk Jung and Joonkyung Lee; while pursuing the general case, the team learned that Tung H. Nguyen had proved all paths, and the system independently proved all paths plus spiders, birds, sawtooths, brooms and small trees.
+
+On graph edge reconstruction, Frank Harary conjectured in 1964 that deleting connections one at a time always lets the original graph be uniquely rebuilt, but Vladimír Müller's 1977 bound meant general reconstruction was only guaranteed for graphs with at least Ω(n log n) edges. The system breaks this 49-year-old density barrier and proves that graphs with as few as linearly many edges can be uniquely reconstructed.
+
+For the log-rank conjecture, posed by László Lovász and Michael Saks in 1988, progress had stalled at the square-root barrier, first reached up to a log factor by Shachar Lovett in 2014 and 2016 and tightened to O(√r) by Benny Sudakov and István Tomon in 2023. The system broke the barrier by improving the exponent to one half minus a small epsilon. On sample compression for VC classes, introduced by Nick Littlestone and Manfred Warmuth in 1986 and conjectured by Sally Floyd and Warmuth in 1995 to scale linearly with the VC dimension, the system reached a near-quadratic O(d squared log squared d) bound, settling the polynomial version of the conjecture; the first general bound depending only on the VC dimension, from Moran and Yehudayoff in 2016, was exponential in it.
+
+## How Cogentic works and how results are checked
+
+The results are powered by Cogentic, a multi-agent system described in the earlier paper "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery", submitted to arXiv on September 30, 2026 and revised October 1, 2026, by Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas and Di Wang. The paper describes an iterative prove-verify loop: an orchestrator allocates a population of independent provers across distinct proof directions, subjects their output to adversarial verification by several specialized components, and promotes confirmed intermediate results into a persistent verified ledger that later rounds build on. The paper's abstract says the harness used either Gemini 3.1 Pro or an early version of Gemini 4 Argon as its base model and produced novel results on open problems across online learning, auction theory and mechanism design, each independently verified by domain experts.
+
+The blog post says the results it shares are either verified by human experts or formally machine-checked end-to-end in Lean 4, and that domain experts verified every step and added framing and exposition for publication. Three practices guide the releases: formal verification wherever possible, human-readable exposition, and clear scholarly attribution. When the systems independently rediscover or follow up on concurrent human work, the team communicates directly with the authors and credits prior work explicitly, as with Tung H. Nguyen's Erdős-Hajnal proof and concurrent results on fictitious play and deterministic factoring. For the sample compression result, Manfred Warmuth, who originally proposed the conjecture, and Shay Moran, an author of the previous result, were colleagues on the work. The team invites the research community to explore its ongoing catalog of results at sites.google.com/view/cogentic.
+
+## Caveats
+
+All results and figures are Google's own claims in the post and paper and were not independently verified for this article. The post names the models behind the results as Gemini 4 Argon, Gemini 4 Carbon and Gemini 4 Neon, while the paper's abstract names Gemini 3.1 Pro or an early version of Gemini 4 Argon; the relationship between the two sets of names is not explained. Some results are concurrent with human work, and the post is explicit about which. The individual proofs live in companion papers linked from the post (GitHub and project-site PDFs), which were not fetched for this article. On timing: the post carries the date December 18, 2026 with no publish time, so the front matter uses 07:00 ICT (midnight UTC on December 18) by the convention used for date-only primary sources.
+
+## Sources
+
+- [Google Research: Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini/): primary; fetched in full; December 18, 2026; the full text used for this article
+- [arXiv: Cogentic: Multi-Agent Orchestration for Automated Proof Discovery (2609.40324)](https://arxiv.org/abs/2609.40324): primary paper; abstract fetched in full; submitted September 30, 2026, revised October 1, 2026; authors Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang
+- [Cogentic project website](https://sites.google.com/view/cogentic): the team's catalog of results; linked from the post, not fetched
+- [Companion proof PDFs on GitHub](https://github.com/google-research/google-research/tree/master/cogentic_research_papers): linked from the post, not fetched
+
+---
+
+## About this article
+
+This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
+
+Published: December 18, 2026 · Last updated: December 18, 2026
+
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).
