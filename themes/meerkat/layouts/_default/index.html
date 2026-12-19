@@ -4,8 +4,22 @@
        The old stacked feed and Top-stories sidebar are retired: the bento
        supersedes the rail. Category/list pages keep the entry partial. */ -}}
 {{- $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse -}}
-{{- $bento := first 5 $posts -}}
-{{- $rest := after (len $bento) $posts -}}
+{{- /* Bento top-5: The Hacker News stories first (real source art), per user
+       rule 2026-12-19; articles with self-made covers never lead the block. */ -}}
+{{- $thn := slice -}}
+{{- range $p := $posts -}}
+  {{- $src := $p.Params.image_credit.source | default "" -}}
+  {{- if strings.Contains $src "thehackernews.com" -}}
+    {{- $thn = $thn | append $p -}}
+  {{- end -}}
+{{- end -}}
+{{- $bento := first 5 $thn -}}
+{{- $burls := slice -}}
+{{- range $p := $bento }}{{- $burls = $burls | append $p.RelPermalink -}}{{- end -}}
+{{- $rest := slice -}}
+{{- range $p := $posts -}}
+  {{- if not (in $burls $p.RelPermalink) -}}{{- $rest = $rest | append $p -}}{{- end -}}
+{{- end -}}
 <h1 class="visually-hidden">{{ .Site.Title }} — {{ i18n "siteTagline" }}</h1>
 
 <section class="wrap home-section" data-part="bento" aria-labelledby="home-bento-heading">
