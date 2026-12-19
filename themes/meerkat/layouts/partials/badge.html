@@ -1,0 +1,11 @@
+{{- /* Category badge. Class b1/b2/b3 = position in the per-language
+       categoryOrder param (fallback b0). Colors live in style.css. */ -}}
+{{- $page := . -}}
+{{- $order := site.Params.categoryOrder | default slice -}}
+{{- $idx := 999 -}}
+{{- range $i, $n := $order -}}
+  {{- if eq $n $page.LinkTitle }}{{ $idx = $i }}{{ end -}}
+{{- end -}}
+{{- $cls := "b0" -}}
+{{- if and (ge $idx 0) (lt $idx 3) }}{{ $cls = printf "b%d" (add $idx 1) }}{{ end -}}
+<a class="badge {{ $cls }}" data-part="badge" href="{{ $page.RelPermalink }}">{{ $page.LinkTitle }}</a>

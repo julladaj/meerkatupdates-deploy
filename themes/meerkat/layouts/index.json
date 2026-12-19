@@ -1,0 +1,15 @@
+{{- /* Per-language search index: posts only, small payload.
+       .Site.RegularPages is language-scoped in Hugo 0.172; home .RegularPages is not. */ -}}
+{{- $items := slice -}}
+{{- range where .Site.RegularPages "Section" "posts" -}}
+  {{- $summary := "" -}}
+  {{- with .Params.summary }}{{ $summary = . }}{{ else }}{{ $summary = .Summary | plainify }}{{ end -}}
+  {{- $items = $items | append (dict
+        "title" .Title
+        "url" .RelPermalink
+        "summary" ($summary | plainify)
+        "date" (.Date.Format "2006-01-02")
+        "categories" (.Params.categories | default slice)
+        "tags" (.Params.tags | default slice)) -}}
+{{- end -}}
+{{- $items | jsonify -}}

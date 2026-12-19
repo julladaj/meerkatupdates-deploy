@@ -1,0 +1,29 @@
+{{- $page := .page -}}
+{{- /* Date fields are added only when the page actually has a date; undated
+       pages (policies, usage-terms) must not emit 0001-01-01. */ -}}
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" "NewsArticle"
+  "headline" $page.Title
+  "inLanguage" $page.Language.Lang
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink)
+  "author" (dict "@type" "Organization" "name" $page.Site.Title)
+  "publisher" (dict "@type" "Organization" "name" $page.Site.Title)
+-}}
+{{- if not $page.Date.IsZero -}}
+{{- $data = merge $data (dict "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+{{- if not $page.Lastmod.IsZero -}}
+{{- $data = merge $data (dict "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+{{- with .desc -}}{{- $data = merge $data (dict "description" .) -}}{{- end -}}
+{{- with .img -}}
+{{- $w := .Resize "1200x webp q85" -}}
+{{- $data = merge $data (dict "image" (slice (absURL $w.RelPermalink))) -}}
+{{- end -}}
+{{- with $page.GetTerms "categories" -}}
+{{- $cats := slice -}}
+{{- range . }}{{- $cats = $cats | append .LinkTitle -}}{{- end -}}
+{{- $data = merge $data (dict "articleSection" $cats) -}}
+{{- end -}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>

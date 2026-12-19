@@ -1,0 +1,19 @@
+{{- /* Language-aware date. dict: page, full (bool).
+       th: "17 ธ.ค. 69" (2-digit BE) or full "17 ธันวาคม 2569".
+       en: "Dec 17, 2026". Month names come from i18n (Node ICU / CLDR). */ -}}
+{{- $p := .page -}}
+{{- $full := .full | default false -}}
+{{- if eq $p.Language.Lang "th" -}}
+  {{- $m := "" -}}
+  {{- if $full -}}
+    {{- $m = i18n (printf "M%d" (int ($p.Date.Format "1"))) -}}
+  {{- else -}}
+    {{- $m = i18n (printf "m%d" (int ($p.Date.Format "1"))) -}}
+  {{- end -}}
+  {{- $be := add $p.Date.Year 543 -}}
+  {{- $y := $be -}}
+  {{- if not $full }}{{ $y = mod $be 100 }}{{ end -}}
+<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2" }} {{ $m }} {{ $y }}</time>
+{{- else -}}
+<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "Jan 2, 2006" }}</time>
+{{- end -}}

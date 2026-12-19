@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{- /* Home: bento grid (latest 5: one big tile + small tiles), then a
+       3-column grid for the remainder. Tiles are thumbnail + title only.
+       The old stacked feed and Top-stories sidebar are retired: the bento
+       supersedes the rail. Category/list pages keep the entry partial. */ -}}
+{{- $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse -}}
+{{- $bento := first 5 $posts -}}
+{{- $rest := after (len $bento) $posts -}}
+<h1 class="visually-hidden">{{ .Site.Title }} — {{ i18n "siteTagline" }}</h1>
+
+<section class="wrap home-section" data-part="bento" aria-labelledby="home-bento-heading">
+  <h2 class="home-heading" id="home-bento-heading">{{ i18n "latestNews" }}</h2>
+  <div class="bento-grid{{ if eq (len $bento) 5 }} bento-grid--full{{ end }}">
+    {{- range $i, $p := $bento }}
+    {{- $big := eq $i 0 }}
+    {{ partial "tile.html" (dict "page" $p "big" $big "sizes" (cond $big "(min-width: 901px) 56vw, 94vw" "(min-width: 901px) 19vw, 46vw")) }}
+    {{- end }}
+  </div>
+</section>
+
+{{- with $rest }}
+<section class="wrap home-section" data-part="grid3" aria-labelledby="home-grid-heading">
+  <h2 class="home-heading" id="home-grid-heading">{{ i18n "moreNews" }}</h2>
+  <div class="grid3">
+    {{- range $p := . }}
+    {{ partial "tile.html" (dict "page" $p "sizes" "(min-width: 901px) 30vw, 94vw") }}
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+{{ end }}

@@ -1,0 +1,43 @@
+# Meerkat Updates — Caddy alternative to the nginx config in deploy.sh.
+#
+# Caddy handles TLS automatically (issues and renews certificates), serves
+# HTTP/2 and HTTP/3, and compresses with zstd + gzip out of the box.
+#
+# Install Caddy on Ubuntu:
+#   sudo apt install -y debian-keyring debian-archive-keyring apt-transport-https curl
+#   curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/gpg.key' \
+#     | sudo gpg --dearmor -o /usr/share/keyrings/caddy-stable-archive-keyring.gpg
+#   curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/debian.deb.txt' \
+#     | sudo tee /etc/apt/sources.list.d/caddy-stable.list
+#   sudo apt update && sudo apt install -y caddy
+#
+# Deploy:
+#   sudo ./deploy/deploy.sh --no-tls              # build + sync files only
+#   sudo cp deploy/Caddyfile /etc/caddy/Caddyfile # adjust domains if needed
+#   sudo systemctl reload caddy
+#
+# Brotli: Caddy core compresses with zstd + gzip. For brotli, build Caddy
+# with the community plugin, then add "brotli" to the encode directive:
+#   go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest
+#   xcaddy build --with github.com/mholt/caddy-brotli
+
+www.meerkatupdates.com {
+    redir https://meerkatupdates.com{uri} permanent
+}
+
+meerkatupdates.com {
+    root * /var/www/meerkatupdates
+    encode zstd gzip
+    file_server
+
+    # Fingerprinted assets: cache hard for a year.
+    @assets path /css/* /images/*
+    header @assets Cache-Control "public, max-age=31536000, immutable"
+
+    # Feeds and sitemaps: short cache.
+    @feeds path /index.xml /en/index.xml /sitemap.xml /th/sitemap.xml /en/sitemap.xml
+    header @feeds Cache-Control "public, max-age=3600"
+
+    header /favicon.svg Cache-Control "public, max-age=86400"
+    header /robots.txt  Cache-Control "public, max-age=86400"
+}

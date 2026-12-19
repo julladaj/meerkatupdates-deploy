@@ -1,0 +1,18 @@
+{{- /* gunoob-style image credit caption under the article hero.
+       Fields come from front matter image_credit.{description,credit,terms,made,source};
+       the terms link always points at this language's /usage-terms/ page.
+       Renders nothing when a post carries no image_credit. */ -}}
+{{- $c := .Params.image_credit -}}
+{{- if $c -}}
+{{- $home := .Site.Home -}}
+<figcaption class="image-credit" data-part="image-credit">
+  {{- with $c.description }}<span class="ic-line" data-part="ic-desc">{{ i18n "icDesc" }}: {{ . }}</span>{{ end -}}
+  {{- with $c.credit }}<span class="ic-line" data-part="ic-credit">{{ i18n "icCredit" }}: {{ . }}</span>{{ end -}}
+  {{- with $c.terms }}<span class="ic-line" data-part="ic-terms">{{ i18n "icTerms" }}: {{ . }}</span>{{ end -}}
+  {{- with $c.made }}<span class="ic-line" data-part="ic-made">{{ i18n "icMade" }}: {{ . }}</span>{{ end -}}
+  <span class="ic-line ic-links">
+    {{- with $c.source }}<a data-part="ic-source" href="{{ . }}" rel="noopener">{{ i18n "icSource" }}</a> · {{ end -}}
+    <a data-part="ic-terms-link" href="{{ $home.RelPermalink }}usage-terms/">{{ i18n "icTermsLink" }}</a>
+  </span>
+</figcaption>
+{{- end -}}

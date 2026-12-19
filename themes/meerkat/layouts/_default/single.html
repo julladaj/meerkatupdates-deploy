@@ -1,0 +1,30 @@
+{{ define "main" }}
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta">
+      {{- with .GetTerms "categories" }}{{ range . }}{{ partial "badge.html" . }}{{ end }}{{ end -}}
+      {{- if not .Date.IsZero }}{{ partial "post-date.html" (dict "page" . "full" true) }}{{ end -}}
+      {{- partial "read-time.html" . -}}
+    </p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      {{ partial "article-image.html" (dict "page" . "hero" true) }}
+    </div>
+    {{ partial "image-credit.html" . }}
+  </figure>
+
+  <div class="prose wrap-narrow">
+    {{ .Content }}
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    {{ with .GetTerms "tags" }}<p class="tag-list"><strong>{{ i18n "tags" }}:</strong> {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</p>{{ end }}
+    {{ with .Translations }}<p class="other-langs"><strong>{{ i18n "otherLanguages" }}:</strong> {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}" hreflang="{{ $t.Language.Lang }}" lang="{{ $t.Language.Lang }}">{{ $t.Language.Label }}</a>{{ end }}</p>{{ end }}
+    {{ if not .Lastmod.IsZero }}<p class="lastmod">{{ i18n "lastModified" }}: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006-01-02" }}</time></p>{{ end }}
+  </footer>
+</article>
+{{ end }}

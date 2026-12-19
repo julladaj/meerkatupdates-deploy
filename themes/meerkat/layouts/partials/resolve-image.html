@@ -1,0 +1,11 @@
+{{- $page := .page -}}
+{{- $src := .src -}}
+{{- $img := "" -}}
+{{- with $page.Resources.GetMatch $src -}}
+  {{- $img = . -}}
+{{- else -}}
+  {{- with resources.GetMatch $src -}}
+    {{- $img = . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $img -}}

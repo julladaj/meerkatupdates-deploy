@@ -1,0 +1,54 @@
+# Meerkat Updates — Hugo site configuration
+# Thai is the primary language (served from /), English lives under /en/.
+
+baseURL = "https://meerkatupdates.com/"
+title = "Meerkat Updates"
+timeZone = "Asia/Bangkok"
+theme = "meerkat"
+
+# We ship a hand-written robots.txt from static/ instead of the generated one.
+enableRobotsTXT = false
+
+# Thai at the site root, English under /en/ (default content language stays at /).
+defaultContentLanguage = "th"
+defaultContentLanguageInSubdir = false
+
+[languages.th]
+label = "ไทย"
+contentDir = "content/th"
+weight = 1
+title = "เมียร์แคท อัพเดต"
+
+[languages.th.params]
+description = "รวมข่าวประกาศเว็บไซต์ เรื่องราวเมียร์แคท และอัปเดตล่าสุดไว้ในที่เดียว อ่านเร็ว ไม่ต้องติดตั้งอะไร"
+categoryOrder = ["AI", "เทคโนโลยี", "เกมส์"]
+
+[languages.en]
+label = "English"
+contentDir = "content/en"
+weight = 2
+title = "Meerkat Updates"
+
+[languages.en.params]
+description = "Site news, meerkat stories and the latest updates, collected in one tidy, fast place."
+categoryOrder = ["AI", "Technology", "Game"]
+
+[taxonomies]
+category = "categories"
+tag = "tags"
+
+# Per-language home RSS (/index.xml, /en/index.xml),
+# per-section RSS (/posts/index.xml) and per-category RSS
+# (/categories/<name>/index.xml, /en/categories/<name>/index.xml).
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+page = ["HTML"]
+section = ["HTML", "RSS"]
+taxonomy = ["HTML"]
+term = ["HTML", "RSS"]
+
+[sitemap]
+filename = "sitemap.xml"
+changefreq = "weekly"
+
+# Clean URLs (no .html extensions) are Hugo's default behaviour.

@@ -1,0 +1,58 @@
+{{- $home := .Site.Home -}}
+{{- $alts := .AllTranslations -}}
+{{- if eq (len $alts) 1 }}{{ $alts = $home.AllTranslations }}{{ end -}}
+{{- $order := site.Params.categoryOrder | default slice -}}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ $home.RelPermalink }}">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">{{ .Site.Title }}</span>
+    </a>
+    <nav class="site-nav" aria-label="{{ i18n "mainNav" }}">
+      <a href="{{ $home.RelPermalink }}">{{ i18n "home" }}</a>
+      {{- $terms := slice -}}
+      {{- range $name, $term := .Site.Taxonomies.categories -}}
+        {{- $idx := 999 -}}
+        {{- range $i, $n := $order -}}
+          {{- if eq $n $term.Page.LinkTitle }}{{ $idx = $i }}{{ end -}}
+        {{- end -}}
+        {{- $terms = $terms | append (dict "idx" $idx "page" $term.Page) -}}
+      {{- end -}}
+      {{- range sort $terms "idx" -}}
+      <a href="{{ .page.RelPermalink }}">{{ .page.LinkTitle }}</a>
+      {{- end -}}
+      <a href="{{ $home.RelPermalink }}contact/">{{ i18n "contact" }}</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="{{ $home.RelPermalink }}" method="get"
+            data-search-index="{{ $home.RelPermalink }}index.json" data-no-results="{{ i18n "searchNoResults" }}">
+        <label class="visually-hidden" for="search-input">{{ i18n "searchLabel" }}</label>
+        <input id="search-input" name="q" type="search" placeholder="{{ i18n "searchPlaceholder" }}"
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="{{ i18n "searchLabel" }}">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="{{ $home.RelPermalink }}index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="{{ i18n "themeToggle" }}">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="{{ i18n "language" }}">
+        {{- range $alts -}}
+          {{- if eq .Language.Lang $.Language.Lang -}}
+<span aria-current="true" lang="{{ .Language.Lang }}">{{ .Language.Label }}</span>
+          {{- else -}}
+<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.Label }}</a>
+          {{- end -}}
+        {{- end -}}
+      </nav>
+    </div>
+  </div>
+</header>

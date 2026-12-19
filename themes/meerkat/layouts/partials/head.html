@@ -1,0 +1,76 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script>
+
+{{- $title := cond .IsHome .Site.Title .Title -}}
+<title>{{ if .IsHome }}{{ .Site.Title }} — {{ i18n "siteTagline" }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+
+{{- $desc := "" -}}
+{{- with .Description }}{{ $desc = . }}{{ else }}{{ with .Site.Params.description }}{{ $desc = . }}{{ end }}{{ end -}}
+<meta name="description" content="{{ $desc }}">
+
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="preload" href="{{ "fonts/noto-sans-thai-thai.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/noto-sans-thai-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+
+{{- range .AllTranslations -}}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{- end -}}
+{{- if .IsHome -}}
+{{- range .Site.Home.AllTranslations -}}{{ if eq .Language.Weight 1 }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{- end }}{{ end -}}
+{{- end -}}
+
+{{- if or .IsHome (eq .Kind "section") (eq .Kind "term") -}}
+<link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }} RSS" href="{{ .RelPermalink }}index.xml">
+{{- end -}}
+
+{{- $css := resources.Get "css/style.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ replace .Language.Lang "-" "_" }}">
+
+{{- $img := "" -}}
+{{- with .Params.images }}{{ $img = partial "resolve-image.html" (dict "page" $ "src" (index . 0)) }}{{ end -}}
+{{- if $img -}}
+{{- $big := $img.Resize "1200x webp q85" -}}
+<meta property="og:image" content="{{ absURL $big.RelPermalink }}">
+<meta property="og:image:width" content="{{ $big.Width }}">
+<meta property="og:image:height" content="{{ $big.Height }}">
+<meta property="og:image:alt" content="{{ $.Params.imagesAlt | default $title }}">
+<meta name="twitter:card" content="summary_large_image">
+{{- else -}}
+<meta name="twitter:card" content="summary">
+{{- end -}}
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+
+{{- if .IsPage -}}
+{{- /* Zero-date guard: undated pages (policies, usage-terms) must not emit
+       0001-01-01 in machine-readable metadata. */ -}}
+{{- if not .Date.IsZero }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+{{- if not .Lastmod.IsZero }}
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+{{- with .GetTerms "categories" }}{{ range . }}
+<meta property="article:section" content="{{ .LinkTitle }}">
+{{- end }}{{ end -}}
+{{- with .GetTerms "tags" }}{{ range . }}
+<meta property="article:tag" content="{{ .LinkTitle }}">
+{{- end }}{{ end -}}
+{{ partial "jsonld-news.html" (dict "page" $ "img" $img "desc" $desc) }}
+{{- else if .IsHome -}}
+{{ partial "jsonld-website.html" . }}
+{{- end -}}

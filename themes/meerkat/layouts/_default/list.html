@@ -1,0 +1,20 @@
+{{ define "main" }}
+<header class="page-head wrap">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+</header>
+
+<div class="wrap section">
+  {{ if eq .Kind "taxonomy" }}
+  <ul class="term-grid">
+    {{ range $name, $term := .Site.Taxonomies.categories }}
+    <li><a class="chip" href="{{ $term.Page.RelPermalink }}">{{ $term.Page.LinkTitle }}</a> <span class="muted">({{ len $term.Pages }})</span></li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <div class="entries">
+    {{ range .Pages }}{{ if eq .Kind "page" }}{{ partial "entry.html" (dict "page" .) }}{{ end }}{{ end }}
+  </div>
+  {{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,18 @@
+{{- /* Stacked article entry (thehackernews.com style): thumbnail, headline,
+       date + category + read-time, short excerpt. The headline link is the
+       accessible one; the media link is aria-hidden so keyboard users get a
+       single stop per entry. dict: page, first (bool: eager LCP image). */ -}}
+{{- $p := .page -}}
+{{- $first := .first | default false -}}
+<article class="entry" data-part="entry" data-post-url="{{ $p.RelPermalink }}">
+  <a class="entry-media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "article-image.html" (dict "page" $p "hero" $first "sizes" "(min-width: 641px) 200px, 96px") }}</a>
+  <div class="entry-body">
+    <h2 class="entry-title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+    <p class="entry-meta">
+      {{- with $p.GetTerms "categories" }}{{ range . }}{{ partial "badge.html" . }}{{ end }}{{ end -}}
+      {{- partial "post-date.html" (dict "page" $p) -}}
+      {{- partial "read-time.html" $p -}}
+    </p>
+    {{- with $p.Description }}<p class="entry-summary" data-part="excerpt">{{ . }}</p>{{ end -}}
+  </div>
+</article>

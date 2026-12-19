@@ -1,0 +1,34 @@
+{{- $page := .page -}}
+{{- $hero := .hero -}}
+{{- $sizes := .sizes -}}
+{{- $src := "" -}}
+{{- with $page.Params.images }}{{ $src = index . 0 }}{{ end -}}
+{{- if $src -}}
+  {{- $img := partial "resolve-image.html" (dict "page" $page "src" $src) -}}
+  {{- if $img -}}
+    {{- $widths := slice 480 800 1200 -}}
+    {{- $usable := slice -}}
+    {{- range $widths }}{{ if (le . $img.Width) }}{{ $usable = $usable | append . }}{{ end }}{{ end -}}
+    {{- if not $usable }}{{ $usable = $usable | append $img.Width }}{{ end -}}
+    {{- $parts := slice -}}
+    {{- $first := "" -}}
+    {{- $count := 0 -}}
+    {{- range $usable -}}
+      {{- $r := $img.Resize (printf "%dx webp q80" .) -}}
+      {{- $parts = $parts | append (printf "%s %dw" $r.RelPermalink .) -}}
+      {{- $count = add $count 1 -}}
+      {{- if eq $count 1 }}{{ $first = $r }}{{ end -}}
+    {{- end -}}
+    {{- if not $sizes -}}
+      {{- $sizes = cond $hero "(min-width: 900px) 46vw, 94vw" "(min-width: 641px) 200px, 96px" -}}
+    {{- end -}}
+<img src="{{ $first.RelPermalink }}"
+  srcset="{{ delimit $parts ", " }}"
+  sizes="{{ $sizes }}"
+  width="{{ $first.Width }}" height="{{ $first.Height }}"
+  alt="{{ $page.Params.imagesAlt | default $page.Title }}"
+  loading="{{ if $hero }}eager{{ else }}lazy{{ end }}"
+  decoding="async"{{ if $hero }} fetchpriority="high"{{ end }}
+  class="{{ if $hero }}article-hero{{ else }}entry-img{{ end }}">
+  {{- end -}}
+{{- end -}}

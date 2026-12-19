@@ -1,0 +1,17 @@
+{{- $home := .Site.Home -}}
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">{{ .Site.Title }}</p>
+      <p class="footer-note">{{ i18n "footerNote" }}</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="{{ $home.RelPermalink }}about/">{{ i18n "about" }}</a></li>
+      <li><a data-footer-link="contact" href="{{ $home.RelPermalink }}contact/">{{ i18n "contact" }}</a></li>
+      <li><a data-footer-link="editorial" href="{{ $home.RelPermalink }}editorial-policy/">{{ i18n "editorialPolicy" }}</a></li>
+      <li><a data-footer-link="privacy" href="{{ $home.RelPermalink }}privacy/">{{ i18n "privacy" }}</a></li>
+      <li><a data-footer-link="rss" href="{{ $home.RelPermalink }}index.xml">{{ i18n "rssLabel" }}</a></li>
+    </ul>
+    <p class="footer-copy">&copy; {{ now.Year }} {{ .Site.Title }}</p>
+  </div>
+</footer>

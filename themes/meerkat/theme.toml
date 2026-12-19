@@ -1,0 +1,9 @@
+name = "Meerkat"
+license = "MIT"
+description = "Clean, fast multilingual news theme for Meerkat Updates."
+homepage = "https://meerkatupdates.com/"
+tags = ["blog", "news", "multilingual"]
+min_version = "0.123.0"
+
+[author]
+  name = "Meerkat Updates"

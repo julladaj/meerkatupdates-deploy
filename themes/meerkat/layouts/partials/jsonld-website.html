@@ -1,0 +1,8 @@
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" "WebSite"
+  "name" .Site.Title
+  "url" .Permalink
+  "description" .Site.Params.description
+-}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>

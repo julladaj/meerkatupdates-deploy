@@ -1,0 +1,14 @@
+{{- /* Read time. en: Hugo's .ReadingTime (word-based).
+       th: .ReadingTime is useless (Thai has no spaces), so estimate from
+       plain-text length: ~400 Thai chars/min ≈ 1200 UTF-8 bytes/min.
+       Hugo's len() counts bytes (verified: len("ไทย") == 9). */ -}}
+{{- $p := . -}}
+{{- $mins := 1 -}}
+{{- if eq $p.Language.Lang "th" -}}
+  {{- $bytes := len (plainify $p.Content) -}}
+  {{- $mins = div (add $bytes 1199) 1200 -}}
+{{- else -}}
+  {{- $mins = $p.ReadingTime -}}
+{{- end -}}
+{{- if lt $mins 1 }}{{ $mins = 1 }}{{ end -}}
+<span data-part="read-time">{{ printf (i18n "readTime") $mins }}</span>
