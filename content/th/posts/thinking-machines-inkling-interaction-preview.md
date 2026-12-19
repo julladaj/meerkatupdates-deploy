@@ -8,10 +8,10 @@ description: "Thinking Machines Lab สตาร์ทอัพ AI ของ Mir
 summary: "บริษัทระบุว่า Inkling Interaction มาจากตระกูล Inkling 2 มีพารามิเตอร์รวมราว 410 พันล้าน และพารามิเตอร์ที่ทำงานอยู่ราว 11.6 พันล้าน กลไกการถอดรหัสแบบแตกกิ่งช่วยให้รันงานเอเจนต์พื้นหลังขนานกับการสนทนาสด บนดัชนี speech-to-speech ของ Artificial Analysis บริษัทรายงาน 86.9 ในโหมดเดี่ยว และ 87.4 เมื่อใช้โมเดล Inkling 2 ภายในเป็นตัวหลัง เทียบกับ 86.6 ของ Gemini 4 Live จาก Google บริษัทระบุข้อจำกัดอย่างตรงไปตรงมา: มักคอยให้ผู้ใช้พูดจบกอน, playground ตรวจวิดีโอแค่ครั้งละวินาที และอาจเดาข้อความที่อ่านได้ไม่ชัดจนผิด"
 images: ["images/thinking-machines-inkling-interaction-preview-480.webp", "images/thinking-machines-inkling-interaction-preview-800.webp", "images/thinking-machines-inkling-interaction-preview-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Thinking Machines Lab, Inkling และชื่อที่เกี่ยวข้องเป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก thinkingmachines.ai: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: thinkingmachines.ai (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ thinkingmachines.ai"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ thinkingmachines.ai ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://thinkingmachines.ai/news/inkling-interaction/"
 ---
 

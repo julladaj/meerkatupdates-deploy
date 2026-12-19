@@ -8,10 +8,10 @@ description: "CyberAgent ประกาศ Chainsaw Man Devil Crush เกม�
 summary: "press release ไม่ระบุวันวางจำหน่าย ระบุว่ารางวัลการลงทะเบียนล่วงหน้าจะเปิดเมื่อตัวเลขถึงหมาย: รูปโปรไฟล์ X ที่ 50,000, 100,000, 150,000 และ 300,000 การลงทะเบียน (สุดท้ายคือตั๋วการันตีตัวละคร SSR) และทองคำเทียบเท่าการสุ่มกาชา 30, 50, 100 และ 120 ครั้ง ที่ 70,000, 120,000, 200,000 และ 250,000; ทองคำและตั๋ว SSR กำหนดแจกผ่านฟีเจอร์ Gifts ในแอปหลังเกมเปิดวางจำหน่าย วัสดุต้นฉบับคือมังงะของ Tatsuki Fujimoto ลงในนิตยสาร Shueisha Weekly Shonen Jump และ Shonen Jump+ ชนะรางวัลหมวด shonen ของ Shogakukan Manga Awards ครั้งที่ 66 และเกิน 36 ล้านฉบับทั่วโลก ณ มิถุนายน 2026 แอนิเมะผลิตโดย MAPPA เกมประกาศครั้งแรกในงาน MAPPA 15th Anniversary Lineup Presentation CyberAgent วางเกมนี้ในกลยุทธ์ IP lifecycle เต็มรูปแบบ ตั้งแต่การสร้างงานต้นฉบับจนถึงการทำเงิน โดยดึงประโยชน์จากธุรกิจโฆษณาและเกมของบริษัท ซึ่งทั้งคู่เป็นผู้นำในตลาดญี่ปุ่น ช่องทางอย่างเป็นทางการ: devilcrush.com, บัญชี X CHAINSAWDC_JP และช่องทาง YouTube ของเกม"
 images: ["images/chainsaw-man-devil-crush-pre-registration-480.webp", "images/chainsaw-man-devil-crush-pre-registration-800.webp", "images/chainsaw-man-devil-crush-pre-registration-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Chainsaw Man, CyberAgent, GOODROID, MAPPA, Shueisha, Apple และ Google เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก www.cyberagent.co.jp: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.cyberagent.co.jp (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.cyberagent.co.jp"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.cyberagent.co.jp ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://www.cyberagent.co.jp/en/news/detail/id=34097"
 ---
 

@@ -8,10 +8,10 @@ description: "สหภาพเพื่อเสรีภาพพลเมื
 summary: "โพสต์ของ EFF เสนอสี่สิ่งที่ Google ควรสร้าง: สวิตช์ปิด AI ที่ใช้ได้และคงอยู่โดยไม่ต้องล็อกอิน ไม่ต้องติดตั้งส่วนขยาย ควบคุมได้แบบละเอียดแทนการเปลี่ยนเป็นมุมมองเว็บแบบหยาบ และมอบหมายให้นักพัฒนาตั้งค่าแทนผู้ใช้ได้ EFF ระบุว่า DuckDuckGo และ Brave Search มีสวิตช์ลักษณะนี้แล้ว และเปิดเผยว่า DuckDuckGo เป็นผู้บริจาคของ EFF ส่วนขยาย Just the Links ทำงานโดยแก้ URL ของการค้นหา โดยเพิ่มพารามิเตอร์ noAI=1 บน Bing และใช้ tbs=1 ซึ่งเป็นวิธีที่ผู้ใช้ค้นพบบน Google รองรับ Chrome, Firefox, Safari และ Edge บนเดสก์ท็อป รวมทั้ง Firefox และ Safari บนมือถือ ไม่เก็บข้อมูลผู้ใช้ และโรงเรียนหรือห้องสมุดติดตั้งบนอุปกรณ์ที่บริหารจัดการส่วนกลางได้ EFF เองเรียกส่วนขยายนี้ว่าทางแก้ชั่วคราว"
 images: ["images/eff-just-the-links-ai-search-choice-480.webp", "images/eff-just-the-links-ai-search-choice-800.webp", "images/eff-just-the-links-ai-search-choice-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Google, Bing, DuckDuckGo และ Brave เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; EFF เป็นชื่อที่ Electronic Frontier Foundation ใช้; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก techcrunch.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: techcrunch.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ techcrunch.com"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ techcrunch.com ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
 ---
 

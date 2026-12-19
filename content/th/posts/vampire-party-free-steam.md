@@ -8,10 +8,10 @@ description: "poncle สตูดิโอเบื้องหลังเก�
 summary: "Vampire Party รองรับการเล่นแยกหน้าจอในเครื่อง เดี่ยว PvP และ co-op ออนไลน์สำหรับผู้เล่นสูงสุด 4 คน พร้อม Remote Play Together หน้าร้านระบุว่าเกมใช้เวลาเล่นประมาณ 2 ถึง 3 ชั่วโมง ตั้งใจเป็นเกมเวลาว่างเบา ๆ สำหรับเล่นกับเพื่อน รองรับภาษาอังกฤษเท่านั้นในระดับอินเทอร์เฟซ และรันบน Windows 10 64-bit เท่านั้น ร้าน Steam ระบุชื่อเกมไว้ว่า Don't Buy It Should Be Free This Weekend และ poncle เสนอแพ็กเกจร่วมกับ Vampire Survivors ส่วนลด 40 เปอร์เซ็นต์ และกับเกม Crushed Nuts ส่วนลด 25 เปอร์เซ็นต์"
 images: ["images/vampire-party-free-steam-480.webp", "images/vampire-party-free-steam-800.webp", "images/vampire-party-free-steam-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; poncle, Vampire Survivors, Vampire Party และ Steam เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก store.steampowered.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: store.steampowered.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ store.steampowered.com"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ store.steampowered.com ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://store.steampowered.com/app/5711280/Vampire_Party/"
 ---
 

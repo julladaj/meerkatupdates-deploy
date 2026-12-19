@@ -8,10 +8,10 @@ description: "Google เปิดตัว Gemini Helium เมื่อ 18 ธ�
 summary: "ประกาศ เขียนโดย Koray Kavukcuoglu SVP ของ Google DeepMind และ Chief AI Architect ของ Google ระบุคะแนน 52.0 เปอร์เซ็นต์บน Zapier AutomationBench v1.5 คะแนน 55 บน Artificial Analysis Intelligence Index v5.1 ที่ระดับ xhigh (จาก 50 ของ Hydrogen) และ 74.3 เปอร์เซ็นต์บน Agents' Last Exam Helium เป็นโมเดลเริ่มต้นของเอเจนต์ Gemini ตัวใหม่ที่เปิดสัปดาห์ก่อนหน้า และเริ่มเปิดให้ใช้ในฟีเจอร์ Gemini ของ Docs Sheets Slides และ Apps Script แล้ว Google ยังรายงานผลด้านความปลอดภัย: บน Gray Swan indirect prompt injection benchmark เวอร์ชันอัปเดต การโจมตีสำเร็จ 1.3 เปอร์เซ็นต์ เทียบกับ 3.7 เปอร์เซ็นต์ของ Hydrogen"
 images: ["images/gemini-helium-fast-efficient-model-480.webp", "images/gemini-helium-fast-efficient-model-800.webp", "images/gemini-helium-fast-efficient-model-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Gemini Google Google DeepMind และชื่อที่เกี่ยวข้องเป็นเครื่องหมายการค้าของ Google LLC; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก blog.google: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: blog.google (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ blog.google"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากประกาศ ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ blog.google ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
 ---
 

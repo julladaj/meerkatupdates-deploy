@@ -8,10 +8,10 @@ description: "IO Interactive และ Amazon MGM Studios ประกาศเ�
 summary: "007 First Light เปิดบน Amazon Luna เมื่อ 14 ธันวาคม 2026 และจะมาบน Nintendo Switch 2 เมื่อ 18 มีนาคม 2027 การรับรองจากวงการต่อไป: ดนตรีต้นฉบับโดย The Flight ได้รับการเสนอชื่อเข้าชิง Best Score Soundtrack for Video Games and Other Interactive Media ที่ Grammy Awards 2026 เกมได้รับการเสนอชื่อ Game of the Year ที่ The Game Awards 2026 และถูก longlist 10 หมวดรวม Best Game ที่ BAFTA Games Awards 2027 Hakan Abrak CEO ของ IO Interactive บอกว่าทีมพร้อมพาผจญภัยของบอนด์ไปในเกมให้ไกลกว่าอีก และ Michelle Rothman VP ของ Amazon MGM Studios เรียก IOI ว่าผู้ดูแลบอนด์ตัวจริงในวิดีโอเกม IO Interactive กำลังพัฒนา IP ใหม่ภายใต้ชื่อรหัส Project Fantasy ด้วย"
 images: ["images/007-first-light-sequel-announced-480.webp", "images/007-first-light-sequel-announced-800.webp", "images/007-first-light-sequel-announced-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; 007 First Light James Bond และชื่อที่เกี่ยวข้องเป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก ioi.dk: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: ioi.dk (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ ioi.dk"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากประกาศ ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ ioi.dk ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced"
 ---
 

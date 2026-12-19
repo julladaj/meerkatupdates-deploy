@@ -8,10 +8,10 @@ description: "Palo Alto Networks ประกาศเมื่อ 17 ธัน�
 summary: "แพลตฟอร์มของ Clutch ระบุตำแหน่ง AI agents บนอุปกรณ์ปลายทาง ในแอป SaaS และในคลาวด์ แล้วแผนพิมพ์ว่าแต่ละตัวเชื่อมโยงกับตัวตนแบบมนุษย์ แบบเอเจนต์ และแบบไม่ใช่มนุษย์ผ่าน Identity Lineage Graph ที่บริษัทพัฒนาเอง Palo Alto ระบุว่า Clutch มีมากกว่า 100 อินทิเกรชัน ครอบคลุมโครงสร้างพื้นฐานคลาวด์ แอป SaaS ที่เก็บโค้ด ไปป์ไลน์ CI/CD ที่เก็บความลับ และสภาพแวดล้อมของนักพัฒนา ความสามารถเหล่านี้จะถูกผนวกรวมเข้ากับแพลตฟอร์มรักษาความปลอดภัย AI Prisma AIRS และแพลตฟอร์มรักษาความปลอดภัยตัวตน Idira หลังการปิดดีล ซึ่ง SecurityWeek รายงานว่าคาดว่าจะเกิดในไตรมาสที่สามของปีงบประมาณ 2027 ของ Palo Alto Clutch ก่อตั้งเมื่อปี 2023 ออกนอกสถานะ stealth เมื่อกรกฎาคม 2024 และระดมทุนได้ 28.5 ล้านดอลลาร์จนถึงปัจจุบัน"
 images: ["images/palo-alto-clutch-acquisition-480.webp", "images/palo-alto-clutch-acquisition-800.webp", "images/palo-alto-clutch-acquisition-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Palo Alto Networks, Clutch Security, Prisma AIRS และ Idira เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก www.paloaltonetworks.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.paloaltonetworks.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.paloaltonetworks.com"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.paloaltonetworks.com ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/"
 ---
 

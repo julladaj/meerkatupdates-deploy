@@ -8,10 +8,10 @@ description: "Meta เปิดให้ใช้งาน Muse Glimmer 1.5 เ�
 summary: "Muse Glimmer 1.5 สร้างบนสถาปัตยกรรมแบบเดียวกับ Muse Glimmer 1.0 แต่เทรนใหม่ทั้งหมด Meta ระบุว่าให้สมรรถนะที่เคยเป็นไปได้เฉพาะกับโมเดลหลายร้อยพันล้านพารามิเตอร์ คิดเหตุผลอย่างมีประสิทธิภาพกว่าโดยใช้ tool call น้อยลง และรันเร็วขึ้นบนฮาร์ดแวร์ท้องถิ่น โมเดล card อธิบายว่านี่คือ dense causal transformer ที่มี perception encoder ขนาดราว 1.8 พันล้านพารามิเตอร์ (รวม 29.6 พันล้านพารามิเตอร์) รับ input เป็นรูปภาพและวิดีโอได้โดยกำเนิด รองรับ context มากกว่า 1M token และมีความรู้ถึง 28 กุมภาพันธ์ 2026 ตารางการประเมินของ Meta เองวางโมเดลไว้ข้างหน้าโมเดลที่เปรียบเทียบทุกตัวใน benchmark ด้าน agent และการเขียนโค้ดที่ระบุไว้ ทั้งหมดรวมถึง 1,547 Elo บน AA-Briefcase v1.1 เทียบกับ 480 ของ Muse Glimmer 1.0 และ 74.1 บน DeepSWE v1.1 เทียบกับ 4.4 จุด quantized INT4 และ NVFP4 ลดหน่วยความจำเหลือราว 22 GiB สำหรับน้ำหนักโมเดลบวก KV cache ขนาด 1M token โดย Meta วัดความสูญเสียความแม่นยำเฉลี่ยไว้ที่ 2.0% และ 1.3% ตามลำดับ และ drafter สำหรับ speculative decoding แบบ DFlash-2 มาพร้อมทุกจุดตรวจสอบ muse-inference เปิดเซิร์ฟเวอร์ท้องถิ่นที่เข้ากันได้กับ OpenAI API ซึ่งแอปพลิเคชัน AI และ coding agent ที่ใช้อยู่สามารถชี้เข้าไปได้โดยไม่ต้องมี API key"
 images: ["images/meta-muse-glimmer-1-5-local-agentic-model-480.webp", "images/meta-muse-glimmer-1-5-local-agentic-model-800.webp", "images/meta-muse-glimmer-1-5-local-agentic-model-900.webp"]
 image_credit:
-  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
-  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Meta, Muse และ Hugging Face เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  description: "ภาพประกอบข่าวจาก research.meta.ai: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: research.meta.ai (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ research.meta.ai"
   terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
-  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ research.meta.ai ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://research.meta.ai/blog/muse-glimmer-1-5"
 ---
 
