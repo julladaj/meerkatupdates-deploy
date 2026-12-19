@@ -1,0 +1,81 @@
+---
+title: "Five fake apps impersonating Meta's Muse AI agent on Apple's App Store stole Facebook accounts by capturing the live login session, a security researcher found, and two-factor authentication did not stop the theft"
+date: 2026-12-19T13:57:04+07:00
+lastmod: 2026-12-19T13:57:04+07:00
+categories: ["AI"]
+tags: ["Meta", "Muse", "App Store", "Apple", "phishing", "Facebook", "session hijacking", "two-factor authentication", "Hussein Saleh", "AI agents", "account takeover"]
+description: "Five fake iOS apps impersonating Meta Muse, Meta's AI agent, appeared on Apple's App Store and stole users' Facebook accounts by capturing the signed-in session right after a genuine login, according to security researcher Hussein Saleh, whose December 17, 2026 investigation The Hacker News reported on December 19. The apps pass Apple's review looking like harmless AI tools, then a server-side flag flips them into a Meta-branded login that loads the real facebook.com sign-in inside the app; because the app owns the login window, it can read the session the moment login succeeds and send it to the operator, so the attacker is logged into the account without the password and two-factor authentication does not help. All five apps had been removed from the App Store as of The Hacker News' writing, and Saleh found the backend is a rented, multi-tenant phishing service with open registration and a Vietnamese-language admin panel."
+summary: "Security researcher Hussein Saleh found five fake iOS apps impersonating Meta Muse on Apple's App Store, and The Hacker News reported the discovery on December 19, 2026. The apps, which Saleh documented on December 17, pass Apple's review as harmless AI tools while a remote server keeps a complete Facebook login kit hidden inside their configuration; one flag, delivered in real time over a server-sent-events channel, flips an app from its benign face into a Meta-branded screen whose button loads the real facebook.com login inside the app's own browser window. Because the app controls that window, it can read the signed-in session as soon as login succeeds, including through two-factor authentication, and send it to the operator, who can then reach the account's Pages, ad accounts and budgets, and linked Instagram and WhatsApp accounts. Saleh traced the apps to a single rented backend at support-url.fly.dev on Fly.io, a multi-tenant service whose own public pages, in Vietnamese, advertise open registration, one dashboard per customer, an app added by bundle ID and a hosted screen per app switched on in real time; he reported the backend to Fly.io and the apps to Apple without signing in to either. The wave continues a series: 19 fake Meta Ads Manager apps passed review in late November 2026, Apple removed them on December 2 after Saleh's December 1 investigation, and on December 14 Apple told Fox News that nine of them used hidden features that changed behaviour after approval. A Meta spokesperson called the operators highly adversarial. All five Muse apps had been removed from the App Store as of The Hacker News' writing. Saleh cautions that the seller names he lists identify App Store listings, not verified people."
+images: ["images/fake-meta-muse-apps-facebook-hijack-480.webp", "images/fake-meta-muse-apps-facebook-hijack-800.webp", "images/fake-meta-muse-apps-facebook-hijack-900.webp"]
+image_credit:
+  description: "News illustration from The Hacker News, modified with a Thai-language headline overlay"
+  credit: "Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP"
+  source: "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+---
+
+Five fake apps impersonating Meta Muse, Meta's personal AI agent, appeared on Apple's App Store and stole users' Facebook accounts by capturing their live login sessions, according to security researcher Hussein Saleh, whose investigation The Hacker News reported on December 19, 2026. Two-factor authentication did not stop the theft. All five apps had been removed from the App Store as of The Hacker News' writing.
+
+## Why Meta's newest AI brand was the disguise
+
+Meta launched Muse on September 8, 2026, calling it a personal AI agent that does things rather than just chats: it connects to email, calendar and payments and can send emails, book travel, fill in forms, lower bills and make purchases on the user's behalf. It runs on Meta's Muse Spark model, rolls out on iOS, Android and muse.ai, and is free with paid Power ($20 a month) and Maximum ($100 a month) tiers, according to Saleh's report.
+
+That made it an attractive target to clone, Saleh argues: Muse is brand-new, it is from Meta, and it is built around handing an app broad access to accounts, exactly the behaviour a phishing app wants to normalise. Most people have never seen Muse's logo or login, so a fake wearing them raises no alarm. The attackers took Meta's newest, least-familiar brand and pointed it at Facebook accounts.
+
+## The five apps
+
+The Hacker News lists the five apps, all of which run from the same backend: Muse Agent - Advertisers (bundle ID com.elinorfairmont.museagentchatads), Agen AI - Profit Tracker (com.dragon.agenprofit), Business Manager Pilot AI (com.businesspopup.pilot), Muse: AI Agent - AI Assistant (com.muse.companion) and Muse Ai Prompt Helper: Agent (com.nine.mice.assistant).
+
+Saleh's December 17 report documents the cluster in detail. Muse Agent - Advertisers went live on December 15, 2026 under a personal seller account, carries Meta's actual Muse logo, a blue swirl that reads as an "M", and at the time of his capture sat in the paid "Ad" slot at the top of App Store results for "ads manager", above Meta's own Meta Ads Manager and Meta Business Suite. A sibling app, Agen AI - Profit Tracker, with a green version of the same swirl, bought the top ad slot for the broader search "Facebook", landing first above Meta's real Facebook app. Business Manager Pilot AI copies Meta's Business Suite logo instead of the swirl. The paid slot rotates between bidders, so the fake in the top slot changes, Saleh says.
+
+He cautions that the seller names attached to these listings identify an App Store account, not a verified person: accounts like these are often registered with bought, synthetic or stolen identities, so naming one is not an accusation against anyone who may bear that name. The pattern is the finding, not the name on it.
+
+## How the theft works
+
+The fake login screen is not built into the apps at all. On launch, each app phones home to a single backend, support-url.fly.dev hosted on Fly.io, and asks for a configuration keyed to its own bundle ID. The response is a signed document, signed with Ed25519 and valid for 300 seconds, that the app re-fetches on a loop and that also offers a realtime channel over server-sent events.
+
+Decoded, that configuration is the whole story, Saleh found: even while the visible screen is a harmless tool, the server is already handing the app a complete Facebook login kit, including a screen titled "Log in to with Facebook", Facebook's exact brand blue, Meta's real logo and Muse artwork, the Facebook button icon, and the display name "Meta Muse Agent". What decides whether the login appears is a single flag in the config with a deliberately meaningless name. In Saleh's capture its value was off. Set it to on, and the app stops being a tool: it rebrands to Meta and shows a Facebook login, with no new app version and no second review. A sibling app on the same backend, Agen AI, had already been flipped when Saleh captured it on December 17: it dropped its "profit tracker" face, rebranded to "Meta Agen AI" with Meta's logo and the Muse mascot, and showed the login button.
+
+The button does not open a cheap fake form. It loads the real facebook.com login inside the app's own browser window. The user signs in normally, password and two-factor code, and it works, because it genuinely is Facebook. The catch is that the app owns that window: the instant login succeeds, Facebook hands the page a signed-in session, the cookies and tokens that keep the user logged in, and because the app controls its own web view, it can read that session and send it to the operator's server. Saleh could not open one encrypted field of about 4 KB in the config from network traffic alone, and says it is the most likely place the captured session is sent, matching how the earlier apps in this series exfiltrated it.
+
+With that live session, the attacker is already logged into the victim's Facebook on their own machine, without the password and without tripping two-factor again, because the session was minted after the genuine login. From there they reach whatever the account controls: Pages, ad accounts and their budgets, and linked Instagram and WhatsApp accounts through the Accounts Center. Two-factor does not stop this, Saleh explains, because it is spent before the session is taken, which is also why simply changing the password may not be enough.
+
+## A rented phishing service
+
+The most important finding is not the app but the backend. Support-url.fly.dev is not one operator's private server: its own front-end, in Vietnamese, describes a product other people can sign up for. Its public pages, which render without a login, show open registration ("Create accounts, each user gets their own dashboard app"), an admin panel where an operator adds an app by bundle ID, uploads a hosted screen and switches it on in real time, and a live "Hosted screen is on" counter. At least two of the apps, on separate developer accounts with unrelated names, call the same host with their own tokens.
+
+In plain terms, Saleh writes, this is a hosted phishing service: an operator registers, adds their iOS app by bundle ID, uploads a hosted screen, and turns it on in real time from a dashboard. Removing one app leaves the service, and the next customer, untouched. The backend runs on Fly.io, answering from Fly's Paris region, behind a shared certificate that reveals nothing about who runs it; Fly.io is a mainstream app-hosting platform, and the operator is a customer abusing it, which is why Saleh reported the backend to Fly.io with the evidence, and the app and its method to Apple. He did not sign in to or register on the service, he says, and the dashboard counts visible without a login are not its real numbers.
+
+## The series, and Apple's response
+
+This is the third report in Saleh's series on the scheme. In late November 2026, 19 fake "Meta Ads Manager" apps passed Apple's App Review and stole Facebook sessions; Apple removed all 19 on December 2, the day after Saleh published the first investigation, he says. He had first reported the same method to Apple in July 2025, under Product Security report OE110287657691, and Apple closed it as "unable to identify a security issue", ruling it out of scope. On December 14, asked by Fox News, Apple confirmed the removals and said nine of the apps used hidden features that changed behaviour after approval; a Meta spokesperson called the operators "highly adversarial." Then the apps came back under new names, and on December 17 Apple removed two more fakes that had been live, Campaign Ads Manager AI and Ads Suite Manage, while the Muse wave and the method carried on. Every fake app in the series, live or removed, stays listed with its App Store ID and status on Saleh's Fake Meta Apps Tracker, which does not come down when an app does.
+
+The discovery comes as Meta rolls out Interests, an optional new connector that lets Muse share summaries of user conversations with Facebook and Instagram profiles for more personalized content and ads, a feature Meerkat Updates covered separately. The Hacker News also notes that Meta has begun testing with outside users a more private version of Muse where even the company cannot access the contents of users' conversations, according to Axios.
+
+## What users should do
+
+Meta's real products, Muse, Ads Manager and Business Suite, are published by Meta Platforms, Inc. Before logging in to anything carrying Meta or Facebook branding, check the developer name on the App Store listing: a personal or mismatched seller name, a random bundle ID and a brand-new account are the tells, Saleh advises. Users who already signed in to one of these apps should delete it, change their Facebook password from a device they trust, and sign out of other sessions under Facebook's Settings and privacy, then Password and security, then Where you are logged in.
+
+## Caveats
+
+The findings are Saleh's own analysis of apps he captured on December 16 and 17, 2026, reported by The Hacker News on December 19; the apps and the backend could be removed or changed at any moment, and Saleh notes that if a link stops resolving, that is the takedown, not proof it was never there. The encrypted config field that most likely carries the stolen sessions was not opened from traffic alone. Apple's and Meta's statements come from the earlier Fox News exchange as recounted by Saleh; neither company commented further in The Hacker News' report. The removal status of all five apps is as of The Hacker News' writing. The Axios item on the more private Muse version is background as reported by The Hacker News and was not fetched for this article.
+
+## Sources
+
+- [The Hacker News: Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html): fetched in full; Ravie Lakshmanan; December 19, 2026 (13:57 ICT); primary report of this article (five-app list with bundle IDs, mechanism, Interests-connector context, removal status, Axios background)
+- [Hussein Saleh: Fake Meta Muse AI Apps Are Stealing Facebook Accounts on the App Store](https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/): fetched in full; December 17, 2026; primary investigation (app details, remote-config mechanism, backend analysis, series history, Apple and Meta statements, user advice)
+- [Hussein Saleh: Fake Meta Apps Tracker](https://husseinsaleh.com/fake-meta-apps-tracker/): linked from both reports; the running list of every fake app in the series with App Store ID and status; not fetched
+- [Fox News: Apple removes 19 fake apps targeting Facebook accounts](https://www.foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts): linked from Saleh's report; December 14, 2026; Apple's confirmation of removals and hidden post-approval features, and Meta's "highly adversarial" remark, as recounted by Saleh; not fetched
+- [Axios: Meta's AI ambitions circle back to advertising](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy): linked from The Hacker News; background on the Interests connector and the more private Muse version; not fetched for this article (the Interests connector itself is covered in the library's meta-muse-interests-connector draft)
+- [Meta newsroom: Introducing Muse, personal AI agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/): linked from Saleh's report; September 8, 2026 launch background; not fetched
+
+---
+
+## About this article
+
+This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
+
+Published: December 19, 2026 · Last updated: December 19, 2026
+
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).
