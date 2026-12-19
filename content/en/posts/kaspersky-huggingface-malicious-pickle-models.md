@@ -2,6 +2,13 @@
 title: "Kaspersky finds malicious AI models on Hugging Face that open remote access to victims' computers"
 date: 2026-12-18T22:00:00+07:00
 lastmod: 2026-12-18T22:00:00+07:00
+images: ["images/kaspersky-huggingface-malicious-pickle-models-480.webp", "images/kaspersky-huggingface-malicious-pickle-models-800.webp", "images/kaspersky-huggingface-malicious-pickle-models-900.webp"]
+image_credit:
+  description: "News illustration from securelist.com: original image from the source article page"
+  credit: "Original image: securelist.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with securelist.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://securelist.com/python-pickle-exploitation/122317/"
 categories: ["Technology"]
 tags: ["Kaspersky", "Hugging Face", "pickle", "PyInstaller", "supply chain", "AI models", "malware"]
 description: "Kaspersky Threat Research announced on December 16, 2026 that it found malicious AI models on Hugging Face: simply loading one can let an attacker send commands to the user's computer. The trap uses pickle, a Python data format that runs instructions when a file is loaded. From January through November 2026, Kaspersky security software recorded 7,587 detections of malicious pickle files, and the same format also turns up inside packaged applications built with PyInstaller."

@@ -2,6 +2,13 @@
 title: "Saudi PIF announces Savvy Entertainment and plans to bring Electronic Arts into the group, with Andrew Wilson as CEO"
 date: 2026-12-17T22:00:00+07:00
 lastmod: 2026-12-17T22:00:00+07:00
+images: ["images/ea-savvy-entertainment-merger-480.webp", "images/ea-savvy-entertainment-merger-800.webp", "images/ea-savvy-entertainment-merger-900.webp"]
+image_credit:
+  description: "News illustration from www.pif.gov.sa: original image from the source article page"
+  credit: "Original image: www.pif.gov.sa (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.pif.gov.sa"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
 categories: ["Game"]
 tags: ["Electronic Arts", "EA", "Savvy Games Group", "PIF", "Andrew Wilson", "The Sims", "Battlefield"]
 description: "Saudi Arabia's Public Investment Fund announced Savvy Entertainment, a new global platform that intends to bring Electronic Arts together with Scopely and ESL FACEIT Group, with EA CEO Andrew Wilson named chief executive."

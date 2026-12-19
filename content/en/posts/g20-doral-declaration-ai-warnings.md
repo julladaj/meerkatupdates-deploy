@@ -2,6 +2,13 @@
 title: "G20 leaders issue dire AI warnings but leave the Miami summit without a regulation plan, as their declaration dubs AI Super Intelligence"
 date: 2026-12-18T08:00:00+07:00
 lastmod: 2026-12-18T08:00:00+07:00
+images: ["images/g20-doral-declaration-ai-warnings-480.webp", "images/g20-doral-declaration-ai-warnings-800.webp", "images/g20-doral-declaration-ai-warnings-900.webp"]
+image_credit:
+  description: "News illustration from www.whitehouse.gov: original image from the source article page"
+  credit: "Original image: www.whitehouse.gov (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.whitehouse.gov"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
 categories: ["AI"]
 tags: ["G20", "Doral Declaration", "AI regulation", "Super Intelligence", "Trump", "AI safety"]
 description: "G20 leaders wrapped up their December 14-15 summit at Trump National Doral in Florida after repeated warnings about AI, but emerged without any concrete plan to regulate the technology. The post-summit Doral Declaration, adopted December 15, refers to AI throughout as Super Intelligence (SI), a footnote says out of respect for the presidency."

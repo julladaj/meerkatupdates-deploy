@@ -2,6 +2,13 @@
 title: "Google launches Gemini Titanium, an AI model built for cyber defence"
 date: 2026-12-17T20:30:00+07:00
 lastmod: 2026-12-17T20:30:00+07:00
+images: ["images/gemini-titanium-cyber-model-480.webp", "images/gemini-titanium-cyber-model-800.webp", "images/gemini-titanium-cyber-model-900.webp"]
+image_credit:
+  description: "News illustration from blog.google: original image from the source article page"
+  credit: "Original image: blog.google (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with blog.google"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
 categories: ["AI"]
 tags: ["Google", "Gemini", "cybersecurity", "zero-day"]
 description: "Google has launched Gemini Titanium, a frontier AI model dedicated to cybersecurity, available only to vetted partners. Research teams used it to find more than 100 zero-day vulnerabilities in 48 hours."

@@ -2,6 +2,13 @@
 title: "Perplexity ปิดรอบระดมทุนที่มูลค่าประเมิน 3.5 หมื่นล้านดอลลาร์ โดย Nvidia เข้าลงทุน"
 date: 2026-12-17T21:05:00+07:00
 lastmod: 2026-12-17T21:05:00+07:00
+images: ["images/perplexity-35-billion-nvidia-480.webp", "images/perplexity-35-billion-nvidia-800.webp", "images/perplexity-35-billion-nvidia-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.linkedin.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.linkedin.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.linkedin.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.linkedin.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/"
 categories: ["AI"]
 tags: ["Perplexity", "Nvidia", "ระดมทุน", "AI องค์กร"]
 description: "Perplexity ปิดรอบระดมทุนใหม่ที่มูลค่าประเมินบริษัท 3.5 หมื่นล้านดอลลาร์ โดย Nvidia เข้าลงทุนด้วย โดยมูลค่านี้สูงขึ้นจาก 2.0 หมื่นล้านดอลลาร์ในเดือนกันยายน 2025 ขณะที่งานฝั่งองค์กรคิดเป็นเกือบครึ่งของรายได้"

@@ -2,6 +2,13 @@
 title: "Four US states sue nine AI companies, asking a court to halt frontier model development until safety is independently verified"
 date: 2026-12-18T00:00:00+07:00
 lastmod: 2026-12-18T00:00:00+07:00
+images: ["images/four-states-sue-ai-companies-480.webp", "images/four-states-sue-ai-companies-800.webp", "images/four-states-sue-ai-companies-900.webp"]
+image_credit:
+  description: "News illustration from www.bbc.com: original image from the source article page"
+  credit: "Original image: www.bbc.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.bbc.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.bbc.com/news/articles/c3pw4glkp202o"
 categories: ["AI"]
 tags: ["AI safety", "lawsuit", "OpenAI", "Anthropic", "Google", "Meta", "SpaceX", "attorneys general", "regulation"]
 description: "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms on December 16, asking a federal court to stop training and release of new high-risk AI until independent assessors verify it is reasonably safe."

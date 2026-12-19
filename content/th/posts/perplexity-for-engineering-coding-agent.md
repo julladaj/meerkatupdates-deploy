@@ -2,6 +2,13 @@
 title: "Perplexity เปิดตัว Perplexity for Engineering ตัวช่วยเขียนโค้ดที่สลับโมเดล AI กลางงานได้"
 date: 2026-12-19T00:00:00+07:00
 lastmod: 2026-12-19T00:00:00+07:00
+images: ["images/perplexity-for-engineering-coding-agent-480.webp", "images/perplexity-for-engineering-coding-agent-800.webp", "images/perplexity-for-engineering-coding-agent-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก thenextweb.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: thenextweb.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ thenextweb.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ thenextweb.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
 categories: ["AI"]
 tags: ["Perplexity", "Perplexity for Engineering", "coding agent", "Code Mode", "Teammates", "Artificial Analysis", "CLI"]
 description: "Perplexity เปิดตัว Perplexity for Engineering เมื่อ 17 ธันวาคม 2026 ตัวช่วยเขียนโค้ด (coding agent) ที่ให้คุณสลับระหว่างโมเดล AI จากบริษัทต่าง ๆ ได้กลางงาน โดยยังคงพื้นที่ทำงาน ไฟล์ และประวัติเดิมไว้ ใช้ได้ทันทีในแอป Mac และ Perplexity CLI บน macOS และ Linux สำหรับแพ็กเกจ Pro และ Max Perplexity ระบุว่า CLI ของตนติดอันดับหนึ่งบน Coding Agent Index ของ Artificial Analysis ซึ่งเป็นการทดสอบอิสระ ด้วยคะแนน 60.2 และ The Next Web รายงานว่า GitHub Copilot ตามมาห่างเพียง 0.1 คะแนนที่ 60.1"

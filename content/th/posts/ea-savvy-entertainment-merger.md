@@ -2,6 +2,13 @@
 title: "PIF ซาอุดีอาระเบียประกาศตั้ง Savvy Entertainment เตรียมรวมกับ EA นำทีมโดย Andrew Wilson"
 date: 2026-12-17T22:00:00+07:00
 lastmod: 2026-12-17T22:00:00+07:00
+images: ["images/ea-savvy-entertainment-merger-480.webp", "images/ea-savvy-entertainment-merger-800.webp", "images/ea-savvy-entertainment-merger-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.pif.gov.sa: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.pif.gov.sa (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.pif.gov.sa"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.pif.gov.sa ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
 categories: ["เกมส์"]
 tags: ["Electronic Arts", "EA", "Savvy Games Group", "PIF", "Andrew Wilson", "The Sims", "Battlefield"]
 description: "กองทุน Public Investment Fund (PIF) ของซาอุดีอาระเบียประกาศตั้ง Savvy Entertainment แพลตฟอร์มบันเทิงระดับโลกที่มีแผนจะนำ Electronic Arts เข้ามาอยู่กลุ่มเดียวกับ Scopely และ ESL FACEIT Group โดยแต่งตั้ง Andrew Wilson เป็น CEO"

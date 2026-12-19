@@ -2,6 +2,13 @@
 title: "Tencent reorganizes its China publishing lines: one team gets full responsibility for console games"
 date: 2026-12-17T23:00:00+07:00
 lastmod: 2026-12-17T23:00:00+07:00
+images: ["images/tencent-console-games-reshuffle-480.webp", "images/tencent-console-games-reshuffle-800.webp", "images/tencent-console-games-reshuffle-900.webp"]
+image_credit:
+  description: "News illustration from kr-asia.com: original image from the source article page"
+  credit: "Original image: kr-asia.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with kr-asia.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://kr-asia.com/tencent-turns-to-consoles-for-growth-as-its-games-business-helps-fund-ai"
 categories: ["Game"]
 tags: ["Tencent", "console games", "publishing", "Dungeon & Fighter", "IEG", "AI investment"]
 description: "Tencent's Interactive Entertainment Group announced a reshuffle of its domestic publishing divisions on December 15: the renamed A3 team gets end-to-end responsibility for console games, V7 is disbanded, and the changes come as the games business helps fund Tencent's AI investment."

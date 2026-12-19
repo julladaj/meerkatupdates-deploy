@@ -2,6 +2,13 @@
 title: "หัวหน้า Halo Studios Pierre Hintze ลาออก ขณะที่มือเก่าจาก Halo 2 และ 3 กลับมาดูแลเกม Halo เรื่องใหม่"
 date: 2026-12-17T21:15:00+07:00
 lastmod: 2026-12-17T21:15:00+07:00
+images: ["images/halo-studios-hintze-exit-cowan-480.webp", "images/halo-studios-hintze-exit-cowan-800.webp", "images/halo-studios-hintze-exit-cowan-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก variety.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: variety.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ variety.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ variety.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/"
 categories: ["เกมส์"]
 tags: ["Halo", "Halo Studios", "Xbox", "Methodical Games", "CJ Cowan"]
 description: "Variety รายงานว่า Pierre Hintze หัวหน้า Halo Studios กำลังลาออกจากสตูดิโอภายใต้ Xbox ขณะที่ CJ Cowan มือเก่าจาก Bungie ซึ่งเป็นคนทำงานด้านซีเนแมติกส์ใน Halo 3, Halo 3: ODST และ Halo: Reach จะเข้าทีม Methodical Games เป็นผู้อำนวยการด้านการออกแบบเรื่องเล่าของเกม Halo เรื่องใหม่"

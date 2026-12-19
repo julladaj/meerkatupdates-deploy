@@ -2,6 +2,13 @@
 title: "Perceptum's free horror demo is live on Steam after the publisher moved the date to December 18"
 date: 2026-12-18T23:00:00+07:00
 lastmod: 2026-12-18T23:00:00+07:00
+images: ["images/perceptum-demo-live-steam-480.webp", "images/perceptum-demo-live-steam-800.webp", "images/perceptum-demo-live-steam-900.webp"]
+image_credit:
+  description: "News illustration from store.steampowered.com: original image from the source article page"
+  credit: "Original image: store.steampowered.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with store.steampowered.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://store.steampowered.com/app/5167800/Perceptum_Demo/"
 categories: ["Game"]
 tags: ["Perceptum", "Perp Games", "Duck Reaction", "Steam", "demo", "psychological horror"]
 description: "The free demo of Perceptum, the independent psychological horror game from Duck Reaction and publisher Perp Games, launched on Steam on December 18, 2026, three days later than the December 15 date the publisher had set in November. Perp Games announced the shift on December 11, saying it needed a little more time to polish the demo. The Steam demo page is live now and says the demo showcases the game's core mechanics, includes unique elements that will not appear in the final release, and is designed as a spoiler-free preview. The full game is still set for 2027 with no exact date."

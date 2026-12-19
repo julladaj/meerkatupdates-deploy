@@ -2,6 +2,13 @@
 title: "Robot-AI startup Physical Intelligence raises $1.5 billion at $20.6 billion and launches π1, a robot brain that can work on a task for nearly seven minutes"
 date: 2026-12-18T08:00:00+07:00
 lastmod: 2026-12-18T08:00:00+07:00
+images: ["images/physical-intelligence-1-5-billion-pi1-480.webp", "images/physical-intelligence-1-5-billion-pi1-800.webp", "images/physical-intelligence-1-5-billion-pi1-900.webp"]
+image_credit:
+  description: "News illustration from thenextweb.com: original image from the source article page"
+  credit: "Original image: thenextweb.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with thenextweb.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
 categories: ["Technology"]
 tags: ["Physical Intelligence", "π1", "robotics", "robot foundation model", "funding", "Avenir", "Lux Capital"]
 description: "Physical Intelligence, the San Francisco startup that builds AI models to act as brains for off-the-shelf robots, has raised more than $1.5 billion at a $20.6 billion valuation, according to Forbes and Reuters reports on December 16. Existing investors Avenir and Lux Capital led the round, and the company has not announced it officially."

@@ -2,6 +2,13 @@
 title: "UK prime minister unveils ten-year plan betting on home-grown AI and British chip manufacturing"
 date: 2026-12-18T06:00:00+07:00
 lastmod: 2026-12-18T06:00:00+07:00
+images: ["images/uk-hope-for-britain-ai-chips-480.webp", "images/uk-hope-for-britain-ai-chips-800.webp", "images/uk-hope-for-britain-ai-chips-900.webp"]
+image_credit:
+  description: "News illustration from www.gov.uk: original image from the source article page"
+  credit: "Original image: www.gov.uk (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.gov.uk"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
 categories: ["Technology"]
 tags: ["UK", "Andy Burnham", "Hope for Britain", "sovereign AI", "chip manufacturing", "Spending Review", "AI Safety", "G20"]
 description: "British prime minister Andy Burnham has set out Hope for Britain, a ten-year plan that treats AI as foundational to the economy. The government says it will end dependence on AI developed and owned overseas, become one of the world's leading manufacturers of AI chips, and take strategic stakes in British AI companies at the next Spending Review."

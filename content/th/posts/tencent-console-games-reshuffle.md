@@ -2,6 +2,13 @@
 title: "Tencent จัดทีมใหม่ในจีน: ทีมหนึ่งรับผิดชอบเกม console แบบครบวงจร"
 date: 2026-12-17T23:00:00+07:00
 lastmod: 2026-12-17T23:00:00+07:00
+images: ["images/tencent-console-games-reshuffle-480.webp", "images/tencent-console-games-reshuffle-800.webp", "images/tencent-console-games-reshuffle-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก kr-asia.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: kr-asia.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ kr-asia.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ kr-asia.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://kr-asia.com/tencent-turns-to-consoles-for-growth-as-its-games-business-helps-fund-ai"
 categories: ["เกมส์"]
 tags: ["Tencent", "เกม console", "การวางตลาด", "Dungeon & Fighter", "IEG", "การลงทุน AI"]
 description: "กลุ่ม Interactive Entertainment ของ Tencent ประกาศปรับโครงสร้างแผนกวางตลาดในประเทศวันที่ 15 ธันวาคม 2026 โดยทีมใหม่ชื่อ A3 รับผิดชอบเกม console แบบครบวงจร V7 ถูกยุบ และการเปลี่ยนแปลงครั้งนี้มาพร้อมที่ธุรกิจเกมช่วยจ่ายค่าลงทุน AI ของบริษัท"

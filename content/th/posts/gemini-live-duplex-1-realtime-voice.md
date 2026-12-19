@@ -2,6 +2,13 @@
 title: "กูเกิลประกาศ Gemini Live 1 และ Gemini Live Duplex 1 โมเดลเสียงแบบเรียลไทม์ที่มองเห็น ฟัง และพูดได้ในเวลาเดียวกัน"
 date: 2026-12-18T09:00:00+07:00
 lastmod: 2026-12-18T09:00:00+07:00
+images: ["images/gemini-live-duplex-1-realtime-voice-480.webp", "images/gemini-live-duplex-1-realtime-voice-800.webp", "images/gemini-live-duplex-1-realtime-voice-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก blog.google: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: blog.google (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ blog.google"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ blog.google ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
 categories: ["AI"]
 tags: ["Google", "Google DeepMind", "Gemini", "โมเดลเสียง", "ฟูลดิวเพล็กซ์", "SynthID"]
 description: "กูเกิลประกาศ Gemini Live 1 และ Gemini Live Duplex 1 เมื่อ 16 ธันวาคม 2026 โมเดลสองตัวสำหรับบทสนทนาเสียงและภาพแบบเรียลไทม์ Duplex 1 เป็นโมเดลฟูลดิวเพล็กซ์ตัวแรกของกูเกิล ซึ่งมองเห็น ฟัง และพูดได้ในเวลาเดียวกัน ขณะที่ Live 1 คือโมเดลเสียงสำหรับงานบริการจริง ครอบคลุมกว่า 70 ภาษา ทั้งสองใช้งานได้ใน Google AI Studio และ Live Interactions API และ Live 1 เริ่มเปิดในแอป Gemini บนมือถือแล้ว"

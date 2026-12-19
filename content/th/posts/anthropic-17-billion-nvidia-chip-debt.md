@@ -2,6 +2,13 @@
 title: "Anthropic เจรอาจ้างเงินกู้ราว $17 พันล้านซื้อชิป Nvidia ดีลแรกภายใต้ความร่วมมือมูลค่า $500 พันล้าน"
 date: 2026-12-18T01:00:00+07:00
 lastmod: 2026-12-18T01:00:00+07:00
+images: ["images/anthropic-17-billion-nvidia-chip-debt-480.webp", "images/anthropic-17-billion-nvidia-chip-debt-800.webp", "images/anthropic-17-billion-nvidia-chip-debt-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก finance.yahoo.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: finance.yahoo.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ finance.yahoo.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ finance.yahoo.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://finance.yahoo.com/news/anthropic-talks-buy-17-bln-054520701.html"
 categories: ["เทคโนโลยี"]
 tags: ["Anthropic", "Nvidia", "การกู้ยืม", "Apollo Global", "Blackstone", "Goldman Sachs", "โครงสร้างพื้นฐาน AI"]
 description: "Bloomberg รายงานเมื่อ 16 ธันวาคม 2026 ว่า Anthropic เจรจากับผู้ให้กู้ยืมเพื่อระดมทุนราว $17 พันล้านสำหรับซื้อชิป AI ขั้นสูงจาก Nvidia โดยมี Apollo Global, Blackstone และ Goldman Sachs อยู่ในการเจรจาเพื่อจัดการกู้ยืมครั้งนี้"

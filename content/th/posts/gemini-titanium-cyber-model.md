@@ -2,6 +2,13 @@
 title: "กูเกิลเปิดตัว Gemini Titanium โมเดล AI สำหรับงานความปลอดภัยไซเบอร์โดยเฉพาะ"
 date: 2026-12-17T20:30:00+07:00
 lastmod: 2026-12-17T20:30:00+07:00
+images: ["images/gemini-titanium-cyber-model-480.webp", "images/gemini-titanium-cyber-model-800.webp", "images/gemini-titanium-cyber-model-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก blog.google: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: blog.google (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ blog.google"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ blog.google ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
 categories: ["AI"]
 tags: ["Google", "Gemini", "ความปลอดภัยไซเบอร์", "Zero-day"]
 description: "กูเกิลเปิดตัว Gemini Titanium โมเดล AI เฉพาะด้านความปลอดภัยไซเบอร์ เปิดให้เฉพาะองค์กรที่ผ่านการคัดกรอง ทีมวิจัยใช้พบช่องโหว่ zero-day กว่า 100 จุดภายใน 48 ชั่วโมง"

@@ -2,6 +2,13 @@
 title: "Touhou Niku Danmaku, a fan-made fighting game with heavily muscled Touhou Project characters, launches December 30 at Comic Market 109 for 2,000 yen, with a free edition and a disclosed AI-assisted build"
 date: 2026-12-18T18:00:00+07:00
 lastmod: 2026-12-18T18:00:00+07:00
+images: ["images/touhou-niku-danmaku-comiket109-480.webp", "images/touhou-niku-danmaku-comiket109-800.webp", "images/touhou-niku-danmaku-comiket109-900.webp"]
+image_credit:
+  description: "News illustration from www.youtube.com: original image from the source article page"
+  credit: "Original image: www.youtube.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.youtube.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.youtube.com/watch?v=9CfxT8fzz2k"
 categories: ["Game"]
 tags: ["Touhou Project", "Touhou Niku Danmaku", "Area-0.0", "Comic Market 109", "fan game", "fighting game", "PC", "AI use disclosure"]
 description: "Area-0.0, the personal brand of the doujin circle Area-zero, has announced Touhou Niku Danmaku, a Touhou Project fan fighting game where muscled-up heroines settle a muscle incident in Gensokyo with their fists. It releases for Windows PC on December 30, 2026 at Comic Market 109 in Tokyo, with a digital edition on December 31 and a free edition featuring Reimu and Marisa."

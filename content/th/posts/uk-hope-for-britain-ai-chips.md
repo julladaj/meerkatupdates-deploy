@@ -2,6 +2,13 @@
 title: "สหราชอาณาจักรเผยแผน 10 ปี Hope for Britain เดิมพันกับ AI ที่สร้างเองและการผลิตชิปในประเทศ"
 date: 2026-12-18T06:00:00+07:00
 lastmod: 2026-12-18T06:00:00+07:00
+images: ["images/uk-hope-for-britain-ai-chips-480.webp", "images/uk-hope-for-britain-ai-chips-800.webp", "images/uk-hope-for-britain-ai-chips-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.gov.uk: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.gov.uk (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.gov.uk"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.gov.uk ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
 categories: ["เทคโนโลยี"]
 tags: ["UK", "Andy Burnham", "Hope for Britain", "sovereign AI", "chip manufacturing", "Spending Review", "AI Safety", "G20"]
 description: "นาย Andy Burnham นายกรัฐมนตรีสหราชอาณาจักร เผยแผน 10 ปี Hope for Britain ที่วาง AI เป็นรากฐานของเศรษฐกิจ รัฐบาลบอกว่าจะเลิกพึ่งพา AI ที่พัฒนาและครอบครองโดยต่างประเทศ และกลายเป็นผู้ผลิตชิปสำหรับ AI รายนำของโลก"

@@ -2,6 +2,13 @@
 title: "สตาร์ทอัพ AI หุ่นยนต์ Physical Intelligence ระดมทุน 1.5 พันล้านดอลลาร์ ที่มูลค่า 20.6 พันล้านดอลลาร์ และเปิดตัว π1 สมองหุ่นยนต์ที่ทำงานต่อหนึ่งงานได้เกือบเจ็ดนาที"
 date: 2026-12-18T08:00:00+07:00
 lastmod: 2026-12-18T08:00:00+07:00
+images: ["images/physical-intelligence-1-5-billion-pi1-480.webp", "images/physical-intelligence-1-5-billion-pi1-800.webp", "images/physical-intelligence-1-5-billion-pi1-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก thenextweb.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: thenextweb.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ thenextweb.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ thenextweb.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
 categories: ["เทคโนโลยี"]
 tags: ["Physical Intelligence", "π1", "หุ่นยนต์", "การระดมทุน", "Avenir", "Lux Capital"]
 description: "Physical Intelligence สตาร์ทอัพในซานฟรานซิสโกที่สร้างโมเดล AI เป็นสมองสำหรับหุ่นยนต์สำเร็จรูป ระดมทุนได้กว่า 1.5 พันล้านดอลลาร์ ที่มูลค่าบริษัท 20.6 พันล้านดอลลาร์ ตามรายงานของ Forbes และ Reuters เมื่อ 16 ธันวาคม 2026 โดยนักลงทุนเดิม Avenir และ Lux Capital เป็นผู้นำรอบ และบริษัทยังไม่ได้ประกาศการระดมทุนอย่างเป็นทางการ"

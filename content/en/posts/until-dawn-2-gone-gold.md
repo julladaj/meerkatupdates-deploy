@@ -2,6 +2,13 @@
 title: "Firesprite says Until Dawn 2 has gone gold, launching on PS5 January 28, 2027"
 date: 2026-12-18T11:00:00+07:00
 lastmod: 2026-12-18T11:00:00+07:00
+images: ["images/until-dawn-2-gone-gold-480.webp", "images/until-dawn-2-gone-gold-800.webp", "images/until-dawn-2-gone-gold-900.webp"]
+image_credit:
+  description: "News illustration from firesprite.com: original image from the source article page"
+  credit: "Original image: firesprite.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with firesprite.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://firesprite.com/news/until-dawn-2-gone-gold"
 categories: ["Game"]
 tags: ["Firesprite", "Until Dawn 2", "PlayStation Studios", "PS5", "horror", "Peter Stormare", "Sony"]
 description: "Firesprite announced on December 17, 2026 that Until Dawn 2 has gone gold, meaning the launch version of the game is finished. The PS5-exclusive horror sequel launches January 28, 2027, with pre-orders open now in physical and digital formats; the Standard Edition costs $49.99 and the Digital Deluxe Edition $59.99 on the U.S. PlayStation Store."

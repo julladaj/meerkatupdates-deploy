@@ -2,6 +2,13 @@
 title: "Anthropic says Claude agents helped surface tens of thousands of candidate biology discoveries; it shares an open catalog and offers up to $100 million in grants"
 date: 2026-12-18T03:00:00+07:00
 lastmod: 2026-12-18T03:00:00+07:00
+images: ["images/claude-conjectures-ai-biology-catalog-480.webp", "images/claude-conjectures-ai-biology-catalog-800.webp", "images/claude-conjectures-ai-biology-catalog-900.webp"]
+image_credit:
+  description: "News illustration from www.anthropic.com: original image from the source article page"
+  credit: "Original image: www.anthropic.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.anthropic.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.anthropic.com/conjectures"
 categories: ["AI"]
 tags: ["Anthropic", "Claude", "AI for science", "genomics", "biology", "grants", "genome gazing", "VIA-align"]
 description: "Anthropic announced Claude Conjectures on December 17, 2026: over two months, teams of Claude agents analyzed publicly available genomics data and produced tens of thousands of candidate discoveries in biology. The company is sharing a curated catalog of several hundred candidates and starting a grant program offering up to $100 million for scientists to pursue them, with $120,000 cash plus $100,000 in Claude credits per accepted project."

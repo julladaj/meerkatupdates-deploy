@@ -2,6 +2,13 @@
 title: "Phoenix Wright is back: Capcom announces Ace Attorney: Next Chapter, the first new mainline entry in about a decade"
 date: 2026-12-18T13:00:00+07:00
 lastmod: 2026-12-18T13:00:00+07:00
+images: ["images/ace-attorney-next-chapter-announced-480.webp", "images/ace-attorney-next-chapter-announced-800.webp", "images/ace-attorney-next-chapter-announced-900.webp"]
+image_credit:
+  description: "News illustration from captown.capcom.com: original image from the source article page"
+  credit: "Original image: captown.capcom.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with captown.capcom.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://captown.capcom.com/en/theaters/aceattorney/70"
 categories: ["Game"]
 tags: ["Capcom", "Ace Attorney", "Phoenix Wright", "Shu Takumi", "The Game Awards", "announcement", "Switch 2", "PS5", "Xbox", "PC"]
 description: "At The Game Awards 2026, Capcom announced Ace Attorney: Next Chapter, the first new mainline entry in the courtroom drama series since The Great Ace Attorney 2: Resolve in 2017, with series creator Shu Takumi returning as director and scenario writer; it is coming to Nintendo Switch 2, PlayStation 5, Xbox Series X|S and PC, with no release date announced."

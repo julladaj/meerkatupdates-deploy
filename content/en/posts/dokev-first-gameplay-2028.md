@@ -2,6 +2,13 @@
 title: "DokeV shows its first new gameplay in five years, and targets 2028"
 date: 2026-12-18T05:00:00+07:00
 lastmod: 2026-12-18T05:00:00+07:00
+images: ["images/dokev-first-gameplay-2028-480.webp", "images/dokev-first-gameplay-2028-800.webp", "images/dokev-first-gameplay-2028-900.webp"]
+image_credit:
+  description: "News illustration from dokev.pearlabyss.com: original image from the source article page"
+  credit: "Original image: dokev.pearlabyss.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with dokev.pearlabyss.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://dokev.pearlabyss.com/en/Main/Index"
 categories: ["Game"]
 tags: ["DokeV", "Pearl Abyss", "Crimson Desert", "open world", "creature collecting", "Korea", "BlackSpace Engine"]
 description: "Pearl Abyss released a two-minute development update for DokeV on December 16, the creature-collecting game's first new gameplay since 2021: toy-weapon combat, Dokebi companions, and a Korean-inspired open world, with the official site now pointing at a 2028 release."

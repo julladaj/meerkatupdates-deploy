@@ -2,6 +2,13 @@
 title: "GTA 6 และ Zelda ดันยอดใช้จ่ายด้านเกมในสหรัฐฯ เดือนพฤศจิกายนทำสถิติใหม่ $7.14 พันล้าน"
 date: 2026-12-18T00:00:00+07:00
 lastmod: 2026-12-18T00:00:00+07:00
+images: ["images/record-november-us-game-spending-480.webp", "images/record-november-us-game-spending-800.webp", "images/record-november-us-game-spending-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก bsky.app: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: bsky.app (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ bsky.app"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ bsky.app ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://bsky.app/profile/matpiscatella.bsky.social/post/3n4unffkxqk2u"
 categories: ["เกมส์"]
 tags: ["Circana", "Grand Theft Auto VI", "The Legend of Zelda", "Nintendo Switch 2", "ตลาดสหรัฐฯ", "การใช้จ่ายด้านเกม"]
 description: "การใช้จ่ายด้านวิดีโอเกมในสหรัฐฯ เดือนพฤศจิกายน 2026 ทำสถิติที่ $7.14 พันล้าน เพิ่ม 31% จากปีก่อน เพราะ Grand Theft Auto VI และ The Legend of Zelda: Ocarina of Time เปิดตัว ตามข้อมูล Circana ที่ Mat Piscatella เผยแพร่เมื่อ 17 ธันวาคม 2026"

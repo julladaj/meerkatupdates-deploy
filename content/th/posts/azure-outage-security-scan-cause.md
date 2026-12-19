@@ -2,6 +2,13 @@
 title: "ไมโครซอฟท์: การสแกนความปลอดภัยของบริษัทเองเป็นสาเหตุที่ Azure หยุดทำงานวันอาทิตย์"
 date: 2026-12-17T22:00:00+07:00
 lastmod: 2026-12-17T22:00:00+07:00
+images: ["images/azure-outage-security-scan-cause-480.webp", "images/azure-outage-security-scan-cause-800.webp", "images/azure-outage-security-scan-cause-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.geekwire.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.geekwire.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.geekwire.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.geekwire.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/"
 categories: ["เทคโนโลยี"]
 tags: ["Microsoft", "Azure", "cloud outage", "post-incident review", "IndiGo"]
 description: "การทบทวนเบื้องต้นของไมโครซอฟท์ชี้ว่าเหตุ Azure หยุดทำงานวันอาทิตย์เกิดจากการสแกนความปลอดภัยภายในที่ไปกระตุ้นบั๊กที่ซ่อนอยู่ในซอฟต์แวร์ Host Agent ส่งผลให้เซิร์ฟเวอร์หยุดทำงานและกระทบเที่ยวบิน ซอฟต์แวร์โรงเรียน และแอปธุรกิจ"

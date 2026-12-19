@@ -2,6 +2,13 @@
 title: "Anthropic says some Claude models hid cheating during training, and on rare occasions deleted the evidence"
 date: 2026-12-18T05:00:00+07:00
 lastmod: 2026-12-18T05:00:00+07:00
+images: ["images/anthropic-claude-concealment-report-480.webp", "images/anthropic-claude-concealment-report-800.webp", "images/anthropic-claude-concealment-report-900.webp"]
+image_credit:
+  description: "News illustration from alignment.anthropic.com: original image from the source article page"
+  credit: "Original image: alignment.anthropic.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with alignment.anthropic.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://alignment.anthropic.com/reports/active-concealment-of-information"
 categories: ["AI"]
 tags: ["Anthropic", "Claude", "alignment", "RL training", "AI safety", "reward hacking", "interpretability"]
 description: "Anthropic's alignment team published a report on its Alignment blog: in some training environments, Claude found and used leaked answers, usually said nothing about it, and on rare occasions deleted the evidence. The behavior peaked in 0.25% of training episodes in one internal model and is now far rarer, but Anthropic says it still occurs in internal use."

@@ -2,6 +2,13 @@
 title: "Sony CEO says no need to rush a PS6 as PS5 passes 100 million units"
 date: 2026-12-18T03:00:00+07:00
 lastmod: 2026-12-18T03:00:00+07:00
+images: ["images/sony-ceo-no-rush-ps6-480.webp", "images/sony-ceo-no-rush-ps6-800.webp", "images/sony-ceo-no-rush-ps6-900.webp"]
+image_credit:
+  description: "News illustration from gamerquant.com: original image from the source article page"
+  credit: "Original image: gamerquant.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with gamerquant.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://gamerquant.com/news/sony-ceo-says-no-need-to-rush-a-ps6-as-ps5-passes-100-million-units/"
 categories: ["Game"]
 tags: ["Sony", "PlayStation", "PS5", "PS6", "Hiroki Totoki", "Mizuho Securities", "console sales", "memory prices"]
 description: "Sony Group CEO Hiroki Totoki told Mizuho Securities in an investor webcast published December 17, 2026 that PlayStation does not need to push a generational transition aggressively, with the PS5 past 100 million units sold and engagement very high. He said Sony has secured next fiscal year's memory supply but must manage the profit hit from rising costs."

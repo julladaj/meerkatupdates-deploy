@@ -2,6 +2,13 @@
 title: "The 9th Dragon เกมบีนเอ็มอัพภาพว็อกเซลในคอวูลูนซิตีทศวรรษ 1980 ได้วันวางขายบนพีซี 28 มกราคม 2027"
 date: 2026-12-18T15:00:00+07:00
 lastmod: 2026-12-18T15:00:00+07:00
+images: ["images/the-9th-dragon-pc-january-2027-480.webp", "images/the-9th-dragon-pc-january-2027-800.webp", "images/the-9th-dragon-pc-january-2027-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก store.steampowered.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: store.steampowered.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ store.steampowered.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ store.steampowered.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://store.steampowered.com/app/4402330/The_9th_Dragon/"
 categories: ["เกมส์"]
 tags: ["The 9th Dragon", "FrameOver", "Headup", "voxel", "beat em up", "Kowloon Walled City", "release date"]
 description: "FrameOver และ Headup กำหนดวันวางขาย The 9th Dragon เกมแอ็กชัน 3D ภาพว็อกเซลที่เน้นเรื่องบนพีซี วันที่ 28 มกราคม 2027 ผ่าน Steam, Epic Games Store และ GOG พร้อมเผยเทรลเลอร์ใหม่ ส่วนเวอร์ชัน PlayStation 5, Nintendo Switch 2 และ Xbox Series X|S จะตามมาทีหลัง"

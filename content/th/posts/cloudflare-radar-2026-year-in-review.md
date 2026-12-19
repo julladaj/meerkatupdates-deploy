@@ -2,6 +2,13 @@
 title: "Cloudflare Radar เผยรายงานสิ้นปี 2026: บอทส่งคำขอหน้าเว็บราวสามในห้า และ Claude แซง ChatGPT ในกลุ่มเอเจนต์ AI"
 date: 2026-12-18T11:00:00+07:00
 lastmod: 2026-12-18T11:00:00+07:00
+images: ["images/cloudflare-radar-2026-year-in-review-480.webp", "images/cloudflare-radar-2026-year-in-review-800.webp", "images/cloudflare-radar-2026-year-in-review-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก blog.cloudflare.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: blog.cloudflare.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ blog.cloudflare.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ blog.cloudflare.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://blog.cloudflare.com/radar-2026-year-in-review/"
 categories: ["เทคโนโลยี"]
 tags: ["Cloudflare", "Cloudflare Radar", "bots", "AI agents", "internet traffic", "post-quantum encryption", "Starlink", "GTA VI"]
 description: "Cloudflare เผยแพร่รายงาน Radar Year in Review ประจำปี 2026 เมื่อ 16 ธันวาคม 2026 ตลอดทั้งปี คำขอ HTML ราว 60% บนเครือข่ายของ Cloudflare มาจากบอท คำขอแบบอัตโนมัติเพิ่มขึ้น 94% ขณะที่คำขอของผู้ใช้มนุษย์เพิ่มขึ้น 27% บนเว็บไซต์ที่มีปริมาณการเข้าชมคงที่ และ Claude ของ Anthropic แซง ChatGPT ในเดือนกันยายน และปิดไตรมาสสี่ด้วยส่วนแบ่งเฉลี่ย 50% ของคำขอเอเจนต์ AI รายงานยังติดตามชิงชนะเลิศโลก สุริยุปราคาเต็มดวง การเปิดขาย GTA VI และการขัดข้องของอินเทอร์เน็ตทั้งปี"

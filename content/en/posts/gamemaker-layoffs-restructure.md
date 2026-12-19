@@ -2,6 +2,13 @@
 title: "GameMaker lays off staff and restructures, saying the long-running game engine needs a more sustainable future"
 date: 2026-12-18T08:00:00+07:00
 lastmod: 2026-12-18T08:00:00+07:00
+images: ["images/gamemaker-layoffs-restructure-480.webp", "images/gamemaker-layoffs-restructure-800.webp", "images/gamemaker-layoffs-restructure-900.webp"]
+image_credit:
+  description: "News illustration from www.pcgamer.com: original image from the source article page"
+  credit: "Original image: www.pcgamer.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.pcgamer.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company"
 categories: ["Game"]
 tags: ["GameMaker", "YoYo Games", "Opera", "layoffs", "game engine", "restructuring"]
 description: "Russell Kay, Head of GameMaker, announced on December 16, 2026 that the game engine maker is laying off an undisclosed number of employees as it restructures the company. GameMaker is built by YoYo Games, part of Opera since 2021, and the team will continue with a smaller core team."

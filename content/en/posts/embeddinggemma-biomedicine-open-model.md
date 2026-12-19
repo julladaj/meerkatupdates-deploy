@@ -2,6 +2,13 @@
 title: "Google DeepMind releases EmbeddingGemma for Biomedicine, an open embedding model for medical images, clinical text and single-cell data"
 date: 2026-12-18T13:00:00+07:00
 lastmod: 2026-12-18T13:00:00+07:00
+images: ["images/embeddinggemma-biomedicine-open-model-480.webp", "images/embeddinggemma-biomedicine-open-model-800.webp", "images/embeddinggemma-biomedicine-open-model-900.webp"]
+image_credit:
+  description: "News illustration from blog.google: original image from the source article page"
+  credit: "Original image: blog.google (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with blog.google"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
 categories: ["AI"]
 tags: ["Google DeepMind", "EmbeddingGemma", "HAI-DEF", "MedGemma 2", "open model", "medical imaging", "clinical text", "single-cell data", "embedding model"]
 description: "Google DeepMind released EmbeddingGemma for Biomedicine on December 17, 2026, an open, lightweight multimodal embedding model that maps medical images, clinical text and single-cell gene expression profiles into one shared 768-dimensional space, so health AI applications can search, classify and cluster hospital data locally without patient records leaving the organization."

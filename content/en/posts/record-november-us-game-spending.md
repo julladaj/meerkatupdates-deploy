@@ -2,6 +2,13 @@
 title: "GTA 6 and Zelda push US game spending to a record $7.14 billion in November"
 date: 2026-12-18T00:00:00+07:00
 lastmod: 2026-12-18T00:00:00+07:00
+images: ["images/record-november-us-game-spending-480.webp", "images/record-november-us-game-spending-800.webp", "images/record-november-us-game-spending-900.webp"]
+image_credit:
+  description: "News illustration from bsky.app: original image from the source article page"
+  credit: "Original image: bsky.app (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with bsky.app"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://bsky.app/profile/matpiscatella.bsky.social/post/3n4unffkxqk2u"
 categories: ["Game"]
 tags: ["Circana", "Grand Theft Auto VI", "Zelda", "Nintendo Switch 2", "US market", "game spending"]
 description: "US video game spending hit a record $7.14 billion in November 2026, up 31% year on year, as Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time launched, according to Circana data published by advisor Mat Piscatella on December 17."

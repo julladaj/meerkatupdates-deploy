@@ -2,6 +2,13 @@
 title: "The Game Awards says its December 10 show drew a record 205 million global livestreams, up 20% year over year"
 date: 2026-12-18T01:00:00+07:00
 lastmod: 2026-12-18T01:00:00+07:00
+images: ["images/game-awards-2026-record-livestreams-480.webp", "images/game-awards-2026-record-livestreams-800.webp", "images/game-awards-2026-record-livestreams-900.webp"]
+image_credit:
+  description: "News illustration from thegameawards.com: original image from the source article page"
+  credit: "Original image: thegameawards.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with thegameawards.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet"
 categories: ["Game"]
 tags: ["The Game Awards", "Geoff Keighley", "livestream", "GTA VI", "YouTube", "Twitch", "Roblox"]
 description: "The Game Awards announced on December 17, 2026 that its December 10 ceremony drew 205 million global livestreams of the full broadcast, up 20% from 2025 and the first time above 200 million, with YouTube growth leading the way."

@@ -2,6 +2,13 @@
 title: "Commerce Secretary Lutnick endures a fiery Senate hearing over how billions of dollars of Nvidia chips reached China"
 date: 2026-12-18T02:00:00+07:00
 lastmod: 2026-12-18T02:00:00+07:00
+images: ["images/lutnick-senate-nvidia-chip-hearing-480.webp", "images/lutnick-senate-nvidia-chip-hearing-800.webp", "images/lutnick-senate-nvidia-chip-hearing-900.webp"]
+image_credit:
+  description: "News illustration from www.cnbc.com: original image from the source article page"
+  credit: "Original image: www.cnbc.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.cnbc.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
 categories: ["Technology"]
 tags: ["Nvidia", "export controls", "Howard Lutnick", "Jensen Huang", "Megaspeed", "Senate Banking Committee", "AI chips", "China"]
 description: "Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee on December 17, 2026, defending combatively how advanced Nvidia chips reached China through Megaspeed, a Singapore-based company at the center of a suspected chip-diversion scandal. He predicted indictments, clashed with senators of both parties over the trade blacklist timeline, and denied conflicts of interest tied to his family's investment firm."

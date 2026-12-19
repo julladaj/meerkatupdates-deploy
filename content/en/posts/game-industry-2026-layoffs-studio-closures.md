@@ -2,6 +2,13 @@
 title: "2026 closes as the second-worst year on record for video game layoffs, as studio closures pass 200"
 date: 2026-12-18T02:00:00+07:00
 lastmod: 2026-12-18T02:00:00+07:00
+images: ["images/game-industry-2026-layoffs-studio-closures-480.webp", "images/game-industry-2026-layoffs-studio-closures-800.webp", "images/game-industry-2026-layoffs-studio-closures-900.webp"]
+image_credit:
+  description: "News illustration from gamerquant.com: original image from the source article page"
+  credit: "Original image: gamerquant.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with gamerquant.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://gamerquant.com/news/game-industry-2026-layoffs-near-14000-as-studio-closures-pass-200"
 categories: ["Game"]
 tags: ["layoffs", "studio closures", "game industry", "Amir Satvat", "ASGC", "BioWare", "Bluepoint Games"]
 description: "Year-end workforce trackers put 2026 video game industry layoffs between 13,700 and 14,666 jobs, the second-worst year on record behind 2024's roughly 15,600, while cumulative studio closures since 2022 top 200 studios and erase more than 2,200 combined years of studio history."

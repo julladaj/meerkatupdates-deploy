@@ -2,6 +2,13 @@
 title: "Clair Obscur: Expedition 33 adds a second Stade de France concert date after the first sold out in two days"
 date: 2026-12-18T22:00:00+07:00
 lastmod: 2026-12-18T22:00:00+07:00
+images: ["images/clair-obscur-stade-de-france-second-date-480.webp", "images/clair-obscur-stade-de-france-second-date-800.webp", "images/clair-obscur-stade-de-france-second-date-900.webp"]
+image_credit:
+  description: "News illustration from insider-gaming.com: original image from the source article page"
+  credit: "Original image: insider-gaming.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with insider-gaming.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://insider-gaming.com/clair-obscur-the-grand-finale-concert-gets-another-date/"
 categories: ["Game"]
 tags: ["Clair Obscur: Expedition 33", "Sandfall Interactive", "Stade de France", "A Painted Symphony", "Lorien Testard", "The Game Awards"]
 description: "Sandfall Interactive has confirmed a second Grand Finale concert date at the Stade de France in Paris for Thursday, July 28, 2028, one day before the original show on Saturday, July 29, 2028. The official Clair Obscur: Expedition 33 account announced the added date on December 17, 2026, after tickets for the first date went on sale on December 14 and sold out in just two days. The concert, A Painted Symphony, was announced at The Game Awards as the final stop of the game's tour."

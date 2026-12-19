@@ -2,6 +2,13 @@
 title: "Anthropic เผยมี AI เอเจนต์ทำงานพร้อมกันราว 43,000 ตัวภายในบริษัท เฉลี่ยราว 8 ตัวต่อพนักงาน 1 คน"
 date: 2026-12-18T10:00:00+07:00
 lastmod: 2026-12-18T10:00:00+07:00
+images: ["images/anthropic-43000-agents-scaling-report-480.webp", "images/anthropic-43000-agents-scaling-report-800.webp", "images/anthropic-43000-agents-scaling-report-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.anthropic.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.anthropic.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.anthropic.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.anthropic.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.anthropic.com/institute/scaling-agents"
 categories: ["AI"]
 tags: ["Anthropic", "AI เอเจนต์", "ทีมเอเจนต์", "Anthropic Institute", "Claude", "team scaling factor"]
 description: "Anthropic Institute เผยแพร่รายงาน \"Evidence from scaling agents at Anthropic\" เมื่อ 15 ธันวาคม 2026 ตามติดตามทีม AI เอเจนต์ของ Claude ภายในบริษัทตลอดแปดเดือน ในเดือนตุลาคมมีเอเจนต์ทำงานพร้อมกันราว 43,000 ตัวบนแพลตฟอร์มภายในที่ใช้มากที่สุด เทียบกับพนักงานราว 5,300 คน และส่วนใหญ่ทำงานเป็นทีมที่มีเอเจนต์ 10 ตัวขึ้นไป รายงานวัดว่าทีมเอเจนต์ที่ใหญ่ขึ้นทำงานเสร็จเร็วขึ้นเพียงใด ด้วยค่า team scaling factor ที่อยู่ในช่วง 0.38 ถึง 0.91 จากการทดสอบภายใน 14 ครั้ง"

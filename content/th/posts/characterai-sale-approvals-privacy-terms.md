@@ -2,6 +2,13 @@
 title: "ศาลอนุมัติการขาย Character.AI แล้ว: ผู้ซื้อรายใหม่รับแพลตฟอร์ม Disney ได้สิทธิ์ใช้เทคโนโลยี และบัญชีของผู้ใช้อายุต่ำกว่า 18 ปีจะไม่ย้ายตามไป"
 date: 2026-12-19T00:00:00+07:00
 lastmod: 2026-12-19T00:00:00+07:00
+images: ["images/characterai-sale-approvals-privacy-terms-480.webp", "images/characterai-sale-approvals-privacy-terms-800.webp", "images/characterai-sale-approvals-privacy-terms-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก oag.ca.gov: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: oag.ca.gov (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ oag.ca.gov"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ oag.ca.gov ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-major-privacy-and-ai-safety-protections"
 categories: ["เทคโนโลยี"]
 tags: ["Character.AI", "bankruptcy", "Disney", "Smirks and Pangs", "attorneys general", "privacy", "AI safety"]
 description: "ศาลล้มละลายสหรัฐฯ อนุมัติการขาย Character.AI สองส่วนในสัปดาห์นี้ Smirks and Pangs Acquisition ผู้ซื้อที่บริษัทลงทุน Octave หนุนหลัง ได้แอป แบรนด์ เว็บไซต์ และโมเดล AI ในเงิน 24.7 ล้านดอลลาร์ โดยศาลอนุมัติเมื่อ 16 ธันวาคม 2026 ตามที่ Reuters รายงาน และ Disney ได้รับอนุมัติเมื่อ 17 ธันวาคม 2026 สำหรับสิทธิ์ใช้เทคโนโลยีมูลค่า 20 ล้านดอลลาร์ ตาม Bloomberg Law กลุ่มอัยการ 48 รัฐเจรจาเงื่อนไขด้านความเป็นส่วนตัวและความปลอดภัย AI ที่จะถูกเขียนเข้าไปในคำสั่งขาย ซึ่งรวมถึงห้ามย้ายข้อมูลของผู้ใช้ที่ทราบแล้วว่าอายุต่ำกว่า 18 ปี การเก็บประวัติแชทของผู้ใหญ่แบบ opt-in และห้ามขายข้อมูลส่วนบุคคลที่ละเอียดอ่อนหรือนำไปใช้สร้างโปรไฟล์หรือโฆษณาแบบกำหนดเป้าหมาย"

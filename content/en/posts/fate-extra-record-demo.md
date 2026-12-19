@@ -2,6 +2,13 @@
 title: "Fate/EXTRA Record free demo is live on PS5, PS4, Switch 2, Switch and Steam, with saves carrying over to the full game"
 date: 2026-12-18T20:00:00+07:00
 lastmod: 2026-12-18T20:00:00+07:00
+images: ["images/fate-extra-record-demo-480.webp", "images/fate-extra-record-demo-800.webp", "images/fate-extra-record-demo-900.webp"]
+image_credit:
+  description: "News illustration from fate-extra-record.typemoon.com: original image from the source article page"
+  credit: "Original image: fate-extra-record.typemoon.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with fate-extra-record.typemoon.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://fate-extra-record.typemoon.com/"
 categories: ["Game"]
 tags: ["Fate/EXTRA Record", "TYPE-MOON", "Aniplex", "XSEED Games", "Marvelous", "demo", "JRPG", "PS5", "Nintendo Switch 2", "Steam"]
 description: "The free demo of Fate/EXTRA Record, the remake of the 2010 PSP dungeon RPG and the first full RPG in the Fate series, is available from December 18, 2026 on PlayStation 5, PlayStation 4, Nintendo Switch 2, Nintendo Switch and Steam, with save data that carries over to the full game when it launches on January 28, 2027. The demo plays from the start of the game through the end of the first round of the Moon Holy Grail War, and everyone who plays it can use the Moon Cancer costume that the protagonist wears in Fate/Grand Order, according to Aniplex's PlayStation Blog Japan post."

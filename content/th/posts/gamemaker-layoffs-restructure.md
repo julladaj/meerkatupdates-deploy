@@ -2,6 +2,13 @@
 title: "GameMaker ประกาศเลย์ออฟและปรับโครงสร้าง โดยต้องเปลี่ยนโมเดลธุรกิจเพื่อยืนระยะได้ยาวขึ้น"
 date: 2026-12-18T08:00:00+07:00
 lastmod: 2026-12-18T08:00:00+07:00
+images: ["images/gamemaker-layoffs-restructure-480.webp", "images/gamemaker-layoffs-restructure-800.webp", "images/gamemaker-layoffs-restructure-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.pcgamer.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.pcgamer.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.pcgamer.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.pcgamer.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company"
 categories: ["เกมส์"]
 tags: ["GameMaker", "YoYo Games", "Opera", "เลย์ออฟ", "เอนจินสร้างเกม", "ปรับโครงสร้าง"]
 description: "Russell Kay หัวหน้าทีม GameMaker ประกาศเมื่อ 16 ธันวาคม 2026 ว่าบริษัทผู้พัฒนาเอนจินสร้างเกมกำลังเลย์ออฟพนักงานโดยไม่ได้ระบุจำนวน และปรับโครงสร้างบริษัท GameMaker พัฒนาโดย YoYo Games ซึ่งเป็นส่วนหนึ่งของ Opera ตั้งแต่ปี 2021 และทีมจะดำเนินงานต่อด้วยทีมแกนกลางเล็กลง"

@@ -2,6 +2,13 @@
 title: "Lutnick บอกกฎในไม่กี่สัปดาห์จะทำให้ผู้ผลิตชิปต้องติดตามตำแหน่งชิปและปิดชิปที่ไปถึงจีน"
 date: 2026-12-18T07:00:00+07:00
 lastmod: 2026-12-18T07:00:00+07:00
+images: ["images/lutnick-chip-location-verification-rule-480.webp", "images/lutnick-chip-location-verification-rule-800.webp", "images/lutnick-chip-location-verification-rule-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก d2233.cms.socastsrm.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: d2233.cms.socastsrm.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ d2233.cms.socastsrm.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ d2233.cms.socastsrm.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://d2233.cms.socastsrm.com/2026/12/17/lutnick-says-chip-tracking-requirement-in-the-works/"
 categories: ["เทคโนโลยี"]
 tags: ["Howard Lutnick", "export controls", "Nvidia", "การติดตามชิป", "location verification", "Chip Security Act", "จีน", "กระทรวงพาณิชย์"]
 description: "Howard Lutnick รัฐมนตรีว่าการกระทรวงพาณิชย์สหรัฐฯ ให้การต่อคณะกรรมการธนาคารวุฒิสภาเมื่อวันที่ 17 ธันวาคม 2026 ว่ากระทรวงของเขากำลังร่างกฎที่ต้องให้ผู้ผลิตชิปใส่ซอฟต์แวร์ตรวจสอบตำแหน่งในชิปที่ควบคุมการส่งออก และมีฟังก์ชันปิดชิปเหล่านั้นหากตรวจพบในจีน เขาคาดว่าจะออกกฎภายในไม่กี่สัปดาห์ข้างหน้า"

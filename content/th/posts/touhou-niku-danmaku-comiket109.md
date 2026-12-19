@@ -2,6 +2,13 @@
 title: "Touhou Niku Danmaku เกมต่อสู้ที่ตัวละคร Touhou Project กล้ามเนื้อแน่นยุติเหตุการณ์ใน Gensokyo ด้วยหมัด วางจำหน่าย 30 ธันวาคม 2026 ที่งาน Comic Market 109 ราคา 2,000 เยน พร้อมเวอร์ชันฟรีและการเปิดเผยการใช้งาน AI ช่วยพัฒนา"
 date: 2026-12-18T18:00:00+07:00
 lastmod: 2026-12-18T18:00:00+07:00
+images: ["images/touhou-niku-danmaku-comiket109-480.webp", "images/touhou-niku-danmaku-comiket109-800.webp", "images/touhou-niku-danmaku-comiket109-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.youtube.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.youtube.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.youtube.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.youtube.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.youtube.com/watch?v=9CfxT8fzz2k"
 categories: ["เกมส์"]
 tags: ["Touhou Project", "Touhou Niku Danmaku", "Area-0.0", "Comic Market 109", "fan game", "fighting game", "PC", "AI use disclosure"]
 description: "Area-0.0 แบรนด์ส่วนตัวของวงดอยจิน Area-zero ประกาศเกม Touhou Niku Danmaku เกมต่อสู้ที่สร้างจากจักรวาล Touhou Project ซึ่งตัวละครหญิงกล้ามแน่นยุติเหตุการณ์กล้ามเนื้อใน Gensokyo ด้วยหมัดของพวกเขา เกมวางจำหน่ายสำหรับ Windows PC วันที่ 30 ธันวาคม 2026 ที่งาน Comic Market 109 ในกรุงโตเกียว พร้อมเวอร์ชันดิจิทัลวันที่ 31 ธันวาคม และเวอร์ชันฟรีที่มี Reimu และ Marisa ให้เล่น"

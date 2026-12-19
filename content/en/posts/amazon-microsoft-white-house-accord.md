@@ -2,6 +2,13 @@
 title: "Trump says Amazon and Microsoft will sign the White House Accord on Super Intelligence"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
+images: ["images/amazon-microsoft-white-house-accord-480.webp", "images/amazon-microsoft-white-house-accord-800.webp", "images/amazon-microsoft-white-house-accord-900.webp"]
+image_credit:
+  description: "News illustration from www.cnbc.com: original image from the source article page"
+  credit: "Original image: www.cnbc.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.cnbc.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
 categories: ["Technology"]
 tags: ["White House", "Donald Trump", "Amazon", "Microsoft", "AI safety", "super intelligence", "Frontier Model Forum"]
 description: "US President Donald Trump announced on December 16, 2026 that Amazon and Microsoft will sign the White House Accord on Super Intelligence, a voluntary AI safety pact that six other technology companies signed in September. The accord is not legally binding, and Trump has described it as morally binding."

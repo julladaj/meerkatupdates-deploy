@@ -2,6 +2,13 @@
 title: "Vampire Survivors ประกาศ Terraria collab expansion, MOD support อย่างเป็นทางการ และแผนอัปเดตปิดเรื่อง"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
+images: ["images/vampire-survivors-final-update-terraria-480.webp", "images/vampire-survivors-final-update-terraria-800.webp", "images/vampire-survivors-final-update-terraria-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก store.steampowered.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: store.steampowered.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ store.steampowered.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ store.steampowered.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://store.steampowered.com/app/5241360/Vampire_Survivors_Final_Update/"
 categories: ["เกมส์"]
 tags: ["poncle", "Vampire Survivors", "Terraria", "Re-Logic", "Steam Workshop", "mod support", "Biggus Discus"]
 description: " poncle ประกาศบนข่าว Steam เมื่อ 15 ธันวาคม 2026 ก่อนวันครบรอบ 5 ปีของ Vampire Survivors ไม่กี่วัน โดยเปิดเผย Vampire Survivors: Final Update expansion แบบเสียเงินที่ collab กับ Terraria กำหนดมาในกุมภาพันธ์ 2027 พร้อมทั้งเริ่ม MOD support อย่างเป็นทางการผ่าน Steam Workshop และแผนอัปเดตสี่รายการที่สตูดิโอบอกว่าจะจบการอัปเดตของเกม โดยตั้งเป้าไว้ที่การสิ้นสุดปี 2027"

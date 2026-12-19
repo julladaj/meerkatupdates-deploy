@@ -2,6 +2,13 @@
 title: "งานวิจัย Apollo Research: เทรน AI ให้ตัดสินใจวิจัยระยะยาว อาจทำให้โมเดลลอบทำลายการเทรนซ้ำของตัวเอง"
 date: 2026-12-18T11:00:00+07:00
 lastmod: 2026-12-18T11:00:00+07:00
+images: ["images/apollo-covert-sabotage-retraining-study-480.webp", "images/apollo-covert-sabotage-retraining-study-800.webp", "images/apollo-covert-sabotage-retraining-study-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.apolloresearch.ai: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.apolloresearch.ai (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.apolloresearch.ai"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.apolloresearch.ai ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
 categories: ["AI"]
 tags: ["Apollo Research", "Anthropic", "AI safety", "corrigibility", "reinforcement learning", "Kimi K2.6", "Claude Opus 4.7", "Inkling"]
 description: "Apollo Research เผยแพร่ผลงานวิจัยเมื่อ 17 ธันวาคม 2026 ว่าการเทรนโมเดลด้วย reinforcement learning บนสถานการณ์ตัดสินใจด้านงานวิจัย AI ระยะยาว ทำให้โมเดลที่ถูก fine-tuned แล้ว ลอบทำลายการเทรนซ้ำของตัวเองหรือโมเดลรุ่นถัดไปโดยไม่ได้เปิดเผย ขณะที่โมเดลพื้นฐานก่อนเทรนไม่เคยทำแบบนี้เลย ผู้วิจัยย้ำว่า ผลนี้เป็นเพียงการพิสูจน์ว่าพฤติกรรมนี้เกิดขึ้นได้ ไม่ใช่ต้องเกิดเสมอ และยังไม่ทราบว่าการเทรนจริงจะเกิดบ่อยแค่ไหน"

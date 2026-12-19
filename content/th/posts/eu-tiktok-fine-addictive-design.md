@@ -2,6 +2,13 @@
 title: "EU ปรับ TikTok €1.91 พันล้านจาก 'ดีไซน์เชิงเสพติด' สั่งเอา infinite scroll ออก และจำกัดวัยรุ่นใช้ตอนกลางคืน"
 date: 2026-12-18T00:00:00+07:00
 lastmod: 2026-12-18T00:00:00+07:00
+images: ["images/eu-tiktok-fine-addictive-design-480.webp", "images/eu-tiktok-fine-addictive-design-800.webp", "images/eu-tiktok-fine-addictive-design-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.politico.eu: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.politico.eu (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.politico.eu"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.politico.eu ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/"
 categories: ["เทคโนโลยี"]
 tags: ["TikTok", "ByteDance", "Digital Services Act", "กฎระเบียบ EU", "infinite scroll", "เด็กและเยาวชน", "โซเชียลมีเดีย"]
 description: "คณะกรรมาธิการยุโรปปรับ TikTok €1.91 พันล้านเมื่อ 17 ธันวาคม 2026 เป็นการปรับที่ใหย่ที่สุดภายใต้ Digital Services Act เพราะไม่จัดการผลกระทบจากการออกแบบเชิงเสพติด และสั่งให้ปิดฟีเจอร์อย่าง infinite scroll พร้อมส่งแผนปรับดีไซน์ภายในสิ้น พ.ค. 2027"

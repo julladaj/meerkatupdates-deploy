@@ -2,6 +2,13 @@
 title: "Cloudflare Radar's 2026 Year in Review: bots sent about three in five web page requests, and Claude overtook ChatGPT among AI agents"
 date: 2026-12-18T11:00:00+07:00
 lastmod: 2026-12-18T11:00:00+07:00
+images: ["images/cloudflare-radar-2026-year-in-review-480.webp", "images/cloudflare-radar-2026-year-in-review-800.webp", "images/cloudflare-radar-2026-year-in-review-900.webp"]
+image_credit:
+  description: "News illustration from blog.cloudflare.com: original image from the source article page"
+  credit: "Original image: blog.cloudflare.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with blog.cloudflare.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://blog.cloudflare.com/radar-2026-year-in-review/"
 categories: ["Technology"]
 tags: ["Cloudflare", "Cloudflare Radar", "bots", "AI agents", "internet traffic", "post-quantum encryption", "Starlink", "GTA VI"]
 description: "Cloudflare published its 2026 Radar Year in Review on December 16, 2026: throughout the year, about 60% of HTML requests across Cloudflare's network came from bots, automated requests grew 94% while human requests grew 27% on sites with steady traffic, and Anthropic's Claude overtook ChatGPT in September to average 50% of AI agent requests in the fourth quarter. The report also tracks the World Cup final, a total solar eclipse, the GTA VI midnight launch and the year's internet outages."

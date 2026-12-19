@@ -2,6 +2,13 @@
 title: "Lutnick says a rule within weeks will make chipmakers track their chips and shut down any that reach China"
 date: 2026-12-18T07:00:00+07:00
 lastmod: 2026-12-18T07:00:00+07:00
+images: ["images/lutnick-chip-location-verification-rule-480.webp", "images/lutnick-chip-location-verification-rule-800.webp", "images/lutnick-chip-location-verification-rule-900.webp"]
+image_credit:
+  description: "News illustration from d2233.cms.socastsrm.com: original image from the source article page"
+  credit: "Original image: d2233.cms.socastsrm.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with d2233.cms.socastsrm.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://d2233.cms.socastsrm.com/2026/12/17/lutnick-says-chip-tracking-requirement-in-the-works/"
 categories: ["Technology"]
 tags: ["Howard Lutnick", "export controls", "Nvidia", "chip tracking", "location verification", "Chip Security Act", "China", "Commerce Department"]
 description: "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on December 17, 2026 that his department is drafting a rule requiring chipmakers to put location-verification software inside export-restricted chips, with a kill function that shuts a chip down if it is detected in China. He expects the rule within the next couple of weeks."

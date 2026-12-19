@@ -2,6 +2,13 @@
 title: "Anthropic เพิ่ม Quick Write พูดเป็นข้อความแทนพิมพ์, แปลภาษาสด และสั่งงานด้วยเสียงให้ Claude"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
+images: ["images/anthropic-claude-voice-quick-write-480.webp", "images/anthropic-claude-voice-quick-write-800.webp", "images/anthropic-claude-voice-quick-write-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก claude.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: claude.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ claude.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ claude.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://claude.com/resources/articles/talk-instead-of-type"
 categories: ["AI"]
 tags: ["Anthropic", "Claude", "Quick Write", "voice mode", "dictation", "live translation", "OpenAI Skydive", "Gemini Live Duplex 1"]
 description: "Anthropic ประกาศเมื่อ 17 ธันวาคม 2026 ถึงอัปเดตด้านเสียงครั้งใหญ่ของ Claude: Quick Write เวอร์ชันเบตาที่ให้พูดเป็นข้อความแทนการพิมพ์ในแอปหรือเว็บไซต์แทบทุกตัวบนเครื่อง Mac, Windows หรือ Linux, Live Translation ที่แปลบทสนทนาออกเสียงระหว่างสองคนซึ่งใช้โทรศัพท์เครื่องเดียวกัน, การสั่งงานผ่านโหมดเสียง และการรองรับภาษาที่เพิ่มขึ้น โดยภาษาพูดเป็นข้อความเพิ่มจาก 23 เป็น 60 ภาษา และโหมดเสียงเพิ่มจาก 15 เป็น 50 ภาษา"

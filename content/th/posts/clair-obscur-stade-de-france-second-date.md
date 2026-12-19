@@ -2,6 +2,13 @@
 title: "Clair Obscur: Expedition 33 เพิ่มวันคอนเสิร์ตที่ Stade de France อีกวัน หลังวันแรกขายหมดในสองวัน"
 date: 2026-12-18T22:00:00+07:00
 lastmod: 2026-12-18T22:00:00+07:00
+images: ["images/clair-obscur-stade-de-france-second-date-480.webp", "images/clair-obscur-stade-de-france-second-date-800.webp", "images/clair-obscur-stade-de-france-second-date-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก insider-gaming.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: insider-gaming.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ insider-gaming.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ insider-gaming.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://insider-gaming.com/clair-obscur-the-grand-finale-concert-gets-another-date/"
 categories: ["เกมส์"]
 tags: ["Clair Obscur: Expedition 33", "Sandfall Interactive", "Stade de France", "A Painted Symphony", "Lorien Testard", "The Game Awards"]
 description: "Sandfall Interactive ยืนยันวันคอนเสิร์ต Grand Finale เพิ่มที่ Stade de France กรุงปารีส สำหรับวันพฤหัสที่ 28 กรกฎาคม 2028 ก่อน show เดิมวันเสาร์ที่ 29 กรกฎาคม 2028 อยู่หนึ่งวัน บัญชีทางการของ Clair Obscur: Expedition 33 ประกาศวันเพิ่มเมื่อ 17 ธันวาคม 2026 หลังตั๋วของวันแรกเปิดขายเมื่อ 14 ธันวาคม และขายหมดในเพียงสองวัน คอนเสิร์ตชื่อ A Painted Symphony ประกาศที่ The Game Awards เป็นจุดจบของการทัวร์ของเกม"

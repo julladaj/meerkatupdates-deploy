@@ -2,6 +2,13 @@
 title: "Foxconn fires staff and calls police over alleged theft of nearly 100 Nvidia chips in Taipei"
 date: 2026-12-17T21:10:00+07:00
 lastmod: 2026-12-17T21:10:00+07:00
+images: ["images/foxconn-nvidia-chip-theft-480.webp", "images/foxconn-nvidia-chip-theft-800.webp", "images/foxconn-nvidia-chip-theft-900.webp"]
+image_credit:
+  description: "News illustration from aiweekly.co: original image from the source article page"
+  credit: "Original image: aiweekly.co (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with aiweekly.co"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://aiweekly.co/alerts/foxconn-fires-ingrasys-staff-alerts-police-over-100-nvidia-chips-allegedly"
 categories: ["Technology"]
 tags: ["Foxconn", "Nvidia", "chips", "Ingrasys", "export controls"]
 description: "Foxconn reported irregularities to police and dismissed staff after a media report that nearly 100 Nvidia chips worth over NT$20 million were stolen from a subsidiary factory in Hsinchu and sold to buyers in Hong Kong and China."

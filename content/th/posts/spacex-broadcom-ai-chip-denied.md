@@ -2,6 +2,13 @@
 title: "Reuters: SpaceX กำลังทำชิป AI ของตัวเองร่วมกับ Broadcom ให้ TSMC ผลิต แต่ Elon Musk ตอบว่าไม่จริง"
 date: 2026-12-17T23:00:00+07:00
 lastmod: 2026-12-17T23:00:00+07:00
+images: ["images/spacex-broadcom-ai-chip-denied-480.webp", "images/spacex-broadcom-ai-chip-denied-800.webp", "images/spacex-broadcom-ai-chip-denied-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก siliconreport.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: siliconreport.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ siliconreport.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ siliconreport.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://siliconreport.com/spacex-developing-ai-chip-with-broadcom-to-be-made-by-tsmc-reuters-reports"
 categories: ["เทคโนโลยี"]
 tags: ["SpaceX", "Broadcom", "TSMC", "Nvidia", "ชิป AI", "Elon Musk"]
 description: "แหล่งข่าวสองคนที่รู้แผนโครงการบอกกับ Reuters ว่า SpaceX กำลังพัฒนาชิป AI ของตัวเองร่วมกับ Broadcom ให้ TSMC เป็นผู้ผลิต กำลังการผลิตอาจเริ่มกลางปี 2028 ส่วน Elon Musk ปฏิเสธข่าวนี้ออน X โดยตอบว่าไม่จริง"

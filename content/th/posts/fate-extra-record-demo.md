@@ -2,6 +2,13 @@
 title: "เดโมฟรีของ Fate/EXTRA Record เปิดให้เล่นแล้ววันนี้บน PS5, PS4, Switch 2, Switch และ Steam พร้อมโอนข้อมูลเซฟไปยังเกมเต็มที่จะวางจำหน่าย 28 มกราคม 2027"
 date: 2026-12-18T20:00:00+07:00
 lastmod: 2026-12-18T20:00:00+07:00
+images: ["images/fate-extra-record-demo-480.webp", "images/fate-extra-record-demo-800.webp", "images/fate-extra-record-demo-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก fate-extra-record.typemoon.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: fate-extra-record.typemoon.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ fate-extra-record.typemoon.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ fate-extra-record.typemoon.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://fate-extra-record.typemoon.com/"
 categories: ["เกมส์"]
 tags: ["Fate/EXTRA Record", "TYPE-MOON", "Aniplex", "XSEED Games", "Marvelous", "demo", "JRPG", "PS5", "Nintendo Switch 2", "Steam"]
 description: "เดโมฟรีของ Fate/EXTRA Record remake ของ dungeon RPG ปี 2010 บน PSP และ RPG เต็มเรื่องเรื่องแรกของซีรีส์ Fate เปิดให้เล่นตั้งแต่ 18 ธันวาคม 2026 บน PlayStation 5, PlayStation 4, Nintendo Switch 2, Nintendo Switch และ Steam พร้อมข้อมูลเซฟที่โอนไปยังเกมเต็มเมื่อเกมวางจำหน่าย 28 มกราคม 2027 เดโมเล่นตั้งแต่ต้นเกมจนถึงจบการ fighting รอบแรกของ Moon Holy Grail War และทุกคนที่เล่นเดโมสามารถใช้เครื่องแต่งกาย Moon Cancer ที่ตัวละครหลักของ Fate/EXTRA ต้นฉบับสวมใน Fate/Grand Order ตามโพสต์ PlayStation Blog Japan ของ Aniplex"

@@ -2,6 +2,13 @@
 title: "Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps"
 date: 2026-12-17T22:00:00+07:00
 lastmod: 2026-12-17T22:00:00+07:00
+images: ["images/azure-outage-security-scan-cause-480.webp", "images/azure-outage-security-scan-cause-800.webp", "images/azure-outage-security-scan-cause-900.webp"]
+image_credit:
+  description: "News illustration from www.geekwire.com: original image from the source article page"
+  credit: "Original image: www.geekwire.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.geekwire.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/"
 categories: ["Technology"]
 tags: ["Microsoft", "Azure", "cloud outage", "post-incident review", "IndiGo"]
 description: "A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps."

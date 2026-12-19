@@ -2,6 +2,13 @@
 title: "SEGA and RGG Studio have released a free prologue demo for Stranger Than Heaven, the action-adventure game that spans 50 years of Japanese history, ahead of its January 15, 2027 launch"
 date: 2026-12-18T17:00:00+07:00
 lastmod: 2026-12-18T17:00:00+07:00
+images: ["images/stranger-than-heaven-prologue-demo-480.webp", "images/stranger-than-heaven-prologue-demo-800.webp", "images/stranger-than-heaven-prologue-demo-900.webp"]
+image_credit:
+  description: "News illustration from sega.prezly.com: original image from the source article page"
+  credit: "Original image: sega.prezly.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with sega.prezly.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://sega.prezly.com/stranger-than-heaven-free-prologue-demo-now-available"
 categories: ["Game"]
 tags: ["SEGA", "RGG Studio", "Stranger Than Heaven", "demo", "action adventure", "Game Pass", "Tupac", "Jay Pharoah"]
 description: "SEGA and RGG Studio, the team behind the Yakuza and Like a Dragon series, have made a free Prologue Demo of Stranger Than Heaven available on PlayStation 5 and Xbox Series X|S, with the PC version arriving at launch on January 15, 2027; save data carries over to the full game and unlocks a bonus weapon."

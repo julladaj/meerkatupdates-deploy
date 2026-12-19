@@ -2,6 +2,13 @@
 title: "Anthropic says about 43,000 AI agents now run at once inside the company, roughly eight for every employee"
 date: 2026-12-18T10:00:00+07:00
 lastmod: 2026-12-18T10:00:00+07:00
+images: ["images/anthropic-43000-agents-scaling-report-480.webp", "images/anthropic-43000-agents-scaling-report-800.webp", "images/anthropic-43000-agents-scaling-report-900.webp"]
+image_credit:
+  description: "News illustration from www.anthropic.com: original image from the source article page"
+  credit: "Original image: www.anthropic.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.anthropic.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.anthropic.com/institute/scaling-agents"
 categories: ["AI"]
 tags: ["Anthropic", "AI agents", "agent teams", "Anthropic Institute", "Claude", "team scaling factor"]
 description: "The Anthropic Institute published \"Evidence from scaling agents at Anthropic\" on December 15, 2026, tracking eight months of Claude agent teams inside the company. In October, about 43,000 agents ran at once on its most-used internal platform, against about 5,300 employees, and most now work in teams of 10 or more. The report measures how much faster bigger agent teams finish work, with a team scaling factor that ranged from 0.38 to 0.91 across 14 internal tests."

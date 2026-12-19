@@ -2,6 +2,13 @@
 title: "Perplexity เปิดตัว Hydra 1 Flash โมเดลวิจัย open-weight ที่ทำงานเป็นทีมเอเจนต์แบบขนานและขึ้นเป็นอันดับหนึ่งโมเดลเปิดบนการทดสอบงานวิจัยกฎหมาย"
 date: 2026-12-18T15:00:00+07:00
 lastmod: 2026-12-18T15:00:00+07:00
+images: ["images/perplexity-hydra-1-flash-research-model-480.webp", "images/perplexity-hydra-1-flash-research-model-800.webp", "images/perplexity-hydra-1-flash-research-model-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก huggingface.co: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: huggingface.co (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ huggingface.co"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ huggingface.co ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://huggingface.co/perplexity-ai/hydra-1-flash"
 categories: ["AI"]
 tags: ["Perplexity", "Hydra 1 Flash", "open weight", "reinforcement learning", "multi-agent", "research model"]
 description: "Perplexity ปล่อย Hydra 1 Flash โมเดล open-weight ขนาด 3.21 แสนล้านพารามิเตอร์ ที่เทรนต่อด้วยวิธีเรียนแบบเสริมแรง (reinforcement learning) หลายเอเจนต์แบบทำงานพร้อมกันโดยไม่รอกัน และอยู่ใต้ใบอนุญาต MIT โมเดลขึ้นเป็น open-weight อันดับหนึ่งบนการทดสอบงานวิจัยกฎหมาย Legal Research Bench v2 ของ Vals AI และตามตัวเลขที่ Perplexity รายงานเอง ทำผลงานเทียบเท่า Claude Opus 5.5 ด้วยต้นทุนเพียงเสี้ยวเดียว"

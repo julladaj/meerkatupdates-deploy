@@ -2,6 +2,13 @@
 title: "Perplexity closes funding round at $35 billion valuation with Nvidia backing"
 date: 2026-12-17T21:05:00+07:00
 lastmod: 2026-12-17T21:05:00+07:00
+images: ["images/perplexity-35-billion-nvidia-480.webp", "images/perplexity-35-billion-nvidia-800.webp", "images/perplexity-35-billion-nvidia-900.webp"]
+image_credit:
+  description: "News illustration from www.linkedin.com: original image from the source article page"
+  credit: "Original image: www.linkedin.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.linkedin.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/"
 categories: ["AI"]
 tags: ["Perplexity", "Nvidia", "funding", "enterprise AI"]
 description: "Perplexity has closed a new funding round at a $35 billion valuation with substantial backing from Nvidia, up from $20 billion in September 2025, as enterprise work now makes up nearly half of its revenue."

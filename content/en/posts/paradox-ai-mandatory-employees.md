@@ -2,6 +2,13 @@
 title: "Paradox Interactive tells employees that using AI is mandatory and that refusing has consequences"
 date: 2026-12-18T19:00:00+07:00
 lastmod: 2026-12-18T19:00:00+07:00
+images: ["images/paradox-ai-mandatory-employees-480.webp", "images/paradox-ai-mandatory-employees-800.webp", "images/paradox-ai-mandatory-employees-900.webp"]
+image_credit:
+  description: "News illustration from www.verticalslice.news: original image from the source article page"
+  credit: "Original image: www.verticalslice.news (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.verticalslice.news"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
 categories: ["AI"]
 tags: ["Paradox Interactive", "generative AI", "Crusader Kings 3", "Stellaris", "Europa Universalis 5", "workplace policy", "game industry", "AI disclosure"]
 description: "Stellaris and Crusader Kings publisher Paradox Interactive has informed employees that using generative AI is now mandatory and that refusing has consequences, according to a December 17 report by the game industry outlet Vertical Slice based on an internal town hall and statements from anonymous employees. The company says parts of the presentation used unnecessarily aggressive language but is not backing down from its AI expectations."

@@ -2,6 +2,13 @@
 title: "Hinterland เผยเกมเพลย์แรกของ Blackfrost: The Long Dark 2 กำหนดเปิด Early Access ปลายปี 2027"
 date: 2026-12-18T10:00:00+07:00
 lastmod: 2026-12-18T10:00:00+07:00
+images: ["images/blackfrost-long-dark-2-first-gameplay-480.webp", "images/blackfrost-long-dark-2-first-gameplay-800.webp", "images/blackfrost-long-dark-2-first-gameplay-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.hinterland.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.hinterland.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.hinterland.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.hinterland.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.hinterland.com/latest/the-long-dark/now-live-first-blackfrost-gameplay-reveal"
 categories: ["เกมส์"]
 tags: ["Hinterland", "Blackfrost", "The Long Dark 2", "เกมเอาชีวิตรอด", "Early Access", "coop"]
 description: "Hinterland Studio เผยเกมเพลย์แบบยาวครั้งแรกของ BLACKFROST: The Long Dark 2 เมื่อ 16 ธันวาคม 2026 เป็นวิดีโอยาวกว่า 20 นาที (21 นาที 20 วินาที ตามการตรวจสอบความยาวของ Anzen) บนช่อง YouTube ของสตูดิโอ เกมเอาชีวิตรอดต่อที่ประกาศที่ The Game Awards เมื่อ ธันวาคม 2024 วางแผนให้เล่นคนเดียวหรือ coop ออนไลน์ โดย Steam Early Access กำหนดที่ปลายปี 2027 สำหรับพีซี Windows"

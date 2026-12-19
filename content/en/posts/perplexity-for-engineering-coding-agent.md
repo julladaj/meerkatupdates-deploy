@@ -2,6 +2,13 @@
 title: "Perplexity launches Perplexity for Engineering, a coding agent that switches AI models mid-task"
 date: 2026-12-19T00:00:00+07:00
 lastmod: 2026-12-19T00:00:00+07:00
+images: ["images/perplexity-for-engineering-coding-agent-480.webp", "images/perplexity-for-engineering-coding-agent-800.webp", "images/perplexity-for-engineering-coding-agent-900.webp"]
+image_credit:
+  description: "News illustration from thenextweb.com: original image from the source article page"
+  credit: "Original image: thenextweb.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with thenextweb.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
 categories: ["AI"]
 tags: ["Perplexity", "Perplexity for Engineering", "coding agent", "Code Mode", "Teammates", "Artificial Analysis", "CLI"]
 description: "Perplexity announced Perplexity for Engineering on December 17, 2026, a coding agent that lets engineers switch between frontier models from different providers in the middle of a task while keeping the same workspace, files and history. It is available now in the Mac app and the Perplexity CLI for macOS and Linux, on Pro and Max plans. Perplexity says its CLI tops Artificial Analysis's independent Coding Agent Index at 60.2, and The Next Web reports GitHub Copilot sits a tenth of a point behind at 60.1."

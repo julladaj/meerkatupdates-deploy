@@ -2,6 +2,13 @@
 title: "DLC หกแพ็กจาก Bethesda ถึง Xbox Game Pass ตั้งแต่ Starfield: Shattered Space ถึง DOOM Eternal: The Ancient Gods"
 date: 2026-12-18T21:00:00+07:00
 lastmod: 2026-12-18T21:00:00+07:00
+images: ["images/bethesda-dlc-six-packs-game-pass-480.webp", "images/bethesda-dlc-six-packs-game-pass-800.webp", "images/bethesda-dlc-six-packs-game-pass-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก news.xbox.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: news.xbox.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ news.xbox.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ news.xbox.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/"
 categories: ["เกมส์"]
 tags: ["Bethesda", "Xbox Game Pass", "Starfield", "DOOM Eternal", "Wolfenstein II", "Prey", "The Evil Within", "RAGE"]
 description: "Bethesda Softworks ประกาศเมื่อ 17 ธันวาคมว่า DLC ของ Bethesda หกแพ็กจะมาถึง Xbox Game Pass นับจากวันนั้น โพสต์ของบริษัทเองบน Xbox Wire วางกรอบคอลเลกชันนี้เป็นของขวัญสำหรับชุมชนในช่วงวันหยุดเทศกาล คอลเลกชันนี้ครอบคลุม Starfield DOOM Eternal Wolfenstein II Prey The Evil Within และ RAGE: สี่แพ็กมาทั้งบนคอนโซลและ PC และสองแพ็กเป็นคอนโซลเท่านั้น สมาชิก Ultimate และ Premium ได้ทั้งหกแพ็ก สมาชิก Essential ได้พาสของ DOOM Eternal และ PC Game Pass ได้สี่แพ็กสำหรับคอนโซลและ PC"

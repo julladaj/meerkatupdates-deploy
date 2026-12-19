@@ -2,6 +2,13 @@
 title: "Toxic Crusaders ได้วันเปิดตัว 1 เมษายน 2027 พร้อมเวอร์ชัน Switch 2 และเดโมฟรีบน Steam ที่มีทั้งเจ็ดตัวละคร"
 date: 2026-12-19T00:00:00+07:00
 lastmod: 2026-12-19T00:00:00+07:00
+images: ["images/toxic-crusaders-april-2027-demo-480.webp", "images/toxic-crusaders-april-2027-demo-800.webp", "images/toxic-crusaders-april-2027-demo-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก store.steampowered.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: store.steampowered.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ store.steampowered.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ store.steampowered.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://store.steampowered.com/app/2303850/Toxic_Crusaders/"
 categories: ["เกมส์"]
 tags: ["Toxic Crusaders", "Retroware", "Troma", "beat 'em up", "Steam", "Nintendo Switch 2", "Limited Run Games"]
 description: "Toxic Crusaders เกม beat 'em up จาก Retroware ที่ต่อเรื่องจากการ์ตูนของ Troma ปี 1991 เล่นได้คนเดียวหรือสูงสุดสี่คน เปิดตัววันที่ 1 เมษายน 2027 ในราคาดิจิทัล 24.99 ดอลลาร์ ตามประกาศของค่ายเมื่อ 17 ธันวาคม 2026 ส่วนหน้าร้าน Steam แสดงวันที่ 31 มีนาคม 2027 ซึ่งน่าจะสะท้อนเวลาเปิดขายในเขตเวลาอเมริกาเหนือ เกมวางขายบน PS5, PS4, Xbox Series X|S, Xbox One, Switch, เวอร์ชัน Switch 2 ที่ยืนยันใหม่ และ PC ผ่าน Steam โดยมีฉบับจริงจาก Limited Run Games เปิดให้สั่งซื้อล่วงหน้าไม่นานหลังเปิดตัวดิจิทัล เดโมฟรีเปิดให้เล่นบน Steam แล้ว และเทรลเลอร์วันเปิดตัวใหม่มาพร้อมกับประกาศ"

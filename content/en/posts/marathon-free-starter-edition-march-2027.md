@@ -2,6 +2,13 @@
 title: "Bungie announces a free Marathon Starter Edition, arriving with the Evolved update in March 2027"
 date: 2026-12-18T09:00:00+07:00
 lastmod: 2026-12-18T09:00:00+07:00
+images: ["images/marathon-free-starter-edition-march-2027-480.webp", "images/marathon-free-starter-edition-march-2027-800.webp", "images/marathon-free-starter-edition-march-2027-900.webp"]
+image_credit:
+  description: "News illustration from insider-gaming.com: original image from the source article page"
+  credit: "Original image: insider-gaming.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with insider-gaming.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/"
 categories: ["Game"]
 tags: ["Marathon", "Bungie", "free-to-play", "Evolved update", "extraction shooter"]
 description: "Bungie announced on December 16, 2026 that a Free Starter Edition of Marathon, its extraction shooter, will launch alongside the Evolved update in March 2027, giving new players a free entry point with the option to upgrade to the full game at any time. Existing owners keep everything they have."

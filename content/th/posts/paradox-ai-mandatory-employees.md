@@ -2,6 +2,13 @@
 title: "Paradox Interactive บอกพนักงานว่า การใช้ AI เป็นคำสั่งบังคับแล้ว และการปฏิเสธมีผลตามมา"
 date: 2026-12-18T19:00:00+07:00
 lastmod: 2026-12-18T19:00:00+07:00
+images: ["images/paradox-ai-mandatory-employees-480.webp", "images/paradox-ai-mandatory-employees-800.webp", "images/paradox-ai-mandatory-employees-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.verticalslice.news: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.verticalslice.news (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.verticalslice.news"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.verticalslice.news ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
 categories: ["AI"]
 tags: ["Paradox Interactive", "generative AI", "Crusader Kings 3", "Stellaris", "Europa Universalis 5", "workplace policy", "game industry", "AI disclosure"]
 description: "Paradox Interactive ผู้จัดจำหน่ายเกม Stellaris และ Crusader Kings แจ้งพนักงานว่า การใช้ generative AI เป็นคำสั่งบังคับแล้ว และการปฏิเสธมีผลตามมา ตามรายงานของสื่อเกม Vertical Slice ลงวันที่ 17 ธันวาคม ที่อ้างถึงการประชุม town hall ภายในและคำพูดของพนักงานไม่ขอชื่อ บริษัทบอกว่าบางส่วนของงานนำเสนอใช้ถ้อยคำและน้ำเสียงที่ใช้ก้าวร้าวเกินจำเป็น แต่ไม่ถอยจากความคาดหวังเรื่อง AI ของบริษัท"

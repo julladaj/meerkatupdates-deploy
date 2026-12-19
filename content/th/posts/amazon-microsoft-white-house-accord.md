@@ -2,6 +2,13 @@
 title: "ทรัมป์ประกาศว่า Amazon และ Microsoft จะลงนามในข้อตกลง White House Accord on Super Intelligence"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
+images: ["images/amazon-microsoft-white-house-accord-480.webp", "images/amazon-microsoft-white-house-accord-800.webp", "images/amazon-microsoft-white-house-accord-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.cnbc.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.cnbc.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.cnbc.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.cnbc.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
 categories: ["เทคโนโลยี"]
 tags: ["White House", "Donald Trump", "Amazon", "Microsoft", "AI safety", "super intelligence", "Frontier Model Forum"]
 description: "ประธานาธิบดี Donald Trump ของสหรัฐฯ ประกาศเมื่อ 16 ธันวาคม 2026 ว่า Amazon และ Microsoft จะลงนามในข้อตกลง White House Accord on Super Intelligence ซึ่งเป็นข้อตกลงสมัครใจด้านความปลอดภัยของ AI ที่บริษัทเทคโนโลยีอื่นอีกหกบริษัทลงนามไปเมื่อเดือนกันยายน ข้อตกลงนี้ไม่มีผลผูกพันทางกฎหมาย และ Trump เคยเรียกว่ามีผลผูกพันทางศีลธรรม"

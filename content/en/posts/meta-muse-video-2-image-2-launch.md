@@ -2,6 +2,13 @@
 title: "Meta launches Muse Video 2 and Muse Image 2: clips up to 30 seconds with synced sound, and an API priced at $0.08 per second"
 date: 2026-12-18T21:00:00+07:00
 lastmod: 2026-12-18T21:00:00+07:00
+images: ["images/meta-muse-video-2-image-2-launch-480.webp", "images/meta-muse-video-2-image-2-launch-800.webp", "images/meta-muse-video-2-image-2-launch-900.webp"]
+image_credit:
+  description: "News illustration from about.fb.com: original image from the source article page"
+  credit: "Original image: about.fb.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with about.fb.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
 categories: ["AI"]
 tags: ["Meta", "Muse", "video generation", "image generation", "Meta Model API", "Content Seal", "generative AI"]
 description: "Meta introduced Muse Video 2 and Muse Image 2 on December 16, its most capable models for creating and editing video and images, and updated the announcement on December 17. The models power media creation in Muse and Meta AI, add features on Instagram, Edits, WhatsApp and Messenger, and reach developers through the Meta Model API and Muse Code. Meta's AI research blog lists the API pricing: $0.08 per second of video, counting input and output, and $0.01 per image."

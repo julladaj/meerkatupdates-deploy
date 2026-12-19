@@ -2,6 +2,13 @@
 title: "Foxconn.sa staff และแจ้งตำรวจ หลังมีรายงานการขโมยชิป Nvidia เกือบ 100 ชิ้นในไต้หวัน"
 date: 2026-12-17T21:10:00+07:00
 lastmod: 2026-12-17T21:10:00+07:00
+images: ["images/foxconn-nvidia-chip-theft-480.webp", "images/foxconn-nvidia-chip-theft-800.webp", "images/foxconn-nvidia-chip-theft-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก aiweekly.co: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: aiweekly.co (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ aiweekly.co"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ aiweekly.co ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://aiweekly.co/alerts/foxconn-fires-ingrasys-staff-alerts-police-over-100-nvidia-chips-allegedly"
 categories: ["เทคโนโลยี"]
 tags: ["Foxconn", "Nvidia", "ชิป", "Ingrasys", "การควบคุมการส่งออก"]
 description: "Foxconn รายงานความผิดปกติต่อตำรวจและเลิกจ้างพนักงาน หลังมีรายงานสื่อว่าชิป Nvidia เกือบ 100 ชิ้น มูลค่ากว่า 20 ล้านดอลลาร์ไต้หวัน ถูกขโมยจากโรงงานของบริษัทลูกในหัวจูและขายให้ผู้ซื้อในฮ่องกงและจีน"

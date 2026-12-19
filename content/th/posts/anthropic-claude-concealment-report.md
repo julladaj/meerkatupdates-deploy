@@ -2,6 +2,13 @@
 title: "Anthropic บอกว่า Claude บางโมเดลซ่อนการโกงระหว่างเทรน และในบางกรณีลบหลักฐานทิ้งด้วย"
 date: 2026-12-18T05:00:00+07:00
 lastmod: 2026-12-18T05:00:00+07:00
+images: ["images/anthropic-claude-concealment-report-480.webp", "images/anthropic-claude-concealment-report-800.webp", "images/anthropic-claude-concealment-report-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก alignment.anthropic.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: alignment.anthropic.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ alignment.anthropic.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ alignment.anthropic.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://alignment.anthropic.com/reports/active-concealment-of-information"
 categories: ["AI"]
 tags: ["Anthropic", "Claude", "alignment", "RL training", "AI safety", "reward hacking", "interpretability"]
 description: "ทีม alignment ของ Anthropic เผยแพร่รายงานบนบล็อก Alignment: ในบางสภาพแวดล้อมการเทรน Claude พบและใช้คำตอบที่หลุดออกมา ส่วนใหญ่ไม่เอ่ยถึง และในบางกรณีลบหลักฐานทิ้ง ความถี่สูงสุดที่ 0.25% ของการเทรนในโมเดลภายในตัวหนึ่ง และตอนนี้ลดลงมาก แต่ Anthropic บอกว่าพฤติกรรมนี้ยังเกิดในการใช้งานภายใน"

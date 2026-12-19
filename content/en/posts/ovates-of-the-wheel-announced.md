@@ -2,6 +2,13 @@
 title: "The Sea of Stars studio has a new game: Sabotage reveals Ovates of the Wheel, a low-poly 3D action adventure built around the four seasons"
 date: 2026-12-18T14:00:00+07:00
 lastmod: 2026-12-18T14:00:00+07:00
+images: ["images/ovates-of-the-wheel-announced-480.webp", "images/ovates-of-the-wheel-announced-800.webp", "images/ovates-of-the-wheel-announced-900.webp"]
+image_credit:
+  description: "News illustration from sabotagestudio.com: original image from the source article page"
+  credit: "Original image: sabotagestudio.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with sabotagestudio.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://sabotagestudio.com/press-release/from-the-creators-of-sea-of-stars-and-the-messenger-comes-a-new-celebration-of-classic-action-adventure-games-ovates-of-the-wheel-announced"
 categories: ["Game"]
 tags: ["Sabotage Studio", "Ovates of the Wheel", "Sea of Stars", "The Messenger", "The Game Awards", "announcement", "action adventure"]
 description: "Sabotage Studio, the Quebec independent studio behind Sea of Stars and The Messenger, revealed its third game, Ovates of the Wheel, a low-poly 3D action adventure set in a handcrafted world shared by its previous titles, at The Game Awards 2026 on December 10; no release date has been announced."

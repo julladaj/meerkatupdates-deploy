@@ -2,6 +2,13 @@
 title: "Samsung ups Texas investment to $133 billion, building three more chip fabs"
 date: 2026-12-17T20:35:00+07:00
 lastmod: 2026-12-17T20:35:00+07:00
+images: ["images/samsung-texas-133-billion-480.webp", "images/samsung-texas-133-billion-800.webp", "images/samsung-texas-133-billion-900.webp"]
+image_credit:
+  description: "News illustration from semiconductor.samsung.com: original image from the source article page"
+  credit: "Original image: semiconductor.samsung.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with semiconductor.samsung.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
 categories: ["Technology"]
 tags: ["Samsung", "chips", "Texas", "HBM"]
 description: "Samsung is expanding its Texas investment from $37 billion to up to $133 billion, adding three advanced chip fabs that will run 2-nanometer processes and better."

@@ -2,6 +2,13 @@
 title: "ผู้นำ G20 เตือนเรื่อง AI อย่างหนัก แต่จบการประชุมที่ไมอามีโดยไม่มีแผนกำกับดูแล และคำประกาศเรียก AI ว่า Super Intelligence"
 date: 2026-12-18T08:00:00+07:00
 lastmod: 2026-12-18T08:00:00+07:00
+images: ["images/g20-doral-declaration-ai-warnings-480.webp", "images/g20-doral-declaration-ai-warnings-800.webp", "images/g20-doral-declaration-ai-warnings-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.whitehouse.gov: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.whitehouse.gov (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.whitehouse.gov"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.whitehouse.gov ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
 categories: ["AI"]
 tags: ["G20", "Doral Declaration", "การกำกับดูแล AI", "Super Intelligence", "Trump", "ความปลอดภัยของ AI"]
 description: "ผู้นำ G20 ปิดการประชุมสองวัน ณ Trump National Doral ในรัฐฟลอริดา เมื่อ 15 ธันวาคม 2026 หลังจากเตือนเรื่องความเสี่ยงของ AI ซ้ำแล้วซ้ำเล่า แต่จบลงโดยไม่มีแผนกำกับดูแลที่เป็นรูปเป็นร่าง คำประกาศ Doral หลังการประชุมเรียกเทคโนโลยีนี้ตลอดฉบับว่า Super Intelligence (SI) โดยเชิงอรรถระบุว่าใช้ชื่อนี้เพื่อเคารพตำแหน่งประธานาธิบดีของสหรัฐฯ"

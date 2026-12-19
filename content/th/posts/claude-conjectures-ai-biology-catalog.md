@@ -2,6 +2,13 @@
 title: "Anthropic บอกว่า Claude ช่วยพบข้อค้นพบทางชีววิทยาราวหลายหมื่นข้อที่รอการพิสูจน์ด้วยการทดลอง เผยแคตตาล็อกเปิดและให้ทุนถึง 100 ล้านดอลลาร์"
 date: 2026-12-18T03:00:00+07:00
 lastmod: 2026-12-18T03:00:00+07:00
+images: ["images/claude-conjectures-ai-biology-catalog-480.webp", "images/claude-conjectures-ai-biology-catalog-800.webp", "images/claude-conjectures-ai-biology-catalog-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.anthropic.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.anthropic.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.anthropic.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.anthropic.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.anthropic.com/conjectures"
 categories: ["AI"]
 tags: ["Anthropic", "Claude", "AI for science", "genomics", "biology", "grants", "genome gazing", "VIA-align"]
 description: "Anthropic เปิดตัว Claude Conjectures วันที่ 17 ธันวาคม 2026: ตลอดสองเดือนที่ผ่านมา ทีมเอเจนต์ Claude วิเคราะห์ข้อมูลจีโนมที่เปิดเผยต่อสาธารณะและสร้างข้อค้นพบทางชีววิทยาราวหลายหมื่นข้อที่ยังต้องผ่านการทดสอบด้วยการทดลอง บริษัทกำลังเผยแพร่รายการคัดสรรหลายร้อยข้อเป็นแคตตาล็อกเปิด และเริ่มโครงการให้ทุนรวมสูงสุด 100 ล้านดอลลาร์ให้นักวิทยาศาสตร์นำไปศึกษาต่อ โดยโครงการที่ได้รับอนุมัติแต่ละโครงการได้ 120,000 ดอลลาร์สด บวกเครดิต Claude อีก 100,000 ดอลลาร์"

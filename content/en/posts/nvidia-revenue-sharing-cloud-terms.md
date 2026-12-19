@@ -2,6 +2,13 @@
 title: "Nvidia proposes keeping ownership of its AI servers abroad and sharing cloud revenue, Bloomberg reports"
 date: 2026-12-18T10:00:00+07:00
 lastmod: 2026-12-18T10:00:00+07:00
+images: ["images/nvidia-revenue-sharing-cloud-terms-480.webp", "images/nvidia-revenue-sharing-cloud-terms-800.webp", "images/nvidia-revenue-sharing-cloud-terms-900.webp"]
+image_credit:
+  description: "News illustration from finance.yahoo.com: original image from the source article page"
+  credit: "Original image: finance.yahoo.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with finance.yahoo.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html"
 categories: ["Technology"]
 tags: ["Nvidia", "Jensen Huang", "Vera Rubin 200", "cloud computing", "revenue sharing", "chip smuggling"]
 description: "Nvidia has begun proposing pricing terms for a new business model under which it retains ownership of data center servers outside the US and shares revenue with cloud providers, a Bloomberg exclusive from December 17, 2026 reports. The chipmaker wants multi-year commitments to use its latest Vera Rubin 200 chips, and has proposed taking roughly the first $5 per hour of each GPU's rental rate, with the cloud provider keeping revenue up to about $8 per hour and anything beyond split between the two."

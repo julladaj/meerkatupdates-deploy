@@ -2,6 +2,13 @@
 title: "สตูดิโอหลัง Sea of Stars มีเกมใหม่: Sabotage เปิดตัว Ovates of the Wheel เกมแอ็กชันผจญภัย 3D low-poly ที่หมุนรอบสี่ฤดูกาล"
 date: 2026-12-18T14:00:00+07:00
 lastmod: 2026-12-18T14:00:00+07:00
+images: ["images/ovates-of-the-wheel-announced-480.webp", "images/ovates-of-the-wheel-announced-800.webp", "images/ovates-of-the-wheel-announced-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก sabotagestudio.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: sabotagestudio.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ sabotagestudio.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ sabotagestudio.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://sabotagestudio.com/press-release/from-the-creators-of-sea-of-stars-and-the-messenger-comes-a-new-celebration-of-classic-action-adventure-games-ovates-of-the-wheel-announced"
 categories: ["เกมส์"]
 tags: ["Sabotage Studio", "Ovates of the Wheel", "Sea of Stars", "The Messenger", "The Game Awards", "announcement", "action adventure"]
 description: "Sabotage Studio สตูดิโออินดี้ในควิเบก ผู้สร้าง Sea of Stars และ The Messenger เปิดตัวเกมเรื่องที่สาม Ovates of the Wheel เกมแอ็กชันผจญภัย 3D low-poly ที่เกิดขึ้นในโลกที่สร้างขึ้นด้วยมือซึ่งแบ่งปันร่วมกับเกมก่อนหน้า ที่ The Game Awards 2026 เมื่อวันที่ 10 ธันวาคม โดยยังไม่มีประกาศวันวางขาย"

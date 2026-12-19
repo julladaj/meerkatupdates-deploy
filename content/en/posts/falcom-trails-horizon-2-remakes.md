@@ -2,6 +2,13 @@
 title: "Falcom announces Trails beyond the Horizon II for 2027, plus full 3D remakes of Trails in the Sky the 3rd and Trails from Zero"
 date: 2026-12-18T04:00:00+07:00
 lastmod: 2026-12-18T04:00:00+07:00
+images: ["images/falcom-trails-horizon-2-remakes-480.webp", "images/falcom-trails-horizon-2-remakes-800.webp", "images/falcom-trails-horizon-2-remakes-900.webp"]
+image_credit:
+  description: "News illustration from operationrainfall.com: original image from the source article page"
+  credit: "Original image: operationrainfall.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with operationrainfall.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://operationrainfall.com/2026/12/16/trails-beyond-the-horizon-ii-launches-2027-for-ps5-switch-2-steam-trails-in-the-sky-the-3rd-and-trails-from-zero-remakes-announced"
 categories: ["Game"]
 tags: ["Falcom", "Trails", "Kiseki", "JRPG", "Nintendo Switch 2", "PlayStation 5", "remake", "announcement"]
 description: "At its annual shareholders meeting on December 17, 2026, Nihon Falcom officially announced The Legend of Heroes: Trails beyond the Horizon II (Kai no Kiseki II -Welcome to NO WORLD-), the sequel that concludes the Calvard arc, for 2027 on PlayStation 5, Nintendo Switch 2, and PC via Steam. The company also announced full 3D remakes of Trails in the Sky the 3rd and Trails from Zero, with platforms and timing not yet revealed."

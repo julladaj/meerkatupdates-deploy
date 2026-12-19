@@ -2,6 +2,13 @@
 title: "CEO ของ Sony บอกว่าไม่รีบร้อนดัน PS6 ขณะที่ PS5 ขายผ่าน 100 ล้านเครื่อง"
 date: 2026-12-18T03:00:00+07:00
 lastmod: 2026-12-18T03:00:00+07:00
+images: ["images/sony-ceo-no-rush-ps6-480.webp", "images/sony-ceo-no-rush-ps6-800.webp", "images/sony-ceo-no-rush-ps6-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก gamerquant.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: gamerquant.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ gamerquant.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ gamerquant.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://gamerquant.com/news/sony-ceo-says-no-need-to-rush-a-ps6-as-ps5-passes-100-million-units/"
 categories: ["เกมส์"]
 tags: ["Sony", "PlayStation", "PS5", "PS6", "Hiroki Totoki", "Mizuho Securities", "ยอดขายคอนโซล", "ราคาหน่วยความจำ"]
 description: "Hiroki Totoki CEO ของ Sony Group บอกกับ Mizuho Securities ใน investor webcast ที่เผยแพร่เมื่อ 17 ธันวาคม 2026 ว่า PS5 ขายแล้ว 100 ล้านเครื่องและ Sony ไม่จำเป็นต้องเร่งดันการเปลี่ยนรุ่นใหม่ เพราะต้นทุนหน่วยความจำที่แพงขึ้นต้องจัดการผลกระทบต่อกำไร"

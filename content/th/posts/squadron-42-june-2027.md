@@ -2,6 +2,13 @@
 title: "Squadron 42 เกม campaign เล่นคนเดียวในจักรวาล Star Citizen กำหนดเปิดตัว 30 มิถุนายน 2027"
 date: 2026-12-17T20:40:00+07:00
 lastmod: 2026-12-17T20:40:00+07:00
+images: ["images/squadron-42-june-2027-480.webp", "images/squadron-42-june-2027-800.webp", "images/squadron-42-june-2027-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.invenglobal.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.invenglobal.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.invenglobal.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.invenglobal.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.invenglobal.com/articles/30089/squadron-42-gets-a-june-30-2027-release-date"
 categories: ["เกมส์"]
 tags: ["Star Citizen", "Squadron 42", "Cloud Imperium Games", "กำหนดเปิดตัว"]
 description: "Cloud Imperium Games ยืนยันวันเปิดตัว Squadron 42 เกม campaign เล่นคนเดียวในจักรวาล Star Citizen จะเปิดให้เล่นบน PC วันที่ 30 มิถุนายน 2027 พร้อมรองรับ VR เต็มรูปแบบ"

@@ -2,6 +2,13 @@
 title: "Mistral previews Mistral 5 Nano and Flash, open-weight models built with Nvidia that challenge China's open frontier"
 date: 2026-12-18T07:00:00+07:00
 lastmod: 2026-12-18T07:00:00+07:00
+images: ["images/mistral-5-nano-flash-open-weights-480.webp", "images/mistral-5-nano-flash-open-weights-800.webp", "images/mistral-5-nano-flash-open-weights-900.webp"]
+image_credit:
+  description: "News illustration from mistral.ai: original image from the source article page"
+  credit: "Original image: mistral.ai (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with mistral.ai"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://mistral.ai/news/mistral-5/"
 categories: ["AI"]
 tags: ["Mistral", "open weights", "Nvidia", "Mistral 5", "Nano", "Flash", "Europe", "China"]
 description: "French AI company Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models co-developed with Nvidia. Mistral calls them the best open models ever released pound for pound, and pitches them as a European answer to the Chinese open models that dominate open-weight usage."

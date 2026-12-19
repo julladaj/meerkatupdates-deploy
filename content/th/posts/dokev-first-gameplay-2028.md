@@ -2,6 +2,13 @@
 title: "DokeV เผยเกมเพลย์ใหม่ครั้งแรกในรอบ 5 ปี และเล็งปล่อยปี 2028"
 date: 2026-12-18T05:00:00+07:00
 lastmod: 2026-12-18T05:00:00+07:00
+images: ["images/dokev-first-gameplay-2028-480.webp", "images/dokev-first-gameplay-2028-800.webp", "images/dokev-first-gameplay-2028-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก dokev.pearlabyss.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: dokev.pearlabyss.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ dokev.pearlabyss.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ dokev.pearlabyss.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://dokev.pearlabyss.com/en/Main/Index"
 categories: ["เกมส์"]
 tags: ["DokeV", "Pearl Abyss", "Crimson Desert", "open world", "creature collecting", "Korea", "BlackSpace Engine"]
 description: "Pearl Abyss ปล่อยอัปเดตการพัฒนาความยาว 2 นาทีสำหรับ DokeV เมื่อ 16 ธันวาคม เป็นเกมเพลย์ใหม่ครั้งแรกของเกมสะสมสิ่งมีชีวิตนับตั้งแต่ปี 2021: การต่อสู้ด้วยอาวุธของเล่น เพื่อนร่วมทาง Dokebi และโลกเปิดที่ได้รับแรงบันดาลใจจากเกาหลี โดยเว็บไซต์ทางการตอนนี้ชี้ไปทางการปล่อยในปี 2028"

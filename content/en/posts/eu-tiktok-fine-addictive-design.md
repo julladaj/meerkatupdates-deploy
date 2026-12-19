@@ -2,6 +2,13 @@
 title: "EU fines TikTok €1.91 billion over its 'addictive design' and orders infinite scroll removed"
 date: 2026-12-18T00:00:00+07:00
 lastmod: 2026-12-18T00:00:00+07:00
+images: ["images/eu-tiktok-fine-addictive-design-480.webp", "images/eu-tiktok-fine-addictive-design-800.webp", "images/eu-tiktok-fine-addictive-design-900.webp"]
+image_credit:
+  description: "News illustration from www.politico.eu: original image from the source article page"
+  credit: "Original image: www.politico.eu (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.politico.eu"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/"
 categories: ["Technology"]
 tags: ["TikTok", "ByteDance", "Digital Services Act", "EU regulation", "infinite scroll", "minors", "social media"]
 description: "The European Commission fined TikTok €1.91 billion on December 17, 2026, the largest penalty ever under the Digital Services Act, for failing to mitigate the harm of its addictive design, and ordered it to disable infinite scroll and protect young users by the end of May 2027."

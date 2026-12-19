@@ -2,6 +2,13 @@
 title: "Micron to invest $25 billion in New York for its first U.S. high-bandwidth memory packaging plant"
 date: 2026-12-18T09:00:00+07:00
 lastmod: 2026-12-18T09:00:00+07:00
+images: ["images/micron-25-billion-marcy-hbm-packaging-480.webp", "images/micron-25-billion-marcy-hbm-packaging-800.webp", "images/micron-25-billion-marcy-hbm-packaging-900.webp"]
+image_credit:
+  description: "News illustration from stockanalysis.com: original image from the source article page"
+  credit: "Original image: stockanalysis.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with stockanalysis.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://stockanalysis.com/news/pr/372799-micron-to-invest-25b-hbm-packaging-plant-new-york/"
 categories: ["Technology"]
 tags: ["Micron", "HBM", "semiconductors", "advanced packaging", "Wolfspeed", "New York"]
 description: "Micron announced on December 17, 2026 that it will invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products, the stacked memory used in AI systems. The company expects production to begin in 2031 and says the site will be the first large-scale packaging facility built in the U.S. by an American company in 20 years."

@@ -2,6 +2,13 @@
 title: "Meta has opened Muse Realtime Voice, the speech-to-speech model that powers voice in its Muse assistant, to developers through the Meta Model API at two cents a minute"
 date: 2026-12-18T17:00:00+07:00
 lastmod: 2026-12-18T17:00:00+07:00
+images: ["images/meta-muse-realtime-voice-developers-480.webp", "images/meta-muse-realtime-voice-developers-800.webp", "images/meta-muse-realtime-voice-developers-900.webp"]
+image_credit:
+  description: "News illustration from research.meta.ai: original image from the source article page"
+  credit: "Original image: research.meta.ai (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with research.meta.ai"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://research.meta.ai/blog/muse-realtime-voice"
 categories: ["AI"]
 tags: ["Meta", "Muse Realtime Voice", "speech-to-speech", "voice model", "Meta Model API", "Muse", "LiveKit", "Pipecat"]
 description: "Meta says Muse Realtime Voice, the model behind voice conversations in its Muse assistant, is now available to developers via the Meta Model API and partners LiveKit and Pipecat, priced at $0.02 per minute of session time, with more than 200 voices and a delegation design that keeps a conversation going while another model does the work."

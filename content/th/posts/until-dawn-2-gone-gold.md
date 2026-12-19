@@ -2,6 +2,13 @@
 title: "Firesprite ประกาศ Until Dawn 2 เสร็จสมบูรณ์ (go gold) กำหนดเปิดขาย PS5 วันที่ 28 มกราคม 2027"
 date: 2026-12-18T11:00:00+07:00
 lastmod: 2026-12-18T11:00:00+07:00
+images: ["images/until-dawn-2-gone-gold-480.webp", "images/until-dawn-2-gone-gold-800.webp", "images/until-dawn-2-gone-gold-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก firesprite.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: firesprite.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ firesprite.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ firesprite.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://firesprite.com/news/until-dawn-2-gone-gold"
 categories: ["เกมส์"]
 tags: ["Firesprite", "Until Dawn 2", "PlayStation Studios", "PS5", "horror", "Peter Stormare", "Sony"]
 description: "Firesprite ประกาศเมื่อ 17 ธันวาคม 2026 ว่า Until Dawn 2 ถึงจุด go gold แล้ว คือเวอร์ชันปล่อยขายเสร็จสมบูรณ์ เกมสยองขวัญเฉพาะ PS5 กำหนดเปิดขาย 28 มกราคม 2027 สั่งซื้อล่วงหน้าได้ทั้งแบบแผ่นและแบบดิจิทัล ราคา 49.99 ดอลลาร์สำหรับเวอร์ชัน Standard และ 59.99 ดอลลาร์สำหรับ Digital Deluxe บน PlayStation Store ของสหรัฐฯ"

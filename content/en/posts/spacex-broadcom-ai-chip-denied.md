@@ -2,6 +2,13 @@
 title: "Reuters: SpaceX is building its own AI chip with Broadcom, TSMC to make it. Musk says \"not true\""
 date: 2026-12-17T23:00:00+07:00
 lastmod: 2026-12-17T23:00:00+07:00
+images: ["images/spacex-broadcom-ai-chip-denied-480.webp", "images/spacex-broadcom-ai-chip-denied-800.webp", "images/spacex-broadcom-ai-chip-denied-900.webp"]
+image_credit:
+  description: "News illustration from siliconreport.com: original image from the source article page"
+  credit: "Original image: siliconreport.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with siliconreport.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://siliconreport.com/spacex-developing-ai-chip-with-broadcom-to-be-made-by-tsmc-reuters-reports"
 categories: ["Technology"]
 tags: ["SpaceX", "Broadcom", "TSMC", "Nvidia", "AI chips", "Elon Musk"]
 description: "Two people briefed on the plan told Reuters that SpaceX is developing an in-house AI chip with Broadcom, to be fabricated by TSMC with production as early as mid-2028. Elon Musk denied the report on X, saying \"Not true\"."

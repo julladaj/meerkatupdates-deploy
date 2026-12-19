@@ -2,6 +2,13 @@
 title: "Nintendo ตั้ง Metroid Ravenous Direct วันที่ 7 มกราคม 2027 ก่อนเกมวางขายสามสัปดาห์"
 date: 2026-12-18T07:00:00+07:00
 lastmod: 2026-12-18T07:00:00+07:00
+images: ["images/metroid-ravenous-direct-january-2027-480.webp", "images/metroid-ravenous-direct-january-2027-800.webp", "images/metroid-ravenous-direct-january-2027-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก gameinformer.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: gameinformer.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ gameinformer.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ gameinformer.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
 categories: ["เกมส์"]
 tags: ["Nintendo", "Metroid", "Metroid Ravenous", "Nintendo Direct", "Samus Aran", "MercurySteam", "Switch 2"]
 description: "Nintendo ประกาศ Metroid Ravenous Direct เฉพาะเกมไว้ วันที่ 7 มกราคม 2027 เวลา 6 โมงเช้าแปซิฟิก ยาวประมาณ 15 นาที และทุ่มให้เกมเดียวคือ Metroid Ravenous เกม Metroid แบบ 2D ตัวใหม่ของซีรีส์ซึ่งวางขาย 28 มกราคม 2027 บน Nintendo Switch 2 เป็นงานประกาศของ Nintendo ครั้งแรกของปี 2027"

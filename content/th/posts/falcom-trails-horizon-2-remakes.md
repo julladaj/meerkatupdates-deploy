@@ -2,6 +2,13 @@
 title: "Falcom ประกาศ Trails beyond the Horizon II ปี 2027 พร้อมรีเมก 3D เต็มรูปแบบของ Trails in the Sky the 3rd และ Trails from Zero"
 date: 2026-12-18T04:00:00+07:00
 lastmod: 2026-12-18T04:00:00+07:00
+images: ["images/falcom-trails-horizon-2-remakes-480.webp", "images/falcom-trails-horizon-2-remakes-800.webp", "images/falcom-trails-horizon-2-remakes-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก operationrainfall.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: operationrainfall.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ operationrainfall.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ operationrainfall.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://operationrainfall.com/2026/12/16/trails-beyond-the-horizon-ii-launches-2027-for-ps5-switch-2-steam-trails-in-the-sky-the-3rd-and-trails-from-zero-remakes-announced"
 categories: ["เกมส์"]
 tags: ["Falcom", "Trails", "Kiseki", "JRPG", "Nintendo Switch 2", "PlayStation 5", "รีเมก", "การประกาศ"]
 description: "ที่การประชุมผู้ถือหุ้นประจำปีวันที่ 17 ธันวาคม 2026 Nihon Falcom ประกาศอย่างเป็นทางการ The Legend of Heroes: Trails beyond the Horizon II (Kai no Kiseki II -Welcome to NO WORLD-) ภาคต่อที่ปิดฉาก Calvard arc มาถึงปี 2027 บน PlayStation 5, Nintendo Switch 2 และ PC ผ่าน Steam บริษัทยังประกาศรีเมก 3D เต็มรูปแบบของ Trails in the Sky the 3rd และ Trails from Zero ด้วย แต่ยังไม่เปิดเผยแพลตฟอร์มและช่วงเวลา"

@@ -2,6 +2,13 @@
 title: "Perplexity has released Hydra 1 Flash, an open-weight research model that works in parallel agent teams and ranks first among open-weight models on a legal research benchmark"
 date: 2026-12-18T15:00:00+07:00
 lastmod: 2026-12-18T15:00:00+07:00
+images: ["images/perplexity-hydra-1-flash-research-model-480.webp", "images/perplexity-hydra-1-flash-research-model-800.webp", "images/perplexity-hydra-1-flash-research-model-900.webp"]
+image_credit:
+  description: "News illustration from huggingface.co: original image from the source article page"
+  credit: "Original image: huggingface.co (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with huggingface.co"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://huggingface.co/perplexity-ai/hydra-1-flash"
 categories: ["AI"]
 tags: ["Perplexity", "Hydra 1 Flash", "open weight", "reinforcement learning", "multi-agent", "research model"]
 description: "Perplexity has released Hydra 1 Flash, a 321-billion-parameter open-weight research model trained with asynchronous multi-agent reinforcement learning; under the MIT license it ranks first among open-weight models on Vals AI's Legal Research Bench v2 and, per Perplexity, matches Claude Opus 5.5 on its WANDR benchmark at a fraction of the cost."

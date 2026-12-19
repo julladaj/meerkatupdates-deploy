@@ -2,6 +2,13 @@
 title: "Anthropic adds Quick Write dictation, live translation and voice tasks to Claude"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
+images: ["images/anthropic-claude-voice-quick-write-480.webp", "images/anthropic-claude-voice-quick-write-800.webp", "images/anthropic-claude-voice-quick-write-900.webp"]
+image_credit:
+  description: "News illustration from claude.com: original image from the source article page"
+  credit: "Original image: claude.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with claude.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://claude.com/resources/articles/talk-instead-of-type"
 categories: ["AI"]
 tags: ["Anthropic", "Claude", "Quick Write", "voice mode", "dictation", "live translation", "OpenAI Skydive", "Gemini Live Duplex 1"]
 description: "Anthropic announced on December 17, 2026 a major voice update for Claude: Quick Write, a beta tool that lets users dictate text into almost any app on Mac, Windows or Linux; Live Translation, which speaks a translation aloud between two people sharing one phone; voice-mode tasks; and expanded language support, with dictation growing from 23 to 60 languages and voice mode from 15 to 50."

@@ -2,6 +2,13 @@
 title: "Google เปิดตัว Gemini Decision 2 โมเดลตัดสินใจเวอร์ชันใหม่ ที่เร็วกว่าเดิมและราคาเท่าเดิม 0.10 ดอลลาร์ต่อ 1 ล้านโทเคนขาเข้า"
 date: 2026-12-18T22:00:00+07:00
 lastmod: 2026-12-18T22:00:00+07:00
+images: ["images/gemini-decision-2-frontier-decision-model-480.webp", "images/gemini-decision-2-frontier-decision-model-800.webp", "images/gemini-decision-2-frontier-decision-model-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก blog.google: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: blog.google (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ blog.google"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ blog.google ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
 categories: ["AI"]
 tags: ["Google", "Google DeepMind", "Gemini", "Gemini Decision 2", "Decisions API", "Google AI Studio"]
 description: "Google เปิดตัว Gemini Decision 2 เมื่อ 15 ธันวาคม 2026 โมเดลตัดสินใจเวอร์ชันที่สองที่ไม่ได้เขียนข้อความ แต่คืนค่าความน่าจะเป็นสำหรับคำถามที่มีคำตอบตายตัว โมเดลนี้เสมอกับอันดับสูงสุดบน Artificial Analysis Decision Index ด้วยคะแนน 79 ทำงานที่ความหน่วงปลายทาง 120-170 มิลลิวินาที อ่านข้อความ ภาพ เสียง วิดีโอและ PDF ได้โดยตรง และคงราคาเดิมที่ 0.10 ดอลลาร์ต่อ 1 ล้านโทเคนขาเข้า โดยโทเคนขาออกฟรี ใช้ได้แล้วใน Google AI Studio และเปิดให้ทดลองใน Gemini for business"

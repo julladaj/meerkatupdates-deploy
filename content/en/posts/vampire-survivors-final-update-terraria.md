@@ -2,6 +2,13 @@
 title: "Vampire Survivors announces a Terraria crossover expansion, official mod support and a closing roadmap"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
+images: ["images/vampire-survivors-final-update-terraria-480.webp", "images/vampire-survivors-final-update-terraria-800.webp", "images/vampire-survivors-final-update-terraria-900.webp"]
+image_credit:
+  description: "News illustration from store.steampowered.com: original image from the source article page"
+  credit: "Original image: store.steampowered.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with store.steampowered.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://store.steampowered.com/app/5241360/Vampire_Survivors_Final_Update/"
 categories: ["Game"]
 tags: ["poncle", "Vampire Survivors", "Terraria", "Re-Logic", "Steam Workshop", "mod support", "Biggus Discus"]
 description: "On December 15, 2026, poncle marked Vampire Survivors' fifth anniversary with a Steam news post announcing Vampire Survivors: Final Update, a paid Terraria collaboration expansion due in February 2027, the start of official mod support through Steam Workshop, and a four-part closing roadmap the studio says will end the game's updates, ideally by the end of 2027."

@@ -2,6 +2,13 @@
 title: "ซัมซุงเพิ่มเงินลงทุนในเท็กซัสเป็น 1.33 แสนล้านดอลลาร์ สร้างโรงงานชิปเพิ่ม 3 แห่ง"
 date: 2026-12-17T20:35:00+07:00
 lastmod: 2026-12-17T20:35:00+07:00
+images: ["images/samsung-texas-133-billion-480.webp", "images/samsung-texas-133-billion-800.webp", "images/samsung-texas-133-billion-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก semiconductor.samsung.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: semiconductor.samsung.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ semiconductor.samsung.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ semiconductor.samsung.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
 categories: ["เทคโนโลยี"]
 tags: ["Samsung", "ชิป", "เท็กซัส", "HBM"]
 description: "ซัมซุงขยายเงินลงทุนในรัฐเท็กซัสจาก 3.7 หมื่นล้านดอลลาร์เป็นสูงสุด 1.33 แสนล้านดอลลาร์ สร้างโรงงานผลิตชิปเพิ่มอีก 3 แห่ง ผลิตชิประดับ 2 นาโนเมตรหรือดีกว่า"

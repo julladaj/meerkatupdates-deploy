@@ -2,6 +2,13 @@
 title: "Anthropic in talks to borrow about $17 billion to buy Nvidia chips, the first deal under the $500 billion AI infrastructure partnership"
 date: 2026-12-18T01:00:00+07:00
 lastmod: 2026-12-18T01:00:00+07:00
+images: ["images/anthropic-17-billion-nvidia-chip-debt-480.webp", "images/anthropic-17-billion-nvidia-chip-debt-800.webp", "images/anthropic-17-billion-nvidia-chip-debt-900.webp"]
+image_credit:
+  description: "News illustration from finance.yahoo.com: original image from the source article page"
+  credit: "Original image: finance.yahoo.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with finance.yahoo.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://finance.yahoo.com/news/anthropic-talks-buy-17-bln-054520701.html"
 categories: ["Technology"]
 tags: ["Anthropic", "Nvidia", "debt financing", "Apollo Global", "Blackstone", "Goldman Sachs", "AI infrastructure"]
 description: "Anthropic is in talks with lenders including Apollo Global, Blackstone, and Goldman Sachs to raise about $17 billion to buy Nvidia's advanced AI chips, according to Bloomberg; it would be the first deal funded under the $500 billion partnership announced earlier this year."

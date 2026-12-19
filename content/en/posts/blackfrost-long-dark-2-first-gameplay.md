@@ -2,6 +2,13 @@
 title: "Hinterland reveals the first gameplay of Blackfrost: The Long Dark 2, targeting Early Access at the end of 2027"
 date: 2026-12-18T10:00:00+07:00
 lastmod: 2026-12-18T10:00:00+07:00
+images: ["images/blackfrost-long-dark-2-first-gameplay-480.webp", "images/blackfrost-long-dark-2-first-gameplay-800.webp", "images/blackfrost-long-dark-2-first-gameplay-900.webp"]
+image_credit:
+  description: "News illustration from www.hinterland.com: original image from the source article page"
+  credit: "Original image: www.hinterland.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.hinterland.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.hinterland.com/latest/the-long-dark/now-live-first-blackfrost-gameplay-reveal"
 categories: ["Game"]
 tags: ["Hinterland", "Blackfrost", "The Long Dark 2", "survival", "Early Access", "co-op"]
 description: "Hinterland Studio released the first extended gameplay reveal of BLACKFROST: The Long Dark 2 on December 16, 2026, a video of more than 20 minutes (21 minutes 20 seconds, per Anzen's check) on the studio's YouTube channel. The survival sequel, announced at The Game Awards in December 2024, is planned for solo play and online co-op, with Steam Early Access targeted for the end of 2027 on Windows PCs."

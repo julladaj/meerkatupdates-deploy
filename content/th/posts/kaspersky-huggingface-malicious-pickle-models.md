@@ -2,6 +2,13 @@
 title: "Kaspersky พบโมเดล AI ปลอมบน Hugging Face ที่เปิดให้แฮ็กเกอร์เข้าถึงคอมพิวเตอร์เหยื่อได้แม้แค่โหลดไฟล์"
 date: 2026-12-18T22:00:00+07:00
 lastmod: 2026-12-18T22:00:00+07:00
+images: ["images/kaspersky-huggingface-malicious-pickle-models-480.webp", "images/kaspersky-huggingface-malicious-pickle-models-800.webp", "images/kaspersky-huggingface-malicious-pickle-models-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก securelist.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: securelist.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ securelist.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ securelist.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://securelist.com/python-pickle-exploitation/122317/"
 categories: ["เทคโนโลยี"]
 tags: ["Kaspersky", "Hugging Face", "pickle", "PyInstaller", "supply chain", "AI models", "มัลแวร์"]
 description: "Kaspersky Threat Research ประกาศเมื่อ 16 ธันวาคม 2026 ว่าพบโมเดล AI ปลอมบน Hugging Face แพลตฟอร์มแชร์โมเดลให้คนดาวน์โหลด แค่โหลดโมเดลหนึ่งไฟล์มาก็อาจเปิดช่องให้ผู้โจมตีส่งคำสั่งไปยังคอมพิวเตอร์ของผู้ใช้ได้ ตัวไฟล์นั้นใช้ pickle รูปแบบข้อมูลของไพทอนที่รันคำสั่งเมื่อถูกโหลด จากมกราคมถึงพฤศจิกายน 2026 ซอฟต์แวร์ความปลอดภัยของ Kaspersky บันทึกการตรวจจับไฟล์ pickle ปลอมแล้ว 7,587 ครั้ง และรูปแบบเดียวกันนี้ยังพบในแอปพลิเคชันที่แพ็กเกจมาด้วย PyInstaller อีกด้วย"

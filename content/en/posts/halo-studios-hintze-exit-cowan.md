@@ -2,6 +2,13 @@
 title: "Halo Studios boss Pierre Hintze exits as Bungie veteran CJ Cowan joins the next Halo's studio"
 date: 2026-12-17T21:15:00+07:00
 lastmod: 2026-12-17T21:15:00+07:00
+images: ["images/halo-studios-hintze-exit-cowan-480.webp", "images/halo-studios-hintze-exit-cowan-800.webp", "images/halo-studios-hintze-exit-cowan-900.webp"]
+image_credit:
+  description: "News illustration from variety.com: original image from the source article page"
+  credit: "Original image: variety.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with variety.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/"
 categories: ["Game"]
 tags: ["Halo", "Halo Studios", "Xbox", "Methodical Games", "CJ Cowan"]
 description: "Variety reports that Halo Studios boss Pierre Hintze is leaving the Xbox-owned studio, while CJ Cowan, a 13-year Bungie veteran who worked on Halo 3, Halo 3: ODST and Halo: Reach, joins Methodical Games as narrative design director for the next mainline Halo."

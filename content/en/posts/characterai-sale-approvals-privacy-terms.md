@@ -2,6 +2,13 @@
 title: "Court clears the Character.AI sale: a new owner takes the platform, Disney licenses the tech, and under-18 accounts stay behind"
 date: 2026-12-19T00:00:00+07:00
 lastmod: 2026-12-19T00:00:00+07:00
+images: ["images/characterai-sale-approvals-privacy-terms-480.webp", "images/characterai-sale-approvals-privacy-terms-800.webp", "images/characterai-sale-approvals-privacy-terms-900.webp"]
+image_credit:
+  description: "News illustration from oag.ca.gov: original image from the source article page"
+  credit: "Original image: oag.ca.gov (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with oag.ca.gov"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-major-privacy-and-ai-safety-protections"
 categories: ["Technology"]
 tags: ["Character.AI", "bankruptcy", "Disney", "Smirks and Pangs", "attorneys general", "privacy", "AI safety"]
 description: "A US bankruptcy court cleared both parts of the Character.AI sale this week. Smirks and Pangs Acquisition, a buyer backed by the venture firm Octave, gets the app, brand, website and AI models for $24.7 million in cash, cleared on December 16, 2026 per Reuters, and Disney won approval on December 17, 2026 for its $20 million licence to the technology, according to Bloomberg Law. A coalition of 48 state attorneys general negotiated privacy and AI-safety terms that will be written into the sale order, including no transfer of data from users known to be under 18, opt-in retention of adult chat histories, and a ban on selling sensitive personal data or using it for profiling or targeted ads."

@@ -2,6 +2,13 @@
 title: "Phoenix Wright กลับมา: Capcom เปิดตัว Ace Attorney: Next Chapter เกมหลักเรื่องใหม่เรื่องแรกในรอบเกือบ 10 ปี"
 date: 2026-12-18T13:00:00+07:00
 lastmod: 2026-12-18T13:00:00+07:00
+images: ["images/ace-attorney-next-chapter-announced-480.webp", "images/ace-attorney-next-chapter-announced-800.webp", "images/ace-attorney-next-chapter-announced-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก captown.capcom.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: captown.capcom.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ captown.capcom.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ captown.capcom.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://captown.capcom.com/en/theaters/aceattorney/70"
 categories: ["เกมส์"]
 tags: ["Capcom", "Ace Attorney", "Phoenix Wright", "Shu Takumi", "The Game Awards", "announcement", "Switch 2", "PS5", "Xbox", "PC"]
 description: "ที่ The Game Awards 2026 Capcom เปิดตัว Ace Attorney: Next Chapter เกมหลักเรื่องใหม่เรื่องแรกในซีรีส์ดรามานิติคดีนับตั้งแต่ The Great Ace Attorney 2: Resolve ในปี 2017 โดย Shu Takumi ผู้สร้างซีรีส์กลับมาทำหน้าที่กำกับการแสดงและเขียนบท เกมกำหนดจะวางขายบน Nintendo Switch 2, PlayStation 5, Xbox Series X|S และ Steam (PC) โดยยังไม่มีประกาศวันวางขาย"

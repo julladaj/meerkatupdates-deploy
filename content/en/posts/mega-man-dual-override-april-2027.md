@@ -2,6 +2,13 @@
 title: "Mega Man: Dual Override launches April 23, 2027, Capcom announces at 39th-anniversary stream"
 date: 2026-12-18T06:00:00+07:00
 lastmod: 2026-12-18T06:00:00+07:00
+images: ["images/mega-man-dual-override-april-2027-480.webp", "images/mega-man-dual-override-april-2027-800.webp", "images/mega-man-dual-override-april-2027-900.webp"]
+image_credit:
+  description: "News illustration from www.capcom-games.com: original image from the source article page"
+  credit: "Original image: www.capcom-games.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.capcom-games.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.capcom-games.com/megaman/do/en-us/"
 categories: ["Game"]
 tags: ["Capcom", "Mega Man", "Dual Override", "release date", "Robot Masters", "Proto Man", "anniversary"]
 description: "Capcom has set April 23, 2027 as the release date for Mega Man: Dual Override, timed to celebrate the series' 40th anniversary. The date, a new trailer and the full lineup of eight Robot Masters were revealed at the Mega Man Anniversary Special stream held December 16-17 for the franchise's 39th anniversary."

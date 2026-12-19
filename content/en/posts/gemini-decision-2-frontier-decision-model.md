@@ -2,6 +2,13 @@
 title: "Google releases Gemini Decision 2, a faster frontier decision model at the same $0.10 per million input tokens"
 date: 2026-12-18T22:00:00+07:00
 lastmod: 2026-12-18T22:00:00+07:00
+images: ["images/gemini-decision-2-frontier-decision-model-480.webp", "images/gemini-decision-2-frontier-decision-model-800.webp", "images/gemini-decision-2-frontier-decision-model-900.webp"]
+image_credit:
+  description: "News illustration from blog.google: original image from the source article page"
+  credit: "Original image: blog.google (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with blog.google"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
 categories: ["AI"]
 tags: ["Google", "Google DeepMind", "Gemini", "Gemini Decision 2", "Decisions API", "Google AI Studio"]
 description: "Google released Gemini Decision 2 on December 15, 2026, the second version of its decision model, which returns probability scores for fixed questions instead of writing text. It ties for the top spot on the Artificial Analysis Decision Index with a score of 79, runs at 120-170 ms end-to-end latency, reads text, images, audio, video and PDFs natively, and keeps the same price of $0.10 per 1M input tokens with $0 output. It is available in Google AI Studio and in public preview in Gemini for business."

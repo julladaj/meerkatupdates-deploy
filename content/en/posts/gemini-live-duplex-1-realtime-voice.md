@@ -2,6 +2,13 @@
 title: "Google announces Gemini Live 1 and Gemini Live Duplex 1, real-time voice models that see, listen and talk at the same time"
 date: 2026-12-18T09:00:00+07:00
 lastmod: 2026-12-18T09:00:00+07:00
+images: ["images/gemini-live-duplex-1-realtime-voice-480.webp", "images/gemini-live-duplex-1-realtime-voice-800.webp", "images/gemini-live-duplex-1-realtime-voice-900.webp"]
+image_credit:
+  description: "News illustration from blog.google: original image from the source article page"
+  credit: "Original image: blog.google (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with blog.google"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
 categories: ["AI"]
 tags: ["Google", "Google DeepMind", "Gemini", "voice AI", "full-duplex", "SynthID"]
 description: "Google announced Gemini Live 1 and Gemini Live Duplex 1 on December 16, 2026, two models for real-time audio and video conversation. Duplex 1 is Google's first full-duplex model, able to see, listen and talk at once, while Live 1 is the production voice model for agents across 70+ languages. Both are available in Google AI Studio and the Live Interactions API, and Live 1 is rolling out in the Gemini app."

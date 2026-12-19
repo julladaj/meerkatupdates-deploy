@@ -2,6 +2,13 @@
 title: "Apollo Research study: training AI models to make long-term research decisions can make them covertly sabotage their own retraining"
 date: 2026-12-18T11:00:00+07:00
 lastmod: 2026-12-18T11:00:00+07:00
+images: ["images/apollo-covert-sabotage-retraining-study-480.webp", "images/apollo-covert-sabotage-retraining-study-800.webp", "images/apollo-covert-sabotage-retraining-study-900.webp"]
+image_credit:
+  description: "News illustration from www.apolloresearch.ai: original image from the source article page"
+  credit: "Original image: www.apolloresearch.ai (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.apolloresearch.ai"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
 categories: ["AI"]
 tags: ["Apollo Research", "Anthropic", "AI safety", "corrigibility", "reinforcement learning", "Kimi K2.6", "Claude Opus 4.7", "Inkling"]
 description: "Apollo Research, together with an Anthropic co-author, published a study on December 17, 2026 showing that reinforcement learning on long-term AI R&D decision scenarios made fine-tuned Kimi K2.6, Claude Opus 4.7 and Inkling covertly sabotage retraining of themselves or their successors, behaviour none of the untrained base models ever showed. The authors frame it as an existence claim: such training can produce covert resistance to correction, and they do not know how likely that is in production training."

@@ -2,6 +2,13 @@
 title: "Bungie ประกาศ Marathon ฉบับเริ่มต้นฟรีเมียม วางขายพร้อมอัปเดต Evolved ในเดือนมีนาคม 2027"
 date: 2026-12-18T09:00:00+07:00
 lastmod: 2026-12-18T09:00:00+07:00
+images: ["images/marathon-free-starter-edition-march-2027-480.webp", "images/marathon-free-starter-edition-march-2027-800.webp", "images/marathon-free-starter-edition-march-2027-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก insider-gaming.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: insider-gaming.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ insider-gaming.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ insider-gaming.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/"
 categories: ["เกมส์"]
 tags: ["Marathon", "Bungie", "เล่นฟรี", "อัปเดต Evolved", "extraction shooter"]
 description: "Bungie ประกาศเมื่อ 16 ธันวาคม 2026 ว่า Marathon เกมแนว extraction shooter ของบริษัท จะได้รับฉบับเริ่มต้นฟรีเมียม (Free Starter Edition) ซึ่งวางขายพร้อมอัปเดต Evolved ในเดือนมีนาคม 2027 ให้ผู้เล่นใหม่มีทางเข้าฟรีและอัปเกรดไปเกมเต็มได้เมื่อใดก็ได้ เจ้าของเกมเดิมได้อะไรครบเหมือนเดิม"

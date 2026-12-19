@@ -2,6 +2,13 @@
 title: "เดโมฟรีของ Ace Combat 8: Wings of Theve เปิดให้ดาวน์โหลดแล้ววันนี้บน PS5, Xbox Series X|S และ PC ผ่าน Steam พร้อมโอนข้อมูลความคืบหน้าไปยังเกมเต็ม"
 date: 2026-12-18T19:00:00+07:00
 lastmod: 2026-12-18T19:00:00+07:00
+images: ["images/ace-combat-8-wings-of-theve-demo-480.webp", "images/ace-combat-8-wings-of-theve-demo-800.webp", "images/ace-combat-8-wings-of-theve-demo-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.bandainamcoent.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.bandainamcoent.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.bandainamcoent.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.bandainamcoent.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.bandainamcoent.com/games/ace-combat-8"
 categories: ["เกมส์"]
 tags: ["Ace Combat 8", "Wings of Theve", "Bandai Namco", "Project Aces", "free demo", "flight shooter", "PS5", "Xbox Series X|S", "Steam"]
 description: "Bandai Namco ได้เปิดเดโมฟรีของ Ace Combat 8: Wings of Theve เกมล่าสุดในซีรีส์เกมยิงเครื่องบินสมรภูมิ ให้ดาวน์โหลดบน PlayStation 5, Xbox Series X|S และ PC ผ่าน Steam แล้ว เดโมครอบคลุมโหมดแคมเปญตั้งแต่บทนำจนถึงภารกิจที่ 4 พร้อมส่วนของโหมดฝึกเล่นแคมเปญที่เลือกไว้ และข้อมูลความคืบหน้าสามารถโอนไปยังเกมเต็มได้"

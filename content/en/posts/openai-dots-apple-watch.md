@@ -2,6 +2,13 @@
 title: "OpenAI's Dots personal agents come to Apple Watch in the company's first Watch app, with messages, voice calls and new connections to native iPhone apps"
 date: 2026-12-18T18:00:00+07:00
 lastmod: 2026-12-18T18:00:00+07:00
+images: ["images/openai-dots-apple-watch-480.webp", "images/openai-dots-apple-watch-800.webp", "images/openai-dots-apple-watch-900.webp"]
+image_credit:
+  description: "News illustration from 9to5mac.com: original image from the source article page"
+  credit: "Original image: 9to5mac.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with 9to5mac.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
 categories: ["AI"]
 tags: ["OpenAI", "ChatGPT", "Dots", "Apple Watch", "watchOS", "personal agents", "voice calls", "iPhone"]
 description: "OpenAI is rolling out its first ChatGPT app for Apple Watch, built around Dots, the company's always-on personal agents announced in September. From the watch, users can read messages from a Dot, reply by typing or dictation, and start a voice call, and Dots gain connections to Reminders, Home, Contacts and Alarms on iPhone."

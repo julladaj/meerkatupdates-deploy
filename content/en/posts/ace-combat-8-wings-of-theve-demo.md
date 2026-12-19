@@ -2,6 +2,13 @@
 title: "Ace Combat 8: Wings of Theve free demo is out now on PS5, Xbox Series X|S and PC, with progress carrying over to the full game"
 date: 2026-12-18T19:00:00+07:00
 lastmod: 2026-12-18T19:00:00+07:00
+images: ["images/ace-combat-8-wings-of-theve-demo-480.webp", "images/ace-combat-8-wings-of-theve-demo-800.webp", "images/ace-combat-8-wings-of-theve-demo-900.webp"]
+image_credit:
+  description: "News illustration from www.bandainamcoent.com: original image from the source article page"
+  credit: "Original image: www.bandainamcoent.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.bandainamcoent.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.bandainamcoent.com/games/ace-combat-8"
 categories: ["Game"]
 tags: ["Ace Combat 8", "Wings of Theve", "Bandai Namco", "Project Aces", "free demo", "flight shooter", "PS5", "Xbox Series X|S", "Steam"]
 description: "Bandai Namco has released a free demo of Ace Combat 8: Wings of Theve, the latest entry in the flight combat series, for PlayStation 5, Xbox Series X|S and PC through Steam. The demo covers the campaign from the prologue through Mission 4 plus selected Campaign Training sections, and progress carries over to the full version."

@@ -2,6 +2,13 @@
 title: "OpenAI publishes its first Public Benefit Impact Report: 1.2 billion weekly users, more than nine in 10 on free plans, and safety-driven training pauses"
 date: 2026-12-18T14:00:00+07:00
 lastmod: 2026-12-18T14:00:00+07:00
+images: ["images/openai-public-benefit-impact-report-2026-480.webp", "images/openai-public-benefit-impact-report-2026-800.webp", "images/openai-public-benefit-impact-report-2026-900.webp"]
+image_credit:
+  description: "News illustration from news.sulat.com: original image from the source article page"
+  credit: "Original image: news.sulat.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with news.sulat.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://news.sulat.com/2026/12/18/openai-public-benefit-report"
 categories: ["AI"]
 tags: ["OpenAI", "ChatGPT", "public benefit corporation", "impact report", "safety", "AI governance"]
 description: "OpenAI published its first annual Public Benefit Impact Report on December 17, 2026, reporting more than 1.2 billion weekly active users across 180 countries, more than nine in 10 users on free plans, and that it paused training and held back releases this year when it needed more time for safety and security."

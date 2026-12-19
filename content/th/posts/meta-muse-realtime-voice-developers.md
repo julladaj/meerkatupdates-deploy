@@ -2,6 +2,13 @@
 title: "Meta เปิดให้ นักพัฒนาใช้ Muse Realtime Voice โมเดลที่แปลงเสียงเป็นเสียงโดยตรง ซึ่งใช้ทำงานด้านเสียงในผู้ช่วย Muse ของบริษัท ผ่าน Meta Model API ในราคาสองเซนต์ต่อนาที"
 date: 2026-12-18T17:00:00+07:00
 lastmod: 2026-12-18T17:00:00+07:00
+images: ["images/meta-muse-realtime-voice-developers-480.webp", "images/meta-muse-realtime-voice-developers-800.webp", "images/meta-muse-realtime-voice-developers-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก research.meta.ai: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: research.meta.ai (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ research.meta.ai"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ research.meta.ai ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://research.meta.ai/blog/muse-realtime-voice"
 categories: ["AI"]
 tags: ["Meta", "Muse Realtime Voice", "speech-to-speech", "voice model", "Meta Model API", "Muse", "LiveKit", "Pipecat"]
 description: "Meta ระบุว่า Muse Realtime Voice โมเดลที่ขับเคลื่อนการสนทนาด้วยเสียงในผู้ช่วย Muse ของบริษัท เปิดให้ นักพัฒนาใช้แล้วผ่าน Meta Model API และพาร์ตเนอร์ LiveKit กับ Pipecat คิดราคา 0.02 ดอลลาร์สหรัฐต่อนาทีของเวลาเชื่อมต่อ มีเสียงก่อนตั้งไว้กว่า 200 เสียง และส่งต่องานที่ซับซ้อนไปให้โมเดลอื่นทำงานระหว่างที่ยังสนทนาต่อได้"

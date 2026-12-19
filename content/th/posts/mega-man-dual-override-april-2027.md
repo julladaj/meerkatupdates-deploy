@@ -2,6 +2,13 @@
 title: "Mega Man: Dual Override วางกำหนดเปิดตัว 23 เมษายน 2027 Capcom ประกาศในสตรีมครบรอบ 39 ปี"
 date: 2026-12-18T06:00:00+07:00
 lastmod: 2026-12-18T06:00:00+07:00
+images: ["images/mega-man-dual-override-april-2027-480.webp", "images/mega-man-dual-override-april-2027-800.webp", "images/mega-man-dual-override-april-2027-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก www.capcom-games.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: www.capcom-games.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ www.capcom-games.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.capcom-games.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://www.capcom-games.com/megaman/do/en-us/"
 categories: ["เกมส์"]
 tags: ["Capcom", "Mega Man", "Dual Override", "release date", "Robot Masters", "Proto Man", "anniversary"]
 description: "Capcom กำหนดวันวางขาย Mega Man: Dual Override เป็น 23 เมษายน 2027 เพื่อฉลองครบรอบ 40 ปีของซีรีส์ วันวางขาย เทรลเลอร์ใหม่ และรายชื่อ Robot Masters ครบ 8 ตัว ประกาศในสตรีม Mega Man Anniversary Special ซึ่งจัดเมื่อ 16-17 ธันวาคมเพื่อฉลองครบรอบ 39 ปีของซีรีส์"

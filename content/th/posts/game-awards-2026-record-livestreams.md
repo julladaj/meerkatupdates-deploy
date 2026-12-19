@@ -2,6 +2,13 @@
 title: "The Game Awards เผยงานประกาศรางวัล 10 ธันวาคมมีผู้ชมสตรีมสดทั่วโลก 205 ล้านครั้ง ทำสถิติสูงสุดเป็นประวัติการณ์"
 date: 2026-12-18T01:00:00+07:00
 lastmod: 2026-12-18T01:00:00+07:00
+images: ["images/game-awards-2026-record-livestreams-480.webp", "images/game-awards-2026-record-livestreams-800.webp", "images/game-awards-2026-record-livestreams-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก thegameawards.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: thegameawards.com (ภาพประกอบในหน้าบทความต้นฉบับ); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ thegameawards.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ thegameawards.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet"
 categories: ["เกมส์"]
 tags: ["The Game Awards", "Geoff Keighley", "สตรีมสด", "GTA VI", "YouTube", "Twitch", "Roblox"]
 description: "The Game Awards ประกาศเมื่อ 17 ธันวาคม 2026 ว่างานประจำปีวันที่ 10 ธันวาคมมีผู้ชมสตรีมสด (livestream) ทั่วโลก 205 ล้านครั้งของการถ่ายทอดสดทั้งงาน เพิ่ม 20% จากปีก่อน และเกิน 200 ล้านครั้งเป็นครั้งแรก โดย YouTube นำการเติบโต"

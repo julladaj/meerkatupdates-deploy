@@ -2,6 +2,13 @@
 title: "The 9th Dragon, the voxel beat 'em up set in 1980s Kowloon Walled City, gets a PC release date of January 28, 2027"
 date: 2026-12-18T15:00:00+07:00
 lastmod: 2026-12-18T15:00:00+07:00
+images: ["images/the-9th-dragon-pc-january-2027-480.webp", "images/the-9th-dragon-pc-january-2027-800.webp", "images/the-9th-dragon-pc-january-2027-900.webp"]
+image_credit:
+  description: "News illustration from store.steampowered.com: original image from the source article page"
+  credit: "Original image: store.steampowered.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with store.steampowered.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://store.steampowered.com/app/4402330/The_9th_Dragon/"
 categories: ["Game"]
 tags: ["The 9th Dragon", "FrameOver", "Headup", "voxel", "beat em up", "Kowloon Walled City", "release date"]
 description: "FrameOver and Headup have dated their story-driven 3D voxel action game The 9th Dragon for January 28, 2027 on PC via Steam, the Epic Games Store and GOG, revealing the date in a new trailer; PlayStation 5, Nintendo Switch 2 and Xbox Series X|S versions follow at a later date."

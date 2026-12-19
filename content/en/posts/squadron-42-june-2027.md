@@ -2,6 +2,13 @@
 title: "Squadron 42, the Star Citizen single-player campaign, gets a June 30, 2027 release date"
 date: 2026-12-17T20:40:00+07:00
 lastmod: 2026-12-17T20:40:00+07:00
+images: ["images/squadron-42-june-2027-480.webp", "images/squadron-42-june-2027-800.webp", "images/squadron-42-june-2027-900.webp"]
+image_credit:
+  description: "News illustration from www.invenglobal.com: original image from the source article page"
+  credit: "Original image: www.invenglobal.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.invenglobal.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.invenglobal.com/articles/30089/squadron-42-gets-a-june-30-2027-release-date"
 categories: ["Game"]
 tags: ["Star Citizen", "Squadron 42", "Cloud Imperium Games", "release date"]
 description: "Cloud Imperium Games has confirmed Squadron 42, the single-player campaign set in the Star Citizen universe, launches on PC worldwide on June 30, 2027, with full VR support."
