@@ -2,6 +2,13 @@
 title: "การตรวจสอบของ New York Times: หมาป่า dire wolf ของ Colossal มีการแก้ยีนน้อยกว่าที่อ้าง ตัวผู้สองตัวมีเพียงห้าการแก้ ล้วนมาจากยีนสุนัข"
 date: 2026-12-18T17:10:00+07:00
 lastmod: 2026-12-18T17:10:00+07:00
+images: ["images/colossal-dire-wolf-nyt-investigation-480.webp", "images/colossal-dire-wolf-nyt-investigation-800.webp", "images/colossal-dire-wolf-nyt-investigation-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวที่ meerkatupdates สร้างเอง"
+  credit: "ภาพปกสร้างโดย meerkatupdates จากข้อมูลสาธารณะ; Colossal Biosciences, The New York Times และชื่อที่เกี่ยวข้องเป็นเครื่องหมายการค้าของเจ้าของที่ระบุ; ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ภาพปกที่สร้างเองโดย meerkatupdates: พื้นหลังมืด accent ตามหมวด หัวข้อภาษาอังกฤษจากรายงาน ยี่ห้อและวันที่เผยแพร่; ไม่ใช้ภาพจากแหล่งใด"
+  source: "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
 categories: ["เทคโนโลยี"]
 tags: ["Colossal Biosciences", "de-extinction", "dire wolf", "New York Times", "gene editing", "patents", "biotechnology", "Romulus", "Remus", "Khaleesi"]
 description: "การตรวจสอบของ New York Times พบว่า Colossal Biosciences บริษัทไบโอเทคแห่งดัลลัสที่ประเมินมูลค่า 10 พันล้านดอลลาร์ ซึ่งเปิดตัวหมาป่าขาวสามตัวเมื่อปีที่แล้วในฐานะสัตว์ตัวแรกที่กลับคืนชีพจากการสูญพันธุ์ ได้แสดงความสำเร็จของมันอย่างไม่ถูกต้อง: หมาป่าตัวผู้สองตัวมีการแก้ยีนเพียงห้าครั้ง ล้วนดึงจากยีนสุนัข แทนที่จะเป็นการแก้ 20 ครั้งรวม 15 ครั้งบนพื้นฐานของ DNA dire wolf โบราณที่บริษัทอ้าง"
