@@ -298,7 +298,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* ---------- Home layout: bento grid + 3-column grid ---------- */
 
-.home-section { padding: 1.5rem 0 0.5rem; }
+.home-section { padding-block: 1.5rem 0.5rem; }
 .home-section + .home-section { padding-top: 2.1rem; }
 
 .home-heading {
@@ -445,7 +445,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* ---------- Sections / list pages ---------- */
 
-.section { padding: 2rem 0; }
+.section { padding-block: 2rem; }
 
 .section-head {
   display: flex;
@@ -457,7 +457,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 h2 { font-size: 1.45rem; margin: 0; letter-spacing: -0.01em; }
 
-.page-head { padding: 2.5rem 0 0.5rem; }
+.page-head { padding-block: 2.5rem 0.5rem; }
 .page-head h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 0.4rem; }
 
 .lede { color: var(--muted); font-size: 1.1rem; max-width: 65ch; margin: 0.3rem 0 0; }
@@ -512,7 +512,7 @@ h2 { font-size: 1.45rem; margin: 0; letter-spacing: -0.01em; }
 
 /* ---------- Article ---------- */
 
-.article-head { padding: 2.5rem 0 1rem; }
+.article-head { padding-block: 2.5rem 1rem; }
 
 .article-meta {
   color: var(--muted);
@@ -562,7 +562,7 @@ h2 { font-size: 1.45rem; margin: 0; letter-spacing: -0.01em; }
   border-radius: var(--radius);
 }
 
-.prose { padding: 1.5rem 0 2rem; font-size: 1.05rem; }
+.prose { padding-block: 1.5rem 2rem; font-size: 1.05rem; }
 
 .prose p { margin: 0 0 1.1em; }
 
