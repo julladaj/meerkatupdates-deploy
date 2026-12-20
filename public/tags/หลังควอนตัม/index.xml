@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>หลังควอนตัม on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A1/</link><description>Recent content in หลังควอนตัม on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 19:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A1/index.xml" rel="self" type="application/rss+xml"/><item><title>GitLab.com รองรับคีย์ SSH แบบหลังควอนตัมแล้ว: เมื่อใช้ OpenSSH 10.6 ขึ้นไป ส่วนคีย์สาธารณะทั้งสามส่วนของเชื่อมต่อที่ใช้ push และ pull โค้ดสามารถต้านทานการโจมตีจากคอมพิวเตอร์ควอนตัมในอนาคตได้ และบริษัทบอกว่าการเปลี่ยนใช้เวลาประมาณห้านาที</title><link>https://meerkatupdates.com/posts/gitlab-post-quantum-ssh-keys/</link><pubDate>Fri, 18 Dec 2026 19:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/gitlab-post-quantum-ssh-keys/</guid><description>GitLab 19.7 ซึ่งเผยแพร่เมื่อ 17 ธันวาคม 2026 เพิ่มชนิดคีย์ ssh-mldsa44-ed25519 สำหรับทุกแพ็กเกจ ขณะที่อัลกอริทึมแลกเปลี่ยนคีย์ mlkem768x25519-sha256 เป็นค่าเริ่มต้นของ OpenSSH ตั้งแต่เวอร์ชัน 10.0 คีย์สาธารณะใหม่ยาวประมาณ 1,800 ตัวอักษร ชนิดคีย์นี้ใช้งานไม่ได้ในโหมด FIPS และการหมุนเวียนคีย์โฮสต์ของ Hugging Face เมื่อ 9 ธันวาคม 2026 แสดงว่าไคลเอ็นต์ OpenSSH ที่เก่ากว่า 10.6 มีปัญหากับบรรทัดใหม่ใน known_hosts ซึ่ง Hugging Face แก้คืนในอีกวันหนึ่ง</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>หลังควอนตัม on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A1/</link>
+		<description>Recent content in หลังควอนตัม on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 19:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>GitLab.com รองรับคีย์ SSH แบบหลังควอนตัมแล้ว: เมื่อใช้ OpenSSH 10.6 ขึ้นไป ส่วนคีย์สาธารณะทั้งสามส่วนของเชื่อมต่อที่ใช้ push และ pull โค้ดสามารถต้านทานการโจมตีจากคอมพิวเตอร์ควอนตัมในอนาคตได้ และบริษัทบอกว่าการเปลี่ยนใช้เวลาประมาณห้านาที</title>
+				<link>https://meerkatupdates.com/posts/gitlab-post-quantum-ssh-keys/</link>
+				<pubDate>Fri, 18 Dec 2026 19:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/gitlab-post-quantum-ssh-keys/</guid>
+				<description>GitLab 19.7 ซึ่งเผยแพร่เมื่อ 17 ธันวาคม 2026 เพิ่มชนิดคีย์ ssh-mldsa44-ed25519 สำหรับทุกแพ็กเกจ ขณะที่อัลกอริทึมแลกเปลี่ยนคีย์ mlkem768x25519-sha256 เป็นค่าเริ่มต้นของ OpenSSH ตั้งแต่เวอร์ชัน 10.0 คีย์สาธารณะใหม่ยาวประมาณ 1,800 ตัวอักษร ชนิดคีย์นี้ใช้งานไม่ได้ในโหมด FIPS และการหมุนเวียนคีย์โฮสต์ของ Hugging Face เมื่อ 9 ธันวาคม 2026 แสดงว่าไคลเอ็นต์ OpenSSH ที่เก่ากว่า 10.6 มีปัญหากับบรรทัดใหม่ใน known_hosts ซึ่ง Hugging Face แก้คืนในอีกวันหนึ่ง</description>
+			</item>
+	</channel>
+</rss>

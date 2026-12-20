@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>FPS Finance on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/fps-finance/</link><description>Recent content in FPS Finance on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 22:53:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/fps-finance/index.xml" rel="self" type="application/rss+xml"/><item><title>การโจมตีทางไซเบอร์บนบริการภาษีของรัฐบาล Belgium ขโมยข้อมูลส่วนบุคคลของ 600,000 คน รวมถึงเลขบัญชีธนาคาร</title><link>https://meerkatupdates.com/posts/belgium-fps-finance-breach-600k/</link><pubDate>Fri, 18 Dec 2026 22:53:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/belgium-fps-finance-breach-600k/</guid><description>FPS Finance ระบุว่าในกรณีส่วนใหญ่ผู้โจมตีมี national register number หรือชื่อของผู้คนอยู่แล้ว และใช้คีย์นั้นดึงชื่อและรหัสไปรษณีย์ที่ตรงกับข้อมูลออกมา; โษก Francis Adyns บอกสื่อเบลเยียมว่าผู้โจมตีได้เจาะไฟล์เก่าปี 2020 ที่มีเลขบัญชีธนาคารด้วย หน่วยงานเน้นย้ำว่าข้อมูลที่ขโมยได้ในตัวเองไม่ทำให้สามารถเข้าถึงบัญชีธนาคารหรือบัญชี itsme ได้ และไม่เพียงพอที่จะใช้บัตรประชาชน แต่สามารถนำไปรวมกับข้อมูลจากแหล่งอื่นเพื่อให้การหลอกลวงแบบกำหนดเป้าหมายน่าเชื่อถือขึ้น FPS Finance ซึ่งเก็บข้อมูลของประชาชนมากกว่า 7 ล้านคนแจ้ง Centre for Cybersecurity Belgium, Data Protection Authority และ federal police ไปแล้ว ปลายเดือนตุลาคมเคยมีการโจมตีอีกครั้งหนึ่งทำให้บริการดิจิทัลอย่าง MyMinFin และ Tax-on-web เข้าใช้ไม่ได้ชั่วคราว แต่ไม่มีการรั่วไหลของข้อมูล</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>FPS Finance on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/fps-finance/</link>
+		<description>Recent content in FPS Finance on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 22:53:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/fps-finance/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>การโจมตีทางไซเบอร์บนบริการภาษีของรัฐบาล Belgium ขโมยข้อมูลส่วนบุคคลของ 600,000 คน รวมถึงเลขบัญชีธนาคาร</title>
+				<link>https://meerkatupdates.com/posts/belgium-fps-finance-breach-600k/</link>
+				<pubDate>Fri, 18 Dec 2026 22:53:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/belgium-fps-finance-breach-600k/</guid>
+				<description>FPS Finance ระบุว่าในกรณีส่วนใหญ่ผู้โจมตีมี national register number หรือชื่อของผู้คนอยู่แล้ว และใช้คีย์นั้นดึงชื่อและรหัสไปรษณีย์ที่ตรงกับข้อมูลออกมา; โษก Francis Adyns บอกสื่อเบลเยียมว่าผู้โจมตีได้เจาะไฟล์เก่าปี 2020 ที่มีเลขบัญชีธนาคารด้วย หน่วยงานเน้นย้ำว่าข้อมูลที่ขโมยได้ในตัวเองไม่ทำให้สามารถเข้าถึงบัญชีธนาคารหรือบัญชี itsme ได้ และไม่เพียงพอที่จะใช้บัตรประชาชน แต่สามารถนำไปรวมกับข้อมูลจากแหล่งอื่นเพื่อให้การหลอกลวงแบบกำหนดเป้าหมายน่าเชื่อถือขึ้น FPS Finance ซึ่งเก็บข้อมูลของประชาชนมากกว่า 7 ล้านคนแจ้ง Centre for Cybersecurity Belgium, Data Protection Authority และ federal police ไปแล้ว ปลายเดือนตุลาคมเคยมีการโจมตีอีกครั้งหนึ่งทำให้บริการดิจิทัลอย่าง MyMinFin และ Tax-on-web เข้าใช้ไม่ได้ชั่วคราว แต่ไม่มีการรั่วไหลของข้อมูล</description>
+			</item>
+	</channel>
+</rss>

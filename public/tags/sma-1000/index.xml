@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SMA 1000 on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/sma-1000/</link><description>Recent content in SMA 1000 on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 12:21:26 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/sma-1000/index.xml" rel="self" type="application/rss+xml"/><item><title>SonicWall ออกแพตช์แก้ช่องโหว่ข้ามการยืนยันตัวตนร้ายแรงบน SMA 1000 ขณะที่พบความพยายามโจมตีที่ยังไม่ยืนยัน</title><link>https://meerkatupdates.com/posts/sonicwall-sma1000-auth-bypass-cve-2026-152654/</link><pubDate>Fri, 18 Dec 2026 12:21:26 +0700</pubDate><guid>https://meerkatupdates.com/posts/sonicwall-sma1000-auth-bypass-cve-2026-152654/</guid><description>ผู้โจมตีระยะไกลที่ไม่ต้องยืนยันตัวตนและเข้าถึงส่วนติดต่อจัดการของอุปกรณ์ SMA 1000 ที่ได้รับผลกระทบ ซึ่งรันเฟิร์มแวร์ 12.4.x สามารถอ่านการตั้งค่าและเปลี่ยนการตั้งค่าที่เกี่ยวข้องกับความมั่นคงปลอดภัยได้ และอาจยึดระบบปฏิบัติการพื้นฐานได้หาก SSH เข้าถึงได้ แพตช์แก้ไขเริ่มที่เวอร์ชัน 12.4.3-04052</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SMA 1000 on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/sma-1000/</link>
+		<description>Recent content in SMA 1000 on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 12:21:26 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/sma-1000/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SonicWall ออกแพตช์แก้ช่องโหว่ข้ามการยืนยันตัวตนร้ายแรงบน SMA 1000 ขณะที่พบความพยายามโจมตีที่ยังไม่ยืนยัน</title>
+				<link>https://meerkatupdates.com/posts/sonicwall-sma1000-auth-bypass-cve-2026-152654/</link>
+				<pubDate>Fri, 18 Dec 2026 12:21:26 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/sonicwall-sma1000-auth-bypass-cve-2026-152654/</guid>
+				<description>ผู้โจมตีระยะไกลที่ไม่ต้องยืนยันตัวตนและเข้าถึงส่วนติดต่อจัดการของอุปกรณ์ SMA 1000 ที่ได้รับผลกระทบ ซึ่งรันเฟิร์มแวร์ 12.4.x สามารถอ่านการตั้งค่าและเปลี่ยนการตั้งค่าที่เกี่ยวข้องกับความมั่นคงปลอดภัยได้ และอาจยึดระบบปฏิบัติการพื้นฐานได้หาก SSH เข้าถึงได้ แพตช์แก้ไขเริ่มที่เวอร์ชัน 12.4.3-04052</description>
+			</item>
+	</channel>
+</rss>

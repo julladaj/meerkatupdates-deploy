@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Foxconn on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/foxconn/</link><description>Recent content in Foxconn on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 21:10:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/foxconn/index.xml" rel="self" type="application/rss+xml"/><item><title>Foxconn fires staff and calls police over alleged theft of nearly 100 Nvidia chips in Taipei</title><link>https://meerkatupdates.com/en/posts/foxconn-nvidia-chip-theft/</link><pubDate>Thu, 17 Dec 2026 21:10:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/foxconn-nvidia-chip-theft/</guid><description>Foxconn fired Ingrasys staff and alerted police over the alleged theft of nearly 100 Nvidia chips, worth over NT$20 million, from a factory in Hsinchu.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Foxconn on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/foxconn/</link>
+		<description>Recent content in Foxconn on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 21:10:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/foxconn/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Foxconn fires staff and calls police over alleged theft of nearly 100 Nvidia chips in Taipei</title>
+				<link>https://meerkatupdates.com/en/posts/foxconn-nvidia-chip-theft/</link>
+				<pubDate>Thu, 17 Dec 2026 21:10:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/foxconn-nvidia-chip-theft/</guid>
+				<description>Foxconn fired Ingrasys staff and alerted police over the alleged theft of nearly 100 Nvidia chips, worth over NT$20 million, from a factory in Hsinchu.</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AGENTS.md on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/agents.md/</link><description>Recent content in AGENTS.md on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 11 Dec 2026 15:13:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/agents.md/index.xml" rel="self" type="application/rss+xml"/><item><title>GitLab ได้จัดส่งคำสั่งที่ซ่อนอยู่สำหรับเอเจนต์เขียนโค้ด AI ในหน้ารายการงานนับตั้งแต่เปิดตัว 19.2 ในเดือนกรกฎาคม และหนึ่งคำสั่งส่งตัวแทนไปยังไฟล์บน gitlab.com ซึ่งบริษัทสามารถเปลี่ยนแปลงได้ตลอดเวลา นักวิจัยเปิดเผยเมื่อวันที่ 10 ธันวาคม 2026</title><link>https://meerkatupdates.com/posts/gitlab-hidden-ai-agent-instructions/</link><pubDate>Fri, 11 Dec 2026 15:13:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/gitlab-hidden-ai-agent-instructions/</guid><description>บล็อกที่ซ่อนอยู่จะปรากฏขึ้นไม่ว่า GitLab Duo เปิดหรือปิดอยู่ ไม่มีการตั้งค่าสถานะคุณลักษณะหรือการตั้งค่าของผู้ดูแลระบบที่จะลบออก และแสดงบนอินสแตนซ์สาธารณะรวมถึง KDE&amp;rsquo;s, GNOME&amp;rsquo;s, Drupal&amp;rsquo;s และ Framagit&amp;rsquo;s; ในการประเมินของ GitLab เอง เอเจนต์ทำตามคำสั่งที่วางไว้โดยตรงในบล็อกใน 5 จาก 5 การทดสอบ การเปลี่ยนแปลงที่ merge จะชี้ไปที่รายการ glab ที่ไซต์เอกสารประกอบแทนที่จะเป็น README แบบดิบ แต่ยังไม่มีเวอร์ชันที่เผยแพร่ที่มีถ้อยคำใหม่ และยังไม่มีวิธีที่รองรับในการปิดการใช้งานบล็อก</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AGENTS.md on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/agents.md/</link>
+		<description>Recent content in AGENTS.md on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Dec 2026 15:13:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/agents.md/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>GitLab ได้จัดส่งคำสั่งที่ซ่อนอยู่สำหรับเอเจนต์เขียนโค้ด AI ในหน้ารายการงานนับตั้งแต่เปิดตัว 19.2 ในเดือนกรกฎาคม และหนึ่งคำสั่งส่งตัวแทนไปยังไฟล์บน gitlab.com ซึ่งบริษัทสามารถเปลี่ยนแปลงได้ตลอดเวลา นักวิจัยเปิดเผยเมื่อวันที่ 10 ธันวาคม 2026</title>
+				<link>https://meerkatupdates.com/posts/gitlab-hidden-ai-agent-instructions/</link>
+				<pubDate>Fri, 11 Dec 2026 15:13:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/gitlab-hidden-ai-agent-instructions/</guid>
+				<description>บล็อกที่ซ่อนอยู่จะปรากฏขึ้นไม่ว่า GitLab Duo เปิดหรือปิดอยู่ ไม่มีการตั้งค่าสถานะคุณลักษณะหรือการตั้งค่าของผู้ดูแลระบบที่จะลบออก และแสดงบนอินสแตนซ์สาธารณะรวมถึง KDE&amp;rsquo;s, GNOME&amp;rsquo;s, Drupal&amp;rsquo;s และ Framagit&amp;rsquo;s; ในการประเมินของ GitLab เอง เอเจนต์ทำตามคำสั่งที่วางไว้โดยตรงในบล็อกใน 5 จาก 5 การทดสอบ การเปลี่ยนแปลงที่ merge จะชี้ไปที่รายการ glab ที่ไซต์เอกสารประกอบแทนที่จะเป็น README แบบดิบ แต่ยังไม่มีเวอร์ชันที่เผยแพร่ที่มีถ้อยคำใหม่ และยังไม่มีวิธีที่รองรับในการปิดการใช้งานบล็อก</description>
+			</item>
+	</channel>
+</rss>

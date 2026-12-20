@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Fortinet on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/fortinet/</link><description>Recent content in Fortinet on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Thu, 17 Dec 2026 12:16:22 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/fortinet/index.xml" rel="self" type="application/rss+xml"/><item><title>แฮ็กเกอร์ใช้ช่องโหว่ร้ายแรงของ FortiWeb สร้างบัญชีผู้ดูแลระบบ backdoor ที่รอดจากการ patch</title><link>https://meerkatupdates.com/posts/fortiweb-backdoor-cve-2026-142383/</link><pubDate>Thu, 17 Dec 2026 12:16:22 +0700</pubDate><guid>https://meerkatupdates.com/posts/fortiweb-backdoor-cve-2026-142383/</guid><description>CVE-2026-142383 คือช่องโหว่ path traversal ในส่วน GUI ของ FortiWeb ที่ทำให้ผู้โจมตีจากระยะไกลโดยไม่ต้องเข้าสู่ระบบสามารถข้ามการยืนยันตัวตนและส่งคำสั่งในฐานะผู้ดูแลระบบได้ Lava Security เริ่มสังเกตการโจมตีจริงเมื่อ 15 ธันวาคม บน honeypot ที่ตัวเองติดตั้งไว้ มีผู้โจมตี 8 แหล่งโจมตีเครื่องดังกล่าวภายใน 24 ชั่วโมง แหล่งแรกภายในสองชั่วโมง ผู้โจมตีใช้ช่องโหว่นี้สร้างบัญชีผู้ดูแลระบบแบบ backdoor และผู้โจมตีหนึ่งรายเข้าสู่ระบบด้วยบัญชีที่ฝังไว้ ดาวน์โหลด configuration เต็มของเครื่อง รวมถึงรหัสผ่านที่เก็บไว้ ทำให้ WAF ส่งต่อเว็บไซต์สาธารณะไปยังเซิร์ฟเวอร์ภายในทีละตัวและเข้าสู่ระบบแอปภายในด้วยรหัสผ่านที่กู้คืน จากนั้นยังเดอรหัสผ่านเกิน 120 ครั้งกับคอนโซลผู้ดูแลระบบภายใน การอัปเกรดปิดช่องโหว่ได้แต่นำบัญชีที่ฝังไว้ไปแล้วออกไปไม่ได้</description></item><item><title>Fortinet กล่าวว่าการบายพาสการรับรองความถูกต้องที่สำคัญใน FortiManager และ FortiAnalyzer ซึ่งได้รับการติดตามเป็น CVE-2026-147577 ด้วยคะแนน CVSS ที่ 9.6 นั้นถูกใช้โจมตีอยู่จริง โดยมีไฟล์ใน /tmp ที่บ่งชี้การโจมตี และกำหนดเวลาการแก้ไข CISA ในวันที่ 13 ธันวาคม 2026 สำหรับหน่วยงานรัฐบาลกลางของสหรัฐอเมริกา</title><link>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</link><pubDate>Fri, 11 Dec 2026 01:44:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</guid><description>เวอร์ชันที่ได้รับผลกระทบคือ FortiAnalyzer และ FortiManager 8.0.1 ถึง 8.0.2 และ 7.6.8 รวมถึงรุ่นคลาวด์พร้อมการแก้ไขใน 8.0.3 และ 7.6.9 ตัวบ่งชี้การถูกโจมตีคือไฟล์ชื่อ /tmp/a_auth_keys.bak ซึ่งสามารถตรวจสอบได้ด้วยการรันคำสั่ง diagnose system filesystem list tmp Fortinet ยังจัดส่งอัพเดตสำหรับ CVE-2026-149137 (CVSS 9.8) ซึ่งเป็นข้อบกพร่องของรหัสที่กำหนดเองที่ไม่ผ่านการรับรองความถูกต้องในผลิตภัณฑ์เดียวกัน และรายงานเดียวกันนี้ระบุถึง CVE-2026-142383 ข้อบกพร่องของ Path-Traversal ของ FortiWeb ที่ห้องข่าวนี้กล่าวถึงแยกกัน</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fortinet on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/fortinet/</link>
+		<description>Recent content in Fortinet on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 12:16:22 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/fortinet/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>แฮ็กเกอร์ใช้ช่องโหว่ร้ายแรงของ FortiWeb สร้างบัญชีผู้ดูแลระบบ backdoor ที่รอดจากการ patch</title>
+				<link>https://meerkatupdates.com/posts/fortiweb-backdoor-cve-2026-142383/</link>
+				<pubDate>Thu, 17 Dec 2026 12:16:22 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/fortiweb-backdoor-cve-2026-142383/</guid>
+				<description>CVE-2026-142383 คือช่องโหว่ path traversal ในส่วน GUI ของ FortiWeb ที่ทำให้ผู้โจมตีจากระยะไกลโดยไม่ต้องเข้าสู่ระบบสามารถข้ามการยืนยันตัวตนและส่งคำสั่งในฐานะผู้ดูแลระบบได้ Lava Security เริ่มสังเกตการโจมตีจริงเมื่อ 15 ธันวาคม บน honeypot ที่ตัวเองติดตั้งไว้ มีผู้โจมตี 8 แหล่งโจมตีเครื่องดังกล่าวภายใน 24 ชั่วโมง แหล่งแรกภายในสองชั่วโมง ผู้โจมตีใช้ช่องโหว่นี้สร้างบัญชีผู้ดูแลระบบแบบ backdoor และผู้โจมตีหนึ่งรายเข้าสู่ระบบด้วยบัญชีที่ฝังไว้ ดาวน์โหลด configuration เต็มของเครื่อง รวมถึงรหัสผ่านที่เก็บไว้ ทำให้ WAF ส่งต่อเว็บไซต์สาธารณะไปยังเซิร์ฟเวอร์ภายในทีละตัวและเข้าสู่ระบบแอปภายในด้วยรหัสผ่านที่กู้คืน จากนั้นยังเดอรหัสผ่านเกิน 120 ครั้งกับคอนโซลผู้ดูแลระบบภายใน การอัปเกรดปิดช่องโหว่ได้แต่นำบัญชีที่ฝังไว้ไปแล้วออกไปไม่ได้</description>
+			</item>
+			<item>
+				<title>Fortinet กล่าวว่าการบายพาสการรับรองความถูกต้องที่สำคัญใน FortiManager และ FortiAnalyzer ซึ่งได้รับการติดตามเป็น CVE-2026-147577 ด้วยคะแนน CVSS ที่ 9.6 นั้นถูกใช้โจมตีอยู่จริง โดยมีไฟล์ใน /tmp ที่บ่งชี้การโจมตี และกำหนดเวลาการแก้ไข CISA ในวันที่ 13 ธันวาคม 2026 สำหรับหน่วยงานรัฐบาลกลางของสหรัฐอเมริกา</title>
+				<link>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</link>
+				<pubDate>Fri, 11 Dec 2026 01:44:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</guid>
+				<description>เวอร์ชันที่ได้รับผลกระทบคือ FortiAnalyzer และ FortiManager 8.0.1 ถึง 8.0.2 และ 7.6.8 รวมถึงรุ่นคลาวด์พร้อมการแก้ไขใน 8.0.3 และ 7.6.9 ตัวบ่งชี้การถูกโจมตีคือไฟล์ชื่อ /tmp/a_auth_keys.bak ซึ่งสามารถตรวจสอบได้ด้วยการรันคำสั่ง diagnose system filesystem list tmp Fortinet ยังจัดส่งอัพเดตสำหรับ CVE-2026-149137 (CVSS 9.8) ซึ่งเป็นข้อบกพร่องของรหัสที่กำหนดเองที่ไม่ผ่านการรับรองความถูกต้องในผลิตภัณฑ์เดียวกัน และรายงานเดียวกันนี้ระบุถึง CVE-2026-142383 ข้อบกพร่องของ Path-Traversal ของ FortiWeb ที่ห้องข่าวนี้กล่าวถึงแยกกัน</description>
+			</item>
+	</channel>
+</rss>

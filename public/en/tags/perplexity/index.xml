@@ -1,1 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Perplexity on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/perplexity/</link><description>Recent content in Perplexity on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/perplexity/index.xml" rel="self" type="application/rss+xml"/><item><title>Perplexity launches Perplexity for Engineering, a coding agent that switches AI models mid-task</title><link>https://meerkatupdates.com/en/posts/perplexity-for-engineering-coding-agent/</link><pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/perplexity-for-engineering-coding-agent/</guid><description>Every task runs on one harness called Code Mode, which holds the tools, files and instructions, so context lives in the harness rather than in any single model; two models can work as a pair, one writing code and the other reviewing it. Connected Devices links laptops, workstations and remote Linux or GPU servers, and persistent Teammates agents keep long-running work going after the laptop closes. Perplexity&amp;rsquo;s own tests put its pass rates within two percentage points of each provider&amp;rsquo;s native tool at 21 to 28 percent lower API cost than Codex and Claude Code.</description></item><item><title>Perplexity has released Hydra 1 Flash, an open-weight research model that works in parallel agent teams and ranks first among open-weight models on a legal research benchmark</title><link>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</link><pubDate>Fri, 18 Dec 2026 15:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</guid><description>The model is post-trained from Z.ai&amp;rsquo;s GLM-5.3-Flash base with pure reinforcement learning and can run as a single agent or as a team of peers sharing the same weights; Perplexity reports it scales cleanly with training compute, reasoning effort and team size.</description></item><item><title>Perplexity closes funding round at $35 billion valuation with Nvidia backing</title><link>https://meerkatupdates.com/en/posts/perplexity-35-billion-nvidia/</link><pubDate>Thu, 17 Dec 2026 21:05:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/perplexity-35-billion-nvidia/</guid><description>Perplexity closed a round at a $35 billion valuation with Nvidia backing; enterprise is 48% of revenue, including 52 of the Fortune 100.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Perplexity on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/perplexity/</link>
+		<description>Recent content in Perplexity on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/perplexity/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Perplexity launches Perplexity for Engineering, a coding agent that switches AI models mid-task</title>
+				<link>https://meerkatupdates.com/en/posts/perplexity-for-engineering-coding-agent/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/perplexity-for-engineering-coding-agent/</guid>
+				<description>Every task runs on one harness called Code Mode, which holds the tools, files and instructions, so context lives in the harness rather than in any single model; two models can work as a pair, one writing code and the other reviewing it. Connected Devices links laptops, workstations and remote Linux or GPU servers, and persistent Teammates agents keep long-running work going after the laptop closes. Perplexity&amp;rsquo;s own tests put its pass rates within two percentage points of each provider&amp;rsquo;s native tool at 21 to 28 percent lower API cost than Codex and Claude Code.</description>
+			</item>
+			<item>
+				<title>Perplexity has released Hydra 1 Flash, an open-weight research model that works in parallel agent teams and ranks first among open-weight models on a legal research benchmark</title>
+				<link>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</link>
+				<pubDate>Fri, 18 Dec 2026 15:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</guid>
+				<description>The model is post-trained from Z.ai&amp;rsquo;s GLM-5.3-Flash base with pure reinforcement learning and can run as a single agent or as a team of peers sharing the same weights; Perplexity reports it scales cleanly with training compute, reasoning effort and team size.</description>
+			</item>
+			<item>
+				<title>Perplexity closes funding round at $35 billion valuation with Nvidia backing</title>
+				<link>https://meerkatupdates.com/en/posts/perplexity-35-billion-nvidia/</link>
+				<pubDate>Thu, 17 Dec 2026 21:05:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/perplexity-35-billion-nvidia/</guid>
+				<description>Perplexity closed a round at a $35 billion valuation with Nvidia backing; enterprise is 48% of revenue, including 52 of the Fortune 100.</description>
+			</item>
+	</channel>
+</rss>

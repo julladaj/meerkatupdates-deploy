@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>IP Fragmentation on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/ip-fragmentation/</link><description>Recent content in IP Fragmentation on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Sat, 19 Dec 2026 14:23:54 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/ip-fragmentation/index.xml" rel="self" type="application/rss+xml"/><item><title>Google Project Zero พบว่าช่องโหว่ร้ายแรงของ Linux kernel คะแนน 9.8 กระตุ้นได้ด้วยการเชื่อมต่อ TCP ธรรมดา แม้ปิด Multipath TCP ไว้</title><link>https://meerkatupdates.com/posts/linux-cve-2026-98432-tcp-flaw-no-mptcp/</link><pubDate>Sat, 19 Dec 2026 14:23:54 +0700</pubDate><guid>https://meerkatupdates.com/posts/linux-cve-2026-98432-tcp-flaw-no-mptcp/</guid><description>The Hacker News รายงานเมื่อ 19 ธันวาคม 2026 ว่านักวิจัย Jann Horn ของ Google Project Zero แสดงให้เห็นว่าช่องโหว่ร้ายแรงของ Linux kernel CVE-2026-98432 กระตุ้นได้โดยไม่ต้องใช้ Multipath TCP เส้นทางที่ช่องโหว่นี้ถูกพูดถึงมากที่สุดนับตั้งแต่ Anthropic เผยเมื่อ 27 ตุลาคม 2026 ว่า exploit ที่โมเดลของตนสร้างขึ้นใช้ช่องโหว่นี้รันคำสั่งในฐานะ root บนเซิร์ฟเวอร์ที่มี MPTCP listener CVE-2026-98432 เป็น race ในโค้ดที่ตั้งค่าการเชื่อมต่อ IPv4 TCP ใหม่ เคอร์เนลส่ง IP options ของคำขอการเชื่อมต่อให้ socket ใหม่โดยไม่คัดลอก และถ้า retransmission มาในจังหวะที่ไม่ดี หนึ่ง core อาจไปอ่าน options ที่อีก core ลบไปแล้ว ซึ่งเป็น use-after-free ที่ทีมเคอร์เนลให้คะแนน 9.8 จาก 10 ช่องโหว่นี้มีอยู่ตั้งแต่ kernel เวอร์ชัน 4.4 และแพตช์มีแล้วตั้งแต่เดือนตุลาคมใน mainline 7.3 และเวอร์ชัน stable ย้อนถึง 5.10.272 การทดลองของ Horn เผยเมื่อ 18 ธันวาคมบนบล็อก Project Zero ใช้ receive-side scaling และ IP fragmentation ทำให้สอง core มาทำงานบนการเชื่อมต่อเดียวกันได้ เพราะชิ้นส่วน IP ที่ถูกแบ่งไม่มีหมายเลขพอร์ต ดังนั้นการ์ดเครือข่ายจึงจัดเรียงตามที่อยู่เพียงอย่างเดียวและอาจส่งแพ็กเก็ตไป core อื่น เขาใช้ kernel 7.2.9 พร้อม KASAN และใส่ดีเลย์ 200 มิลลิวินาทีในโค้ดที่มีช่องโหว่เพื่อขยายหน้าต่างเวลาของ race เปิดการเชื่อมต่อไปยังบริการ SSH แล้วส่งคำขอการเชื่อมต่อซ้ำที่แบ่งเป็นชิ้นส่วน IP ผลคือเคอร์เนลอ่านหน่วยความจำที่ถูกลบไปแล้วในโค้ด IPv4 options ของตน Horn เขียนว่าเป้าหมายของเขาไม่ใช่การสำรวจว่าช่องโหว่นี้ใช้ได้จริงกับการโจมตีในทางปฏิบัติแค่ไหน และทั้งทีมเคอร์เนล ผู้แจก distribution และผู้วิจัยที่เกี่ยวข้องยังไม่มีการรายงานการโจมตีที่ใช้ช่องโหว่นี้</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IP Fragmentation on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/ip-fragmentation/</link>
+		<description>Recent content in IP Fragmentation on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 14:23:54 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/ip-fragmentation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google Project Zero พบว่าช่องโหว่ร้ายแรงของ Linux kernel คะแนน 9.8 กระตุ้นได้ด้วยการเชื่อมต่อ TCP ธรรมดา แม้ปิด Multipath TCP ไว้</title>
+				<link>https://meerkatupdates.com/posts/linux-cve-2026-98432-tcp-flaw-no-mptcp/</link>
+				<pubDate>Sat, 19 Dec 2026 14:23:54 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/linux-cve-2026-98432-tcp-flaw-no-mptcp/</guid>
+				<description>The Hacker News รายงานเมื่อ 19 ธันวาคม 2026 ว่านักวิจัย Jann Horn ของ Google Project Zero แสดงให้เห็นว่าช่องโหว่ร้ายแรงของ Linux kernel CVE-2026-98432 กระตุ้นได้โดยไม่ต้องใช้ Multipath TCP เส้นทางที่ช่องโหว่นี้ถูกพูดถึงมากที่สุดนับตั้งแต่ Anthropic เผยเมื่อ 27 ตุลาคม 2026 ว่า exploit ที่โมเดลของตนสร้างขึ้นใช้ช่องโหว่นี้รันคำสั่งในฐานะ root บนเซิร์ฟเวอร์ที่มี MPTCP listener CVE-2026-98432 เป็น race ในโค้ดที่ตั้งค่าการเชื่อมต่อ IPv4 TCP ใหม่ เคอร์เนลส่ง IP options ของคำขอการเชื่อมต่อให้ socket ใหม่โดยไม่คัดลอก และถ้า retransmission มาในจังหวะที่ไม่ดี หนึ่ง core อาจไปอ่าน options ที่อีก core ลบไปแล้ว ซึ่งเป็น use-after-free ที่ทีมเคอร์เนลให้คะแนน 9.8 จาก 10 ช่องโหว่นี้มีอยู่ตั้งแต่ kernel เวอร์ชัน 4.4 และแพตช์มีแล้วตั้งแต่เดือนตุลาคมใน mainline 7.3 และเวอร์ชัน stable ย้อนถึง 5.10.272 การทดลองของ Horn เผยเมื่อ 18 ธันวาคมบนบล็อก Project Zero ใช้ receive-side scaling และ IP fragmentation ทำให้สอง core มาทำงานบนการเชื่อมต่อเดียวกันได้ เพราะชิ้นส่วน IP ที่ถูกแบ่งไม่มีหมายเลขพอร์ต ดังนั้นการ์ดเครือข่ายจึงจัดเรียงตามที่อยู่เพียงอย่างเดียวและอาจส่งแพ็กเก็ตไป core อื่น เขาใช้ kernel 7.2.9 พร้อม KASAN และใส่ดีเลย์ 200 มิลลิวินาทีในโค้ดที่มีช่องโหว่เพื่อขยายหน้าต่างเวลาของ race เปิดการเชื่อมต่อไปยังบริการ SSH แล้วส่งคำขอการเชื่อมต่อซ้ำที่แบ่งเป็นชิ้นส่วน IP ผลคือเคอร์เนลอ่านหน่วยความจำที่ถูกลบไปแล้วในโค้ด IPv4 options ของตน Horn เขียนว่าเป้าหมายของเขาไม่ใช่การสำรวจว่าช่องโหว่นี้ใช้ได้จริงกับการโจมตีในทางปฏิบัติแค่ไหน และทั้งทีมเคอร์เนล ผู้แจก distribution และผู้วิจัยที่เกี่ยวข้องยังไม่มีการรายงานการโจมตีที่ใช้ช่องโหว่นี้</description>
+			</item>
+	</channel>
+</rss>

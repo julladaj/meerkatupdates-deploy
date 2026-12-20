@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Opera on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/opera/</link><description>Recent content in Opera on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 08:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/opera/index.xml" rel="self" type="application/rss+xml"/><item><title>GameMaker lays off staff and restructures, saying the long-running game engine needs a more sustainable future</title><link>https://meerkatupdates.com/en/posts/gamemaker-layoffs-restructure/</link><pubDate>Fri, 18 Dec 2026 08:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/gamemaker-layoffs-restructure/</guid><description>Kay&amp;rsquo;s statement says the restructuring resulted in the loss of several brilliant colleagues and that the decision was not made lightly but is a necessary step for a more sustainable future. The scale of the cuts was not disclosed; game developer Daniel J. Menezes counted at least five employees at YoYo Games and Opera who changed their LinkedIn status to open to work, weeks after all external contractors were laid off. Earlier in 2026 the company moved GameMaker to a source-available model with its next-generation runtime free for commercial use.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Opera on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/opera/</link>
+		<description>Recent content in Opera on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 08:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/opera/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>GameMaker lays off staff and restructures, saying the long-running game engine needs a more sustainable future</title>
+				<link>https://meerkatupdates.com/en/posts/gamemaker-layoffs-restructure/</link>
+				<pubDate>Fri, 18 Dec 2026 08:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/gamemaker-layoffs-restructure/</guid>
+				<description>Kay&amp;rsquo;s statement says the restructuring resulted in the loss of several brilliant colleagues and that the decision was not made lightly but is a necessary step for a more sustainable future. The scale of the cuts was not disclosed; game developer Daniel J. Menezes counted at least five employees at YoYo Games and Opera who changed their LinkedIn status to open to work, weeks after all external contractors were laid off. Earlier in 2026 the company moved GameMaker to a source-available model with its next-generation runtime free for commercial use.</description>
+			</item>
+	</channel>
+</rss>
