@@ -6,6 +6,13 @@ categories: ["AI"]
 tags: ["Science journal", "Breakthrough of the Year", "Riemann hypothesis", "AI mathematics", "Lean proof language", "Terence Tao", "Anthropic", "OpenAI"]
 description: "วารสาร Science ประกาศให้ AI ที่เปลี่ยนวิธีทำวิจัยคณิตศาสตร์เป็น Breakthrough of the Year ประจำปี 2026 โดยผลงานที่ปิดท้ายปีคือการที่ Levent Alpöge นักคณิตศาสตร์ของ Anthropic แจ้งว่าใช้โมเดล Claude ของบริษัทช่วยพิสูจน์สมมติฐานรีมันน์ ที่ค้างมานาน 167 ปี และมีบทความเกี่ยวกับ AI เกิน 700 เรื่องเผยแพร่แล้ว"
 summary: "การประกาศเมื่อ 17 ธันวาคมของวารสาร Science วางการเปลี่ยนผ่านของคณิตศาสตร์ด้วย AI ไว้เป็นผลงานเด่นของปี ผลลัพธ์ที่ปิดท้ายคือการที่ Levent Alpöge นักคณิตศาสตร์ของ Anthropic แจ้งว่าใช้ Claude ช่วยพิสูจน์สมมติฐานรีมันน์ ค้าง 167 ปี รายงานบอกว่าการพิสูจน์ฉบับแรกยาวเกิน 17 ล้านบรรทัดในภาษา Lean ต่อมาย่อลงเหลือราว 3 แสนบรรทัด นักคณิตศาสตร์หลายรายเตือนว่าผลลัพธ์จากเครื่องกำลังวิ่งนำความเข้าใจของมนุษย์ และบทบรรณาธิการตั้งคำถามว่าวิทยาศาสตร์คืออะไร เมื่อคำตอบไม่ต้องผ่านมนุษย์อีกต่อไป"
+images: ["images/science-ai-mathematics-breakthrough-480.webp", "images/science-ai-mathematics-breakthrough-800.webp", "images/science-ai-mathematics-breakthrough-900.webp"]
+image_credit:
+  description: "ภาพประกอบข่าวจาก english.elpais.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว"
+  credit: "ภาพต้นฉบับ: english.elpais.com; ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ english.elpais.com"
+  terms: "ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ"
+  made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ english.elpais.com ไม่เปลี่ยนเนื้อหาภาพ"
+  source: "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html"
 ---
 
 วารสาร Science ประกาศให้ AI ที่เปลี่ยนวิธีทำงานในวงการคณิตศาสตร์เป็น Breakthrough of the Year ประจำปี 2026 การประกาศเผยแพร่เมื่อ 17 ธันวาคม ทั้งในบทบรรณาธิการและบทความปก เล่าถึงปีที่ระบบ AI ผลิตผลงานทางคณิตศาสตร์ออกมาเป็นจำนวนมาก รวมถึงการอ้างผลลัพธ์ที่แก้ปัญหาใน Millennium Problems สองข้อจากเจ็ดข้อ ซึ่งเป็นปัญหาที่ยากที่สุดของคณิตศาสตร์ แต่ละข้อได้รางวัล 1 ล้านดอลลาร์จากสถาบัน Clay Mathematics Institute

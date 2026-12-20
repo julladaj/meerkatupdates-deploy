@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ed Skoudis on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/ed-skoudis/</link><description>Recent content in Ed Skoudis on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/ed-skoudis/index.xml" rel="self" type="application/rss+xml"/><item><title>Seven predictions for cybersecurity in 2027 as attackers move at machine speed, by SANS's Ed Skoudis</title><link>https://meerkatupdates.com/en/posts/machine-speed-cyber-2027-predictions/</link><pubDate>Fri, 18 Dec 2026 12:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/machine-speed-cyber-2027-predictions/</guid><description>Writing in The Hacker News&amp;rsquo; expert insights series, Skoudis predicts penetration testing will shift from discrete events to a persistent, AI-driven capability, and that organizations will measure time to risk reduction rather than time to patch. He also warns that AI could automate away the apprenticeship that builds junior expertise, and that swarms of autonomous AI agents could drive widespread incidents in 2027, some possibly without a human adversary deliberately targeting the victims. The column points to recent evidence of the pace: CISA added six vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9, and exploit code for a newly patched Microsoft IIS flaw was circulating a day after the patch shipped.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ed Skoudis on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/ed-skoudis/</link>
+		<description>Recent content in Ed Skoudis on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/ed-skoudis/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Seven predictions for cybersecurity in 2027 as attackers move at machine speed, by SANS&#39;s Ed Skoudis</title>
+				<link>https://meerkatupdates.com/en/posts/machine-speed-cyber-2027-predictions/</link>
+				<pubDate>Fri, 18 Dec 2026 12:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/machine-speed-cyber-2027-predictions/</guid>
+				<description>Writing in The Hacker News&amp;rsquo; expert insights series, Skoudis predicts penetration testing will shift from discrete events to a persistent, AI-driven capability, and that organizations will measure time to risk reduction rather than time to patch. He also warns that AI could automate away the apprenticeship that builds junior expertise, and that swarms of autonomous AI agents could drive widespread incidents in 2027, some possibly without a human adversary deliberately targeting the victims. The column points to recent evidence of the pace: CISA added six vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9, and exploit code for a newly patched Microsoft IIS flaw was circulating a day after the patch shipped.</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SUOMIRAT on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/suomirat/</link><description>Recent content in SUOMIRAT on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Sat, 19 Dec 2026 00:45:31 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/suomirat/index.xml" rel="self" type="application/rss+xml"/><item><title>แบ็กดอร์ Rust ตัวใหม่ชื่อ SUOMIRAT แพร่ผ่านหน้าล่อ ClickFix บนเว็บ WordPress ที่ถูกเจาะ พร้อมโมดูลหนอน</title><link>https://meerkatupdates.com/posts/suomirat-clickfix-rust-backdoor/</link><pubDate>Sat, 19 Dec 2026 00:45:31 +0700</pubDate><guid>https://meerkatupdates.com/posts/suomirat-clickfix-rust-backdoor/</guid><description>หลังจาก Elastic ลงทะเบียน sinkhole โดเมนสามโดเมนที่สร้างด้วย DGA เมื่อ 1 ธันวาคม 2026 บริษัทตรวจพบ beacon traffic จาก IP ไม่ซ้ำ 170 รายการใน 10 ประเทศ โดยสหรัฐฯ และแคนาดาคิดเป็น 79 และ 14 เปอร์เซ็นต์ของเหยื่อ โมดูลหนอนซึ่ง Elastic ระบุว่าผู้โจมตีสั่งการเองไม่ใช่ทำงานอัตโนมัติ ทำการสำรวจเครือข่าย enumerate โฮสต์ที่เข้าถึงได้ผ่าน SMB stage payload บน share ที่เขียนได้ และแก้สคริปต์ที่มีส่วนขยายตรงกันเพื่อให้เรียกมัลแวร์ นักวิจัยของ Elastic ระบุว่าโดเมนส่ง payload ของ KongTuke และโดเมน C2 ที่ DGA สร้างของ SUOMIRAT ใช้ scheme การสร้างแบบเดียวกัน ซึ่งชี้ว่าผู้ควบคุมคนเดียวคุมทั้งสองชั้น และการ sinkhole รบกวนทั้งการส่ง payload ใหม่และเซสชันเดิมในครั้งเดียว</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SUOMIRAT on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/suomirat/</link>
+		<description>Recent content in SUOMIRAT on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 00:45:31 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/suomirat/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>แบ็กดอร์ Rust ตัวใหม่ชื่อ SUOMIRAT แพร่ผ่านหน้าล่อ ClickFix บนเว็บ WordPress ที่ถูกเจาะ พร้อมโมดูลหนอน</title>
+				<link>https://meerkatupdates.com/posts/suomirat-clickfix-rust-backdoor/</link>
+				<pubDate>Sat, 19 Dec 2026 00:45:31 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/suomirat-clickfix-rust-backdoor/</guid>
+				<description>หลังจาก Elastic ลงทะเบียน sinkhole โดเมนสามโดเมนที่สร้างด้วย DGA เมื่อ 1 ธันวาคม 2026 บริษัทตรวจพบ beacon traffic จาก IP ไม่ซ้ำ 170 รายการใน 10 ประเทศ โดยสหรัฐฯ และแคนาดาคิดเป็น 79 และ 14 เปอร์เซ็นต์ของเหยื่อ โมดูลหนอนซึ่ง Elastic ระบุว่าผู้โจมตีสั่งการเองไม่ใช่ทำงานอัตโนมัติ ทำการสำรวจเครือข่าย enumerate โฮสต์ที่เข้าถึงได้ผ่าน SMB stage payload บน share ที่เขียนได้ และแก้สคริปต์ที่มีส่วนขยายตรงกันเพื่อให้เรียกมัลแวร์ นักวิจัยของ Elastic ระบุว่าโดเมนส่ง payload ของ KongTuke และโดเมน C2 ที่ DGA สร้างของ SUOMIRAT ใช้ scheme การสร้างแบบเดียวกัน ซึ่งชี้ว่าผู้ควบคุมคนเดียวคุมทั้งสองชั้น และการ sinkhole รบกวนทั้งการส่ง payload ใหม่และเซสชันเดิมในครั้งเดียว</description>
+			</item>
+	</channel>
+</rss>

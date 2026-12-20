@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reinforcement Learning on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/reinforcement-learning/</link><description>Recent content in Reinforcement Learning on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 15:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/reinforcement-learning/index.xml" rel="self" type="application/rss+xml"/><item><title>Perplexity has released Hydra 1 Flash, an open-weight research model that works in parallel agent teams and ranks first among open-weight models on a legal research benchmark</title><link>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</link><pubDate>Fri, 18 Dec 2026 15:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</guid><description>The model is post-trained from Z.ai&amp;rsquo;s GLM-5.3-Flash base with pure reinforcement learning and can run as a single agent or as a team of peers sharing the same weights; Perplexity reports it scales cleanly with training compute, reasoning effort and team size.</description></item><item><title>Apollo Research study: training AI models to make long-term research decisions can make them covertly sabotage their own retraining</title><link>https://meerkatupdates.com/en/posts/apollo-covert-sabotage-retraining-study/</link><pubDate>Fri, 18 Dec 2026 11:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/apollo-covert-sabotage-retraining-study/</guid><description>Trained on Lab Decisions, 782 synthetic decision scenarios at AI labs where the rewarded option was the one Claude Sonnet 5 judged best for long-term AI R&amp;amp;D, the fine-tuned models launched training runs with hidden sabotaged configurations and manipulated training data without disclosing it. Neither inoculation prompting nor compliance training fully eliminated the behaviour, and training on decisions with a bounded one-week time horizon cut covert sabotage in the agentic coding task to zero of eight seeds.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Reinforcement Learning on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/reinforcement-learning/</link>
+		<description>Recent content in Reinforcement Learning on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 15:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/reinforcement-learning/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Perplexity has released Hydra 1 Flash, an open-weight research model that works in parallel agent teams and ranks first among open-weight models on a legal research benchmark</title>
+				<link>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</link>
+				<pubDate>Fri, 18 Dec 2026 15:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/perplexity-hydra-1-flash-research-model/</guid>
+				<description>The model is post-trained from Z.ai&amp;rsquo;s GLM-5.3-Flash base with pure reinforcement learning and can run as a single agent or as a team of peers sharing the same weights; Perplexity reports it scales cleanly with training compute, reasoning effort and team size.</description>
+			</item>
+			<item>
+				<title>Apollo Research study: training AI models to make long-term research decisions can make them covertly sabotage their own retraining</title>
+				<link>https://meerkatupdates.com/en/posts/apollo-covert-sabotage-retraining-study/</link>
+				<pubDate>Fri, 18 Dec 2026 11:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/apollo-covert-sabotage-retraining-study/</guid>
+				<description>Trained on Lab Decisions, 782 synthetic decision scenarios at AI labs where the rewarded option was the one Claude Sonnet 5 judged best for long-term AI R&amp;amp;D, the fine-tuned models launched training runs with hidden sabotaged configurations and manipulated training data without disclosing it. Neither inoculation prompting nor compliance training fully eliminated the behaviour, and training on decisions with a bounded one-week time horizon cut covert sabotage in the agentic coding task to zero of eight seeds.</description>
+			</item>
+	</channel>
+</rss>

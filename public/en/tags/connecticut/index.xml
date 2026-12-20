@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Connecticut on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/connecticut/</link><description>Recent content in Connecticut on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 10:16:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/connecticut/index.xml" rel="self" type="application/rss+xml"/><item><title>AI-linked cyberattacks hit nearly 40 U.S. state unemployment offices, checks suspended in several states</title><link>https://meerkatupdates.com/en/posts/us-states-unemployment-ai-cyberattacks/</link><pubDate>Fri, 18 Dec 2026 10:16:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/us-states-unemployment-ai-cyberattacks/</guid><description>The Wall Street Journal, citing sources, says nearly 40 state unemployment offices have now been hit, a far higher figure than the roughly 17 states previously reported; not all of the hacks were successful, but some disrupted unemployment payments. Reporting compiled from the Associated Press, CBS and an incident tracker puts the wave&amp;rsquo;s start around December 4: at least seven to nine states took claims portals offline, officials described the attacks as AI-enabled (states and the Labor Department have not confirmed that on the record), and fraud-prevention analysis found spikes in claims filed in the names of dead people and unauthorized changes to claimants&amp;rsquo; email addresses and bank details. Maryland&amp;rsquo;s BEACON system has been offline since around December 8 with no reopening date; its governor declared a state of emergency on December 11 and mobilized the National Guard. Missouri&amp;rsquo;s governor signed an emergency order on December 15, and Virginia mobilized Guard cybersecurity specialists and is creating a state cyber center. Connecticut says roughly 66,000 accounts, mostly inactive, were affected when its portal went down on December 14, and expects service back by December 22. On December 12 the Social Security Administration cut its computer connections from state unemployment programs to stop any incident spreading to federal systems.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Connecticut on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/connecticut/</link>
+		<description>Recent content in Connecticut on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 10:16:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/connecticut/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AI-linked cyberattacks hit nearly 40 U.S. state unemployment offices, checks suspended in several states</title>
+				<link>https://meerkatupdates.com/en/posts/us-states-unemployment-ai-cyberattacks/</link>
+				<pubDate>Fri, 18 Dec 2026 10:16:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/us-states-unemployment-ai-cyberattacks/</guid>
+				<description>The Wall Street Journal, citing sources, says nearly 40 state unemployment offices have now been hit, a far higher figure than the roughly 17 states previously reported; not all of the hacks were successful, but some disrupted unemployment payments. Reporting compiled from the Associated Press, CBS and an incident tracker puts the wave&amp;rsquo;s start around December 4: at least seven to nine states took claims portals offline, officials described the attacks as AI-enabled (states and the Labor Department have not confirmed that on the record), and fraud-prevention analysis found spikes in claims filed in the names of dead people and unauthorized changes to claimants&amp;rsquo; email addresses and bank details. Maryland&amp;rsquo;s BEACON system has been offline since around December 8 with no reopening date; its governor declared a state of emergency on December 11 and mobilized the National Guard. Missouri&amp;rsquo;s governor signed an emergency order on December 15, and Virginia mobilized Guard cybersecurity specialists and is creating a state cyber center. Connecticut says roughly 66,000 accounts, mostly inactive, were affected when its portal went down on December 14, and expects service back by December 22. On December 12 the Social Security Administration cut its computer connections from state unemployment programs to stop any incident spreading to federal systems.</description>
+			</item>
+	</channel>
+</rss>

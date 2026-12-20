@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Prisma Access on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/prisma-access/</link><description>Recent content in Prisma Access on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 11 Dec 2026 01:18:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/prisma-access/index.xml" rel="self" type="application/rss+xml"/><item><title>Palo Alto Networks warns that a flaw in the SAML authentication feature of PAN-OS, tracked as CVE-2026-0342, lets an unauthenticated user deny service to firewalls and make unauthorized requests from the firewall to internal services, and exploit attempts on unpatched devices have been observed</title><link>https://meerkatupdates.com/en/posts/palo-alto-panos-saml-flaw-exploited/</link><pubDate>Fri, 11 Dec 2026 01:18:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/palo-alto-panos-saml-flaw-exploited/</guid><description>The flaw applies to PAN-OS on PA-Series and VM-Series firewalls and on Panorama with any active SAML Authentication Profile, Cloud NGFW is not affected, and CISA added the flaw to its KEV catalog on December 10, 2026 with a federal deadline of December 24, 2026; the company credited Rotem Bar, Hadrian and OpenAI for discovering and reporting the issue, and says risk is partially minimized when the management interface is secured and the User-ID Authentication Portal is limited to trusted internal IPs.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Prisma Access on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/prisma-access/</link>
+		<description>Recent content in Prisma Access on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Dec 2026 01:18:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/prisma-access/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Palo Alto Networks warns that a flaw in the SAML authentication feature of PAN-OS, tracked as CVE-2026-0342, lets an unauthenticated user deny service to firewalls and make unauthorized requests from the firewall to internal services, and exploit attempts on unpatched devices have been observed</title>
+				<link>https://meerkatupdates.com/en/posts/palo-alto-panos-saml-flaw-exploited/</link>
+				<pubDate>Fri, 11 Dec 2026 01:18:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/palo-alto-panos-saml-flaw-exploited/</guid>
+				<description>The flaw applies to PAN-OS on PA-Series and VM-Series firewalls and on Panorama with any active SAML Authentication Profile, Cloud NGFW is not affected, and CISA added the flaw to its KEV catalog on December 10, 2026 with a federal deadline of December 24, 2026; the company credited Rotem Bar, Hadrian and OpenAI for discovering and reporting the issue, and says risk is partially minimized when the management interface is secured and the User-ID Authentication Portal is limited to trusted internal IPs.</description>
+			</item>
+	</channel>
+</rss>

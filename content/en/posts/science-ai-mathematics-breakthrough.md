@@ -6,6 +6,13 @@ categories: ["AI"]
 tags: ["Science journal", "Breakthrough of the Year", "Riemann hypothesis", "AI mathematics", "Lean proof language", "Terence Tao", "Anthropic", "OpenAI"]
 description: "The journal Science has named the transformation of mathematics by artificial intelligence its 2026 Breakthrough of the Year. The year's results include an AI-assisted proof of the Riemann hypothesis, unproved for 167 years, announced on November 20 by Anthropic mathematician Levent Alpöge using the company's Claude model, plus more than 700 AI-related papers now online."
 summary: "Science's December 17 announcement names AI's upheaval of mathematics its 2026 Breakthrough of the Year, ranked above a revolutionary cancer drug and the gluon. The capstone is the November 20 claim by Anthropic mathematician Levent Alpöge that Claude helped prove the Riemann hypothesis, a 167-year-old mystery about prime numbers; reporting says the first proof version ran to more than 17 million lines of Lean code, later reduced to about 300,000 lines. The journal and interviewed mathematicians also sound the alarm: machine-made proofs are outpacing human understanding, and the editorial asks what science is for when answers no longer need humans to explain them."
+images: ["images/science-ai-mathematics-breakthrough-480.webp", "images/science-ai-mathematics-breakthrough-800.webp", "images/science-ai-mathematics-breakthrough-900.webp"]
+image_credit:
+  description: "News illustration from english.elpais.com: original image from the source article page"
+  credit: "Original image: english.elpais.com; modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with english.elpais.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original image; image content unaltered"
+  source: "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html"
 ---
 
 The journal Science has named the transformation of mathematics by artificial intelligence its 2026 Breakthrough of the Year. The announcement, published December 17 in the journal's editorial and a cover story, caps a year in which AI systems produced a flood of mathematical results, including claimed solutions to two of the seven Millennium Problems, the hardest puzzles in mathematics, each carrying a $1 million prize from the Clay Mathematics Institute.

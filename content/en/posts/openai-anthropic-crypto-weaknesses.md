@@ -6,6 +6,13 @@ categories: ["AI"]
 tags: ["OpenAI", "Anthropic", "post-quantum cryptography", "NSA", "encryption", "cybersecurity"]
 description: "OpenAI and Anthropic say researchers found weaknesses in some of the cryptography that protects the internet while testing unreleased models, reported them to the US government, and are moving their own post-quantum upgrades forward to the first half of 2027."
 summary: "Two AI labs say testing of unreleased models uncovered long-standing mathematical weaknesses in widely used cryptography, and both are accelerating their migration to post-quantum standards."
+images: ["images/openai-anthropic-crypto-weaknesses-480.webp", "images/openai-anthropic-crypto-weaknesses-800.webp", "images/openai-anthropic-crypto-weaknesses-900.webp"]
+image_credit:
+  description: "News illustration from openai.com: original image from the source article page"
+  credit: "Original image: openai.com; modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with openai.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original image; image content unaltered"
+  source: "https://openai.com/index/joint-statement-recent-advances-cryptography/"
 ---
 
 OpenAI and Anthropic have published a joint statement, dated December 5, 2026, saying that researchers at the two companies separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The weaknesses lie in the underlying mathematics, have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public.

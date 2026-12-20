@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Science Journal on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/science-journal/</link><description>Recent content in Science Journal on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/science-journal/index.xml" rel="self" type="application/rss+xml"/><item><title>Science names AI's transformation of mathematics its 2026 Breakthrough of the Year, capped by the Riemann hypothesis proof</title><link>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</link><pubDate>Fri, 18 Dec 2026 06:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</guid><description>Science&amp;rsquo;s December 17 announcement names AI&amp;rsquo;s upheaval of mathematics its 2026 Breakthrough of the Year, ranked above a revolutionary cancer drug and the gluon. The capstone is the November 20 claim by Anthropic mathematician Levent Alpöge that Claude helped prove the Riemann hypothesis, a 167-year-old mystery about prime numbers; reporting says the first proof version ran to more than 17 million lines of Lean code, later reduced to about 300,000 lines. The journal and interviewed mathematicians also sound the alarm: machine-made proofs are outpacing human understanding, and the editorial asks what science is for when answers no longer need humans to explain them.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Science Journal on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/science-journal/</link>
+		<description>Recent content in Science Journal on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/science-journal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Science names AI&#39;s transformation of mathematics its 2026 Breakthrough of the Year, capped by the Riemann hypothesis proof</title>
+				<link>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</link>
+				<pubDate>Fri, 18 Dec 2026 06:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</guid>
+				<description>Science&amp;rsquo;s December 17 announcement names AI&amp;rsquo;s upheaval of mathematics its 2026 Breakthrough of the Year, ranked above a revolutionary cancer drug and the gluon. The capstone is the November 20 claim by Anthropic mathematician Levent Alpöge that Claude helped prove the Riemann hypothesis, a 167-year-old mystery about prime numbers; reporting says the first proof version ran to more than 17 million lines of Lean code, later reduced to about 300,000 lines. The journal and interviewed mathematicians also sound the alarm: machine-made proofs are outpacing human understanding, and the editorial asks what science is for when answers no longer need humans to explain them.</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Backdoor on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/backdoor/</link><description>Recent content in Backdoor on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 00:00:55 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/backdoor/index.xml" rel="self" type="application/rss+xml"/><item><title>Germany's security agency is now warning Keenadu-infected tablets on their own screens, using the backdoor itself</title><link>https://meerkatupdates.com/en/posts/germany-keenadu-bsi-alert/</link><pubDate>Thu, 17 Dec 2026 00:00:55 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/germany-keenadu-bsi-alert/</guid><description>The BSI began showing the warning on December 16, the first time the agency has warned users directly on their devices. Since May, under Section 16 of the BSI Act, German internet providers have rerouted traffic between infected devices and the attackers&amp;rsquo; control servers to BSI-operated servers, cutting the operators off from the malware. The warning cannot be closed for 15 seconds and a reminder stays in the status bar, but it asks for nothing and removes nothing. Keenadu sits in the firmware, beyond the reach of antivirus scans and factory resets, so the only fix is a clean firmware update from the manufacturer.</description></item><item><title>New Pendlock backdoor written in Rust runs only on attacker-approved computers</title><link>https://meerkatupdates.com/en/posts/pendlock-rust-backdoor/</link><pubDate>Wed, 16 Dec 2026 22:16:11 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/pendlock-rust-backdoor/</guid><description>Pendlock was first detected in October 2026, according to Bitdefender. A small stager fingerprints the host and waits while the server holds it in pending state; only on approval does the machine receive the main implant, re-encrypted with a fresh key and locked to the computer name the stager reported, so a copy taken to any other machine exits immediately. In the United Kingdom, endpoint protection blocked every attempt and the operator rebuilt its loader three times in nine days. In Italy, an earlier implant ran, leading researchers to an older C++ version of the toolkit and to Orion, a Go-based Linux remote access trojan that shares the same back end.</description></item><item><title>Microsoft says attackers suspected of belonging to Russia's Turla espionage group use a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory, so the malware's behavior is set after infection rather than fixed in the file</title><link>https://meerkatupdates.com/en/posts/microsoft-shadowwraith-csharp-backdoor/</link><pubDate>Sat, 12 Dec 2026 16:44:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/microsoft-shadowwraith-csharp-backdoor/</guid><description>Each outgoing message is encrypted with a fresh 32-byte AES key wrapped with an RSA public key and signed, then passed through a configurable XOR obfuscation layer before going to the command server in a POST request; Storm-2453 mainly targets networks in Asia and the Middle East, with a second Secret Blizzard sub-cluster active in Ukraine; the report names no vulnerability, so the response is detection and hunting, with Defender signatures and a published deobfuscator for the FrostyMorph library.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Backdoor on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/backdoor/</link>
+		<description>Recent content in Backdoor on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 00:00:55 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/backdoor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Germany&#39;s security agency is now warning Keenadu-infected tablets on their own screens, using the backdoor itself</title>
+				<link>https://meerkatupdates.com/en/posts/germany-keenadu-bsi-alert/</link>
+				<pubDate>Thu, 17 Dec 2026 00:00:55 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/germany-keenadu-bsi-alert/</guid>
+				<description>The BSI began showing the warning on December 16, the first time the agency has warned users directly on their devices. Since May, under Section 16 of the BSI Act, German internet providers have rerouted traffic between infected devices and the attackers&amp;rsquo; control servers to BSI-operated servers, cutting the operators off from the malware. The warning cannot be closed for 15 seconds and a reminder stays in the status bar, but it asks for nothing and removes nothing. Keenadu sits in the firmware, beyond the reach of antivirus scans and factory resets, so the only fix is a clean firmware update from the manufacturer.</description>
+			</item>
+			<item>
+				<title>New Pendlock backdoor written in Rust runs only on attacker-approved computers</title>
+				<link>https://meerkatupdates.com/en/posts/pendlock-rust-backdoor/</link>
+				<pubDate>Wed, 16 Dec 2026 22:16:11 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/pendlock-rust-backdoor/</guid>
+				<description>Pendlock was first detected in October 2026, according to Bitdefender. A small stager fingerprints the host and waits while the server holds it in pending state; only on approval does the machine receive the main implant, re-encrypted with a fresh key and locked to the computer name the stager reported, so a copy taken to any other machine exits immediately. In the United Kingdom, endpoint protection blocked every attempt and the operator rebuilt its loader three times in nine days. In Italy, an earlier implant ran, leading researchers to an older C++ version of the toolkit and to Orion, a Go-based Linux remote access trojan that shares the same back end.</description>
+			</item>
+			<item>
+				<title>Microsoft says attackers suspected of belonging to Russia&#39;s Turla espionage group use a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory, so the malware&#39;s behavior is set after infection rather than fixed in the file</title>
+				<link>https://meerkatupdates.com/en/posts/microsoft-shadowwraith-csharp-backdoor/</link>
+				<pubDate>Sat, 12 Dec 2026 16:44:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/microsoft-shadowwraith-csharp-backdoor/</guid>
+				<description>Each outgoing message is encrypted with a fresh 32-byte AES key wrapped with an RSA public key and signed, then passed through a configurable XOR obfuscation layer before going to the command server in a POST request; Storm-2453 mainly targets networks in Asia and the Middle East, with a second Secret Blizzard sub-cluster active in Ukraine; the report names no vulnerability, so the response is detection and hunting, with Defender signatures and a published deobfuscator for the FrostyMorph library.</description>
+			</item>
+	</channel>
+</rss>

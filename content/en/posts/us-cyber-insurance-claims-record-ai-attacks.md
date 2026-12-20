@@ -6,6 +6,13 @@ categories: ["AI"]
 tags: ["cyber insurance", "Marsh", "Aon", "Swiss Re", "Travelers", "AI-driven attacks", "ransomware", "reinsurance", "Financial Times"]
 description: "US businesses are filing cyber insurance claims at record levels as AI-driven attacks strain insurers, reinsurers and the breach-response industry, with broker Marsh receiving 141 US cyber claims in a single week in December, more than ten times its weekly average of 13, according to a Financial Times report; insurers have begun raising premiums and reinsurers signal higher rates and less cover at the January 2027 renewals."
 summary: "The Financial Times reported on December 18, 2026, that US cyber insurance claims have hit a record as a surge of AI-driven attacks overwhelms insurers: Marsh, the world's largest insurance broker, received 141 US cyber claims in a single week in December, more than ten times its weekly average of 13, and rival broker Aon logged 630 US cyber claims in the third quarter, up 50 percent year on year. Response capacity is the bottleneck: one client facing a live ransomware event had to approach three privacy attorneys before finding one not conflicted out. Insurers have raised premiums in recent days, and reinsurers have signalled they will charge more and may cut cover at the January 2027 renewals, reversing a two-year price slide."
+images: ["images/us-cyber-insurance-claims-record-ai-attacks-480.webp", "images/us-cyber-insurance-claims-record-ai-attacks-800.webp", "images/us-cyber-insurance-claims-record-ai-attacks-900.webp"]
+image_credit:
+  description: "News illustration from businessupturn.com: original image from the source article page"
+  credit: "Original image: businessupturn.com; modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with businessupturn.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original image; image content unaltered"
+  source: "https://businessupturn.com/technology/cyber-insurance-claims-hit-a-record-week-as-ai-driven-attacks-strain-insurers/"
 ---
 
 US businesses are filing cyber insurance claims at record levels as a wave of AI-driven attacks strains the capacity of insurers, reinsurers and the specialist lawyers and forensics firms that respond to breaches, according to a Financial Times report published on December 18, 2026. Marsh, the world's largest insurance broker, received 141 US cyber claims in a single week in December, more than ten times its weekly average of 13 claims.

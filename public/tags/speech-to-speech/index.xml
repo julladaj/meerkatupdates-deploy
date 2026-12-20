@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Speech-to-Speech on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/speech-to-speech/</link><description>Recent content in Speech-to-Speech on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 17:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/speech-to-speech/index.xml" rel="self" type="application/rss+xml"/><item><title>Meta เปิดให้ นักพัฒนาใช้ Muse Realtime Voice โมเดลที่แปลงเสียงเป็นเสียงโดยตรง ซึ่งใช้ทำงานด้านเสียงในผู้ช่วย Muse ของบริษัท ผ่าน Meta Model API ในราคาสองเซนต์ต่อนาที</title><link>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</link><pubDate>Fri, 18 Dec 2026 17:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</guid><description>Meta รายงานว่าโมเดลได้คะแนน 87 บนดัชนี Speech-to-Speech ของ Artificial Analysis ที่ต้นทุน 1.41 ดอลลาร์สหรัฐต่อชั่วโมงของเสียงขาเข้า ซึ่ง Meta ตีความว่าให้ประสิทธิภาพระดับสูงในราคาที่ต่ำกว่าคู่แข่ง แต่ตัวเลขคะแนนเป็นของ Meta เอง และการเทียบกับคู่แข่งอ้างอิงจากตารางอันดับสาธารณะ ณ วันที่ 16 ธันวาคม 2026</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Speech-to-Speech on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/speech-to-speech/</link>
+		<description>Recent content in Speech-to-Speech on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 17:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/speech-to-speech/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Meta เปิดให้ นักพัฒนาใช้ Muse Realtime Voice โมเดลที่แปลงเสียงเป็นเสียงโดยตรง ซึ่งใช้ทำงานด้านเสียงในผู้ช่วย Muse ของบริษัท ผ่าน Meta Model API ในราคาสองเซนต์ต่อนาที</title>
+				<link>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</link>
+				<pubDate>Fri, 18 Dec 2026 17:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</guid>
+				<description>Meta รายงานว่าโมเดลได้คะแนน 87 บนดัชนี Speech-to-Speech ของ Artificial Analysis ที่ต้นทุน 1.41 ดอลลาร์สหรัฐต่อชั่วโมงของเสียงขาเข้า ซึ่ง Meta ตีความว่าให้ประสิทธิภาพระดับสูงในราคาที่ต่ำกว่าคู่แข่ง แต่ตัวเลขคะแนนเป็นของ Meta เอง และการเทียบกับคู่แข่งอ้างอิงจากตารางอันดับสาธารณะ ณ วันที่ 16 ธันวาคม 2026</description>
+			</item>
+	</channel>
+</rss>
