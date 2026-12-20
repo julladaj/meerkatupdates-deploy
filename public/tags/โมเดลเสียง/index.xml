@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>โมเดลเสียง on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/%E0%B9%82%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87/</link><description>Recent content in โมเดลเสียง on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/%E0%B9%82%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87/index.xml" rel="self" type="application/rss+xml"/><item><title>กูเกิลประกาศ Gemini Live 1 และ Gemini Live Duplex 1 โมเดลเสียงแบบเรียลไทม์ที่มองเห็น ฟัง และพูดได้ในเวลาเดียวกัน</title><link>https://meerkatupdates.com/posts/gemini-live-duplex-1-realtime-voice/</link><pubDate>Fri, 18 Dec 2026 09:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/gemini-live-duplex-1-realtime-voice/</guid><description>ในประกาศซึ่งเขียนโดย Slav Petrov รองประธานฝ่ายวิจัยของ Google DeepMind และ Tara Sainath นักวิทยาศาสตร์วิจัยดีเด่น ระบุว่า Duplex 1 แบ่งพื้นที่บทสนทนากับผู้ใช้ ส่งเสียงสั้น ๆ ระหว่างที่ผู้ใช้พูด พูดแทรกเมื่อพบข้อผิดพลาด และยังมองดูกล้องหรือหน้าจอแม้ขณะกำลังพูด ขณะที่ Live 1 ดันอัตราความสำเร็จบน Sierra Tau-Bench 3.0 Voice เป็น 88.0% จาก 79.2% และขับเคลื่อนการอัปเดต Gemini Live ในแอปมือถือ กูเกิลระบุว่า Duplex 1 ติดอันดับ 1 บนดัชนี Speech-to-Speech ของ Artificial Analysis และทุกกระแสเสียงมีลายน้ำ SynthID ที่มองไม่เห็น</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>โมเดลเสียง on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/%E0%B9%82%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87/</link>
+		<description>Recent content in โมเดลเสียง on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/%E0%B9%82%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>กูเกิลประกาศ Gemini Live 1 และ Gemini Live Duplex 1 โมเดลเสียงแบบเรียลไทม์ที่มองเห็น ฟัง และพูดได้ในเวลาเดียวกัน</title>
+				<link>https://meerkatupdates.com/posts/gemini-live-duplex-1-realtime-voice/</link>
+				<pubDate>Fri, 18 Dec 2026 09:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/gemini-live-duplex-1-realtime-voice/</guid>
+				<description>ในประกาศซึ่งเขียนโดย Slav Petrov รองประธานฝ่ายวิจัยของ Google DeepMind และ Tara Sainath นักวิทยาศาสตร์วิจัยดีเด่น ระบุว่า Duplex 1 แบ่งพื้นที่บทสนทนากับผู้ใช้ ส่งเสียงสั้น ๆ ระหว่างที่ผู้ใช้พูด พูดแทรกเมื่อพบข้อผิดพลาด และยังมองดูกล้องหรือหน้าจอแม้ขณะกำลังพูด ขณะที่ Live 1 ดันอัตราความสำเร็จบน Sierra Tau-Bench 3.0 Voice เป็น 88.0% จาก 79.2% และขับเคลื่อนการอัปเดต Gemini Live ในแอปมือถือ กูเกิลระบุว่า Duplex 1 ติดอันดับ 1 บนดัชนี Speech-to-Speech ของ Artificial Analysis และทุกกระแสเสียงมีลายน้ำ SynthID ที่มองไม่เห็น</description>
+			</item>
+	</channel>
+</rss>

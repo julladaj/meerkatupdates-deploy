@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VPN on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/vpn/</link><description>Recent content in VPN on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Thu, 17 Dec 2026 01:49:03 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/vpn/index.xml" rel="self" type="application/rss+xml"/><item><title>Cisco แจ้งว่าช่องโหว่ร้ายแรงสุดของ VPN ในไฟร์วอลล์ ASA และ FTD กำลังถูกใช้โจมตีอยู่จริง</title><link>https://meerkatupdates.com/posts/cisco-asa-ftd-cvss10-vpn-rce/</link><pubDate>Thu, 17 Dec 2026 01:49:03 +0700</pubDate><guid>https://meerkatupdates.com/posts/cisco-asa-ftd-cvss10-vpn-rce/</guid><description>Cisco เผยแพร่คำเตือนสำหรับ CVE-2026-131524 ช่องโหว่ร้ายแรงสุดใน web server ของ VPN บนซอฟต์แวร์ Secure Firewall ASA และ FTD ที่ผู้ใช้โจมตีจากระยะไกลโดยไม่ต้องเข้าสู่ระบบสามารถใช้รันโค้ดในฐานะ root หรือทำให้เครื่องล่ม การแก้ไขมีอยู่แล้วตั้งแต่ hardening release เมื่อ 16 กันยายน ภายใต้โมเดลการเปิดเผยแบบรวม CVE ของ Cisco และช่องโหว่นี้เพิ่งได้ CVE ของตัวเองเมื่อทราบการโจมตี ทีม PSIRT ของ Cisco ทราบการโจมตีจริงเมื่อพฤศจิกายน 2026 และ CISA เพิ่มช่องโหว่นี้ในรายการ Known Exploited Vulnerabilities กำหนดให้หน่วยงานรัฐบาลกลางสหรัฐฯแก้ไขภายใน 19 ธันวาคม ช่องโหว่ VPN อีกสี่ตัวที่เปิดเผยพร้อมกันไม่ได้ถูกครอบคลุมโดยการปล่อยเดือนกันยายน ไฟร์วอลล์ที่ patch เมื่อเดือนกันยายนจึงอาจยังต้องใช้อัปเดตใหม่กว่า</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>VPN on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/vpn/</link>
+		<description>Recent content in VPN on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 01:49:03 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/vpn/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cisco แจ้งว่าช่องโหว่ร้ายแรงสุดของ VPN ในไฟร์วอลล์ ASA และ FTD กำลังถูกใช้โจมตีอยู่จริง</title>
+				<link>https://meerkatupdates.com/posts/cisco-asa-ftd-cvss10-vpn-rce/</link>
+				<pubDate>Thu, 17 Dec 2026 01:49:03 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/cisco-asa-ftd-cvss10-vpn-rce/</guid>
+				<description>Cisco เผยแพร่คำเตือนสำหรับ CVE-2026-131524 ช่องโหว่ร้ายแรงสุดใน web server ของ VPN บนซอฟต์แวร์ Secure Firewall ASA และ FTD ที่ผู้ใช้โจมตีจากระยะไกลโดยไม่ต้องเข้าสู่ระบบสามารถใช้รันโค้ดในฐานะ root หรือทำให้เครื่องล่ม การแก้ไขมีอยู่แล้วตั้งแต่ hardening release เมื่อ 16 กันยายน ภายใต้โมเดลการเปิดเผยแบบรวม CVE ของ Cisco และช่องโหว่นี้เพิ่งได้ CVE ของตัวเองเมื่อทราบการโจมตี ทีม PSIRT ของ Cisco ทราบการโจมตีจริงเมื่อพฤศจิกายน 2026 และ CISA เพิ่มช่องโหว่นี้ในรายการ Known Exploited Vulnerabilities กำหนดให้หน่วยงานรัฐบาลกลางสหรัฐฯแก้ไขภายใน 19 ธันวาคม ช่องโหว่ VPN อีกสี่ตัวที่เปิดเผยพร้อมกันไม่ได้ถูกครอบคลุมโดยการปล่อยเดือนกันยายน ไฟร์วอลล์ที่ patch เมื่อเดือนกันยายนจึงอาจยังต้องใช้อัปเดตใหม่กว่า</description>
+			</item>
+	</channel>
+</rss>

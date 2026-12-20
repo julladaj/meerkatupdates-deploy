@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>PESEL on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/pesel/</link><description>Recent content in PESEL on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 03:12:09 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/pesel/index.xml" rel="self" type="application/rss+xml"/><item><title>Cyberattacks hit Polish energy giants Orlen and Tauron, disrupting fuel-station card payments and prompting a possible customer data leak</title><link>https://meerkatupdates.com/en/posts/poland-energy-cyberattack-orlen-tauron/</link><pubDate>Sat, 19 Dec 2026 03:12:09 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/poland-energy-cyberattack-orlen-tauron/</guid><description>The Polish government said both incidents are serious and triggered state-backed crisis management responses, with no evidence of a connection between them. Orlen resumed fuel distribution at its depots within about eight hours of announcing the attack and, by December 18, said all affected fuel depots were back at full work with card payments restored. Rzeczpospolita reported, on an unofficial basis, that the attackers demanded a ransom from Tauron, and Polish services are said to suspect the Akira group, which its reports describe as cyber mercenaries working for Russian services; no definitive attribution has been made.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>PESEL on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/pesel/</link>
+		<description>Recent content in PESEL on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 03:12:09 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/pesel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cyberattacks hit Polish energy giants Orlen and Tauron, disrupting fuel-station card payments and prompting a possible customer data leak</title>
+				<link>https://meerkatupdates.com/en/posts/poland-energy-cyberattack-orlen-tauron/</link>
+				<pubDate>Sat, 19 Dec 2026 03:12:09 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/poland-energy-cyberattack-orlen-tauron/</guid>
+				<description>The Polish government said both incidents are serious and triggered state-backed crisis management responses, with no evidence of a connection between them. Orlen resumed fuel distribution at its depots within about eight hours of announcing the attack and, by December 18, said all affected fuel depots were back at full work with card payments restored. Rzeczpospolita reported, on an unofficial basis, that the attackers demanded a ransom from Tauron, and Polish services are said to suspect the Akira group, which its reports describe as cyber mercenaries working for Russian services; no definitive attribution has been made.</description>
+			</item>
+	</channel>
+</rss>

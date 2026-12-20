@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Palo Alto Networks on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/palo-alto-networks/</link><description>Recent content in Palo Alto Networks on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Thu, 17 Dec 2026 23:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/palo-alto-networks/index.xml" rel="self" type="application/rss+xml"/><item><title>Palo Alto Networks ประกาศตกลงซื้อ Clutch Security สตาร์ทอัพที่ค้นพบ AI agents และปกป้องตัวตนแบบไม่ใช่มนุษย์ที่ agents เหล่านี้ใช้กระทำกิจกรรม</title><link>https://meerkatupdates.com/posts/palo-alto-clutch-acquisition/</link><pubDate>Thu, 17 Dec 2026 23:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/palo-alto-clutch-acquisition/</guid><description>แพลตฟอร์มของ Clutch ระบุตำแหน่ง AI agents บนอุปกรณ์ปลายทาง ในแอป SaaS และในคลาวด์ แล้วแผนพิมพ์ว่าแต่ละตัวเชื่อมโยงกับตัวตนแบบมนุษย์ แบบเอเจนต์ และแบบไม่ใช่มนุษย์ผ่าน Identity Lineage Graph ที่บริษัทพัฒนาเอง Palo Alto ระบุว่า Clutch มีมากกว่า 100 อินทิเกรชัน ครอบคลุมโครงสร้างพื้นฐานคลาวด์ แอป SaaS ที่เก็บโค้ด ไปป์ไลน์ CI/CD ที่เก็บความลับ และสภาพแวดล้อมของนักพัฒนา ความสามารถเหล่านี้จะถูกผนวกรวมเข้ากับแพลตฟอร์มรักษาความปลอดภัย AI Prisma AIRS และแพลตฟอร์มรักษาความปลอดภัยตัวตน Idira หลังการปิดดีล ซึ่ง SecurityWeek รายงานว่าคาดว่าจะเกิดในไตรมาสที่สามของปีงบประมาณ 2027 ของ Palo Alto Clutch ก่อตั้งเมื่อปี 2023 ออกนอกสถานะ stealth เมื่อกรกฎาคม 2024 และระดมทุนได้ 28.5 ล้านดอลลาร์จนถึงปัจจุบัน</description></item><item><title>Palo Alto Networks เตือนว่าข้อบกพร่องในฟีเจอร์การตรวจสอบสิทธิ์ SAML ของ PAN-OS ที่ถูกติดตามเป็น CVE-2026-0342 ทำให้ผู้ใช้ที่ไม่ต้องยืนยันตัวตนสามารถปฏิเสธการให้บริการไฟร์วอลล์และส่งคำขอที่ไม่ได้รับอนุญาตจากไฟร์วอลล์ไปยังบริการภายใน และมีการสังเกตความพยายามใช้โจมตีอุปกรณ์ที่ยังไม่แพตช์</title><link>https://meerkatupdates.com/posts/palo-alto-panos-saml-flaw-exploited/</link><pubDate>Fri, 11 Dec 2026 01:18:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/palo-alto-panos-saml-flaw-exploited/</guid><description>ข้อบกพร่องนี้ใช้กับ PAN-OS บนไฟร์วอลล์ PA-Series และ VM-Series และบน Panorama ที่มีโปรไฟล์การตรวจสอบสิทธิ์ SAML ที่ใช้งานอยู่ Cloud NGFW จะไม่ได้รับผลกระทบ และ CISA ได้เพิ่มข้อบกพร่องในแค็ตตาล็อก KEV เมื่อวันที่ 10 ธันวาคม 2026 โดยมีกำหนดเวลาของรัฐบาลกลางคือวันที่ 24 ธันวาคม 2026 บริษัทให้เครดิต Rotem Bar, Hadrian และ OpenAI สำหรับการค้นพบและรายงานปัญหา และกล่าวว่าความเสี่ยงจะลดลงบางส่วนเมื่ออินเทอร์เฟซการจัดการได้รับการรักษาความปลอดภัย และพอร์ทัลการตรวจสอบสิทธิ์ User-ID ถูกจำกัดไว้เพียง IP ภายในที่เชื่อถือได้</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Palo Alto Networks on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/palo-alto-networks/</link>
+		<description>Recent content in Palo Alto Networks on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 23:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/palo-alto-networks/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Palo Alto Networks ประกาศตกลงซื้อ Clutch Security สตาร์ทอัพที่ค้นพบ AI agents และปกป้องตัวตนแบบไม่ใช่มนุษย์ที่ agents เหล่านี้ใช้กระทำกิจกรรม</title>
+				<link>https://meerkatupdates.com/posts/palo-alto-clutch-acquisition/</link>
+				<pubDate>Thu, 17 Dec 2026 23:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/palo-alto-clutch-acquisition/</guid>
+				<description>แพลตฟอร์มของ Clutch ระบุตำแหน่ง AI agents บนอุปกรณ์ปลายทาง ในแอป SaaS และในคลาวด์ แล้วแผนพิมพ์ว่าแต่ละตัวเชื่อมโยงกับตัวตนแบบมนุษย์ แบบเอเจนต์ และแบบไม่ใช่มนุษย์ผ่าน Identity Lineage Graph ที่บริษัทพัฒนาเอง Palo Alto ระบุว่า Clutch มีมากกว่า 100 อินทิเกรชัน ครอบคลุมโครงสร้างพื้นฐานคลาวด์ แอป SaaS ที่เก็บโค้ด ไปป์ไลน์ CI/CD ที่เก็บความลับ และสภาพแวดล้อมของนักพัฒนา ความสามารถเหล่านี้จะถูกผนวกรวมเข้ากับแพลตฟอร์มรักษาความปลอดภัย AI Prisma AIRS และแพลตฟอร์มรักษาความปลอดภัยตัวตน Idira หลังการปิดดีล ซึ่ง SecurityWeek รายงานว่าคาดว่าจะเกิดในไตรมาสที่สามของปีงบประมาณ 2027 ของ Palo Alto Clutch ก่อตั้งเมื่อปี 2023 ออกนอกสถานะ stealth เมื่อกรกฎาคม 2024 และระดมทุนได้ 28.5 ล้านดอลลาร์จนถึงปัจจุบัน</description>
+			</item>
+			<item>
+				<title>Palo Alto Networks เตือนว่าข้อบกพร่องในฟีเจอร์การตรวจสอบสิทธิ์ SAML ของ PAN-OS ที่ถูกติดตามเป็น CVE-2026-0342 ทำให้ผู้ใช้ที่ไม่ต้องยืนยันตัวตนสามารถปฏิเสธการให้บริการไฟร์วอลล์และส่งคำขอที่ไม่ได้รับอนุญาตจากไฟร์วอลล์ไปยังบริการภายใน และมีการสังเกตความพยายามใช้โจมตีอุปกรณ์ที่ยังไม่แพตช์</title>
+				<link>https://meerkatupdates.com/posts/palo-alto-panos-saml-flaw-exploited/</link>
+				<pubDate>Fri, 11 Dec 2026 01:18:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/palo-alto-panos-saml-flaw-exploited/</guid>
+				<description>ข้อบกพร่องนี้ใช้กับ PAN-OS บนไฟร์วอลล์ PA-Series และ VM-Series และบน Panorama ที่มีโปรไฟล์การตรวจสอบสิทธิ์ SAML ที่ใช้งานอยู่ Cloud NGFW จะไม่ได้รับผลกระทบ และ CISA ได้เพิ่มข้อบกพร่องในแค็ตตาล็อก KEV เมื่อวันที่ 10 ธันวาคม 2026 โดยมีกำหนดเวลาของรัฐบาลกลางคือวันที่ 24 ธันวาคม 2026 บริษัทให้เครดิต Rotem Bar, Hadrian และ OpenAI สำหรับการค้นพบและรายงานปัญหา และกล่าวว่าความเสี่ยงจะลดลงบางส่วนเมื่ออินเทอร์เฟซการจัดการได้รับการรักษาความปลอดภัย และพอร์ทัลการตรวจสอบสิทธิ์ User-ID ถูกจำกัดไว้เพียง IP ภายในที่เชื่อถือได้</description>
+			</item>
+	</channel>
+</rss>

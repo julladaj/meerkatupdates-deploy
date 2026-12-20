@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Riemann Hypothesis on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/riemann-hypothesis/</link><description>Recent content in Riemann Hypothesis on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/riemann-hypothesis/index.xml" rel="self" type="application/rss+xml"/><item><title>Science names AI's transformation of mathematics its 2026 Breakthrough of the Year, capped by the Riemann hypothesis proof</title><link>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</link><pubDate>Fri, 18 Dec 2026 06:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</guid><description>Science&amp;rsquo;s December 17 announcement names AI&amp;rsquo;s upheaval of mathematics its 2026 Breakthrough of the Year, ranked above a revolutionary cancer drug and the gluon. The capstone is the November 20 claim by Anthropic mathematician Levent Alpöge that Claude helped prove the Riemann hypothesis, a 167-year-old mystery about prime numbers; reporting says the first proof version ran to more than 17 million lines of Lean code, later reduced to about 300,000 lines. The journal and interviewed mathematicians also sound the alarm: machine-made proofs are outpacing human understanding, and the editorial asks what science is for when answers no longer need humans to explain them.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Riemann Hypothesis on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/riemann-hypothesis/</link>
+		<description>Recent content in Riemann Hypothesis on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 08:19:35 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/riemann-hypothesis/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenAI&#39;s public math repository now carries a claimed proof of the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over the rational numbers, added December 19, 2026 together with a Riemann-hypothesis proof for those curves, a finiteness theorem for Tate-Shafarevich groups and the full BSD formula over global function fields, all written by an unnamed internal OpenAI model</title>
+				<link>https://meerkatupdates.com/en/posts/openai-math-bsd-rank-conjecture/</link>
+				<pubDate>Sun, 20 Dec 2026 08:19:35 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/openai-math-bsd-rank-conjecture/</guid>
+				<description>The openai/math repository gained four new manuscripts on December 19, 2026: proofs that for every elliptic curve over the rational numbers the rank of its rational points equals the order of vanishing of its L-function at s=1 (the BSD rank conjecture, one of the seven Millennium Prize Problems), the Riemann hypothesis for those curves and their symmetric powers, finiteness of Tate-Shafarevich groups over number fields, and the full BSD formula over global function fields. The repository README says the work came from an unnamed internal OpenAI model posed roughly 4,000 open problems, averaging about three hours of ChatGPT Pro thinking compute per result; about 42 percent of the collection&amp;rsquo;s top-line results have Lean formalizations, and the rank result leaves the BSD leading coefficient undetermined in general. The material went public when the release was merged into the repository on December 20, 2026 at 01:19 UTC (08:19 in Bangkok); there was no blog post or announcement, and the claims have not been peer-reviewed.</description>
+			</item>
+			<item>
+				<title>Science names AI&#39;s transformation of mathematics its 2026 Breakthrough of the Year, capped by the Riemann hypothesis proof</title>
+				<link>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</link>
+				<pubDate>Fri, 18 Dec 2026 06:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/science-ai-mathematics-breakthrough/</guid>
+				<description>Science&amp;rsquo;s December 17 announcement names AI&amp;rsquo;s upheaval of mathematics its 2026 Breakthrough of the Year, ranked above a revolutionary cancer drug and the gluon. The capstone is the November 20 claim by Anthropic mathematician Levent Alpöge that Claude helped prove the Riemann hypothesis, a 167-year-old mystery about prime numbers; reporting says the first proof version ran to more than 17 million lines of Lean code, later reduced to about 300,000 lines. The journal and interviewed mathematicians also sound the alarm: machine-made proofs are outpacing human understanding, and the editorial asks what science is for when answers no longer need humans to explain them.</description>
+			</item>
+	</channel>
+</rss>

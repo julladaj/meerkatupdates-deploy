@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AI-Assisted Attack on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/ai-assisted-attack/</link>
+		<description>Recent content in AI-Assisted Attack on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 06:38:45 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/ai-assisted-attack/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Compiler Explorer was hacked over the December 17-19 weekend using a new kernel exploit, and its creator Matt Godbolt says in a postmortem he published on December 19, 2026 that the attackers were automated and &#39;very likely using AI assistance&#39;, ran DeepSeek on a stolen GPU node, and were shut out partly with the team&#39;s own Mythos agent countermeasures</title>
+				<link>https://meerkatupdates.com/en/posts/compiler-explorer-ai-assisted-hack/</link>
+				<pubDate>Sun, 20 Dec 2026 06:38:45 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/compiler-explorer-ai-assisted-hack/</guid>
+				<description>Matt Godbolt&amp;rsquo;s postmortem says a new kernel exploit got into Compiler Explorer on December 17 and took his team the best part of a day to spot; by then the attackers had stood up an expensive GPU node and were running DeepSeek through a tunnel &amp;lsquo;as part of an external scheme&amp;rsquo;. They reached the admin machine and read most stored secrets and configuration, came back with a second, older kernel exploit still unpatched in the site&amp;rsquo;s Ubuntu kernel, and used a novel chain of bugs in the Conan package setup to leak new credentials; Conan was offline for a few hours, the main user-facing outage. Godbolt says the attacker was &amp;lsquo;clearly automated and very likely using AI assistance&amp;rsquo;, that his team raised it with the provider they believed was involved, and that they spent $350 on their own Mythos agent countermeasures; the total direct cost was about $1,150 plus roughly two days of his time.</description>
+			</item>
+	</channel>
+</rss>

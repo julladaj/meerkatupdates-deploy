@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dots on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/dots/</link><description>Recent content in Dots on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 18:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/dots/index.xml" rel="self" type="application/rss+xml"/><item><title>เอเจนต์ส่วนตัว Dots ของ OpenAI มาถึง Apple Watch ในแอปแรกบน Watch ของบริษัท พร้อมข้อความ การโทรด้วยเสียง และการเชื่อมต่อใหม่กับแอปติดเครื่องของ iPhone</title><link>https://meerkatupdates.com/posts/openai-dots-apple-watch/</link><pubDate>Fri, 18 Dec 2026 18:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/openai-dots-apple-watch/</guid><description>แอปบน Apple Watch ต้องใช้ watchOS 26 ขึ้นไป และแพ็กเกจ ChatGPT แบบเสียเงิน (Plus, Pro หรือ Business) สำหรับผู้ใช้ที่มีอายุ 18 ปีขึ้นไป ส่วนการแชท ChatGPT แบบปกติยังใช้บนนาฬิกาไม่ได้ และรอบเปิดตัวนี้ยกเว้น workspace แบบ Enterprise, Edu, Healthcare และแบบที่ต้องเข้าสู่ระบบด้วย SSO</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dots on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/dots/</link>
+		<description>Recent content in Dots on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 18:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/dots/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>เอเจนต์ส่วนตัว Dots ของ OpenAI มาถึง Apple Watch ในแอปแรกบน Watch ของบริษัท พร้อมข้อความ การโทรด้วยเสียง และการเชื่อมต่อใหม่กับแอปติดเครื่องของ iPhone</title>
+				<link>https://meerkatupdates.com/posts/openai-dots-apple-watch/</link>
+				<pubDate>Fri, 18 Dec 2026 18:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/openai-dots-apple-watch/</guid>
+				<description>แอปบน Apple Watch ต้องใช้ watchOS 26 ขึ้นไป และแพ็กเกจ ChatGPT แบบเสียเงิน (Plus, Pro หรือ Business) สำหรับผู้ใช้ที่มีอายุ 18 ปีขึ้นไป ส่วนการแชท ChatGPT แบบปกติยังใช้บนนาฬิกาไม่ได้ และรอบเปิดตัวนี้ยกเว้น workspace แบบ Enterprise, Edu, Healthcare และแบบที่ต้องเข้าสู่ระบบด้วย SSO</description>
+			</item>
+	</channel>
+</rss>

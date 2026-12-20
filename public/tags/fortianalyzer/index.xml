@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>FortiAnalyzer on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/fortianalyzer/</link><description>Recent content in FortiAnalyzer on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 11 Dec 2026 01:44:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/fortianalyzer/index.xml" rel="self" type="application/rss+xml"/><item><title>Fortinet กล่าวว่าการบายพาสการรับรองความถูกต้องที่สำคัญใน FortiManager และ FortiAnalyzer ซึ่งได้รับการติดตามเป็น CVE-2026-147577 ด้วยคะแนน CVSS ที่ 9.6 นั้นถูกใช้โจมตีอยู่จริง โดยมีไฟล์ใน /tmp ที่บ่งชี้การโจมตี และกำหนดเวลาการแก้ไข CISA ในวันที่ 13 ธันวาคม 2026 สำหรับหน่วยงานรัฐบาลกลางของสหรัฐอเมริกา</title><link>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</link><pubDate>Fri, 11 Dec 2026 01:44:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</guid><description>เวอร์ชันที่ได้รับผลกระทบคือ FortiAnalyzer และ FortiManager 8.0.1 ถึง 8.0.2 และ 7.6.8 รวมถึงรุ่นคลาวด์พร้อมการแก้ไขใน 8.0.3 และ 7.6.9 ตัวบ่งชี้การถูกโจมตีคือไฟล์ชื่อ /tmp/a_auth_keys.bak ซึ่งสามารถตรวจสอบได้ด้วยการรันคำสั่ง diagnose system filesystem list tmp Fortinet ยังจัดส่งอัพเดตสำหรับ CVE-2026-149137 (CVSS 9.8) ซึ่งเป็นข้อบกพร่องของรหัสที่กำหนดเองที่ไม่ผ่านการรับรองความถูกต้องในผลิตภัณฑ์เดียวกัน และรายงานเดียวกันนี้ระบุถึง CVE-2026-142383 ข้อบกพร่องของ Path-Traversal ของ FortiWeb ที่ห้องข่าวนี้กล่าวถึงแยกกัน</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>FortiAnalyzer on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/fortianalyzer/</link>
+		<description>Recent content in FortiAnalyzer on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Dec 2026 01:44:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/fortianalyzer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fortinet กล่าวว่าการบายพาสการรับรองความถูกต้องที่สำคัญใน FortiManager และ FortiAnalyzer ซึ่งได้รับการติดตามเป็น CVE-2026-147577 ด้วยคะแนน CVSS ที่ 9.6 นั้นถูกใช้โจมตีอยู่จริง โดยมีไฟล์ใน /tmp ที่บ่งชี้การโจมตี และกำหนดเวลาการแก้ไข CISA ในวันที่ 13 ธันวาคม 2026 สำหรับหน่วยงานรัฐบาลกลางของสหรัฐอเมริกา</title>
+				<link>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</link>
+				<pubDate>Fri, 11 Dec 2026 01:44:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/fortinet-fortimanager-auth-bypass-exploited/</guid>
+				<description>เวอร์ชันที่ได้รับผลกระทบคือ FortiAnalyzer และ FortiManager 8.0.1 ถึง 8.0.2 และ 7.6.8 รวมถึงรุ่นคลาวด์พร้อมการแก้ไขใน 8.0.3 และ 7.6.9 ตัวบ่งชี้การถูกโจมตีคือไฟล์ชื่อ /tmp/a_auth_keys.bak ซึ่งสามารถตรวจสอบได้ด้วยการรันคำสั่ง diagnose system filesystem list tmp Fortinet ยังจัดส่งอัพเดตสำหรับ CVE-2026-149137 (CVSS 9.8) ซึ่งเป็นข้อบกพร่องของรหัสที่กำหนดเองที่ไม่ผ่านการรับรองความถูกต้องในผลิตภัณฑ์เดียวกัน และรายงานเดียวกันนี้ระบุถึง CVE-2026-142383 ข้อบกพร่องของ Path-Traversal ของ FortiWeb ที่ห้องข่าวนี้กล่าวถึงแยกกัน</description>
+			</item>
+	</channel>
+</rss>

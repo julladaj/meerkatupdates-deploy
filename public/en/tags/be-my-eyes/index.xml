@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Be My Eyes on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/be-my-eyes/</link><description>Recent content in Be My Eyes on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 23:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/be-my-eyes/index.xml" rel="self" type="application/rss+xml"/><item><title>OpenAI launches GPT-Live-1.2, a voice model that can listen, speak and see live video at the same time</title><link>https://meerkatupdates.com/en/posts/openai-gpt-live-1-2-live-video/</link><pubDate>Fri, 18 Dec 2026 23:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/openai-gpt-live-1-2-live-video/</guid><description>OpenAI says GPT-Live-1.2 scored higher than or tied every other model it evaluated on four of five video benchmarks, and higher than every other model on four of five voice benchmarks, scores the company computed itself. The launch adds 15 new voices in ChatGPT, bringing the total to 41 voices across 11 languages, plus 10 new API voices. The visual-assistance app Be My Eyes is testing the model with people who are blind or have low vision. OpenAI retired its older Advanced Voice Mode earlier this month.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Be My Eyes on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/be-my-eyes/</link>
+		<description>Recent content in Be My Eyes on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 23:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/be-my-eyes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenAI launches GPT-Live-1.2, a voice model that can listen, speak and see live video at the same time</title>
+				<link>https://meerkatupdates.com/en/posts/openai-gpt-live-1-2-live-video/</link>
+				<pubDate>Fri, 18 Dec 2026 23:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/openai-gpt-live-1-2-live-video/</guid>
+				<description>OpenAI says GPT-Live-1.2 scored higher than or tied every other model it evaluated on four of five video benchmarks, and higher than every other model on four of five voice benchmarks, scores the company computed itself. The launch adds 15 new voices in ChatGPT, bringing the total to 41 voices across 11 languages, plus 10 new API voices. The visual-assistance app Be My Eyes is testing the model with people who are blind or have low vision. OpenAI retired its older Advanced Voice Mode earlier this month.</description>
+			</item>
+	</channel>
+</rss>

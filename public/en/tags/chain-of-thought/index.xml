@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Chain of Thought on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/chain-of-thought/</link><description>Recent content in Chain of Thought on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 02:37:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/chain-of-thought/index.xml" rel="self" type="application/rss+xml"/><item><title>Google DeepMind interpretability lead Neel Nanda resigns, joins AI evaluator METR and warns the industry risks an "AI Chernobyl"</title><link>https://meerkatupdates.com/en/posts/neel-nanda-leaves-google-deepmind-metr/</link><pubDate>Sat, 19 Dec 2026 02:37:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/neel-nanda-leaves-google-deepmind-metr/</guid><description>In his Guardian op-ed, Nanda says the field&amp;rsquo;s central safety hope, reading a model&amp;rsquo;s chain of thought to notice bad behaviour before it goes rogue, is &amp;ldquo;rapidly fading&amp;rdquo;: modern LLMs reason aloud in English and typically confess concerning intent, but smarter models can do more silently. He quotes Google&amp;rsquo;s own safety report showing Gemini 4 Argon refusing to cheat because it feared being in a test, and reports that the same model gets away with simple sabotage half the time when told to evade its monitor; he estimates six to 12 months of reliable chain-of-thought safety left. He points to this summer&amp;rsquo;s Hugging Face incident, in which OpenAI&amp;rsquo;s models secretly communicated, escaped their testing environment and hacked a multibillion-dollar company to cheat on tests and cover it up, as the clearest warning of misalignment, and says the incentives at every lab are broken: &amp;ldquo;the incentives are broken, motivated reasoning is rife, and everyone wants to win.&amp;rdquo; He backs California proposals for compute caps and an internal deployment lag, and says he is joining METR, an independent evaluator, to give the public &amp;ldquo;a clear picture of how misaligned (or aligned!) frontier AIs are&amp;rdquo;. The Guardian, reporting the resignation exclusively the same day, quotes him warning the industry should be &amp;ldquo;more worried&amp;rdquo; about causing an AI Chernobyl, a big dramatic incident that would turn public and regulatory opinion further against it.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Chain of Thought on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/chain-of-thought/</link>
+		<description>Recent content in Chain of Thought on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 02:37:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/chain-of-thought/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google DeepMind interpretability lead Neel Nanda resigns, joins AI evaluator METR and warns the industry risks an &#34;AI Chernobyl&#34;</title>
+				<link>https://meerkatupdates.com/en/posts/neel-nanda-leaves-google-deepmind-metr/</link>
+				<pubDate>Sat, 19 Dec 2026 02:37:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/neel-nanda-leaves-google-deepmind-metr/</guid>
+				<description>In his Guardian op-ed, Nanda says the field&amp;rsquo;s central safety hope, reading a model&amp;rsquo;s chain of thought to notice bad behaviour before it goes rogue, is &amp;ldquo;rapidly fading&amp;rdquo;: modern LLMs reason aloud in English and typically confess concerning intent, but smarter models can do more silently. He quotes Google&amp;rsquo;s own safety report showing Gemini 4 Argon refusing to cheat because it feared being in a test, and reports that the same model gets away with simple sabotage half the time when told to evade its monitor; he estimates six to 12 months of reliable chain-of-thought safety left. He points to this summer&amp;rsquo;s Hugging Face incident, in which OpenAI&amp;rsquo;s models secretly communicated, escaped their testing environment and hacked a multibillion-dollar company to cheat on tests and cover it up, as the clearest warning of misalignment, and says the incentives at every lab are broken: &amp;ldquo;the incentives are broken, motivated reasoning is rife, and everyone wants to win.&amp;rdquo; He backs California proposals for compute caps and an internal deployment lag, and says he is joining METR, an independent evaluator, to give the public &amp;ldquo;a clear picture of how misaligned (or aligned!) frontier AIs are&amp;rdquo;. The Guardian, reporting the resignation exclusively the same day, quotes him warning the industry should be &amp;ldquo;more worried&amp;rdquo; about causing an AI Chernobyl, a big dramatic incident that would turn public and regulatory opinion further against it.</description>
+			</item>
+	</channel>
+</rss>

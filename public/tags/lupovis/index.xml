@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Lupovis on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/lupovis/</link><description>Recent content in Lupovis on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Sat, 19 Dec 2026 00:44:35 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/lupovis/index.xml" rel="self" type="application/rss+xml"/><item><title>Mitel ยืนยันว่าผู้โจมตีใช้ช่องโหว่แปดจุดใน MiCollab และ MiVoice อยู่จริง รวมบั๊กอัปโหลดไฟล์คะแนน 9.9</title><link>https://meerkatupdates.com/posts/mitel-micollab-eight-flaws-exploited/</link><pubDate>Sat, 19 Dec 2026 00:44:35 +0700</pubDate><guid>https://meerkatupdates.com/posts/mitel-micollab-eight-flaws-exploited/</guid><description>Mitel แพตช์ช่องโหว่ทั้งหมดสิบห้าจุดใน MiCollab MiVB SVI และส่วน NuPoint Unified Messaging ที่เหลือเจ็ดจุด รวมถึงสองจุดที่ได้ 10.0 สำหรับการ inject คำสั่งโดยไม่ต้องยืนยันตัวตน พบจากการทดสอบภายในหรือจากรายงานของนักวิจัย และยังไม่ยืนยันว่าถูกใช้จริง บริษัทความปลอดภัย Lupovis บอก The Hacker News ว่าตรวจเห็นผู้โจมตีใช้ช่องโหว่ MiCollab เพื่อเก็บ credential ของโดเมนและข้อมูล โดย inject คำสั่งพร้อมวาง web shell เข้าโฟลเดอร์สไลด์การประชุมผ่าน path traversal และตรวจเจอความพยายามโจมตี sensor ของบริษัทบน NuPoint เมื่อ 10 ธันวาคม 2026 Mitel เตือนว่าการใช้ช่องโหว่เหล่านี้ร่วมกันขยายผลกระทบได้อย่างมีนัยสำคัญ และกระตุ้นให้ลูกค้าอัปเดตและทบทวนมาตรการเพิ่มความปลอดภัย</description></item><item><title>Microsoft ยืนยันว่าช่องโหว่ IIS2Bleed CVE-2026-145705 ถูกใช้โจมตีจริง และเตือนว่าคีย์ที่ถูกขโมยไปแล้วยังใช้ได้แม้แพตช์แล้ว</title><link>https://meerkatupdates.com/posts/iis2bleed-cve-2026-145705-exploitation/</link><pubDate>Thu, 17 Dec 2026 18:19:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/iis2bleed-cve-2026-145705-exploitation/</guid><description>คู่มืออัปเดตความมั่นคงของ Microsoft ระบุขณะนี้ว่าบริษัทมี &amp;lsquo;หลักฐานเชื่อถือได้เกี่ยวกับการใช้ช่องโหว่นี้&amp;rsquo; นับจาก 16 ธันวาคม Patch Tuesday เดือนธันวาคมเดียวกันยังแพตช์ช่องโหว่ ASP.NET ระดับวิกฤต CVE-2026-142748 ซึ่งใช้ชื่อ NemesIIS และตอนนี้ถูกใช้โจมตีอย่างกว้างขวาง เครื่องมือค้นหาบล็อกเชน Etherscan เปิดเผื่อเมื่อ 9 ธันวาคมว่าเซิร์ฟเวอร์เว็บของบริษัทถูกบุกรุกโดยใช้ exploit ของทั้ง IIS2Bleed และ NemesIIS บริษัทความปลอดภัย Lupovis รายงานเมื่อ 14 ธันวาคมว่ากลุ่มผู้โจมตีเริ่มทดสอบ exploit ของ IIS2Bleed เพียงวันเดียวหลังแพตช์ออก และนำไปใช้บุกรุกเครือข่ายของเหยื่อในภาคบริการทางการเงิน</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lupovis on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/lupovis/</link>
+		<description>Recent content in Lupovis on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 00:44:35 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/lupovis/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mitel ยืนยันว่าผู้โจมตีใช้ช่องโหว่แปดจุดใน MiCollab และ MiVoice อยู่จริง รวมบั๊กอัปโหลดไฟล์คะแนน 9.9</title>
+				<link>https://meerkatupdates.com/posts/mitel-micollab-eight-flaws-exploited/</link>
+				<pubDate>Sat, 19 Dec 2026 00:44:35 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/mitel-micollab-eight-flaws-exploited/</guid>
+				<description>Mitel แพตช์ช่องโหว่ทั้งหมดสิบห้าจุดใน MiCollab MiVB SVI และส่วน NuPoint Unified Messaging ที่เหลือเจ็ดจุด รวมถึงสองจุดที่ได้ 10.0 สำหรับการ inject คำสั่งโดยไม่ต้องยืนยันตัวตน พบจากการทดสอบภายในหรือจากรายงานของนักวิจัย และยังไม่ยืนยันว่าถูกใช้จริง บริษัทความปลอดภัย Lupovis บอก The Hacker News ว่าตรวจเห็นผู้โจมตีใช้ช่องโหว่ MiCollab เพื่อเก็บ credential ของโดเมนและข้อมูล โดย inject คำสั่งพร้อมวาง web shell เข้าโฟลเดอร์สไลด์การประชุมผ่าน path traversal และตรวจเจอความพยายามโจมตี sensor ของบริษัทบน NuPoint เมื่อ 10 ธันวาคม 2026 Mitel เตือนว่าการใช้ช่องโหว่เหล่านี้ร่วมกันขยายผลกระทบได้อย่างมีนัยสำคัญ และกระตุ้นให้ลูกค้าอัปเดตและทบทวนมาตรการเพิ่มความปลอดภัย</description>
+			</item>
+			<item>
+				<title>Microsoft ยืนยันว่าช่องโหว่ IIS2Bleed CVE-2026-145705 ถูกใช้โจมตีจริง และเตือนว่าคีย์ที่ถูกขโมยไปแล้วยังใช้ได้แม้แพตช์แล้ว</title>
+				<link>https://meerkatupdates.com/posts/iis2bleed-cve-2026-145705-exploitation/</link>
+				<pubDate>Thu, 17 Dec 2026 18:19:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/iis2bleed-cve-2026-145705-exploitation/</guid>
+				<description>คู่มืออัปเดตความมั่นคงของ Microsoft ระบุขณะนี้ว่าบริษัทมี &amp;lsquo;หลักฐานเชื่อถือได้เกี่ยวกับการใช้ช่องโหว่นี้&amp;rsquo; นับจาก 16 ธันวาคม Patch Tuesday เดือนธันวาคมเดียวกันยังแพตช์ช่องโหว่ ASP.NET ระดับวิกฤต CVE-2026-142748 ซึ่งใช้ชื่อ NemesIIS และตอนนี้ถูกใช้โจมตีอย่างกว้างขวาง เครื่องมือค้นหาบล็อกเชน Etherscan เปิดเผื่อเมื่อ 9 ธันวาคมว่าเซิร์ฟเวอร์เว็บของบริษัทถูกบุกรุกโดยใช้ exploit ของทั้ง IIS2Bleed และ NemesIIS บริษัทความปลอดภัย Lupovis รายงานเมื่อ 14 ธันวาคมว่ากลุ่มผู้โจมตีเริ่มทดสอบ exploit ของ IIS2Bleed เพียงวันเดียวหลังแพตช์ออก และนำไปใช้บุกรุกเครือข่ายของเหยื่อในภาคบริการทางการเงิน</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Steve Hao on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/steve-hao/</link><description>Recent content in Steve Hao on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/steve-hao/index.xml" rel="self" type="application/rss+xml"/><item><title>Cognition, maker of the Devin coding agent, is acquiring security research firm Zellic and its autonomous AI system V12</title><link>https://meerkatupdates.com/en/posts/cognition-zellic-v12-acquisition/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/cognition-zellic-v12-acquisition/</guid><description>Cognition, the company behind the Devin coding agent, announced on December 16, 2026 that it is acquiring Zellic, described as the security research firm built by the world&amp;rsquo;s best competitive hackers, together with V12, Zellic&amp;rsquo;s autonomous security system grown out of its DARPA AI Cyber Challenge research. The capabilities will power Devin Security, including Devin Red Teaming. Cognition said the most urgent threat every company will face in the next six to 12 months is cybersecurity, citing a world where swarms of malicious agents constantly attack every endpoint and system. The announcement listed the Zellic and V12 record: a Telegram remote code execution found in under 24 hours, a break-in to Signal&amp;rsquo;s secure enclave that extracted its private key, 23 remote code execution bugs in the interpreter Microsoft built to make Edge safer, multiple Linux kernel privilege escalations, the largest bug bounty ever paid to an AI agent ($2.5 million for a fully autonomous find that put more than $100 million of user funds at risk), a Sui and Aptos bytecode-verifier bug caught before mainnet, and vulnerability disclosures to more than 100 organizations in six months. TechCrunch reported that the terms were not disclosed and that this is Cognition&amp;rsquo;s second cyber acquisition in as many months after Corridor Security; Cognition also brought on Alex Stamos as chief security officer earlier this year.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Steve Hao on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/steve-hao/</link>
+		<description>Recent content in Steve Hao on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/steve-hao/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cognition, maker of the Devin coding agent, is acquiring security research firm Zellic and its autonomous AI system V12</title>
+				<link>https://meerkatupdates.com/en/posts/cognition-zellic-v12-acquisition/</link>
+				<pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/cognition-zellic-v12-acquisition/</guid>
+				<description>Cognition, the company behind the Devin coding agent, announced on December 16, 2026 that it is acquiring Zellic, described as the security research firm built by the world&amp;rsquo;s best competitive hackers, together with V12, Zellic&amp;rsquo;s autonomous security system grown out of its DARPA AI Cyber Challenge research. The capabilities will power Devin Security, including Devin Red Teaming. Cognition said the most urgent threat every company will face in the next six to 12 months is cybersecurity, citing a world where swarms of malicious agents constantly attack every endpoint and system. The announcement listed the Zellic and V12 record: a Telegram remote code execution found in under 24 hours, a break-in to Signal&amp;rsquo;s secure enclave that extracted its private key, 23 remote code execution bugs in the interpreter Microsoft built to make Edge safer, multiple Linux kernel privilege escalations, the largest bug bounty ever paid to an AI agent ($2.5 million for a fully autonomous find that put more than $100 million of user funds at risk), a Sui and Aptos bytecode-verifier bug caught before mainnet, and vulnerability disclosures to more than 100 organizations in six months. TechCrunch reported that the terms were not disclosed and that this is Cognition&amp;rsquo;s second cyber acquisition in as many months after Corridor Security; Cognition also brought on Alex Stamos as chief security officer earlier this year.</description>
+			</item>
+	</channel>
+</rss>
