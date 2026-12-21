@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX · เมียร์แคท อัพเดต</title><meta name="description" content="Ivanti ได้ตัดสินใจระงับการให้บริการ IT Service Management (ITSM) แบบโฮสต์บนคลาวด์ของบริษัทด้วยตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าใช้แบ่งปันกับแพลตฟอร์ม และนำ application secrets ที่เก็บรวบรวมมาได้ไปใช้ในการเข้าสู่ระบบสภาพแวดล้อม Microsoft 365 ของลูกค้าจำนวนจำกัด ซึ่งการโจมตีนี้ถูกตรวจพบโดยบริษัทด้านความปลอดภัย Nomios UK ทั้งนี้ บริษัทเชื่อว่าเหตุการณ์ดังกล่าวเป็นผลจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งตัวที่ชื่อว่า ARTEX และยังไม่ระบุกำหนดการเปิดให้บริการคืน ขณะที่มีการระบุรายการ IP ที่ต้องสงสัยว่าเป็นอันตรายจำนวน 23 รายการให้ลูกค้านำไปบล็อก">
+
+<link rel="canonical" href="https://meerkatupdates.com/posts/ivanti-itsm-suspension-credentials/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/ivanti-itsm-suspension-credentials/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/ivanti-itsm-suspension-credentials/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="เมียร์แคท อัพเดต">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX">
+<meta property="og:description" content="Ivanti ได้ตัดสินใจระงับการให้บริการ IT Service Management (ITSM) แบบโฮสต์บนคลาวด์ของบริษัทด้วยตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าใช้แบ่งปันกับแพลตฟอร์ม และนำ application secrets ที่เก็บรวบรวมมาได้ไปใช้ในการเข้าสู่ระบบสภาพแวดล้อม Microsoft 365 ของลูกค้าจำนวนจำกัด ซึ่งการโจมตีนี้ถูกตรวจพบโดยบริษัทด้านความปลอดภัย Nomios UK ทั้งนี้ บริษัทเชื่อว่าเหตุการณ์ดังกล่าวเป็นผลจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งตัวที่ชื่อว่า ARTEX และยังไม่ระบุกำหนดการเปิดให้บริการคืน ขณะที่มีการระบุรายการ IP ที่ต้องสงสัยว่าเป็นอันตรายจำนวน 23 รายการให้ลูกค้านำไปบล็อก">
+<meta property="og:url" content="https://meerkatupdates.com/posts/ivanti-itsm-suspension-credentials/">
+<meta property="og:locale" content="th"><meta property="og:image" content="https://meerkatupdates.com/images/ivanti-itsm-suspension-credentials-480_hu_3eb68a8ee20f2567.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX">
+<meta name="twitter:description" content="Ivanti ได้ตัดสินใจระงับการให้บริการ IT Service Management (ITSM) แบบโฮสต์บนคลาวด์ของบริษัทด้วยตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าใช้แบ่งปันกับแพลตฟอร์ม และนำ application secrets ที่เก็บรวบรวมมาได้ไปใช้ในการเข้าสู่ระบบสภาพแวดล้อม Microsoft 365 ของลูกค้าจำนวนจำกัด ซึ่งการโจมตีนี้ถูกตรวจพบโดยบริษัทด้านความปลอดภัย Nomios UK ทั้งนี้ บริษัทเชื่อว่าเหตุการณ์ดังกล่าวเป็นผลจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งตัวที่ชื่อว่า ARTEX และยังไม่ระบุกำหนดการเปิดให้บริการคืน ขณะที่มีการระบุรายการ IP ที่ต้องสงสัยว่าเป็นอันตรายจำนวน 23 รายการให้ลูกค้านำไปบล็อก">
+<meta property="article:published_time" content="2026-12-22T01:53:31&#43;07:00">
+<meta property="article:modified_time" content="2026-12-22T01:53:31&#43;07:00">
+<meta property="article:section" content="เทคโนโลยี">
+<meta property="article:tag" content="Ivanti">
+<meta property="article:tag" content="ITSM">
+<meta property="article:tag" content="Microsoft 365">
+<meta property="article:tag" content="Microsoft Entra">
+<meta property="article:tag" content="Microsoft Graph">
+<meta property="article:tag" content="Nomios">
+<meta property="article:tag" content="Credential Theft">
+<meta property="article:tag" content="Integration Credentials">
+<meta property="article:tag" content="ARTEX">
+<meta property="article:tag" content="AI-Driven Attacks">
+<meta property="article:tag" content="Cloud Security">
+<meta property="article:tag" content="Incident Response">
+<meta property="article:tag" content="The Hacker News">
+<meta property="article:tag" content="CVE-2026-126124"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["เทคโนโลยี"],"author":{"@type":"Organization","name":"เมียร์แคท อัพเดต"},"dateModified":"2026-12-22T01:53:31+07:00","datePublished":"2026-12-22T01:53:31+07:00","description":"Ivanti ได้ตัดสินใจระงับการให้บริการ IT Service Management (ITSM) แบบโฮสต์บนคลาวด์ของบริษัทด้วยตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าใช้แบ่งปันกับแพลตฟอร์ม และนำ application secrets ที่เก็บรวบรวมมาได้ไปใช้ในการเข้าสู่ระบบสภาพแวดล้อม Microsoft 365 ของลูกค้าจำนวนจำกัด ซึ่งการโจมตีนี้ถูกตรวจพบโดยบริษัทด้านความปลอดภัย Nomios UK ทั้งนี้ บริษัทเชื่อว่าเหตุการณ์ดังกล่าวเป็นผลจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งตัวที่ชื่อว่า ARTEX และยังไม่ระบุกำหนดการเปิดให้บริการคืน ขณะที่มีการระบุรายการ IP ที่ต้องสงสัยว่าเป็นอันตรายจำนวน 23 รายการให้ลูกค้านำไปบล็อก","headline":"Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX","image":["https://meerkatupdates.com/images/ivanti-itsm-suspension-credentials-480_hu_3eb68a8ee20f2567.webp"],"inLanguage":"th","mainEntityOfPage":{"@id":"https://meerkatupdates.com/posts/ivanti-itsm-suspension-credentials/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"เมียร์แคท อัพเดต"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">เมียร์แคท อัพเดต</span>
+    </a>
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <a href="/">หน้าแรก</a><a href="/categories/ai/">AI</a><a href="/categories/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5/">เทคโนโลยี</a><a href="/categories/%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AA%E0%B9%8C/">เกมส์</a><a href="/contact/">ติดต่อเรา</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/" method="get"
+            data-search-index="/index.json" data-no-results="ไม่พบบทความ">
+        <label class="visually-hidden" for="search-input">ค้นหา</label>
+        <input id="search-input" name="q" type="search" placeholder="ค้นหาข่าว"
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="ค้นหา">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="สลับโหมด">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="ภาษา"><span aria-current="true" lang="th">ไทย</span><a href="/en/posts/ivanti-itsm-suspension-credentials/" hreflang="en" lang="en">English</a></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b2" data-part="badge" href="/categories/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5/">เทคโนโลยี</a><time datetime="2026-12-22">22 ธันวาคม 2569</time><span data-part="read-time">อ่าน 20 นาที</span></p>
+    <h1>Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX</h1>
+    <p class="lede">Ivanti ได้ตัดสินใจระงับการให้บริการ IT Service Management (ITSM) แบบโฮสต์บนคลาวด์ของบริษัทด้วยตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าใช้แบ่งปันกับแพลตฟอร์ม และนำ application secrets ที่เก็บรวบรวมมาได้ไปใช้ในการเข้าสู่ระบบสภาพแวดล้อม Microsoft 365 ของลูกค้าจำนวนจำกัด ซึ่งการโจมตีนี้ถูกตรวจพบโดยบริษัทด้านความปลอดภัย Nomios UK ทั้งนี้ บริษัทเชื่อว่าเหตุการณ์ดังกล่าวเป็นผลจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งตัวที่ชื่อว่า ARTEX และยังไม่ระบุกำหนดการเปิดให้บริการคืน ขณะที่มีการระบุรายการ IP ที่ต้องสงสัยว่าเป็นอันตรายจำนวน 23 รายการให้ลูกค้านำไปบล็อก</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/ivanti-itsm-suspension-credentials-480_hu_c05945f81e89ab15.webp"
+  srcset="/images/ivanti-itsm-suspension-credentials-480_hu_c05945f81e89ab15.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="Ivanti ได้ระงับการให้บริการ IT Service Management แบบคลาวด์ของตนเอง หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าได้แบ่งปันไว้กับแพลตฟอร์ม และนำไปใช้เข้าสู่ระบบ Microsoft 365 ของลูกค้า โดยบริษัทระบุว่ากิจกรรมดังกล่าวเป็นผลมาจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงอย่างน้อยหนึ่งเครื่องมือที่ชื่อว่า ARTEX"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">ภาพประกอบข่าว: ภาพประกอบข่าวจาก The Hacker News: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว</span><span class="ic-line" data-part="ic-credit">เครดิตภาพ: ภาพต้นฉบับ: ภาพประกอบในหน้าบทความของ The Hacker News (thehackernews.com); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ The Hacker News</span><span class="ic-line" data-part="ic-terms">การใช้ภาพ: ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ</span><span class="ic-line" data-part="ic-made">ภาพปกสร้างโดย: ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ The Hacker News ไม่เปลี่ยนเนื้อหาภาพ</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html" rel="noopener">ที่มาภาพ</a> · <a data-part="ic-terms-link" href="/usage-terms/">ดูเงื่อนไขการใช้งาน</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>Ivanti ได้ระงับการให้บริการ IT Service Management (ITSM) แบบคลาวด์ของตน หลังจากผู้โจมตีสามารถเข้าถึงฐานข้อมูลข้อมูลประจำตัว (credentials) ที่ลูกค้าใช้เชื่อมต่อกับแพลตฟอร์มดังกล่าว ตามที่บริษัทระบุไว้ในประกาศถึงลูกค้า บริษัทระบุว่า ข้อมูลประจำตัวที่ถูกเก็บรวบรวมมาในการโจมตีนี้ถูกนำไปใช้กับสภาพแวดล้อมของลูกค้าจำนวนจำกัด และ Nomios UK บริษัทด้านความปลอดภัยซึ่งเป็นพาร์ตเนอร์ของบริษัท ก็ได้พบการนำข้อมูลดังกล่าวไปใช้ในการลงชื่อเข้าใช้ระบบ Microsoft 365 ของลูกค้า</p>
+<p>บริษัทประกาศการระงับบริการดังกล่าวบนหน้าสถานะบริการคลาวด์ของตน และอัปเดตซ้ำเกือบทุกชั่วโมง ข้อความแจ้งระบุว่า &ldquo;เพื่อควบคุมเหตุการณ์ด้านความปลอดภัย Ivanti ได้ดำเนินการระงับการให้บริการ ITSM ลงโดยเชิงรุก&rdquo; ไม่มีประมาณการเวลาที่จะกู้คืนบริการ ข้อความเตือนระบุว่าบริษัทไม่ต้องการให้ลูกค้า &ldquo;วันที่ที่เราไม่สามารถยืนยันได้&rdquo; การเปลี่ยนไปใช้โครงสร้างพื้นฐานด้าน disaster recovery ไม่ใช่ทางเลือกที่เป็นไปได้ เนื่องจากลักษณะของการโจมตี ตามที่ระบุไว้ในข้อความเตือน</p>
+<h2 id="วธทขอมลยนยนตวตนถกใชงาน">วิธีที่ข้อมูลยืนยันตัวตนถูกใช้งาน</h2>
+<p>ข้อมูลรับรองเหล่านี้เป็นของ integrations ซึ่งคือการเชื่อมต่อที่ผูก service desk แบบ hosted เข้ากับระบบต่าง ๆ ของลูกค้าเอง เช่น อีเมลและ directory การเข้าสู่ระบบของ integration จะเกิดขึ้นในฐานะ application ที่มี secret ของตัวเอง ดังนั้นใครก็ตามที่ถือ secret ที่ยังใช้งานได้อยู่ ก็สามารถยืนยันตัวตนได้โดยไม่ต้องใช้รหัสผ่านของผู้ใช้คนใดหรือการขอการยืนยันแบบ multi-factor</p>
+<p>Nomios ระบุในประกาศของ SOC ว่าการตรวจสอบติดตามระบบของบริษัทพบการในทางที่ผิด โดยเริ่มต้นเมื่อประมาณ 01:38 UTC ของวันอาทิตย์ ทั้งการเข้าสู่ระบบที่ล้มเหลวและสำเร็จโดยใช้ข้อมูลรับรองระดับแอปพลิเคชัน (application credentials) เข้ากับแอปพลิเคชัน Microsoft Entra ที่เชื่อมโยงกับการเชื่อมต่อ Ivanti ITSM ในกรณีที่มีการเข้าสู่ระบบสำเร็จ ก็จะมีคำขอผ่าน Microsoft Graph ตามมา โดยขอข้อมูลไดเรกทอรีและทรัพยากรอื่น ๆ ที่การเชื่อมต่อเหล่านั้นสามารถเข้าถึงได้ การเข้าถึงดังกล่าวไม่ได้เลยไปไกลกว่าสิทธิ์ที่แต่ละแอปพลิเคชันมีอยู่แล้ว</p>
+<p>บริษัทระบุว่าทราบเพียงไม่กี่รายเท่านั้นที่ข้อมูลของลูกค้าอาจได้รับผลกระทบ และได้ติดต่อลูกค้าเหล่านั้นโดยตรงแล้ว ทั้งยังไม่พบว่าข้อมูลของลูกค้ารายอื่นใดได้รับผลกระทบด้วย และยังไม่สามารถยืนยันได้ว่ามีข้อมูลถูกนำไปใช้จริงหรือไม่</p>
+<h2 id="สวนทวนวาย">สี่วันที่วุ่นวาย</h2>
+<p>การระงับการใช้งานครั้งนี้ถือเป็นบทสรุปของสี่วันที่เต็มไปด้วยปัญหา ไทม์ไลน์ความผิดปกติของ Ivanti เริ่มต้นด้วยการหยุดทำงานของ VPN ในระดับทั่วโลกวันศุกร์ และในเวลา 22:19 UTC ของคืนนั้น บริษัทได้ตัดการเข้าถึงสภาพแวดล้อมทั้งหมดในภูมิภาค WAZ ของตน โดยระบุว่าทำเช่นนั้น &ldquo;เพื่อปกป้องสภาพแวดล้อมของลูกค้าของเรา&rdquo; คำเตือนด้านความปลอดภัยระบุว่าตัวบริษัทเองเป็นผู้หยุดทำงานของ VPN และบริการอีกสองบริการระหว่างขั้นตอนการควบคุมเหตุ ส่วนในวันเสาร์ บริษัทได้ล็อกสภาพแวดล้อมทั่วโลก จากนั้นรายงานว่าการแก้ไขได้ถูกนำไปใช้จริงแล้ว และระบุว่าเชื่อว่ากิจกรรมที่น่าสงสัยนั้นจำกัดอยู่เพียง WAZ ในจุดนั้น ขณะนี้คำเตือนดังกล่าวระบุวันเริ่มกิจกรรมที่น่าสงสัยครั้งแรกเป็นวันพฤหัสที่ผ่าน และระบุว่ามันลุกลามไปยังสภาพแวดล้อมอื่นในวันอาทิตย์</p>
+<p>ในช่วงต้นของวันที่ถูกระงับบริการ และเวลาเพียงสี่นาทีหลังจากมีการประกาศ เธรดสถานะก่อนหน้าได้ถูกทำเครื่องหมายว่า resolved และถูกรวมเข้ากับประกาศเหตุการณ์ใหม่ ป้าย resolved หมายความว่าเธรดเหล่านั้นถูกผนวกเข้าด้วยกัน ไม่ใช่หมายความว่าบริการกลับมาใช้งานได้แล้ว</p>
+<h2 id="สงทลกคาควรทำ">สิ่งที่ลูกค้าควรทำ</h2>
+<p>ประกาศเตือนดังกล่าวและคำแนะนำของ Nomios ต่างกำหนดลำดับความสำคัญไว้เหมือนกัน คือ ให้จัดทำรายการอินทิเกรชันและข้อมูลรับรอง (credential) ทั้งหมดที่ได้แบ่งปันให้กับบริการแบบ hosted โดยเริ่มจากระบบอีเมลและระบบยืนยันตัวตน สลับใช้ (rotate) application secret, API key และ credential ของ service account เหล่านั้น และยืนยันว่าชุดเดิมใช้งานไม่ได้แล้ว ไล่ตรวจหาการ sign-in ของแอปพลิเคชันที่ผิดปกติและกิจกรรมของ Microsoft Graph ตั้งแต่เมื่อวันพฤหัสที่ผ่านมาเป็นต้นไป โดยเฉพาะแอปพลิเคชันที่มี Mail.ReadWrite, Mail.Send, User.Read.All หรือ Directory.Read.All จากนั้นลดสิทธิ์ของแต่ละแอปพลิเคชันให้เท่าที่จำเป็น และเก็บ log การ sign-in และ audit log ไว้สำหรับการตรวจสอบ</p>
+<p>ตามคำเตือนด้านความปลอดภัยดังกล่าว การลงชื่อเข้าใช้งานที่น่าสงสัยในครั้งแรกมีที่มาจาก Hong Kong, China และ Singapore และอาจเปลี่ยนไปยังภูมิภาคอื่นได้ ลูกค้าสามารถกำหนดขอบเขตการเข้าถึงตามภูมิศาสตร์ (geofence) สำหรับภูมิภาคเหล่านั้นได้ และ IP address ที่มีฐานอยู่ใน Tencent สามารถบล็อกได้ทันที เพราะจะไม่มีการเรียกใช้ที่ถูกต้องจากผลิตภัณฑ์ของบริษัทเหล่านั้นเลย คำเตือนดังกล่าวระบุ IP address ที่ต้องสงสัยว่าเป็นอันตรายไว้ 23 รายการ และคำเตือนฉบับเต็มสำหรับลูกค้ายังมีรายการหมุนเวียน credential 30 ประเภทที่บริษัทใช้กับตัวเชื่อมต่อด้าน mail, directory, business และ infrastructure ด้วย ขณะนี้กำลังมีการอัปเดตอย่างต่อเนื่อง enquanto การตรวจสอบดำเนินไป , Nomios เตือนว่าการตรงกับ address เพียงอย่างเดียวไม่ได้ยืนยันว่าการระบบถูกบุกรุก และระบุว่าพบบนโครงสร้างพื้นฐานที่น่าสงสัยเพิ่มเติม ซึ่งกำลังแจ้งให้ทราบผ่านช่องทางส่วนตัว</p>
+<h2 id="การระบสาเหตวามาจากเครองมอทขบเคลอนดวย-ai-และบรบทของชวงเดอน-december">การระบุสาเหตุว่ามาจากเครื่องมือที่ขับเคลื่อนด้วย AI และบริบทของช่วงเดือน December</h2>
+<p>วิธีการที่ผู้โจมตีเข้าไปยังระบบนั้นยังไม่ได้รับการยืนยันในรายงานที่มีออกมาจนถึงปัจจุบัน ตามที่ระบุใน advisory ของ Ivanti บริษัทไม่เชื่อในขณะนี้อย่างไร that จะมีการใช้ zero-day แต่ในขณะเดียวกันก็ระบุว่ากิจกรรมดังกล่าวเป็นผลจากเครื่องมืออัตโนมัติที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงเครื่องมืออย่างน้อยหนึ่งตัวที่ชื่อว่า ARTEX โดยไม่ได้เผยแพร่หลักฐานสนับสนุนการประเมินดังกล่าว ARTEX เป็นหนึ่งในเครื่องมือโจมตีที่ขับเคลื่อนด้วย AI ที่ newsroom นี้เคยติดตามมาก่อนใน <a href="https://www.meerkatupdates.com/posts/doj-emergency-alert-ai-breach/">Hackers breached the U.S. Justice Department&rsquo;s emergency alert system using AI-assisted attack tools, researchers say</a></p>
+<p>เหตุการณ์นี้เกิดขึ้นหลังจากเหตุความกังวลด้าน ITSM อีกเหตุการณ์หนึ่งในเดือนเดียวกันนี้ เมื่อวันที่ 8 December ผู้พัฒนาได้ปล่อยแพตช์แก้ไขสำหรับ CVE-2026-126124 ช่องโหว่ที่มีคะแนน CVSS 10.0 ซึ่งเปิดช่องให้เรียกใช้โค้ดจากระยะไกลได้โดยไม่ต้องล็อกอิน และหนึ่งวันต่อมา ผู้โจมตีก็ได้พยายามใช้ประโยชน์จากช่องโหว่นี้กับเซิร์ฟเวอร์ ITSM เถื่อล่อ ตามข้อมูลจากบริษัทด้านข่าวกรองภัยคุกคาม Previdian อย่างไรก็ตามจนถึงขณะนี้ยังไม่มีหลักฐานที่เชื่อมโยงช่องโหว่ดังกล่าวหรือช่องโหว่อื่นใดเข้ากับเหตุการณ์นี้ และระบบ ITSM บนคลาวด์ก็ได้รับการติดตั้งแพตช์แก้ไขแล้วตั้งแต่เมื่อวันที่ 8 พฤศจิกายน</p>
+<h2 id="ขอควรระวง">ข้อควรระวัง</h2>
+<ul>
+<li>เหตุการณ์นี้ยังดำเนินอยู่และอยู่ระหว่างการตรวจสอบ Ivanti ยังไม่ได้ระบุกำหนดเวลาในการกู้คืนระบบกลับสู่ปกติ และยังไม่สามารถข้อเท็จจริงได้ว่ามีข้อมูลของลูกค้าถูกนำไปไปจริงหรือไม่ จำนวนลูกค้าที่ได้รับผลกระทบ (&ldquo;a handful&rdquo; หรือเพียงไม่กี่ราย) เป็นคำอธิบายของ Ivanti เองและอาจเพิ่มขึ้นได้</li>
+<li>การชี้ว่าเกี่ยวข้องกับเครื่องมือที่ขับเคลื่อนด้วย AI ซึ่งรวมถึงการอ้างถึงเครื่องมือที่ชื่อ ARTEX นั้น เป็นการประเมินของ Ivanti ตามที่รายงานไว้ใน advisory และตัว advisory ไม่ได้เผยแพร่หลักฐานสนับสนุนการสรุปดังกล่าว จึงไม่ควรถูกตีความว่าเป็นการชี้เป้าที่ยืนยันแล้วถึงผู้ก่อภัยคุกคามรายใดรายหนึ่ง</li>
+<li>แหล่งข้อมูลหลักคือ customer advisory ของ Ivanti และ advisory ของ Nomios UK SOC ซึ่งไม่มีแหล่งใดที่ถูกรับมาโดยตรงเพื่อใช้เขียนบทความนี้ รายละเอียดที่ปรากฏในที่นี้จึงนำเสนอตามรายงานของ The Hacker News ซึ่งเป็นผู้รับและสรุปข้อมูลดังกล่าว รายการ IP address 23 รายการ และรายการการหมุนเวียน credential 30 ประเภท อยู่ใน advisory ซึ่งยังอยู่ระหว่างการจัดทำอัปเดต</li>
+<li>ไทม์ไลน์ของการหยุดชะงัก (การล่มของ VPN วันศุกร์ การตัดการเชื่อมต่อในภูมิภาค WAZ การล็อกทั้งระบบวันเสาร์ กิจกรรมต้องสงสัยครั้งแรกในวัน &ldquo;พฤหัสที่ผ่านมา&rdquo; และการแพร่กระจายวันอาทิตย์) เป็นคำอธิบายของ Ivanti และ Nomios ตามที่ถูกรายงานไว้ โดยวันที่ตามปฏิทินที่แน่นอนนั้นถูกระบุไว้แบบสัมพันธ์กับเวลาของรายงาน (&ldquo;เมื่อวานนี้&rdquo; &ldquo;พฤหัสที่ผ่านมา&rdquo; &ldquo;วันอาทิตย์&rdquo;) และไม่ได้ถูกระบุให้ตรงกับวันที่ที่แน่นอนทั้งหมดในที่นี้</li>
+<li>บริบทของ CVE-2026-126124 (ช่องโหว่ CVSS 10.0 เมื่อวันที่ 8 December ความพยายามโจมตีเพื่อใช้ decoy-server ที่เกิดขึ้นในอีกวันหนึ่งตามข้อมูลของ Previdian และการแก้ไขด้านคลาวด์เมื่อวันที่ 8 November) เป็นเรื่องแยกต่างหากจากเหตุการณ์นี้ และไม่มีหลักฐานใดเชื่อมโยงทั้งสองเข้าด้วยกัน</li>
+<li>วันที่ใน front matter อ้างอิงตาม timestamp การเผยแพร่ของรายงานจาก The Hacker News (December 21, 2026, 18:53 UTC / December 22, 01:53 ตามเวลากรุงเทพฯ)</li>
+</ul>
+<h2 id="แหลงขอมล">แหล่งข้อมูล</h2>
+<ul>
+<li>
+<p><a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">The Hacker News: &ldquo;Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365&rdquo;</a>: Swati Khandelwal, The Hacker News, December 21, 2026 (18:53 UTC ตามฟีด); ดึงข้อมูลมาฉบับเต็มแล้ว; รายงานของสื่อที่นำเสนอบทความเกี่ยวกับ advisory สำหรับลูกค้าของ Ivanti และ advisory ของ Nomios UK SOC รวมถึงรายละเอียดการเก็บรวบรวม credential และ การลงชื่อเข้าใช้ Microsoft 365 คำแถลงเรื่องการระงับบริการและการไม่มีกำหนดวันกลับคืนสู่ปกติ ไทม์ไลน์ความหยุดชะงักสี่วัน คำแนะนำสำหรับลูกค้า ที่ IP address 23 รายการ การระบุตัวผู้ก่อเหตุว่าเป็นเครื่องมือที่ขับเคลื่อนด้วย AI/ARTEX และบริบทของ CVE-2026-126124</p>
+</li>
+<li>
+<p><a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">Ivanti customer advisory and cloud status page</a>: แหล่งข้อมูลหลักที่ The Hacker News อ้างอิง ไม่ได้ดึงข้อมูลโดยตรงสำหรับบทความนี้ เนื้อหาจึงถูกนำมาแสดงไว้ที่นี่ตามที่ The Hacker News รายงาน</p>
+</li>
+<li>
+<p><a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">Nomios UK SOC advisory</a>: แหล่งข้อมูลหลักที่ The Hacker News อ้างอิงสำหรับไทม์ไลน์การตรวจพบและกิจกรรมของ Microsoft Graph; ไม่ได้ดึงข้อมูลโดยตรงสำหรับบทความนี้</p>
+</li>
+<li>
+<p><a href="https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light">The Hacker News: earlier Ivanti ITSM coverage of CVE-2026-126124</a>: บริบทเกี่ยวกับช่องโหว่ ITSM ที่ได้รับคะแนน CVSS 10.0 เมื่อวันที่ December 8 และความพยายามโจมตีโดยใช้ decoy-server; พบผ่านผลการค้นหา ไม่ได้ดึงเนื้อหาทั้งหมดมาสำหรับบทความนี้</p>
+</li>
+</ul>
+<hr>
+<h2 id="เกยวกบบทความน">เกี่ยวกับบทความนี้</h2>
+<p>บทความนี้เรียบเรียงด้วยความช่วยจาก AI (AI-assisted) โดยสรุปและแปลจากแหล่งข้อมูลต้นทางที่ลิงก์ไว้ข้างต้น ข้อเท็จจริงและตัวเลขทั้งหมดอ้างอิงจากรายงานต้นทางเหล่านั้น</p>
+<p>เผยแพร่: 22 ธันวาคม 2026 · อัพเดตล่าสุด: 22 ธันวาคม 2026</p>
+<p><strong>แจ้งแก้ไข:</strong> หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ Meerkat Updates ผ่านช่องทางติดต่อของเว็บไซต์ (อีเมลรับแจ้งแก้ไข: กำลังเตรียมการโดยทีม)</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>แท็ก:</strong> <a href="/tags/ivanti/">Ivanti</a>, <a href="/tags/itsm/">ITSM</a>, <a href="/tags/microsoft-365/">Microsoft 365</a>, <a href="/tags/microsoft-entra/">Microsoft Entra</a>, <a href="/tags/microsoft-graph/">Microsoft Graph</a>, <a href="/tags/nomios/">Nomios</a>, <a href="/tags/credential-theft/">Credential Theft</a>, <a href="/tags/integration-credentials/">Integration Credentials</a>, <a href="/tags/artex/">ARTEX</a>, <a href="/tags/ai-driven-attacks/">AI-Driven Attacks</a>, <a href="/tags/cloud-security/">Cloud Security</a>, <a href="/tags/incident-response/">Incident Response</a>, <a href="/tags/the-hacker-news/">The Hacker News</a>, <a href="/tags/cve-2026-126124/">CVE-2026-126124</a></p>
+    <p class="other-langs"><strong>ภาษาอื่น:</strong> <a href="/en/posts/ivanti-itsm-suspension-credentials/" hreflang="en" lang="en">English</a></p>
+    <p class="lastmod">แก้ไขล่าสุด: <time datetime="2026-12-22">2026-12-22</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">เมียร์แคท อัพเดต</p>
+      <p class="footer-note">เว็บไซต์แบบ static อ่านเร็ว ไม่มีตัวติดตาม</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/about/">เกี่ยวกับเรา</a></li>
+      <li><a data-footer-link="contact" href="/contact/">ติดต่อเรา</a></li>
+      <li><a data-footer-link="editorial" href="/editorial-policy/">หลักการกองบรรณาธิการ</a></li>
+      <li><a data-footer-link="privacy" href="/privacy/">ความเป็นส่วนตัว</a></li>
+      <li><a data-footer-link="rss" href="/index.xml">ฟีด RSS</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 เมียร์แคท อัพเดต</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>
