@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 05:19:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 03:14:47 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/ai-overviews/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google has removed a Google Cloud blog post that said AI search engines mean far fewer people click through to see the source, and apologized for an editorial lapse, saying the post was written for a specific AI agent crawling use case but was framed too broadly and did not reflect Google Search&#39;s official guidance</title>
+				<link>https://meerkatupdates.com/en/posts/google-editorial-lapse-ai-search-clicks/</link>
+				<pubDate>Tue, 22 Dec 2026 03:14:47 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/google-editorial-lapse-ai-search-clicks/</guid>
+				<description>Google deleted a Google Cloud blog post, &amp;lsquo;Is your website AI-crawler ready? How to optimize content so bots can read it,&amp;rsquo; published December 15, 2026 by Vinod Muralidhar, group product manager for Cloud CDN, and Mike Hansen, enterprise customer engineer, after Search Engine Roundtable reported it on December 20, and a Google spokesperson told TechCrunch the post was written by the Cloud Networking team for customers focused on specific AI agent crawling use cases but was framed too broadly and did not reflect Google Search&amp;rsquo;s guidance, saying &amp;lsquo;we&amp;rsquo;re sorry for the editorial lapse.&amp;rsquo; The archived post said the twenty-five-year contract between websites and crawlers is breaking because AI answer engines ingest page content directly, summarize it and hand the user one answer, so far fewer people click through to see the source, and it pitched Google Cloud Load Balancing, Service Extensions, Cloud CDN and Cloud Storage for serving pre-rendered Markdown versions of pages to identified AI crawlers from the edge, with an llms.txt index and an open-source Terraform module called the AI Content Optimizer. The post also noted that Google-Extended is a robots.txt control token rather than a separate crawler, that Google AI features including AI Overviews draw on the same Googlebot crawl, and that there is no public evidence yet that a Markdown version changes how often AI answers cite a page. The episode highlights a disconnect: Google&amp;rsquo;s Search side has dismissed research showing AI answers hurt traffic, disputing Pew Research Center&amp;rsquo;s methodology in July 2025 and having its head of Search call organic click volume relatively stable year-over-year in August 2025, while Google admitted in its third-quarter earnings call in October 2026 that Search ad revenue growth was slowing; meanwhile the Cloud division marketed a product built on the premise that the decline in clicks is real. Publisher Penske Media Corporation sued Google in September 2025 arguing it could not keep its content out of AI Overviews without leaving Search, a case built on the idea that exchanging access for traffic was the fundamental bargain of the open web; Judge Amit Mehta dismissed the case on September 30, 2026, ruling that no crawl-for-traffic contract exists, and Penske is appealing.</description>
+			</item>
 			<item>
 				<title>EFF presses Google to give everyone an off switch for AI in Search, and points to its own Just the Links extension meanwhile</title>
 				<link>https://meerkatupdates.com/en/posts/eff-just-the-links-ai-search-choice/</link>

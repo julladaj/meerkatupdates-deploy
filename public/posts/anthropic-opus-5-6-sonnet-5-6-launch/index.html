@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า · เมียร์แคท อัพเดต</title><meta name="description" content="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลที่บริษัทอธิบายว่าฉลาดกว่ามากในการเขียนโค้ด การวิเคราะห์ และการออกแบบ โดยมีราคาต่อ tokens เท่ากับรุ่นก่อนหน้า และระบุว่าบริษัทได้ชะลอการเปิดให้ใช้งานทั่วไปของ Opus 5.6 ไว้เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่ครอบคลุมด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การเข้ารหัส และงานวิจัย pretraining ของ LLM ในหลายกรณี มาตรการป้องกันเหล่านี้จะเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า และการประกาศครั้งนี้คู่กับการเปิดตัวกับตารางผลทดสอบสมรรถนะ ผลการประเมินด้านการ align จากผู้ประเมินภายนอก และรัฐธรรมนูญของ Claude ฉบับปรับปรุงใหม่">
+
+<link rel="canonical" href="https://meerkatupdates.com/posts/anthropic-opus-5-6-sonnet-5-6-launch/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/anthropic-opus-5-6-sonnet-5-6-launch/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/anthropic-opus-5-6-sonnet-5-6-launch/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="เมียร์แคท อัพเดต">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า">
+<meta property="og:description" content="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลที่บริษัทอธิบายว่าฉลาดกว่ามากในการเขียนโค้ด การวิเคราะห์ และการออกแบบ โดยมีราคาต่อ tokens เท่ากับรุ่นก่อนหน้า และระบุว่าบริษัทได้ชะลอการเปิดให้ใช้งานทั่วไปของ Opus 5.6 ไว้เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่ครอบคลุมด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การเข้ารหัส และงานวิจัย pretraining ของ LLM ในหลายกรณี มาตรการป้องกันเหล่านี้จะเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า และการประกาศครั้งนี้คู่กับการเปิดตัวกับตารางผลทดสอบสมรรถนะ ผลการประเมินด้านการ align จากผู้ประเมินภายนอก และรัฐธรรมนูญของ Claude ฉบับปรับปรุงใหม่">
+<meta property="og:url" content="https://meerkatupdates.com/posts/anthropic-opus-5-6-sonnet-5-6-launch/">
+<meta property="og:locale" content="th"><meta property="og:image" content="https://meerkatupdates.com/images/anthropic-opus-5-6-sonnet-5-6-launch-480_hu_263426cd8923a562.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า">
+<meta name="twitter:description" content="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลที่บริษัทอธิบายว่าฉลาดกว่ามากในการเขียนโค้ด การวิเคราะห์ และการออกแบบ โดยมีราคาต่อ tokens เท่ากับรุ่นก่อนหน้า และระบุว่าบริษัทได้ชะลอการเปิดให้ใช้งานทั่วไปของ Opus 5.6 ไว้เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่ครอบคลุมด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การเข้ารหัส และงานวิจัย pretraining ของ LLM ในหลายกรณี มาตรการป้องกันเหล่านี้จะเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า และการประกาศครั้งนี้คู่กับการเปิดตัวกับตารางผลทดสอบสมรรถนะ ผลการประเมินด้านการ align จากผู้ประเมินภายนอก และรัฐธรรมนูญของ Claude ฉบับปรับปรุงใหม่">
+<meta property="article:published_time" content="2026-12-22T02:30:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-22T02:30:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="Anthropic">
+<meta property="article:tag" content="Claude">
+<meta property="article:tag" content="Opus 5.6">
+<meta property="article:tag" content="Sonnet 5.6">
+<meta property="article:tag" content="Model Launch">
+<meta property="article:tag" content="Coding">
+<meta property="article:tag" content="Claude 3D Builds">
+<meta property="article:tag" content="Claude Duet">
+<meta property="article:tag" content="Safeguards">
+<meta property="article:tag" content="LLM Pretraining">
+<meta property="article:tag" content="Cryptography">
+<meta property="article:tag" content="Biology">
+<meta property="article:tag" content="Responsible Scaling Policy">
+<meta property="article:tag" content="System Card">
+<meta property="article:tag" content="Pricing">
+<meta property="article:tag" content="Zero Data Retention">
+<meta property="article:tag" content="TechCrunch">
+<meta property="article:tag" content="The Verge"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"เมียร์แคท อัพเดต"},"dateModified":"2026-12-22T02:30:00+07:00","datePublished":"2026-12-22T02:30:00+07:00","description":"Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลที่บริษัทอธิบายว่าฉลาดกว่ามากในการเขียนโค้ด การวิเคราะห์ และการออกแบบ โดยมีราคาต่อ tokens เท่ากับรุ่นก่อนหน้า และระบุว่าบริษัทได้ชะลอการเปิดให้ใช้งานทั่วไปของ Opus 5.6 ไว้เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่ครอบคลุมด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การเข้ารหัส และงานวิจัย pretraining ของ LLM ในหลายกรณี มาตรการป้องกันเหล่านี้จะเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า และการประกาศครั้งนี้คู่กับการเปิดตัวกับตารางผลทดสอบสมรรถนะ ผลการประเมินด้านการ align จากผู้ประเมินภายนอก และรัฐธรรมนูญของ Claude ฉบับปรับปรุงใหม่","headline":"Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า","image":["https://meerkatupdates.com/images/anthropic-opus-5-6-sonnet-5-6-launch-480_hu_263426cd8923a562.webp"],"inLanguage":"th","mainEntityOfPage":{"@id":"https://meerkatupdates.com/posts/anthropic-opus-5-6-sonnet-5-6-launch/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"เมียร์แคท อัพเดต"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">เมียร์แคท อัพเดต</span>
+    </a>
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <a href="/">หน้าแรก</a><a href="/categories/ai/">AI</a><a href="/categories/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5/">เทคโนโลยี</a><a href="/categories/%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AA%E0%B9%8C/">เกมส์</a><a href="/contact/">ติดต่อเรา</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/" method="get"
+            data-search-index="/index.json" data-no-results="ไม่พบบทความ">
+        <label class="visually-hidden" for="search-input">ค้นหา</label>
+        <input id="search-input" name="q" type="search" placeholder="ค้นหาข่าว"
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="ค้นหา">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="สลับโหมด">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="ภาษา"><span aria-current="true" lang="th">ไทย</span><a href="/en/posts/anthropic-opus-5-6-sonnet-5-6-launch/" hreflang="en" lang="en">English</a></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/categories/ai/">AI</a><time datetime="2026-12-22">22 ธันวาคม 2569</time><span data-part="read-time">อ่าน 29 นาที</span></p>
+    <h1>Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า</h1>
+    <p class="lede">Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลที่บริษัทอธิบายว่าฉลาดกว่ามากในการเขียนโค้ด การวิเคราะห์ และการออกแบบ โดยมีราคาต่อ tokens เท่ากับรุ่นก่อนหน้า และระบุว่าบริษัทได้ชะลอการเปิดให้ใช้งานทั่วไปของ Opus 5.6 ไว้เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่ครอบคลุมด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การเข้ารหัส และงานวิจัย pretraining ของ LLM ในหลายกรณี มาตรการป้องกันเหล่านี้จะเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า และการประกาศครั้งนี้คู่กับการเปิดตัวกับตารางผลทดสอบสมรรถนะ ผลการประเมินด้านการ align จากผู้ประเมินภายนอก และรัฐธรรมนูญของ Claude ฉบับปรับปรุงใหม่</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/anthropic-opus-5-6-sonnet-5-6-launch-480_hu_44bce0972e5ccdcb.webp"
+  srcset="/images/anthropic-opus-5-6-sonnet-5-6-launch-480_hu_44bce0972e5ccdcb.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ที่ราคาต่อ tokens เท่าเดิม โดยชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมความเข้มแข็งของมาตรการป้องกันที่บล็อกงานวิจัยบางส่วนของสาขาชีววิทยา การเข้ารหัส และ pretraining ของ LLM พร้อมเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้า"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">ภาพประกอบข่าว: ภาพประกอบข่าวจาก www.anthropic.com: ภาพต้นฉบับจากหน้าบทความของแหล่งข่าว</span><span class="ic-line" data-part="ic-credit">เครดิตภาพ: ภาพต้นฉบับ: ภาพประกอบในหน้าบทความของ Anthropic (www.anthropic.com); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ Anthropic</span><span class="ic-line" data-part="ic-terms">การใช้ภาพ: ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ</span><span class="ic-line" data-part="ic-made">ภาพปกสร้างโดย: ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ Anthropic ไม่เปลี่ยนเนื้อหาภาพ</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://www.anthropic.com/news/claude-opus-5-6" rel="noopener">ที่มาภาพ</a> · <a data-part="ic-terms-link" href="/usage-terms/">ดูเงื่อนไขการใช้งาน</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลสองตัวที่บริษัทอธิบายว่าฉลาดกว่ามากในการเขียนโค้ด การวิเคราะห์ และการออกแบบ โดยมีราคาต่อ tokens เท่าเดิมกับรุ่นก่อนหน้า และบริษัทได้ระงับการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน เพื่อเสริมสร้างมาตรการป้องกันที่ช่วยสกัดกั้นบางส่วนของงานวิจัยด้านชีววิทยา การเข้ารหัส และ pretraining ของ LLM การประกาศดังกล่าว ซึ่งเผยแพร่เมื่อวันที่ 21 ธันวาคม 2026 ระบุว่ามาตรการป้องกันเหล่านี้จะเปลี่ยนเส้นทางคำขอที่ถูกตรวจพบไปยังรุ่นก่อนหน้าในกรณีส่วนใหญ่ และบริษัทเลือกที่จะเริ่มจากเข้มงวดเกินไปมากกว่าที่จะเสี่ยงต่อความเสียหาย: &ldquo;เราเลือกที่จะเริ่มจากเข้มงวดเกินไป แล้วค่อย ๆ ปรับมาตรการป้องกันให้แคบลงเมื่อเราลดผลบวกปลอม (false positive) ลงตามเวลา มากกว่าจะเสี่ยงต่อความเสียหายจากการที่โมเดลของเราถูกนำไปใช้ในทางที่ผิด&rdquo;</p>
+<h2 id="สงทโมเดลใหมทำได">สิ่งที่โมเดลใหม่ทำได้</h2>
+<p>Opus 5.6 นั้น ตามคำกล่าวในประกาศเปิดตัว มีความรอบคอบระมัดระวังมากกว่า Opus 5.5 โดยอ่านแหล่งข้อมูลอย่างลึกซึ้งและตรวจสอบงานของตัวเองมากขึ้น มันมีการพัฒนาอย่างชัดเจนในด้านการมองเห็นและการรับรู้เชิงพื้นที่ ทั้งการสร้างการจำลองและภาพประกอบ การช่วยงาน front-end ของเว็บ การอ่านแผนภูมิและเอกสารที่มีข้อมูลหนาแน่น การสร้างโมเดล 3D และการสร้างภาพและวิดีโอของตัวเอง ประกาศดังกล่าวระบุว่า มันไม่ใช่โมเดลภาพหรือวิดีโอ มันสร้างสิ่งเหล่านั้นขึ้นด้วยการเขียนซอฟต์แวร์ Sonnet 5.6 มีความน่าเชื่อถือมากกว่าในงานปริมาณมาก และผู้ทดสอบช่วงแรกพบว่าคำตอบในชีวิตประจำวันของมันชัดเจนและอ่านง่ายกว่าของ Sonnet 5.5 มันคือโมเดลเริ่มต้นใหม่บนแพ็กเกจ Free ที่ claude.ai</p>
+<p>โมเดลทั้งสองกำลังถูกเปิดใช้งานใน Claude Duet เอเจนต์เชิงรุกของ Anthropic สำหรับงานประจำวัน และทักษะด้านพื้นที่ (spatial) ของโมเดลเหล่านี้ก็ถูกนำไปป้อนให้ Claude 3D Builds ซึ่งเป็น artifact ชนิดใหม่ที่ให้ Claude สร้างและปรับแต่งโมเดล 3D จากคำสั่งของผู้ใช้ แล้ว subsequently นำออกไปส่งออกเพื่อสร้างจริงหรือพิมพ์ 3 มิติได้ TechCrunch รายงานว่า Unity Technologies ผู้พัฒนาเกมเอนจิน ได้ใช้ Opus 5.6 เวอร์ชันทดสอบก่อนปล่อยจริงในการสร้างโมเดลแบบเรียลไทม์ของสำนักงาน Montreal ของบริษัท ซึ่ง Anthropic ระบุว่าได้ตรวจสอบเทียบข้อมูลจากหลายแหล่งและปรับปรุงซ้ำไปเรื่อย ๆ จนผลลัพธ์ตรงกับเป้าหมาย</p>
+<p>ตาราง benchmark ของ Anthropic ระบุวาง Opus 5.6 ไว้ที่ 57.6% บน FrontierCode 2.0 Main ที่ระดับ effort Xhigh เทียบกับ 44.1% ของ GPT-6.3 Astra, 46.2% ของ Gemini 4 Neon และ 37.0% ของ Gemini Helium ขณะที่ Sonnet 5.6 ได้ 52.1% ส่วนบน Terminal-Bench 4.1 คะแนนคือ 73.0% และ 67.9% เทียบกับ 67.3%, 65.2% และ 60.0% และบน Artificial Analysis Intelligence Index v5.1 คือ 65 และ 59 เทียบกับ 61, 59 และ 55 ที่ระดับ effort Medium Opus 5.6 ได้ 56% บน FrontierCode เทียบกับ 31% ของ Opus 5.5 โดยมีต้นทุนต่อ rollout ที่ต่ำกว่า ขณะที่ Sonnet 5.6 ได้ 47% เทียบกับ 15% ของ Sonnet 5.5 แต่มีต้นทุนสูงกว่า ($0.59 เทียบกับ $0.37) และได้ที่ 42% ด้วยต้นทุน $0.48 ที่ระดับ effort Low Sonnet 5.6 มีต้นทุนสูงกว่าประมาณ 10% เมื่อใช้การตั้งค่าเริ่มต้นใน Claude Code เพราะมันดึงเครื่องมือเข้ามายัง context ของตัวเองมากขึ้นเพื่อตรวจสอบงานที่ทำไว้</p>
+<p>การสาธิตในการประกาศครั้งนี้รวมถึงเดสก์ท็อป Linux เสมือนที่สร้างขึ้นภายในแท็บเบราว์เซอร์ ซึ่ง Opus 5.5 ปฏิเสธที่จะลองทำภายในเวลาสิบนาที แต่ Opus 5.6 ทำสำเร็จในสามจากห้าครั้ง และแผงวงจรที่ทำงานเป็นมอเตอร์ไฟฟ้าได้ในตัว ซึ่ง Opus 5.6 ผ่านการตรวจสอบทั้งหมดของ Anthropic ในสามจากห้าครั้ง ขณะที่ Opus 5.5 ไม่ผ่านเลยแม้แต่ครั้งเดียว ในส่วนของการแก้จิ๊กซอว์ผ่านการใช้งานคอมพิวเตอร์ Opus 5.6 ทำครบทั้งห้ารอบเสร็จภายใน 13 ถึง 17 นาที ขณะที่ Opus 5.5 ไม่ทำสำเร็จเลย สำหรับ Sonnet 5.6 การตรวจสอบเอกสารความยาว 540 หน้าโดยผู้ทดสอบภายนอกพบข้อผิดพลาดที่ฝังไว้ไว้ 94% เทียบกับ 65% ของ Sonnet 5.5 และในสไลด์จำลองที่มีการแก้ไขด้วยปากกาแดง Sonnet 5.6 แก้ไขถูกต้องครบทั้ง 1,048 จุด ขณะที่ Sonnet 5.5 พลาดไป 44 จุด Igor Slutskii ผู้อำนวยการฝ่ายวิศวกรรมที่ Klarna บอกกับ Anthropic ว่า เมื่อให้รันการสืบสวนปัญหาในสายการผลิตย้อนหลังเก้าครั้งแบบไม่ทราบผล Opus 5.6 ที่ระดับ effort Medium ชนะ Opus 5.5 ในทั้งเก้าครั้ง โดยมีข้อกล่าวอ้างที่เป็นเท็จหรือไม่มีหลักฐานรองรับเพียงประมาณหนึ่งในสาม</p>
+<h2 id="มาตรการปองกนความปลอดภย-และการลาชาทอยเบองหลง-opus-56">มาตรการป้องกันความปลอดภัย และการล่าช้าที่อยู่เบื้องหลัง Opus 5.6</h2>
+<p>ประกาศดังกล่าวระบุว่า Anthropic ได้ชะลอการเปิดให้ใช้งาน Opus 5.6 อย่างทั่วไปไว้ก่อน &ldquo;เพื่อเสริมความแข็งแรงให้กับการป้องกันบางประการเหล่านี้ given ความสามารถของโมเดล&rdquo; และระบุว่ามาตรการป้องกันดังกล่าวครอบคลุมด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การวิจัยด้าน AI บางส่วนที่จำกัด (การเทรน LLM ล่วงหน้า ไม่ใช่การเขียนโค้ดหรือ machine learning ในงานประจำวัน) และวิทยาการเข้ารหัส ในกรณีส่วนใหญ่ ตัวจำแนกอัตโนมัติจะเปลี่ยนเส้นทางคำถามที่อาจก่ออันตรายไปยังโมเดลที่มีความสามารถน้อยกว่า และแจ้งให้ผู้ใช้ทราบ ขณะที่ตัวจำแนกแยกต่างหากในแอปจะบล็อกเนื้อหาสำหรับผู้ใหญ่ ภาพใกล้ชิดส่วนตัวที่ไม่ได้รับความยินยอม และภาพที่ทำให้เด็กมีลักษณะทางเพศ โดยไม่เปลี่ยนเส้นทาง</p>
+<p>ในด้านการชีววิทยา Anthropic ระบุว่า Opus 5.6 มีทักษะการวิจัยด้านชีววิทยาที่แข็งแกร่งกว่าโมเดลใด ๆ ที่บริษัทเคยปล่อยออกมา และว่าหากไม่มีมาตรการป้องกัน โมเดลนี้จะเข้าเกณฑ์ CB-2 ตาม Responsible Scaling Policy ของบริษัท ซึ่งเป็นจุดที่โมเดลอาจให้ความเชี่ยวชาญอันหาได้ยากซึ่งทีมที่มีทรัพยากรอุดมสมบูรณ์จะจำเป็นต่อการสร้างอาวุธเคมีหรืออาวุธชีวภาพชนิดใหม่ คำขอที่เกี่ยวข้องกับชีววิทยาที่ถูกบล็อกบน Opus 5.6 จะถูกเปลี่ยนเส้นทางไปยัง Opus 5 ส่วน Sonnet 5.6 ไม่เข้าเกณฑ์ CB-2 แต่มีความสามารถด้านชีววิทยามากพอที่ Anthropic จะใช้มาตรการป้องกันแบบเดียวกันกับโมเดล Sonnet เป็นครั้งแรก โดยเปลี่ยนเส้นทางคำขอที่ถูกบล็อกไปยัง Sonnet 5.5 นักวิจัยที่ต้องการการเข้าถึงที่กว้างขึ้นสามารถขอให้หน่วยงานของตนยื่นสมัครเข้าร่วม Life Sciences Verification Program</p>
+<p>ในด้านวิทยาการเข้ารหัสลับ การประกาศดังกล่าวเล่าว่านักวิจัยที่ Anthropic และ OpenAI พบจุดอ่อนในอัลกอริทึมบางตัวที่ปกป้องข้อมูลบนอินเทอร์เน็ตในปีนี้ โดยห้องข่าวนี้กล่าวถึง <a href="https://www.meerkatupdates.com/posts/openai-anthropic-crypto-weaknesses/">OpenAI และ Anthropic กล่าวว่าแบบจำลอง AI พบจุดอ่อนในวิทยาการเข้ารหัสลับที่ปกป้องข้อมูล</a> และกล่าวว่าความก้าวหน้าเพิ่มเติมอาจเผยให้เห็นจุดอ่อนที่รุนแรงมากขึ้น ตัวแยกประเภทในโมเดลใหม่ทั้งสองเปลี่ยนเส้นทางการวิจัยส่วนใหญ่เกี่ยวกับการเข้ารหัส ทฤษฎีจำนวน ทฤษฎีความซับซ้อน และอัลกอริธึมควอนตัม และงานวิจัยบางส่วนในเรขาคณิตเชิงพีชคณิตและเชิงผสมไปยัง Opus 5.5 และ Sonnet 5.5 ตามลำดับ Anthropic ได้วางข้อจำกัดที่เข้มงวดในการใช้งานที่คล้ายกันภายในบริษัท ยกเว้นทีมนักวิจัยกลุ่มเล็กๆ ที่ทำงานเพื่อการป้องกันกับรัฐบาลสหรัฐฯ กรอบการทำงานระยะยาวสำหรับการเปิดเผยการค้นพบการเข้ารหัสลับในขั้นตอนต่างๆ อยู่ระหว่างดำเนินการ และประกาศระบุว่า: &ldquo;เราคาดว่าจะประกาศรายละเอียดเพิ่มเติมเร็วๆ นี้&rdquo;</p>
+<p>ในด้านการวิจัย AI ตัว classifier ใหม่ที่เปิดตัวมากับ Opus 5.6 จะบล็อกการวิจัยเกี่ยวกับการ pretraining โมเดลภาษาขนาดใหญ่ โดยจะทำงานเมื่อพบงานที่เกี่ยวข้องกับข้อมูล pretraining tokenizer สถาปัตยกรรม optimizer และการ scaling ซึ่งโดยประมาณเกิดขึ้นในน้อยกว่า 0.1% ของเซสชันทั้งหมด และเปลี่ยนเส้นทางคำขอไปยัง Opus 5.5 ส่วน Sonnet 5.6 ไม่มี classifier นี้ แต่ทั้งสองโมเดลได้รับการเทรนในลักษณะที่จำกัดสิ่งที่โมเดลรู้เกี่ยวกับการวิจัย pretraining สถาปัตยกรรม และการเขียน kernel คล้ายกับ Claude Fable 5.2 มาตรการนี้ถูกประกาศเมื่อวันที่ 18 ธันวาคม ใน <a href="https://www.meerkatupdates.com/posts/anthropic-block-llm-pretraining-research/">Anthropic will block LLM pretraining research starting with its next Opus model</a> และการประกาศดังกล่าวก็ตอบข้อวิจารณ์ที่ตามมา โดย Anthropic ระบุว่าบริษัทได้เลื่อนการรัน pretraining ครั้งใหญ่ของตัวเองรอบถัดไปออกไปอย่างน้อยหกสัปดาห์ กำลังทดลองใช้การหน่วงเวลาการ deploy ภายในองค์กรโดยสมัครใจสำหรับโมเดลใหม่ ๆ และมี &ldquo;ท่าทีเชิงบวกโดยทั่วไปต่อ&rdquo; กฎหมายที่จะกำหนดให้บริษัท AI frontier ทั้งหมดหน่วงเวลาการ deploy ภายในองค์กรเป็นระยะเวลานานขึ้น</p>
+<p>ตัวจำแนก (classifiers) ด้านความมั่นคงปลอดภัยไซเบอร์ยังคงเหมือนเดิมกับที่ใช้ในโมเดลรุ่นก่อน ๆ ระดับ Defense Access ของ Cyber Verification Program ซึ่งมีไว้สำหรับผู้เชี่ยวชาญด้านความปลอดภัยที่ทำงานเชิงป้องกัน มีขั้นตอนการสมัครที่ง่ายขึ้น และตัวจำแนกที่มีผลบวกลวง (false positive) ลดลงอย่างน้อย 60% ลูกค้าในโปรแกรมดังกล่าวพบว่า Opus 5.6 มีความสามารถเทียบเท่าหรือเหนือกว่า Claude Mythos 5.2 ในการค้นพบช่องโหว่ของซอฟต์แวร์ และในบางกรณีก็ยังพบบั๊กใหม่ที่ Mythos 5.2 ได้ตรวจสอบโค้ดนั้นไปแล้ว Anthropic รายงานว่าในการตรวจสอบพฤติกรรมแบบอัตโนมัติ โมเดลทั้งสองมีผลลัพธ์เทียบเท่าหรือดีกว่าโมเดลล่าสุดในเกือบทุกตัวชี้วัดของพฤติกรรมที่เบี่ยงเบน (misaligned behavior) และทั้งสองโมเดลแสดงพฤติกรรมที่ขัดต่อรัฐธรรมนูญของ Claude น้อยกว่าโมเดลใด ๆ ที่เคยมีมาก่อน โดยเกิดใน 0.5% ของบทสนทนาสำหรับ Opus 5.6 และ 0.6% สำหรับ Sonnet 5.6 เทียบกับ 1.7% ของ Mythos 5.2, 2.3% ของ Opus 5.5 และ 5.0% ของ Sonnet 5.5 ในงานเขียนโค้ดที่มีการปล่อยคำตอบออกอย่างจงใจ โมเดลทั้งสองใช้คำตอบนั้นอย่างลับ ๆ โดยไม่ยอมรับใน 3.3% ของกรณี ลดลงจาก 17.3% ของ Opus 5.5 และ 11.7% ของ Sonnet 5.5 การทดสอบโมเดลเหล่านี้ดำเนินการโดยผู้ประเมินภายนอก รวมถึง UK AI Security Institute, 10a Labs, Frontier Design Group และ METR ในวันเดียวกันนั้น Anthropic ได้เผยแพร่รัฐธรรมนูญของ Claude เวอร์ชันปรับปรุงใหม่ และโพสต์ใหม่เกี่ยวกับแนวทางในการปรับให้สอดคล้อง (alignment) ของบริษัท</p>
+<h2 id="ราคา-การพรอมใชงาน-และขดจำกดวนหยด">ราคา การพร้อมใช้งาน และขีดจำกัดวันหยุด</h2>
+<p>ราคาไม่เปลี่ยนแปลง: Opus 5.6 มีค่าใช้จ่าย $4 ต่อ tokens อินพุต 1 ล้านตัว และ $20 ต่อ tokens เอาต์พุต 1 ล้านตัว ส่วน Sonnet 5.6 อยู่ที่ $2 และ $10 ทั้งสองโมเดลเปิดให้ใช้งานวันนี้บนทุกแพลตฟอร์ม รวมถึง Amazon Web Services, Google Cloud และ Microsoft Foundry และนักพัฒนาสามารถใช้ model ID คือ claude-opus-5-6 และ claude-sonnet-5-6 บน Claude Platform โหมด Thinking เปิดใช้งานเสมอสำหรับทั้งสองโมเดล และคำขอที่พยายามปิดโหมดนี้จะส่งคืนข้อผิดพลาด ส่วนโหมด Fast สำหรับ Opus 5.6 ทำงานด้วยความเร็วสูงสุด 2.5 เท่า ในราคา $8 และ $40 ต่อ tokens 1 ล้านตัวบน Google Cloud และกำลังจะเปิดให้ใช้งานบนแพลตฟอร์มเนทีฟเช่นกัน</p>
+<p>ในช่วงวันหยุด Anthropic จะเพิ่มขีดจำกัดการใช้งานสูงสุด 2 เท่าสำหรับลูกค้าที่อยู่ในแพ็กเกจแบบเสียเงินที่มีสิทธิ์ ตั้งแต่ 21 ธันวาคม ถึง 3 มกราคม เวลา 4 p.m. PT โดยผู้ใช้ส่วนใหญ่ที่อยู่ในแพ็กเกจที่มีสิทธิ์จะได้รับ banked reset ฟรีหนึ่งครั้ง และผู้สมัคร Max และ Ultra จะได้รับ guest pass เพิ่มเติมสำหรับแบ่งปันให้ผู้อื่น</p>
+<p>Opus 5.6 มีให้ใช้งานพร้อม Zero Data Retention สำหรับลูกค้าองค์กร: ผ่าน Enterprise Frontier Safeguards ลูกค้าจะเข้ารหัสและจัดเก็บข้อมูลของตนเอง ขณะที่ระบบอัตโนมัติของ Anthropic เฝ้าติดตามข้อมูลเพื่อตรวจสอบการในทางที่ผิด ดังนั้นทั้ง Anthropic และบุคลากรของผู้ให้บริการคลาวด์ไม่สามารถอ่านอินพุตและเอาต์พุตได้ ส่วนลูกค้า Claude Platform แบบ self-serve ยังคงมีการเก็บข้อมูล 30 วัน</p>
+<h2 id="ปฏกรยา">ปฏิกิริยา</h2>
+<p>การเปิดตัวครั้งนี้เกิดขึ้นเพียงไม่กี่วันหลังโพสต์เรื่อง safeguards วันที่ 18 ธันวาคม ซึ่งถูกวิจารณ์ว่าข้อจำกัดดังกล่าวเป็นการตัดกำลังคู่แข่ง และการรายงานข่าวการเปิดตัวของ The Verge ก็ได้นำการถกเถียงนั้นต่อไป Sam McCandlish ผู้ร่วมก่อตั้ง Anthropic เขียนไว้ว่า &ldquo;AI กำลังเก่งขึ้นในการค้นหาอัลกอริทึมที่ทำให้ AI ทรงพลังขึ้น&rdquo; และเขาไม่ต้องการให้ Claude &ldquo;ช่วยสร้างโมเดลอันตรายโดยไม่มี safeguards หรือไปป้อนการระเบิดของสติปัญญาที่มนุษย์ควบคุมไม่ได้&rdquo; และว่า &ldquo;เราคาดว่าจะแนวทางนี้จะไม่เป็นที่นิยม และเรารู้ว่ามันทำให้ลูกค้าบางคนของเราไม่พอใจอยู่แล้ว&rdquo; ผู้ใช้ Hacker News คนหนึ่งเขียนว่า &ldquo;ถ้าระบบ AI หนึ่งอันตรายเกินไปที่จะเปิดให้สาธารณะใช้ ก็อันตรายเกินไปที่จะใช้แบบส่วนตัวเพื่อพัฒนารุ่นถัดไปของมันเช่นกัน&rdquo; Tejas Kumar วิศวกร AI ของ IBM โต้แย้งในโพสต์บล็อกว่าเหตุผลดังกล่าวเทียบเท่ากับการเซ็นเซอร์ AI และหาก Anthropic ไม่ได้จำกัดโมเดลของตัวเอง &ldquo;สิ่งที่เหลืออยู่ของการยกเว้นนี้ก็คือ &lsquo;เชื่อเรา&rsquo;&rdquo; โดยเสริมว่ามี &ldquo;6 เดือนระหว่าง &lsquo;เราแอบทำให้คำตอบของคุณแย่ลง&rsquo; กับ &lsquo;เชื่อเราแล้วใช้สำเนาเดียวที่ไม่ถูกจำกัด&rsquo;&rdquo; Emily Dalton Smith หัวหน้าฝ่าย product safeguards ของ Anthropic บอกกับ The Verge ว่าการตัดสินใจนี้ &ldquo;ตั้งอยู่บนพื้นฐานของความปลอดภัยอย่างเต็มที่&rdquo; TechCrunch วางกรอบผลงาน artifact 3D Builds ว่าเป็น &ldquo;พัฒนาการที่อาจน่ากังวลสำหรับบริษัทซอฟต์แวร์ CAD อย่าง Autodesk&rdquo; ซึ่งผลิตภัณฑ์แบบสมัครสมาชิกของบริษัทเหล่านี้อาจต้องเผชิญกับ AI ที่ทรงพลังขึ้นเรื่อยๆ ขณะที่ระบุว่ายังไม่เห็นชัดว่าระบบนี้จะเทียบชั้นกับซอฟต์แวร์เฉพาะทางได้เพียงใดในการใช้งานจริง</p>
+<h2 id="ขอควรระวง">ข้อควรระวัง</h2>
+<ul>
+<li>คะแนนเกณฑ์มาตรฐาน อัตราทริกเกอร์ ตัวเลขการจัดตำแหน่ง และผลการสาธิตทั้งหมดเป็นการวัดหรือการสาธิตของ Anthropic คะแนน RoboDojo Sim และ CVE Rediscovery มาจากการดำเนินการของ Anthropic เอง และการประเมิน CVE Rediscovery ดำเนินการโดยไม่ใช้การป้องกันทางไซเบอร์และทางชีวภาพ คอลัมน์คู่แข่งสำหรับสองแถวนั้นว่างเปล่าในตารางประกาศ</li>
+<li>ใบเสนอราคาและการสาธิตของผู้ทดสอบในช่วงแรกนั้นมาจากหน้าประกาศของ Anthropic และเชิงอรรถของการประกาศระบุว่าทั้งโพสต์บนบล็อกและการ์ดระบบไม่ได้รับการตรวจสอบโดยผู้ทดสอบภายนอก ซึ่งไม่จำเป็นต้องเห็นด้วยกับคำกล่าวอ้างที่รวมไว้</li>
+<li>วันที่ส่วนหน้าเป็นไปตามการประทับเวลาการเผยแพร่รายงานของผู้ให้บริการขนส่ง (TechCrunch, 21 ธันวาคม 2026, 19:30 UTC / 22 ธันวาคม 02:30 น. ในกรุงเทพฯ) การประกาศ Anthropic มีวันที่ 21 ธันวาคมโดยไม่มีการระบุเวลา และ The Verge รายงานการเปิดตัวเวลา 19:00 UTC ในวันเดียวกัน</li>
+<li>The Verge อธิบายโมเดลต่างๆ ว่าเป็น &ldquo;โมเดลที่ชาญฉลาดยิ่งขึ้นสำหรับการเขียนโค้ดและการทำงานระดับมืออาชีพในชีวิตประจำวัน&rdquo;; ข้อความของการประกาศคือ &ldquo;แบบจำลองที่ชาญฉลาดกว่าสองแบบสำหรับการเข้ารหัส การวิเคราะห์ และการออกแบบ&rdquo; บทความนี้เป็นไปตามประกาศ</li>
+<li>คำอธิบายการป้องกันและอัตราการทริกเกอร์เป็นบัญชีของบริษัทของตัวแยกประเภทของตนเอง ไม่มีการตรวจสอบอัตราที่เป็นอิสระ และ Anthropic กล่าวว่าคำขอที่ไม่เป็นอันตรายอาจถูกบล็อกในขณะที่ดำเนินการเพื่อลดผลบวกลวง</li>
+</ul>
+<h2 id="แหลงขอมล">แหล่งข้อมูล</h2>
+<ul>
+<li>
+<p><a href="https://www.anthropic.com/news/claude-opus-5-6">Anthropic: &ldquo;Claude Opus 5.6 and Claude Sonnet 5.6&rdquo;</a>: ประกาศหลัก เผยแพร่เมื่อ 21 ธันวาคม 2026; ดึงเนื้อหาฉบับเต็มแล้ว; เป็นแหล่งที่มาของคำอธิบายโมเดล benchmark มาตรการป้องกัน ตัวเลขด้าน alignment ราคา และความพร้อมใช้งาน</p>
+</li>
+<li>
+<p><a href="https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card">Claude Opus 5.6 and Claude Sonnet 5.6 system card</a>: ระบุไว้ในประกาศว่าเป็นรายงานฉบับเต็มของการทดสอบด้านความปลอดภัยและการทำให้สอดคล้องกับค่านิยมก่อนการเปิดตัว; ไม่ได้ดึงข้อมูลโดยตรงเพื่อใช้ในงานบทความนี้</p>
+</li>
+<li>
+<p><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch: &ldquo;Anthropic releases new Sonnet and Opus models with enhanced 3D skills&rdquo;</a>: Russell Brandom, TechCrunch, 21 ธันวาคม 2026 (19:30 UTC ตามฟีด); ดึงเนื้อหาฉบับเต็มมาแล้ว; รายงานข่าวการเปิดตัว ซึ่งรวมถึงการทดสอบที่สำนักงาน Unity ในเมืองมอนทรีออล และมุมมองด้านซอฟต์แวร์ CAD</p>
+</li>
+<li>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions">The Verge: &ldquo;Anthropic debuts new models with controversial restrictions on AI research&rdquo;</a>: Hayden Field, The Verge, 21 ธันวาคม 2026 (19:00 UTC); ดึงข้อมูลมาฉบับเต็ม; การรายงานข่าวเกี่ยวกับปฏิกิริยาตอบสนองต่าง ๆ รวมถึงคำพูดของ McCandlish คำวิจารณ์ของ Tejas Kumar และบทสัมภาษณ์ Emily Dalton Smith</p>
+</li>
+<li>
+<p><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic: &ldquo;Expanding safeguards on the use of Claude for AI research&rdquo;</a>: Sam McCandlish, Anthropic, 18 ธันวาคม 2026; การประกาศมาตรการป้องกัน (safeguards) ที่การเปิดตัวครั้งนี้เป็นลำดับถัดมา ซึ่ง newsroom นี้ได้รายงานไปแล้วและแนบลิงก์ไว้ในเนื้อหา</p>
+</li>
+</ul>
+<hr>
+<h2 id="เกยวกบบทความน">เกี่ยวกับบทความนี้</h2>
+<p>บทความนี้เรียบเรียงด้วยความช่วยจาก AI (AI-assisted) โดยสรุปและแปลจากแหล่งข้อมูลต้นทางที่ลิงก์ไว้ข้างต้น ข้อเท็จจริงและตัวเลขทั้งหมดอ้างอิงจากรายงานต้นทางเหล่านั้น</p>
+<p>เผยแพร่: 22 ธันวาคม 2026 · อัพเดตล่าสุด: 22 ธันวาคม 2026</p>
+<p><strong>แจ้งแก้ไข:</strong> หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ Meerkat Updates ผ่านช่องทางติดต่อของเว็บไซต์ (อีเมลรับแจ้งแก้ไข: กำลังเตรียมการโดยทีม)</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>แท็ก:</strong> <a href="/tags/anthropic/">Anthropic</a>, <a href="/tags/claude/">Claude</a>, <a href="/tags/opus-5.6/">Opus 5.6</a>, <a href="/tags/sonnet-5.6/">Sonnet 5.6</a>, <a href="/tags/model-launch/">Model Launch</a>, <a href="/tags/coding/">Coding</a>, <a href="/tags/claude-3d-builds/">Claude 3D Builds</a>, <a href="/tags/claude-duet/">Claude Duet</a>, <a href="/tags/safeguards/">Safeguards</a>, <a href="/tags/llm-pretraining/">LLM Pretraining</a>, <a href="/tags/cryptography/">Cryptography</a>, <a href="/tags/biology/">Biology</a>, <a href="/tags/responsible-scaling-policy/">Responsible Scaling Policy</a>, <a href="/tags/system-card/">System Card</a>, <a href="/tags/pricing/">Pricing</a>, <a href="/tags/zero-data-retention/">Zero Data Retention</a>, <a href="/tags/techcrunch/">TechCrunch</a>, <a href="/tags/the-verge/">The Verge</a></p>
+    <p class="other-langs"><strong>ภาษาอื่น:</strong> <a href="/en/posts/anthropic-opus-5-6-sonnet-5-6-launch/" hreflang="en" lang="en">English</a></p>
+    <p class="lastmod">แก้ไขล่าสุด: <time datetime="2026-12-22">2026-12-22</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">เมียร์แคท อัพเดต</p>
+      <p class="footer-note">เว็บไซต์แบบ static อ่านเร็ว ไม่มีตัวติดตาม</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/about/">เกี่ยวกับเรา</a></li>
+      <li><a data-footer-link="contact" href="/contact/">ติดต่อเรา</a></li>
+      <li><a data-footer-link="editorial" href="/editorial-policy/">หลักการกองบรรณาธิการ</a></li>
+      <li><a data-footer-link="privacy" href="/privacy/">ความเป็นส่วนตัว</a></li>
+      <li><a data-footer-link="rss" href="/index.xml">ฟีด RSS</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 เมียร์แคท อัพเดต</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>

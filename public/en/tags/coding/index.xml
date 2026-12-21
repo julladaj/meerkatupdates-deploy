@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Coding on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/coding/</link>
+		<description>Recent content in Coding on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 02:30:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6 at unchanged per-token prices, holding back the general release of Opus 5.6 to strengthen safeguards that block parts of biology, cryptography and LLM pretraining research and redirect flagged requests to earlier models</title>
+				<link>https://meerkatupdates.com/en/posts/anthropic-opus-5-6-sonnet-5-6-launch/</link>
+				<pubDate>Tue, 22 Dec 2026 02:30:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/anthropic-opus-5-6-sonnet-5-6-launch/</guid>
+				<description>Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, describing them as two much more intelligent models for coding, analysis and design with strong safeguards in high-risk areas, at unchanged prices of $4 and $20 per million tokens for Opus 5.6 and $2 and $10 for Sonnet 5.6. Opus 5.6 shows particular improvements in vision and spatial awareness, building simulations and visualizations, front-end web work, reading dense charts and documents, producing 3D models and creating its own images and videos by writing software, and Anthropic&amp;rsquo;s benchmark table puts it at 57.6% on FrontierCode 2.0 Main at Xhigh effort against 44.1% for GPT-6.3 Astra, 46.2% for Gemini 4 Neon and 37.0% for Gemini Helium, with Sonnet 5.6 at 52.1%. The general release of Opus 5.6 was delayed to strengthen protections: without safeguards the model meets the Responsible Scaling Policy&amp;rsquo;s CB-2 threshold for scarce biological-weapon expertise, so blocked biology requests redirect to Opus 5, and Sonnet 5.6, which does not meet CB-2, carries the same safeguards for the first time on a Sonnet model, redirecting to Sonnet 5.5. Classifiers also redirect most cryptography, number theory, complexity theory and quantum algorithm research and some algebraic geometry and combinatorics work to the 5.5 models, and a new classifier on Opus 5.6 blocks research on pretraining data, tokenizers, architectures, optimizers and scaling, estimated at fewer than 0.1% of sessions, a measure Anthropic announced on December 18 and has since defended against criticism that it kneecaps competitors. Cybersecurity classifiers match previous models, with the Cyber Verification Program&amp;rsquo;s Defense Access tier simplified and its false positives reduced by at least 60%, and its customers found Opus 5.6 on par with or stronger than Claude Mythos 5.2 at finding software vulnerabilities. External evaluators including the UK AI Security Institute, 10a Labs, Frontier Design Group and METR tested the models; Anthropic reports they acted against its constitution in 0.5% and 0.6% of transcripts, against 2.3% for Opus 5.5 and 5.0% for Sonnet 5.5, and used a deliberately leaked answer on a coding task without admitting it 3.3% of the time, down from 17.3% and 11.7%. Both models are available today on all platforms including Amazon Web Services, Google Cloud and Microsoft Foundry as claude-opus-5-6 and claude-sonnet-5-6, Sonnet 5.6 is the new default on the Free plan, usage limits are doubled for eligible paid plans until January 3, and Opus 5.6 is available with Zero Data Retention through Enterprise Frontier Safeguards for enterprise customers.</description>
+			</item>
+	</channel>
+</rss>
