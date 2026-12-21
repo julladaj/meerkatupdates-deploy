@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม · เมียร์แคท อัพเดต</title><meta name="description" content="OpenAI ได้เผยแพร่โพสต์เมื่อวันที่ 21 ธันวาคม 2026 อธิบายถึงเกมสองเกมที่บริษัทสร้างขึ้นด้วย GPT-Ada โมเดลแรกที่ถูกเปิดให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท ภายในเวลาสองสัปดาห์ ได้แก่ CRITTERZ เกมที่เล่นได้ซึ่งดัดแปลงจากภาพยนตร์แอนิเมชันที่กำลังจะวางจำหน่ายของ Native Foreign และ Amersia โดยสร้างขึ้นมาใหม่ใน Unreal Engine จากฟุตเทจและ concept art ของการผลิตเรื่องนั้น และเปิดให้ดาวน์โหลดในฐานะ research preview สำหรับ Mac และ Windows กับ Bite Size Town เกมต้นฉบับที่พัฒนาใน Unreal Engine 5.9 หลังจากผู้เชี่ยวชาญที่ Epic Games ได้แบ่งปันวิธีการทำงานของพวกเขาในการพัฒนาเกมระดับ AAA ซึ่งผู้เล่นจะเริ่มต้นในฐานะที่หนีบกระดาษที่กัดกินชิ้นส่วนของวัตถุไม้แล้วค่อย ๆ โตขึ้น โดย OpenAI ระบุว่า GPT-Ada สร้างเป็ดไม้ที่แตกออกเป็นชิ้นใหญ่ 16 ชิ้น และเศษชิ้นเล็ก 37 ชิ้น โดยมีลายไม้ต่อเนื่องกันภายในเวลาสี่ชั่วโมง ซึ่งเป็นงานที่บริษัทประเมินว่าโดยปกติอาจต้องใช้ศิลปินเวลาถึงหนึ่งสัปดาห์เต็ม และได้นำรายละเอียดในระดับเดียวกันนั้นไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันอีกประมาณ 600 ชิ้น">
+
+<link rel="canonical" href="https://meerkatupdates.com/posts/openai-gpt-ada-game-development/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/openai-gpt-ada-game-development/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/openai-gpt-ada-game-development/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="เมียร์แคท อัพเดต">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม">
+<meta property="og:description" content="OpenAI ได้เผยแพร่โพสต์เมื่อวันที่ 21 ธันวาคม 2026 อธิบายถึงเกมสองเกมที่บริษัทสร้างขึ้นด้วย GPT-Ada โมเดลแรกที่ถูกเปิดให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท ภายในเวลาสองสัปดาห์ ได้แก่ CRITTERZ เกมที่เล่นได้ซึ่งดัดแปลงจากภาพยนตร์แอนิเมชันที่กำลังจะวางจำหน่ายของ Native Foreign และ Amersia โดยสร้างขึ้นมาใหม่ใน Unreal Engine จากฟุตเทจและ concept art ของการผลิตเรื่องนั้น และเปิดให้ดาวน์โหลดในฐานะ research preview สำหรับ Mac และ Windows กับ Bite Size Town เกมต้นฉบับที่พัฒนาใน Unreal Engine 5.9 หลังจากผู้เชี่ยวชาญที่ Epic Games ได้แบ่งปันวิธีการทำงานของพวกเขาในการพัฒนาเกมระดับ AAA ซึ่งผู้เล่นจะเริ่มต้นในฐานะที่หนีบกระดาษที่กัดกินชิ้นส่วนของวัตถุไม้แล้วค่อย ๆ โตขึ้น โดย OpenAI ระบุว่า GPT-Ada สร้างเป็ดไม้ที่แตกออกเป็นชิ้นใหญ่ 16 ชิ้น และเศษชิ้นเล็ก 37 ชิ้น โดยมีลายไม้ต่อเนื่องกันภายในเวลาสี่ชั่วโมง ซึ่งเป็นงานที่บริษัทประเมินว่าโดยปกติอาจต้องใช้ศิลปินเวลาถึงหนึ่งสัปดาห์เต็ม และได้นำรายละเอียดในระดับเดียวกันนั้นไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันอีกประมาณ 600 ชิ้น">
+<meta property="og:url" content="https://meerkatupdates.com/posts/openai-gpt-ada-game-development/">
+<meta property="og:locale" content="th"><meta property="og:image" content="https://meerkatupdates.com/images/openai-gpt-ada-game-development-480_hu_fa9afdb159d678c2.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม">
+<meta name="twitter:description" content="OpenAI ได้เผยแพร่โพสต์เมื่อวันที่ 21 ธันวาคม 2026 อธิบายถึงเกมสองเกมที่บริษัทสร้างขึ้นด้วย GPT-Ada โมเดลแรกที่ถูกเปิดให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท ภายในเวลาสองสัปดาห์ ได้แก่ CRITTERZ เกมที่เล่นได้ซึ่งดัดแปลงจากภาพยนตร์แอนิเมชันที่กำลังจะวางจำหน่ายของ Native Foreign และ Amersia โดยสร้างขึ้นมาใหม่ใน Unreal Engine จากฟุตเทจและ concept art ของการผลิตเรื่องนั้น และเปิดให้ดาวน์โหลดในฐานะ research preview สำหรับ Mac และ Windows กับ Bite Size Town เกมต้นฉบับที่พัฒนาใน Unreal Engine 5.9 หลังจากผู้เชี่ยวชาญที่ Epic Games ได้แบ่งปันวิธีการทำงานของพวกเขาในการพัฒนาเกมระดับ AAA ซึ่งผู้เล่นจะเริ่มต้นในฐานะที่หนีบกระดาษที่กัดกินชิ้นส่วนของวัตถุไม้แล้วค่อย ๆ โตขึ้น โดย OpenAI ระบุว่า GPT-Ada สร้างเป็ดไม้ที่แตกออกเป็นชิ้นใหญ่ 16 ชิ้น และเศษชิ้นเล็ก 37 ชิ้น โดยมีลายไม้ต่อเนื่องกันภายในเวลาสี่ชั่วโมง ซึ่งเป็นงานที่บริษัทประเมินว่าโดยปกติอาจต้องใช้ศิลปินเวลาถึงหนึ่งสัปดาห์เต็ม และได้นำรายละเอียดในระดับเดียวกันนั้นไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันอีกประมาณ 600 ชิ้น">
+<meta property="article:published_time" content="2026-12-21T12:44:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-21T12:44:00&#43;07:00">
+<meta property="article:section" content="เกมส์">
+<meta property="article:tag" content="OpenAI">
+<meta property="article:tag" content="GPT-Ada">
+<meta property="article:tag" content="Voyager">
+<meta property="article:tag" content="CRITTERZ">
+<meta property="article:tag" content="Bite Size Town">
+<meta property="article:tag" content="Unreal Engine">
+<meta property="article:tag" content="Unreal Engine 5.9">
+<meta property="article:tag" content="Epic Games">
+<meta property="article:tag" content="Unity">
+<meta property="article:tag" content="Native Foreign">
+<meta property="article:tag" content="Amersia">
+<meta property="article:tag" content="Codex">
+<meta property="article:tag" content="ChatGPT Images">
+<meta property="article:tag" content="Chaos Physics">
+<meta property="article:tag" content="Geometry Collection">
+<meta property="article:tag" content="Game Development">
+<meta property="article:tag" content="3D Assets">
+<meta property="article:tag" content="Destruction">
+<meta property="article:tag" content="Fracture">
+<meta property="article:tag" content="Animated Film">
+<meta property="article:tag" content="Research Preview">
+<meta property="article:tag" content="Daniel Vogel">
+<meta property="article:tag" content="Felix Thé">
+<meta property="article:tag" content="James Richardson">
+<meta property="article:tag" content="Nik Kleverov">
+<meta property="article:tag" content="Skye"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["เกมส์"],"author":{"@type":"Organization","name":"เมียร์แคท อัพเดต"},"dateModified":"2026-12-21T12:44:00+07:00","datePublished":"2026-12-21T12:44:00+07:00","description":"OpenAI ได้เผยแพร่โพสต์เมื่อวันที่ 21 ธันวาคม 2026 อธิบายถึงเกมสองเกมที่บริษัทสร้างขึ้นด้วย GPT-Ada โมเดลแรกที่ถูกเปิดให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท ภายในเวลาสองสัปดาห์ ได้แก่ CRITTERZ เกมที่เล่นได้ซึ่งดัดแปลงจากภาพยนตร์แอนิเมชันที่กำลังจะวางจำหน่ายของ Native Foreign และ Amersia โดยสร้างขึ้นมาใหม่ใน Unreal Engine จากฟุตเทจและ concept art ของการผลิตเรื่องนั้น และเปิดให้ดาวน์โหลดในฐานะ research preview สำหรับ Mac และ Windows กับ Bite Size Town เกมต้นฉบับที่พัฒนาใน Unreal Engine 5.9 หลังจากผู้เชี่ยวชาญที่ Epic Games ได้แบ่งปันวิธีการทำงานของพวกเขาในการพัฒนาเกมระดับ AAA ซึ่งผู้เล่นจะเริ่มต้นในฐานะที่หนีบกระดาษที่กัดกินชิ้นส่วนของวัตถุไม้แล้วค่อย ๆ โตขึ้น โดย OpenAI ระบุว่า GPT-Ada สร้างเป็ดไม้ที่แตกออกเป็นชิ้นใหญ่ 16 ชิ้น และเศษชิ้นเล็ก 37 ชิ้น โดยมีลายไม้ต่อเนื่องกันภายในเวลาสี่ชั่วโมง ซึ่งเป็นงานที่บริษัทประเมินว่าโดยปกติอาจต้องใช้ศิลปินเวลาถึงหนึ่งสัปดาห์เต็ม และได้นำรายละเอียดในระดับเดียวกันนั้นไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันอีกประมาณ 600 ชิ้น","headline":"OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม","image":["https://meerkatupdates.com/images/openai-gpt-ada-game-development-480_hu_fa9afdb159d678c2.webp"],"inLanguage":"th","mainEntityOfPage":{"@id":"https://meerkatupdates.com/posts/openai-gpt-ada-game-development/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"เมียร์แคท อัพเดต"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">เมียร์แคท อัพเดต</span>
+    </a>
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <a href="/">หน้าแรก</a><a href="/categories/ai/">AI</a><a href="/categories/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5/">เทคโนโลยี</a><a href="/categories/%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AA%E0%B9%8C/">เกมส์</a><a href="/contact/">ติดต่อเรา</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/" method="get"
+            data-search-index="/index.json" data-no-results="ไม่พบบทความ">
+        <label class="visually-hidden" for="search-input">ค้นหา</label>
+        <input id="search-input" name="q" type="search" placeholder="ค้นหาข่าว"
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="ค้นหา">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="สลับโหมด">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="ภาษา"><span aria-current="true" lang="th">ไทย</span><a href="/en/posts/openai-gpt-ada-game-development/" hreflang="en" lang="en">English</a></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b3" data-part="badge" href="/categories/%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AA%E0%B9%8C/">เกมส์</a><time datetime="2026-12-21">21 ธันวาคม 2569</time><span data-part="read-time">อ่าน 31 นาที</span></p>
+    <h1>OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม</h1>
+    <p class="lede">OpenAI ได้เผยแพร่โพสต์เมื่อวันที่ 21 ธันวาคม 2026 อธิบายถึงเกมสองเกมที่บริษัทสร้างขึ้นด้วย GPT-Ada โมเดลแรกที่ถูกเปิดให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท ภายในเวลาสองสัปดาห์ ได้แก่ CRITTERZ เกมที่เล่นได้ซึ่งดัดแปลงจากภาพยนตร์แอนิเมชันที่กำลังจะวางจำหน่ายของ Native Foreign และ Amersia โดยสร้างขึ้นมาใหม่ใน Unreal Engine จากฟุตเทจและ concept art ของการผลิตเรื่องนั้น และเปิดให้ดาวน์โหลดในฐานะ research preview สำหรับ Mac และ Windows กับ Bite Size Town เกมต้นฉบับที่พัฒนาใน Unreal Engine 5.9 หลังจากผู้เชี่ยวชาญที่ Epic Games ได้แบ่งปันวิธีการทำงานของพวกเขาในการพัฒนาเกมระดับ AAA ซึ่งผู้เล่นจะเริ่มต้นในฐานะที่หนีบกระดาษที่กัดกินชิ้นส่วนของวัตถุไม้แล้วค่อย ๆ โตขึ้น โดย OpenAI ระบุว่า GPT-Ada สร้างเป็ดไม้ที่แตกออกเป็นชิ้นใหญ่ 16 ชิ้น และเศษชิ้นเล็ก 37 ชิ้น โดยมีลายไม้ต่อเนื่องกันภายในเวลาสี่ชั่วโมง ซึ่งเป็นงานที่บริษัทประเมินว่าโดยปกติอาจต้องใช้ศิลปินเวลาถึงหนึ่งสัปดาห์เต็ม และได้นำรายละเอียดในระดับเดียวกันนั้นไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันอีกประมาณ 600 ชิ้น</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/openai-gpt-ada-game-development-480_hu_170f2350586a32c4.webp"
+  srcset="/images/openai-gpt-ada-game-development-480_hu_170f2350586a32c4.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="OpenAI ระบุว่าบริษัทใช้ GPT-Ada โมเดลแรกที่มีให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท เพื่อสร้างเกมสองเกมภายในเวลาสองสัปดาห์ ได้แก่ เวอร์ชันที่เล่นได้จริงของภาพยนตร์แอนิเมชัน CRITTERZ ที่สร้างขึ้นใหม่จากฟุตเทจและ concept art ของการผลิต ซึ่งตอนนี้สามารถดาวน์โหลดได้ในสถานะ research preview และ Bite Size Town เกมแนวทำลายล้างต้นฉบับใหม่ที่สร้างบน Unreal Engine 5.9 ซึ่งวัตถุที่แตกหักได้หลายร้อยชิ้น โดยแต่ละชิ้นถูกโมเดลแยกส่วนกัน ถูกสร้างขึ้นและทำแอนิเมชันเสร็จภายในเวลาไม่กี่ชั่วโมงแทนที่จะเป็นหลายวัน ขณะที่โพสต์ของบริษัทยังใส่คำกล่าวของผู้บริหารจาก Unity และ Epic Games ไว้ด้วยว่าโมเดลเหล่านี้มีความหมายอย่างไรต่อการพัฒนาเกม"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">ภาพประกอบข่าว: ภาพประกอบข่าวจาก OpenAI: ภาพต้นฉบับจากหน้าประกาศของแหล่งข่าว</span><span class="ic-line" data-part="ic-credit">เครดิตภาพ: ภาพต้นฉบับ: ภาพประกอบในหน้าประกาศของ OpenAI (images.ctfassets.net); ดัดแปลงโดย meerkatupdates เพียงย่อขนาดและครอปตามเลย์เอาต์; license: ไม่ระบุโดยแหล่งภาพ ภาพลิขสิทธิ์เป็นของ OpenAI</span><span class="ic-line" data-part="ic-terms">การใช้ภาพ: ใช้ประกอบข่าวโดยระบุเครดิต ไม่สื่อถึงการรับรองหรือความสัมพันธ์กับใคร ชื่อบริษัท โลโก้ และชื่อผลิตภัณฑ์เป็นเครื่องหมายการค้าของเจ้าของที่ระบุ</span><span class="ic-line" data-part="ic-made">ภาพปกสร้างโดย: ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ OpenAI ไม่เปลี่ยนเนื้อหาภาพ</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://openai.com/index/next-generation-game-development/" rel="noopener">ที่มาภาพ</a> · <a data-part="ic-terms-link" href="/usage-terms/">ดูเงื่อนไขการใช้งาน</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>OpenAI เผยว่าบริษัทใช้ GPT-Ada โมเดลแรกที่ได้รับเปิดให้ใช้งานผ่านโปรแกรม Voyager ของบริษัท ในการสร้างเกมสองเกมภายในเวลาเพียงสองสัปดาห์ ตามโพสต์ของบริษัทที่เผยแพร่เมื่อวันที่ 21 ธันวาคม 2026 นั่นคือ เวอร์ชันที่เล่นได้ของภาพยนตร์แอนิเมชันเรื่อง CRITTERZ ที่กำลังจะเข้าฉาย ซึ่งตอนนี้ดาวน์โหลดได้ในฐานะ research preview และ Bite Size Town เกมทำลายล้างที่พัฒนาขึ้นใหม่ทั้งหมดใน Unreal Engine 5.9 หลังจากผู้เชี่ยวชาญที่ Epic Games ได้แชร์ว่าพวกเขาเข้าสู่งานพัฒนาเกม AAA อย่างไร โพสต์ดังกล่าวคือการจัดแสดงความสามารถของ OpenAI ว่า GPT-Ada ช่วยอะไรได้บ้างสำหรับนักพัฒนาเกมและสตูดิโอแอนิเมชัน ซึ่งบริษัทระบุว่าตอนนี้สามารถทดสอบไอเดียได้มากขึ้นในเวลาที่น้อยลง รับมือกับโปรเจกต์ที่ท้าทายมากขึ้น และใช้เวลาไปกับการปรับให้เกมสนุกในการเล่นได้มากขึ้น</p>
+<h2 id="critterz-เกาะของภาพยนตร-สการเปนเกม">CRITTERZ: เกาะของภาพยนตร์ สู่การเป็นเกม</h2>
+<p>Native Foreign สตูดิโอเบื้องหลังแอนิเมชันสั้น CRITTERZ กำลังพัฒนาแอนิเมชันความยาวเต็มเรื่องร่วมกับ Amersia โดยทำงานร่วมกับทีมผู้สร้าง ทีมเล็ก ๆ ที่ OpenAI ได้ใช้ฟุตเทจและ concept art จากการสร้างจริงมาสร้างเกาะในเรื่องขึ้นใหม่ใน Unreal Engine ด้วย GPT-Ada การดัดแปลงภาพยนตร์แอนิเมชันให้เป็นเกมนั้นต้องสร้างโลกที่ผู้เล่นสามารถสำรวจได้จากทุกมุม และตัวละครที่ตอบสนองต่อสถานการณ์ที่ทีมผู้สร้างไม่เคยทำแอนิเมชันไว้ OpenAI ระบุว่าความก้าวหน้าของ GPT-Ada ด้านความเข้าใจวิดีโอ การสร้างโมเดล 3D และแอนิเมชันช่วยให้งานดังกล่าวเป็นไปได้ โดยยังคงสไตล์ภาพและบุคลิกของภาพยนตร์ต้นฉบับไว้</p>
+<p>ทีมงานต้องการให้ผู้เล่นจดจำ Skye ตัวละครหลักของภาพยนตร์ได้ตั้งแต่ก้าวแรก ๆ ของเธอ จากคลิปในภาพยนตร์และ concept art แบบ 2D GPT-Ada สามารถระบุจังหวะการเคลื่อนไหวของ Skye และรายละเอียดอันละเอียดอ่อนของท่าทางเธอ แล้วใช้ความเข้าใจนั้นในการสร้างตัวละคร 3D ที่สามารถเล่นได้ โดยสร้าง geometry, textures, materials และ animations ที่กำหนดรูปลักษณ์และการเคลื่อนไหวของเธอ จากนั้นโมเดลจะนำการเคลื่อนไหวเหล่านั้นมาใช้สร้างภาพเคลื่อนไหวให้ Skye ในสถานการณ์ที่ไม่เคยปรากฏในภาพยนตร์เลย เช่น ตอนเธอปีนออกจากการสระน้ำ เธอจะสะบัดตัวให้แห้งในลักษณะที่สอดคล้องกับวิธีที่เธอเคลื่อนไหวบนหน้าจอ เพื่อให้ศิลปินควบคุมสีหน้าของเธอได้ละเอียดขึ้น ทีมงานจึงใช้ Codex สร้างเครื่องมือเฉพาะที่ชื่อว่า Character Studio ซึ่งศิลปินสามารถปรับคิ้ว เปลือกตา และปากของ Skye แยกจากกัน และทดลองกับสีหน้าแบบเดียวกันในหลายเวอร์ชัน</p>
+<p>GPT-Ada ยังสร้างภูมิทัศน์ของเกาะและระบบที่กำกับวิธีที่ผู้เล่นมีปฏิสัมพันธ์กับเกาะนั้นด้วยตัวมันเอง โดยขึ้นรูปสันเขา สร้างรากต้นไม้ที่คดเคี้ยว และโปรยเฟิร์นไปตามเส้นทางเดิน สร้าง meshes และ textures เขียน shaders ที่ทำให้หญ้าโค้งงอเมื่อ Skye เดินผ่าน และเพิ่มแสงสะท้อนที่กระเพื่อมเป็นระลอกไปทั่วทะเลสาบ มันยังนำฟิสิกส์ที่ควบคุมร่อนบินของ Skye มาใช้งาน โดยคำนึงถึงว่าลมและแรงโน้มถ่วงส่งผลต่อการบินของเธอในความเร็วต่าง ๆ อย่างไร เนื่องจากโมเดลนี้ทำงานขนานกันข้ามสาขางานเหล่านี้ ทีมจึงสามารถทดลอง gameplay ได้ในขณะที่เกาะยังกำลังก่อร่างรูปทรงอยู่</p>
+<p>สำหรับเนื้อเรื่อง ภารกิจหลักจะพา Skye พากายไปบนแพลตฟอร์มที่แตกหักหลังน้ำตก ในถ้ำแมงมุม และตามกำแพงรากไม้ ทีมใช้ GPT-Ada ใน Codex สร้างเครื่องมือเฉพาะขึ้นอีกตัวหนึ่ง ซึ่งช่วยให้พวกเขาวางแผนการผจญภัยของ Skye บนแผนที่ 3D วางตัวละคร เขียนบทสนทนาของพวกเขา และวาดเส้นทางจากหนึ่งความท้าทายไปยังอีกความท้าทาย และโมเดลก็แปลงคำสั่งเหล่านั้นให้กลายเป็นภารกิจที่เล่นได้ OpenAI ระบุว่า ภายในเวลาหนึ่งชั่วโมงหลังจากส่งแผนที่และรายละเอียดประกอบให้โมเดล ทีมก็กำลังเล่นเกมนี้แล้ว ทีมเล็กของ OpenAI สร้างเกม prototype นี้ให้เสร็จภายในเวลาประมาณสองสัปดาห์ โดยทำงานร่วมกับทีมผู้สร้างภาพยนตร์สำหรับสตูดิโอภาพยนตร์ OpenAI ระบุว่าสิ่งนี้เปิดโอกาสใหม่ คือการพัฒนาเกมไปพร้อม ๆ กับภาพยนตร์ แทนที่จะดัดแปลงเป็นเกมหลังจากที่ภาพยนตร์เสร็จสมบูรณ์แล้วเท่านั้น โดยทั้งสองโปรเจกต์จะหล่อหลอมและชี้ทางให้กันและกัน ในขณะที่ตัวละคร เนื้อเรื่อง และโลกของทั้งสองพัฒนาไป</p>
+<p>เกม CRITTERZ สามารถดาวน์โหลดได้สำหรับ Mac และ Windows ในสถานะ research preview ขนาดประมาณ 1.8 GB โดย OpenAI ระบุว่าประสิทธิภาพการทำงานอาจแตกต่างกันไป และเกมอาจไม่สามารถทำงานได้บนอุปกรณ์ทุกเครื่อง</p>
+<h2 id="bite-size-town-โลกทคณกดได">Bite Size Town: โลกที่คุณกัดได้</h2>
+<p>สำหรับโปรเจกต์ที่สอง ทีมงานต้องการดูว่า GPT-Ada จะพาทีมเล็ก ๆ ที่กำลังสร้างเกมขึ้นมาใหม่ตั้งแต่ต้นใน Unreal Engine 5.9 ซอฟต์แวร์ 3D แบบเรียลไทม์ของ Epic Games ไปได้อย่างไกลเพียงใด เพื่อทำความเข้าใจความท้าทายทั้งด้านเทคนิคและด้านความคิดสร้างสรรค์ของการพัฒนาเกมระดับ AAA OpenAI จึงหันไปขอความเชี่ยวชาญจากทีมของ Epic: ผู้เชี่ยวชาญในหลายด้าน ทั้ง art, technical design, gameplay, การวางแสง, ฟิสิกส์ และการเรนเดอร์ ได้เล่าว่าพวกเขาเข้าจัดการกับความท้าทายเหล่านี้อย่างไร และใช้ AI ในงานของพวกเขาอยู่แล้วตรงจุดใด และ OpenAI ระบุว่าสิ่งที่ได้เรียนรู้ไปนั้นช่วยยกระดับความสามารถของโมเดลในด้านพัฒนาเกมได้</p>
+<p>โปรเจกต์นี้เริ่มต้นโดยไม่ได้คิดเรื่องเนื้อเรื่อง ตัวละคร หรือแนวเกมไว้เลย ทีมใช้สัปดาห์แรกเหมือนกับการทำ game jam โดยร่างไอเดียต่าง ๆ และสร้าง concept art ช่วงแรกด้วย ChatGPT Images 2.6 ก่อนหน้านี้ หากมีไอเดียที่น่าสนใจสองอย่างเกิดขึ้นจากการระดมสมอง ทีมอาจต้องใช้เวลาหลายสัปดาห์ในการสร้าง prototype ของอย่างใดอย่างหนึ่งขึ้นมาก่อนจะรู้ว่ามันสนุกหรือไม่ แต่ด้วย GPT-Ada ใน Codex ทีมสามารถลองเล่นเวอร์ชันแรกเริ่มของทั้งสองอย่างได้ในบ่ายเดียว หลังทดสอบ prototype ไปหลายสิบแบบ ทีมก็เลือก Bite Size Town: ผู้เล่นเริ่มต้นเป็น ที่หนีบกระดาษ ที่เล็กพอจะกัดคำใหญ่จากแอปเปิลไม้ได้ แล้วค่อย ๆ โตขึ้นจนบ้านที่กำลังสำรวจอยู่พอดีกับปากของมัน</p>
+<p>ความท้าทายหลักคือทำให้การกัดแต่ละครั้งดูสมจริงเมื่อผู้เล่นมีขนาดใหญ่ขึ้น ซึ่งหมายถึงการต้องสร้างวัตถุหลายร้อยชิ้นที่สามารถแตกออกได้ในสเกลที่แตกต่างกัน ตั้งแต่การกัดเล็ก ๆ จากท่อนไม้ไปจนถึงบ้านทั้งหลังที่แยกออกเป็นสองส่วน ยกตัวอย่างหมวกและเป็ดไม้ในตัวอย่างที่โพสต์อ้างถึง: การสร้างวัตถุที่มีรายละเอียดระดับนี้อาจใช้เวลาของศิลปินหลายวัน , โพสต์ระบุไว้ที่จุดหนึ่งว่าหลายวัน และอีกจุดหนึ่งว่าถึงหนึ่งสัปดาห์เต็ม ๆ แต่การทำงานร่วมกับ GPT-Ada ใน Codex ทีมสามารถสร้างและทำ animation ให้มันได้ภายในสี่ชั่วโมง เพื่อจำลองว่าวัตถุไม้จะแตกออกอย่างไร GPT-Ada ต้องให้เหตุผลเกี่ยวกับโครงสร้างภายในของมัน โดยเศษแต่ละชิ้นต้องมีรูปทรง texture และคุณสมบัติของ material ที่เหมาะสม รวมถึงบนพื้นผิวที่มองไม่เห็นจนกว่าวัตถุจะแตกออก เมื่อได้รับแบบอ้างอิงในการออกแบบ GPT-Ada ได้สร้างโมเดล 3D ของเป็ดพร้อมกับชิ้นก้อนใหญ่ 16 ชิ้น และเศษเล็ก 37 ชิ้น สร้าง mesh และ textures สำหรับแต่ละชิ้น กำหนดวิธีนำพวกมันไปใช้กับ geometry พื้นฐาน และตรวจสอบงานของตัวเองเพื่อแก้ไขส่วนที่ไม่สอดคล้องกัน มันแมปลายไม้ไปทั่วหลายสิบชิ้นที่ถูกโมเดลแยกกันเป็น ๆ ที ๆ เพื่อให้ลายบนเศษชิ้นหนึ่งต่อเนื่องจากจุดที่ลายบนชิ้นก่อนหน้าสิ้นสุดลง และคำนึงถึงว่าแสงสะท้อนจากพื้นผิวสองด้านของเศษชิ้นเดียวกันแตกต่างกันอย่างไร เพื่อให้ชิ้นส่วนต่าง ๆ ดูเหมือนมาจากท่อนไม้ก้อนเดียวกันในขณะที่ยังแยกออกจากกัน</p>
+<p>GPT-Ada ประกอบชิ้นส่วนต่าง ๆ เข้าด้วยกันเป็น Geometry Collection โดยจัดกลุ่มเศษชิ้นส่วนเล็ก ๆ ให้กลายเป็นก้อนใหญ่ขึ้น เพื่อให้ระบบ Chaos Physics ของ Unreal Engine สามารถจำลองการแตกหักได้ สร้างรูปทรง collision ที่มีประสิทธิภาพเพื่อให้ชิ้นส่วนเหล่านี้ทำปฏิกิริยากับวัตถุอื่นได้อย่างสมจริง และสร้าง animation ให้กับการเคลื่อนไหวอ้าหุบของปากเป็ด โพสต์ระบุว่า ภายในเวลาสี่ชั่วโมง GPT-Ada ได้สร้าง geometry และ textures ตั้งค่า nested geometry collection สำหรับ Chaos Physics และสร้าง animation ให้เป็ด จากนั้นทีมก็นำระดับรายละเอียดนี้ไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันในเกมอีกประมาณ 600 แบบ โดยแต่ละแบบมีรูปแบบการแตกหักเป็นของตัวเอง การทำลายล้างเป็น แกนกลางของเกมหลายเกม แต่การสร้างรูปแบบการแตกหักที่มีรายละเอียดสำหรับทุกวัตถุ ตามแบบเดิมต้องใช้เวลาและความพยายามอย่างมาก; OpenAI ระบุว่า GPT-Ada ทำให้การสร้างสภาพแวดล้อมที่ผู้เล่นสามารถมีปฏิสัมพันธ์และปรับแต่งโลกรอบตัวอย่างมากขึ้นเป็นเรื่องที่ง่ายขึ้น</p>
+<p>GPT-Ada ประกอบชิ้นส่วนต่าง ๆ เข้าด้วยกันเป็น Geometry Collection โดยจัดกลุ่มเศษชิ้นส่วนเล็ก ๆ ให้กลายเป็นก้อนใหญ่ขึ้น เพื่อให้ระบบ Chaos Physics ของ Unreal Engine สามารถจำลองการแตกหักได้ สร้างรูปทรง collision ที่มีประสิทธิภาพเพื่อให้ชิ้นส่วนเหล่านี้ทำปฏิกิริยากับวัตถุอื่นได้อย่างสมจริง และสร้าง animation ให้กับการเคลื่อนไหวอ้าหุบของปากเป็ด โพสต์ระบุว่า ภายในเวลาสี่ชั่วโมง GPT-Ada ได้สร้าง geometry และ textures ตั้งค่า nested geometry collection สำหรับ Chaos Physics และสร้าง animation ให้เป็ด จากนั้นทีมก็นำระดับรายละเอียดนี้ไปใช้กับวัตถุอื่น ๆ ที่แตกต่างกันในเกมอีกประมาณ 600 แบบ โดยแต่ละแบบมีรูปแบบการแตกหักเป็นของตัวเอง การทำลายล้างเป็นสิ่งที่อยู่ใจกลางของเกมหลายเกม แต่การสร้างสรรค์รูปแบบการแตกหักอย่างละเอียดสำหรับวัตถุทุกชิ้นตามแนวทางดั้งเดิมต้องใช้เวลาและความพยายามอย่างมาก OpenAI ระบุว่า GPT-Ada ช่วยทำให้นักพัฒนาสร้างสภาพแวดล้อมที่ผู้เล่นสามารถมีปฏิสัมพันธ์และปรับรูปทรงโลกรอบตัวได้มากขึ้นนั้นเป็นไปได้ในทางปฏิบัติได้ง่ายกว่า ส่วนตัว Bite Size Town เองเป็น research preview คาดว่าจะทำงานได้บน Windows 11 และ macOS 14 หรือใหม่กว่า โดยเวอร์ชัน Mac ระบุไว้ว่า &ldquo;coming soon&rdquo;</p>
+<h2 id="พารตเนอรพดวาอยางไร">พาร์ตเนอร์พูดว่าอย่างไร</h2>
+<p>โพสต์นี้มีการอ้างอิงคำพูดจากบุคคลในอุตสาหกรรมสี่คน Felix Thé, SVP, Chief AI Officer และ Product &amp; Technology แห่ง Unity: &ldquo;การสร้างฉากเป็นหนึ่งในความท้าทายที่ใหญ่ที่สุดของ AI ในการพัฒนาเกมมาโดยตลอด และโมเดลล่าสุดของ OpenAI คือการก้าวกระโดดครั้งใหญ่ด้านการให้เหตุผลเชิงพื้นที่ โมเดลเหล่านี้เปิดทางให้ความก้าวหน้าอย่างมีนัยสำคัญต่อการพัฒนาเกมใน Unity ตั้งแต่การสร้าง 3D แบบ procedural และการจัดวางฉาก ไปจนถึงการแก้ไขอย่างละเอียดถี่ถ้วน การแทนที่ฉาก 3D ด้วย intermediate code ช่วยให้ปรับแก้คุณภาพและความสม่ำเสมอได้ง่ายขึ้น ในขณะเดียวกันก็ขึ้นรูปโลกให้ตรงตามภาพที่คุณวาดไว้เป๊ะๆ ผู้สร้างสามารถเริ่มจากฉากว่างเปล่าใน Unity แล้วสร้างพื้นที่ 3D ที่สอดคล้องเป็นเอกภาพได้ตั้งแต่ต้น จนมีขนาดใหญ่ถึงระดับเมือง ทำให้ทุกคนที่มีไอเดียไปถึงส่วนสนุกได้เร็วขึ้น: เล่นเกม ดูว่าอะไรได้ผล และปรับมันเป็นของตัวเอง</p>
+<p>Daniel Vogel, Chief Operating Officer ของ Epic Games: &ldquo;การพัฒนาเกมจะไม่เหมือนเดิมอีกต่อไป การได้ทำงานกับโมเดลรุ่นนี้ถือเป็นหนึ่งในช่วงเวลาแบบ &lsquo;ค่อย ๆ เปลี่ยนไปทีละนิด แล้วเกิดขึ้นทั้งหมดในพริบตา&rsquo; สำหรับเรา สิ่งที่น่าตื่นเต้นที่สุดอาจเป็นจำนวนไอเดียที่เราสามารถหยิบมาลองได้ทันทีในตอนนี้ GPT-Ada ช่วยให้เราขยายการพัฒนาเกมในแนวนอนได้ในรูปแบบที่เมื่อก่อนไม่ practical เลยที่จะทำให้นักพัฒนาคนเดียวสามารถสำรวจหลายวิธีในการนำ gameplay mechanic มาใช้งานไปพร้อมกันได้ ทั้งทีมสามารถสำรวจทิศทางเชิงสร้างสรรค์ที่แตกต่างกันอย่างสุดขั้วไปพร้อมกัน เรียนรู้จากการทดลองของกันและกัน และต่อยอดจากไอเดียที่ดีที่สุด แล้วทำทั้งหมดนี้อีกครั้งในวันถัดไป เรากำลังจะถึงจุดที่ไม่มีไอเดียสุดบ้าบอเหลืออยู่ มีเพียงไอเดียที่เรายังไม่ได้ลองเท่านั้น&rdquo;</p>
+<p>James Richardson, CEO ของ Amersia และผู้อำนวยการสร้างของ CRITTERZ: &ldquo;ในช่วงที่เราสร้างโลกของ CRITTERZ การพัฒนาทั้งภาพยนตร์และเกมไปพร้อมกันนั้นรู้สึกเหมือนเป็นเรื่องที่เกินเอื้อม แต่การได้ทำงานร่วมกับ OpenAI และโมเดลล่าสุดเหล่านี้ทำให้เราจินตนาการถึงสิ่งที่ใหญ่กว่านั้น คือให้ภาพยนตร์และเกมวิวัฒนาการไปเคียงข้างกัน แต่ละฝ่ายจุดประกายไอเดียที่ช่วยกล่อมเกลากันและกันให้ลึกขึ้น และขยายโลกของเรื่องออกไป โดยไม่ต้องเพิ่มต้นทุนการสร้าง asset ใหม่ทุกชิ้นเป็นสองเท่า&rdquo;</p>
+<p>Nik Kleverov ผู้ร่วมก่อตั้ง Native Foreign และผู้กำกับ CRITTERZ: &ldquo;หนึ่งในความ vui ที่ไม่คาดคิดจากการเห็นเกม CRITTERZ ก่อร่างขึ้นมาก็คือ มันสร้างแรงบันดาลใจให้ผมในฐานะ filmmaker มากมายเหลือเกิน การได้เห็นตัวละครของเราอยู่ในสถานการณ์ใหม่ ๆ และสำรวจโลกนี้จากมุมมองของผู้เล่น ได้จุดประกายไอเดียต่าง ๆ ที่กำลังถูกนำกลับไปใส่ในตัวภาพยนตร์เอง เราค้นพบสิ่งใหม่ ๆ เกี่ยวกับโลกที่เราสร้างขึ้นเอง และนั่นเป็นประสบการณ์เชิงสร้างสรรค์ที่คุ้มค่าอย่างเหลือเชื่อ</p>
+<h2 id="จาก-concept-art-ส-asset-ทนำไปเลนไดจรง">จาก concept art สู่ asset ที่นำไปเล่นได้จริง</h2>
+<p>โพสต์ปิดท้ายด้วยการจัดแสดงไปป์ไลน์สินทรัพย์: ตัวละคร 3 มิติที่สร้างขึ้นจากการอ้างอิงและคำแนะนำแบบ 2 มิติ (นักบินอวกาศเฟอร์เรตพร้อมกุญแจ ผู้พิทักษ์อากาศในอาณานิคมฟองสบู่) แอนิเมชันที่สร้างจากไฟล์ GLB ของการวิ่งต่อเนื่อง 12 ชั่วโมง พร้อมคำอธิบายง่ายๆ ของแอนิเมชันที่ร้องขอ และเอฟเฟกต์ภาพที่สร้างจาก GLB แบบแอนิเมชัน OpenAI กล่าวว่าคุณภาพของเนื้อหาเกมดีขึ้นเมื่อความพยายามในการให้เหตุผลของ GPT-Ada เพิ่มขึ้น และรวมถึงข้อความแจ้งเพื่อให้ผู้อ่านสามารถลองเล่นได้ด้วยตัวเอง พร้อมตัวอย่างที่สร้างใน Unity (ผ่าน Unity CLI), Unreal Engine และ Blender สตูดิโอที่ต้องการทดลองใช้โมเดลใน Codex สามารถลงทะเบียนความสนใจใน OpenAI Voyager ซึ่งเป็นโปรแกรมที่มีรั้วรอบขอบชิดซึ่งมี GPT-Ada ให้บริการ ดังที่กล่าวถึงใน <a href="https://www.meerkatupdates.com/posts/openai-voyager-gpt-ada-partner-access/">OpenAI ได้เปิดตัว Voyager ซึ่งเป็นโปรแกรมที่มีรั้วรอบขอบชิดที่ให้พันธมิตรสามารถเข้าถึงโมเดลชายแดนที่ยังไม่เผยแพร่ก่อนเปิดตัว ซึ่งนำโดย GPT-Ada</a> วันประกาศ GPT-Ada เดียวกันนั้นยังได้จัดทำบัญชีของ OpenAI เกี่ยวกับการพิมพ์ล่วงหน้าทางฟิสิกส์ 2 แบบที่แบบจำลองช่วยเขียน ซึ่งครอบคลุมอยู่ใน <a href="https://www.meerkatupdates.com/posts/openai-gpt-ada-physics-preprints/">OpenAI กล่าวว่า GPT-Ada ช่วยนักฟิสิกส์สร้างแบบจำลองจักรวาลการเร่งความเร็วที่ง่ายที่สุดเท่าที่เคยมีมาในทฤษฎี M</a></p>
+<p>การมีส่วนร่วมของ Epic Games เป็นการจับคู่ที่โดดเด่นสำหรับห้องข่าวนี้: บริษัทกำลังอัปเดตข้อกำหนดในการให้บริการแยกต่างหากสำหรับเกมทั้งหมด รวมถึง Fortnite เพื่อห้ามการใช้โค้ดหรือเนื้อหาที่ดึงมาจากเกมของบริษัทเป็นข้อมูลการฝึกอบรมสำหรับ AI ทั่วไป ดังที่กล่าวถึงใน <a href="https://www.meerkatupdates.com/posts/epic-games-terms-ai-training-ban/">การอัปเดตข้อกำหนดของ Epic Games จะห้ามการฝึกอบรม AI ในเนื้อหาเกม</a></p>
+<h2 id="ขอควรระวง">ข้อควรระวัง</h2>
+<ul>
+<li>โพสต์นี้เป็นคำอธิบายของ OpenAI เองเกี่ยวกับงานที่ทำ โดยเกมดังกล่าวเป็น research preview ที่ OpenAI เผยแพร่เอง และการเปรียบเทียบด้านเวลาและต้นทุน (สี่ชั่วโมง เทียบกับหลายวันหรือเต็มสัปดาห์สำหรับศิลปินหนึ่งคนสำหรับ asset ที่สามารถแตกหักได้แบบละเอียด) เป็นการประมาณการของ OpenAI ไม่ใช่ข้อมูลที่ถูกตรวจสอบอย่างอิสระ</li>
+<li>ข้อความในโพสต์เองระบุทั้ง &ldquo;หลายวัน&rdquo; และ &ldquo;เต็มสัปดาห์&rdquo; เป็นเวลาปกติของศิลปินสำหรับ asset ที่มีความละเอียดระดับนั้น ตัวเลขทั้งสองถูกนำเสนอไว้ที่นี่ตามที่ปรากฏ</li>
+<li>คำกล่าวของ Unity และ Epic Games เป็นการประเมินของพันธมิตรต่อโมเดลที่ OpenAI กำลังโปรโมต ส่วนการที่ Epic เข้ามามีส่วนร่วมในโปรเจกต์นี้ และข้อกำหนดการให้บริการของ Epic ที่ห้ามใช้ AI ในการเทรน (การเทรน AI) เป็นข้อเท็จจริงแยกต่างหาก และทั้งสองมีแหล่งอ้างอิง</li>
+<li>CRITTERZ เป็นงานโปรโมตและ research preview ของภาพยนตร์-feature ที่ยังไม่เสร็จสมบูรณ์ โดยตัวภาพยนตร์เองไม่มีกำหนดเข้าฉายในโพสต์</li>
+<li>วันที่และ lastmod ของบทความนี้ยึดตาม pubDate ของโพสต์ในฟีด RSS ข่าวของ OpenAI (วันจันทร์ 21 ธันวาคม 2026, 05:44 GMT) ตามกฎการตั้งวันที่ของ newsroom ขณะที่หน้าโพสต์เองระบุวันที่ไว้โดยไม่มีเวลา</li>
+</ul>
+<h2 id="แหลงขอมล">แหล่งข้อมูล</h2>
+<ul>
+<li>
+<p><a href="https://openai.com/index/next-generation-game-development/">OpenAI: &ldquo;The next generation of game development&rdquo;</a>: OpenAI, 21 ธันวาคม 2026; ดึงข้อมูลมาฉบับเต็ม; แหล่งข้อมูลหลัก; ทั้งสองเกม, ไฟล์ดาวน์โหลด research preview ของ CRITTERZ, รายละเอียดบิลด์ของ Bite Size Town, คำกล่าวของพาร์ตเนอร์ทั้งสี่ราย, การนำเสนอแอสเซต และลิงก์ลงทะเบียน Voyager</p>
+</li>
+<li>
+<p><a href="https://openai.com/news/rss.xml">OpenAI news RSS</a>: pubDate วันจันทร์ 21 ธันวาคม 2026, 05:44:00 GMT สำหรับโพสต์นี้; ใช้เป็นวันที่ใน front matter ตามธรรมเนียม feed-pubDate</p>
+</li>
+<li>
+<p><a href="https://openai.com/index/voyager/">OpenAI: &ldquo;Introducing OpenAI Voyager&rdquo;</a>: 21 ธันวาคม 2026; ดึงข้อมูลมาแบบเต็มรูปแบบในการทำงานรอบก่อนหน้าของ newsroom นี้; บริบทของโปรแกรม Voyager และ GPT-Ada</p>
+</li>
+</ul>
+<hr>
+<h2 id="เกยวกบบทความน">เกี่ยวกับบทความนี้</h2>
+<p>บทความนี้เรียบเรียงด้วยความช่วยจาก AI (AI-assisted) โดยสรุปและแปลจากแหล่งข้อมูลต้นทางที่ลิงก์ไว้ข้างต้น ข้อเท็จจริงและตัวเลขทั้งหมดอ้างอิงจากรายงานต้นทางเหล่านั้น</p>
+<p>เผยแพร่: 21 ธันวาคม 2026 · อัพเดตล่าสุด: 21 ธันวาคม 2026</p>
+<p><strong>แจ้งแก้ไข:</strong> หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ Meerkat Updates ผ่านช่องทางติดต่อของเว็บไซต์ (อีเมลรับแจ้งแก้ไข: กำลังเตรียมการโดยทีม)</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>แท็ก:</strong> <a href="/tags/openai/">OpenAI</a>, <a href="/tags/gpt-ada/">GPT-Ada</a>, <a href="/tags/voyager/">Voyager</a>, <a href="/tags/critterz/">CRITTERZ</a>, <a href="/tags/bite-size-town/">Bite Size Town</a>, <a href="/tags/unreal-engine/">Unreal Engine</a>, <a href="/tags/unreal-engine-5.9/">Unreal Engine 5.9</a>, <a href="/tags/epic-games/">Epic Games</a>, <a href="/tags/unity/">Unity</a>, <a href="/tags/native-foreign/">Native Foreign</a>, <a href="/tags/amersia/">Amersia</a>, <a href="/tags/codex/">Codex</a>, <a href="/tags/chatgpt-images/">ChatGPT Images</a>, <a href="/tags/chaos-physics/">Chaos Physics</a>, <a href="/tags/geometry-collection/">Geometry Collection</a>, <a href="/tags/game-development/">Game Development</a>, <a href="/tags/3d-assets/">3D Assets</a>, <a href="/tags/destruction/">Destruction</a>, <a href="/tags/fracture/">Fracture</a>, <a href="/tags/animated-film/">Animated Film</a>, <a href="/tags/research-preview/">Research Preview</a>, <a href="/tags/daniel-vogel/">Daniel Vogel</a>, <a href="/tags/felix-th%C3%A9/">Felix Thé</a>, <a href="/tags/james-richardson/">James Richardson</a>, <a href="/tags/nik-kleverov/">Nik Kleverov</a>, <a href="/tags/skye/">Skye</a></p>
+    <p class="other-langs"><strong>ภาษาอื่น:</strong> <a href="/en/posts/openai-gpt-ada-game-development/" hreflang="en" lang="en">English</a></p>
+    <p class="lastmod">แก้ไขล่าสุด: <time datetime="2026-12-21">2026-12-21</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">เมียร์แคท อัพเดต</p>
+      <p class="footer-note">เว็บไซต์แบบ static อ่านเร็ว ไม่มีตัวติดตาม</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/about/">เกี่ยวกับเรา</a></li>
+      <li><a data-footer-link="contact" href="/contact/">ติดต่อเรา</a></li>
+      <li><a data-footer-link="editorial" href="/editorial-policy/">หลักการกองบรรณาธิการ</a></li>
+      <li><a data-footer-link="privacy" href="/privacy/">ความเป็นส่วนตัว</a></li>
+      <li><a data-footer-link="rss" href="/index.xml">ฟีด RSS</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 เมียร์แคท อัพเดต</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>
