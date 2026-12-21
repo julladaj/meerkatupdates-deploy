@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Accel on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/accel/</link>
+		<description>Recent content in Accel on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/accel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vienna-based Earendil, the maker of the open-source Pi agent harness that teams at Adobe, Cloudflare, DeepSeek, Hugging Face, Nvidia, Salesforce and Shopify build on, has released Pi Roam in public alpha, a fully open-source &#39;agentic operating system&#39; for building, sharing and running multiplayer AI agent applications on hardware its users control, and announced a $25 million seed round led by USV, Accel and Balderton with angels including Tobi Lütke and Peter Steinberger</title>
+				<link>https://meerkatupdates.com/en/posts/earendil-pi-roam-agentic-os/</link>
+				<pubDate>Tue, 22 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/earendil-pi-roam-agentic-os/</guid>
+				<description>Earendil has released Pi Roam, an open-source platform the company calls an agentic operating system, in public alpha, and announced a $25 million seed round led by USV, Accel and Balderton, according to the company&amp;rsquo;s December 21, 2026 announcement; Pi Roam is built on Pi Durable, Earendil&amp;rsquo;s October release for long-running agents that its CEO says is downloaded 2.4 million times a week, and is designed so that teams can build, share and run AI agent applications together on a machine they control, with conversations, documents and credentials living on that machine rather than in a vendor&amp;rsquo;s cloud; out of the box Pi Roam is a coding agent, but everything in it, including the coding agent app itself, is built on plugins that agents can write, so a session can spin up a Kanban board, a glyph editor or a game and the plugins become part of how Roam itself is orchestrated; the platform is multiplayer at its core, with fine-grained roles, live shared sessions and per-user interfaces, and is built on open web protocols so the desktop apps are thin wrappers, invited people can join from a link without an account, and everything has an address that can be pasted into a chat; the round is Earendil&amp;rsquo;s first institutional financing as a Public Benefit Corporation founded in 2025, with Fred Wilson of USV saying large companies may take a performance hit to keep the flexibility to run the software themselves, and the alpha ships without sandboxing, so agents run with full access to the machines they work on while the company builds sandboxes, backups and scheduled tasks</description>
+			</item>
+	</channel>
+</rss>

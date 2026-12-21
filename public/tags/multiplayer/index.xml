@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 01:12:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/tags/multiplayer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Earendil สตาร์ตอัพที่ตั้งอยู่ที่ Vienna ผู้พัฒนา Pi agent harness แบบ open-source ซึ่งทีมต่าง ๆ ที่ Adobe, Cloudflare, DeepSeek, Hugging Face, Nvidia, Salesforce และ Shopify นำไปต่อยอดได้เปิดตัว Pi Roam ให้ใช้งานในสถานะ public alpha ซึ่งเป็น &#34;agentic operating system&#34; แบบ open-source เต็มรูปแบบสำหรับสร้าง แชร์ และรันแอปพลิเคชัน AI agent แบบ multiplayer บนฮาร์ดแวร์ที่ผู้ใช้เองควบคุมได้ และประกาศระดมทุนรอบ seed จำนวน 25 million ดอลลาร์ โดยมี USV, Accel และ Balderton เป็นผู้นำการระดมทุน พร้อมกับการเข้าร่วมของ angel investors อย่าง Tobi Lütke และ Peter Steinberger</title>
+				<link>https://meerkatupdates.com/posts/earendil-pi-roam-agentic-os/</link>
+				<pubDate>Tue, 22 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/earendil-pi-roam-agentic-os/</guid>
+				<description>Earendil ได้ปล่อย Pi Roam แพลตฟอร์ม open-source ที่บริษัทเรียกมันว่า agentic operating system ออกมาในสถานะ public alpha พร้อมประกาศระดมทุน seed round มูลค่า 25 million ดอลลาร์ โดยมี USV, Accel และ Balderton นำการระดมทุน ตามประกาศของบริษัทเมื่อวันที่ 21 ธันวาคม 2026 โดย Pi Roam สร้างขึ้นบน Pi Durable ที่ Earendil ปล่อยออกมาเมื่อเดือนตุลาคม สำหรับ agents ที่ทำงานยาวต่อเนื่อง ซึ่ง CEO ของบริษัทบอกว่าถูกดาวน์โหลดถึง 2.4 million ครั้งต่อสัปดาห์ และถูกออกแบบมาเพื่อให้ทีมสามารถสร้าง แชร์ และรันแอปพลิเคชัน AI agent ด้วยกันได้บนเครื่องที่พวกเขาควบคุมเอง โดยบทสนทนา เอกสาร และ credentials ทั้งหมดอยู่บนเครื่องนั้น แทนที่จะอยู่ในคลาวด์ของผู้ขาย โดยค่าเริ่มต้น Pi Roam เป็น coding agent แต่ทุกสิ่งในตัวมัน รวมถึงตัวแอป coding agent เอง ล้วนสร้างบน plugins ที่ agents เขียนได้ ดังนั้นหนึ่ง session จึงสามารถสร้าง Kanban board ตัวแก้ไข glyph หรือเกมขึ้นมาได้ และ plugins เหล่านั้นก็กลายเป็นส่วนหนึ่งของวิธีที่ Roam ถูกจัดทำงานเอง แพลตฟอร์มนี้เป็น multiplayer โดยพื้นฐาน มีบทบาทระดับละเอียด, session ที่แชร์กันแบบสด และอินเทอร์เฟซแยกตามผู้ใช้ และสร้างบนโปรโตคอลเว็บเปิด ทำให้แอปเดสก์ท็อปเป็นเพียง thin wrapper ผู้คนที่ได้รับเชิญสามารถเข้าร่วมผ่านลิงก์ได้โดยไม่ต้องมีบัญชี และทุกสิ่งมี address ที่สามารถคัดลอกไปวางในแชทได้ การระดมทุนรอบนี้เป็นรอบการเงินจากสถาบันครั้งแรกของ Earendil ในฐานะ Public Benefit Corporation ที่ก่อตั้งขึ้นในปี 2025 โดย Fred Wilson จาก USV กล่าวว่าบริษัทขนาดใหญ่อาจต้องยอมรับประสิทธิภาพที่ลดลง เพื่อรักษาความยืดหยุ่นในการรันซอฟต์แวร์เอง และ alpha เวอร์ชันนี้ปล่อยออกมาโดยไม่มี sandboxing ดังนั้น agents จึงรันด้วยการเข้าถึงเครื่องที่พวกมันทำงานอยู่แบบเต็มรูปแบบ ขณะที่บริษัทกำลังพัฒนา sandboxes, backups และ scheduled tasks</description>
+			</item>
 			<item>
 				<title>poncle ผู้สร้าง Vampire Survivors เปิดตัวเกมปาร์ตี้ 4 คน Vampire Party ให้ฟรีบน Steam แบบไม่คาดคิด</title>
 				<link>https://meerkatupdates.com/posts/vampire-party-free-steam/</link>
