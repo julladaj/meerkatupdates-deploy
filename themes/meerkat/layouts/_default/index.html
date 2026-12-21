@@ -15,7 +15,9 @@
 {{- end -}}
 {{- /* Bento follows the user's 2026-12-21 mock: 4 boxes (big left spanning
        two rows, wide top-right, two small bottom-right), 16:9 images,
-       title only. The 5th THN story flows into the grid below. */ -}}
+       title only. Tile 01's width equals exactly 2 columns of the More-news
+       grid below (6-track grid: span 4 = 2 grid3 columns + gap). The 5th THN
+       story flows into the grid below. */ -}}
 {{- $bento := first 4 $thn -}}
 {{- $burls := slice -}}
 {{- range $p := $bento }}{{- $burls = $burls | append $p.RelPermalink -}}{{- end -}}
@@ -31,8 +33,8 @@
     {{- range $i, $p := $bento }}
     {{- $big := eq $i 0 }}
     {{- $wide := and (eq (len $bento) 4) (eq $i 1) }}
-    {{- $sz := cond $big "(min-width: 901px) 68vw, 94vw" (cond $wide "(min-width: 901px) 28vw, 94vw" "(min-width: 901px) 14vw, 46vw") -}}
-    {{ partial "tile.html" (dict "page" $p "big" $big "wide" $wide "rank" (add $i 1) "sizes" $sz) }}
+    {{- $sz := cond $big "(min-width: 901px) 58vw, 94vw" (cond $wide "(min-width: 901px) 30vw, 94vw" "(min-width: 901px) 15vw, 46vw") -}}
+    {{ partial "tile.html" (dict "page" $p "big" $big "wide" $wide "sizes" $sz) }}
     {{- end }}
   </div>
 </section>
