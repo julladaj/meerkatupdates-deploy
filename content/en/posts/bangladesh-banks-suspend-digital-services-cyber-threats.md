@@ -1,0 +1,69 @@
+---
+title: "At least 25 Bangladeshi banks have suspended or restricted digital banking services over cyberattack fears, days after the government's incident-response team confirmed multi-stage intrusions into state institutions and customers reported unauthorised transfers, according to The Business Standard, The Daily Star, Business Times BD, Jagonews24 and Risingbd"
+date: 2026-12-21T00:40:00+07:00
+lastmod: 2026-12-21T00:40:00+07:00
+draft: false
+categories: ["Technology"]
+tags: ["Bangladesh", "banking", "cyberattack", "CIRT", "Caspian Raven", "Sonali Bank", "Islami Bank", "BDBL", "digital banking", "Bangladesh Bank", "Microsoft 365", "cybersecurity"]
+description: "At least 25 Bangladeshi banks suspended or restricted digital banking services as a precaution against cyberattacks, most citing threats or alerts from the government's BGD e-GOV CIRT, which on 9 December confirmed multi-stage intrusions into several state institutions; the state-owned Sonali Bank, the country's largest commercial lender, has kept RTGS, BACH, BEFTN, RPS and its smart payment gateway offline since 17 December, and at least one bank, Bangladesh Development Bank, is investigating reports of unauthorised withdrawals from customer accounts"
+summary: "At least 25 Bangladeshi banks have suspended or restricted digital banking services as a precaution against cyberattacks, according to The Business Standard, The Daily Star, Business Times BD, Jagonews24 and Risingbd reporting on 20 and 21 December 2026; twelve banks cited cyber threats or took precautions after an alert, and five cited system upgrades, with the state-owned Sonali Bank - the country's largest commercial lender, with over 1,235 branches and more than 20 million customers - among the hardest hit. The measures come days after Bangladesh's e-Government Computer Incident Response Team (BGD e-GOV CIRT) confirmed, in a 9 December advisory issued with the Bangladesh Computer Council, multi-stage intrusions into several state institutions through unpatched software and weak or compromised passwords, and after a 17-18 December advisory warned of a campaign tracked as Caspian Raven seeking valid Microsoft 365 accounts at Bangladeshi organisations. Sonali Bank received its alert on 16 December and has kept RTGS, BACH, BEFTN, RPS and its smart payment gateway suspended since 17 December while its core banking system runs; the central bank's spokesperson described the shutdowns as precautionary. At Bangladesh Development Bank, at least six customer accounts were reportedly targeted and one customer alleges money was transferred without an OTP; the banks are investigating and the claims remain allegations. Customers have faced queues at branches as payments reverted to manual processing."
+images: ["images/bangladesh-banks-suspend-digital-services-cyber-threats-480.webp", "images/bangladesh-banks-suspend-digital-services-cyber-threats-800.webp", "images/bangladesh-banks-suspend-digital-services-cyber-threats-900.webp"]
+image_credit:
+  description: "News illustration from www.thedailystar.net: original image from the source article page"
+  credit: "Original image: www.thedailystar.net (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.thedailystar.net"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://www.thedailystar.net/news/crime-justice/news/cyber-threats-several-banks-suspend-digital-services-4365766"
+---
+
+At least 25 banks in Bangladesh have suspended or restricted digital banking services as a precaution against cyberattacks, disrupting online payments, e-commerce and mobile banking for millions of customers, according to reporting by The Business Standard, The Daily Star, Business Times BD, Jagonews24 and Risingbd published on 20 and 21 December 2026. Twelve of the banks cited cyber threats or said they were taking precautions after an alert; five cited system upgrades or service quality. The measures come just days after the government's e-Government Computer Incident Response Team confirmed intrusions into several state institutions, and as customers reported unauthorised transfers from their accounts.
+
+## The wave of suspensions
+
+The banks that curtailed digital services include the country's largest state-owned commercial lender, Sonali Bank, and the largest private lender, Islami Bank Bangladesh, along with BRAC Bank, City Bank, Eastern Bank, Bank Asia, United Commercial Bank (UCB), Rupali Bank, Meghna, Uttara, Prime, ONE, NRB, NRBC, Midland, Standard Islami and Trust Bank, most of which announced the suspensions on Facebook, according to The Daily Star. The Business Standard's earlier report named Sonali, Agrani, Rupali, Bangladesh Development Bank (BDBL), City, UCB, Prime, Dutch-Bangla, Eastern, BRAC and Bank Asia.
+
+Sonali Bank received a cyberattack alert on 16 December and halted internet banking and SWIFT messaging; its RTGS (real-time gross settlement), BACH, BEFTN, RPS and smart payment gateway channels have remained suspended since 17 December on verbal instructions, until further notice, while its core banking system, Active Directory and internal email continue to run. Managing Director Shawkat Ali Khan said the bank itself had not been attacked, that customers' money was safe and that services were being restored gradually; an internal letter of 17 December attributed the suspension to IT maintenance and modernisation. Agrani Bank asked other banks to apply stop-payment instructions to its regular-value cheques presented for clearing on 20 December. Rupali Bank restricted transactions through its e-Banking app, City Bank suspended its Citytouch, Citycorp and Cityimpex services and e-commerce transactions while ATM and POS channels stayed open, and UCB, Prime, Bank Asia, Midland, Meghna, ONE and Uttara took similar steps with varying scope; Uttara also suspended ATM-CRM transactions.
+
+## Confirmed intrusions and warnings
+
+The backdrop is a confirmed breach of state systems. In an advisory on 9 December, issued after joint forensic investigations with the Bangladesh Computer Council, the BGD e-GOV CIRT confirmed multi-stage intrusions into several state institutions, with attackers exploiting unpatched software flaws and weak or compromised passwords to breach internet-facing websites; a 15 December advisory said the intrusions largely involved known vulnerabilities in outdated legacy technologies, according to The Daily Star. On 17 and 18 December the CIRT warned of a campaign it tracks as Caspian Raven, which sought valid Microsoft 365 accounts at Bangladeshi organisations, in advisories addressed to government agencies, defence establishments and critical infrastructure operators.
+
+The central bank, Bangladesh Bank, described the shutdowns as precautionary. Spokesperson Arief Hossain Khan said the authorities had been hearing about the risk of cyberattacks for several days: "Financial institutions in various countries have been hit by cyberattacks. Therefore, in our country too, some banks have taken their sites down to avoid cyberattacks."
+
+## Reported losses, still allegations
+
+At Bangladesh Development Bank (BDBL), at least six customer accounts were reportedly targeted. Shafiqul Alam, editor of the Daily Waadaa and a former press secretary to the chief adviser of the interim government, told The Daily Star that 9 lakh taka (about Tk 900,000) was transferred from his BDBL account at 9:30 pm on Saturday in five transactions within five minutes, without a one-time password reaching him; he lodged a complaint on Sunday and the bank says it is investigating. Business Times BD reported the figure as Tk 10 lakh withdrawn from one account, and BDBL Managing Director Abdul Mannan said the bank's servers were hit by a cyberattack on Saturday night, that services were shut and that complaints about money taken from targeted accounts are being examined. The Daily Star and Business Times BD note that some other customers also reported losses. These remain allegations under investigation, not confirmed findings by the bank or the regulator.
+
+Separately, acting managing director of Islami Bank Altaf Hossain said around Tk 35 lakh belonging to a few customers disappeared from their accounts into bKash mobile-wallet accounts on 3 December because they had shared their OTPs; he said that incident has no connection with the current cyber alert. He also said Islami Bank staff repelled an attempt to hack the bank's website on 19 December, and the bank's online banking has since been restored.
+
+## What it means for customers
+
+With digital channels closed, customers have queued at branches and transactions reverted to manual processing. An Agrani Bank branch manager told Jagonews24 that daily accounting and reconciliation, usually completed by 6 pm, was still unfinished at 9 pm after the shift to manual work. Customers described failed transfers and cash withdrawals: Sonali customer Arman Sadik could not transfer money through the bank's app on Sunday night and withdrew cash from an ATM instead, and customers of UCB, ONE Bank, City Bank and BRAC Bank reported similar disruptions, according to The Daily Star. None of the banks citing cyber threats gave a date for resuming services.
+
+## What this newsroom checked
+
+The Business Standard report (published 20 December, 23:40 local time) and The Daily Star's three reports (20 and 21 December) were read in full or through search results; Business Times BD, Jagonews24 and Risingbd were read through search results. The CIRT advisories of 9, 15 and 17-18 December are described by The Daily Star rather than fetched directly at this run; the Caspian Raven name and its Microsoft 365 targeting come from that reporting. The withdrawal figures (9 versus 10 lakh taka) differ between sources and are presented as reported allegations. No bank has published a confirmed attack count, and no attribution to a named group has been made for the wave of alerts.
+
+## Caveats
+
+Most of the suspensions are precautionary: the banks citing cyber threats have not confirmed being breached, and Sonali's own managing director says the bank was not attacked. The BDBL withdrawal claims are allegations under investigation, presented here as such, and the two reported figures differ. The 3 December Islami Bank incident is described by the bank's acting MD as OTP-sharing-related and unrelated to the current alert. The CIRT advisories were not directly fetched at this run. The connection between the confirmed state-system intrusions and the bank alerts is what the sources describe as a shared climate of attacks at home and abroad, not a proven causal link.
+
+## Sources
+
+- [The Business Standard: "Multiple banks suspend digital services amid cyberattack risks"](https://publisher.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-amid-cyberattack-risks-1638661): TBS Report, published 20 December 2026 23:40 local time (17:40 UTC); read in full; the bank list, the Sonali and Agrani directives and the City Bank notice
+- [The Daily Star: "Customers lose digital access as 25 banks curb services as precaution"](https://www.thedailystar.net/business/news/customers-lose-digital-access-25-banks-curb-services-precaution-4365911): published 21 December 2026 (updated 10:39 local); read through search results; the 25-bank count, the 12-cyber/5-upgrade split, the BDBL and Islami Bank statements and the customer accounts
+- [The Daily Star: "Cyber threats put banks on alert"](https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536): published 20 December 2026 (updated 21 December 10:00 local); read through search results; the CIRT advisories of 9 and 15 December, the Caspian Raven campaign, the Sonali alert timeline and the Bangladesh Bank spokesperson
+- [The Daily Star: "Cyber threats: Several banks suspend digital services"](https://www.thedailystar.net/news/crime-justice/news/cyber-threats-several-banks-suspend-digital-services-4365766): published 21 December 2026 (updated 10:23 local); read through search results; the Islami Bank website-hack repel and the central bank quotation
+- [Business Times BD: "Multiple Banks Suspend Digital Services Over Cyberattack Fears"](https://www.businesstimes-bd.com/business/economy/13359): published 21 December 2026 10:37 local; read through search results; the BDBL six-accounts and Tk 10 lakh report and the per-bank service details
+- [Jagonews24: "Multiple banks restrict digital transactions amid cyberattack fears"](https://www.jagonews24.com/en/biz-econ/news/99803): published 21 December 2026 08:51 local; read through search results; the manual-processing account from the Agrani branch manager
+- [Risingbd: "সাইবার হামলার শঙ্কায় ১১ ব্যাংকের ডিজিটাল সেবা সীমিত"](https://www.risingbd.com/economics/news/676684): published 21 December 2026 10:09 local (Bengali); read through search results; the BDBL MD's confirmation of a Saturday-night server attack
+
+---
+
+## About this article
+
+This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
+
+Published: December 21, 2026 · Last updated: December 21, 2026
+
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).
