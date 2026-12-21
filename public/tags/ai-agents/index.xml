@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 04:01:36 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/tags/ai-agents/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Meta เปิดตัว Muse Network: AI agent ของคุณวางแผนร่วมกับ agent ของคนที่คุณไว้ใจ</title>
+				<link>https://meerkatupdates.com/posts/meta-muse-network-launch/</link>
+				<pubDate>Tue, 22 Dec 2026 04:01:36 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/meta-muse-network-launch/</guid>
+				<description>Muse Network ทำให้เอเจนต์ Muse ของสองคนเจรจาจัดการรายละเอียดเชิงปฏิบัติของแผนที่ใช้ร่วมกัน ตั้งแต่การไปรับลูกที่โรงเรียนไปจนถึงการวางแผนเดินทาง โดยแต่ละคนยังคงรักษาเอเจนต์ ความชอบ และบริบทของตนเองไว้ โพสต์ของฝ่ายวิศวกรรม Meta อธิบายการออกแบบไว้อย่างละเอียด: ไม่มีเซิร์ฟเวอร์ใดรับส่งข้อความ แต่ละบทสนทนาดำเนินการในคอนเทนเนอร์แบบ sandbox ของตัวเอง การอ่านแยกจากการส่ง มีโมเดล reviewer และการตรวจสอบแบบ deterministic คั่นอยู่ระหว่างข้อความที่ถูกเสนอขึ้นกับเครือข่าย และช่องทางที่เข้ารหัสใช้การแลกเปลี่ยนคีย์แบบ post-quantum ด้วย ML-KEM-768 ฟีเจอร์นี้พร้อมใช้งานทุกที่ที่ Muse ใช้งานได้ รวมถึง WhatsApp และอยู่ภายใต้โปรแกรม bug bounty ของ Meta ตั้งแต่ วันที่เปิดใช้งาน</description>
+			</item>
 			<item>
 				<title>Earendil สตาร์ตอัพที่ตั้งอยู่ที่ Vienna ผู้พัฒนา Pi agent harness แบบ open-source ซึ่งทีมต่าง ๆ ที่ Adobe, Cloudflare, DeepSeek, Hugging Face, Nvidia, Salesforce และ Shopify นำไปต่อยอดได้เปิดตัว Pi Roam ให้ใช้งานในสถานะ public alpha ซึ่งเป็น &#34;agentic operating system&#34; แบบ open-source เต็มรูปแบบสำหรับสร้าง แชร์ และรันแอปพลิเคชัน AI agent แบบ multiplayer บนฮาร์ดแวร์ที่ผู้ใช้เองควบคุมได้ และประกาศระดมทุนรอบ seed จำนวน 25 million ดอลลาร์ โดยมี USV, Accel และ Balderton เป็นผู้นำการระดมทุน พร้อมกับการเข้าร่วมของ angel investors อย่าง Tobi Lütke และ Peter Steinberger</title>
 				<link>https://meerkatupdates.com/posts/earendil-pi-roam-agentic-os/</link>

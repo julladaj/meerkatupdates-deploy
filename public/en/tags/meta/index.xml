@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 00:00:08 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 04:01:36 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/meta/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Meta launches Muse Network: your AI agent makes plans with the agents of people you trust</title>
+				<link>https://meerkatupdates.com/en/posts/meta-muse-network-launch/</link>
+				<pubDate>Tue, 22 Dec 2026 04:01:36 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/meta-muse-network-launch/</guid>
+				<description>Muse Network lets two people&amp;rsquo;s Muse agents negotiate the logistics of shared plans, from school pickups to trip planning, while each person keeps their own agent, preferences and context. Meta&amp;rsquo;s engineering post describes the design in detail: no server carries the messages, each conversation runs in its own sandboxed container, reading is separated from sending, a reviewer model and deterministic checks stand between a proposed message and the network, and the encrypted channel uses ML-KEM-768 post-quantum key exchange. The feature is available everywhere Muse is, including WhatsApp, and is covered by Meta&amp;rsquo;s bug bounty program from launch day.</description>
+			</item>
 			<item>
 				<title>Meta plans to complete its post-quantum cryptography mitigations by the end of 2027, saying recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and reports hybrid post-quantum protection already running between WhatsApp&#39;s apps and its messaging servers and now rolling out inside WhatsApp&#39;s end-to-end encryption, starting with one-to-one chats on mobile and web</title>
 				<link>https://meerkatupdates.com/en/posts/meta-post-quantum-migration-2027/</link>
