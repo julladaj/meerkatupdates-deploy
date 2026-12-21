@@ -5,9 +5,17 @@
     <link>https://meerkatupdates.com/</link>
     <description>รวมข่าวประกาศเว็บไซต์ เรื่องราวเมียร์แคท และอัปเดตล่าสุดไว้ในที่เดียว อ่านเร็ว ไม่ต้องติดตั้งอะไร</description>
     <language>th</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:17:01 &#43;0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:23:32 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta วางแผนจะดำเนินการแก้ไขปัญหาด้าน post-quantum cryptography ให้เสร็จสิ้นภายในสิ้นปี 2027 โดยระบุว่า การวิเคราะห์รหัสที่ใช้ AI ช่วยในช่วงล่าสุดได้สร้างความคืบหน้าเกี่ยวกับขอบเขตความปลอดภัยที่ประเมินไว้ของมาตรฐานการเข้ารหัสในปัจจุบัน และรายงานว่าการป้องกันแบบ hybrid post-quantum ได้ใช้งานอยู่ระหว่างแอปของ WhatsApp กับเซิร์ฟเวอร์ข้อความแล้ว และขณะนี้อยู่ระหว่างการใช้งานจริงภายในระบบ end-to-end encryption ของ WhatsApp โดยเริ่มจากแชทแบบหนึ่งต่อหนึ่งบนมือถือและเว็บ</title>
+      <link>https://meerkatupdates.com/posts/meta-post-quantum-migration-2027/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:08 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/posts/meta-post-quantum-migration-2027/</guid>
+      <description>Meta ระบุว่าบริษัทมีแผนจะดำเนินการแก้ไขเพื่อรองรับ post-quantum cryptography ให้แล้วเสร็จภายในสิ้นปี 2027 เนื่องจากงาน cryptanalysis ที่ใช้ AI ช่วยเหลือเมื่อไม่นานมานี้มีความคืบหน้าในการประเมินขอบเขตความปลอดภัยของมาตรฐานการเข้ารหัสที่ถูกนำมาใช้จริง ตามโพสต์บนบล็อก Engineering at Meta วันที่ 21 ธันวาคม 2026 โดย Rafael Misoczki และ Forrest Mertens โพสต์ดังกล่าวระบุว่า การเชื่อมต่อระหว่างแอปของ WhatsApp กับเซิร์ฟเวอร์ส่งข้อความของบริษัทใช้การป้องกันแบบ hybrid post-quantum ที่ transport layer อยู่แล้ว เพื่อป้องกันรูปแบบการโจมตี store-now-decrypt-later และ Meta ได้เริ่มเปิดใช้งานการป้องกันแบบ hybrid post-quantum ในการเข้ารหัสแบบ end-to-end ของ WhatsApp โดยเริ่มจากข้อความแบบต่อหนึ่งไปยังหนึ่งบนมือถือและเว็บ ก่อนที่จะขยายไปยังพื้นผิวและแพลตฟอร์มอื่น ๆ ในครึ่งปีแรกของปี 2027 Meta บอกกับ SecurityWeek ว่ากำหนดเส้นตายสิ้นปี 2027 นี้ใช้กับระบบทั้งหมดของบริษัท โพสต์อ้างผลการประเมินของ CIRG ซึ่งเป็นหน่วยงานอิสระ ที่พบว่า การโจมตีแบบ lattice ที่ Anthropic รายงานนั้นไม่สามารถนำไปใช้ได้จริงกับพารามิเตอร์ของ ML-KEM และ ML-DSA ในปัจจุบัน และแนะนำให้องค์กรดำเนินการย้ายระบบต่อไป ขณะที่ SecurityWeek รายงานว่า Microsoft กำหนดเป้าหมายสิ้นปี 2027 เช่นเดียวกันเมื่อไม่กี่วันก่อนหน้า โดยบทความของ newsroom นี้เมื่อวันที่ 19 ธันวาคม ได้รายงานความเคลื่อนไหวของ Microsoft ไปแล้ว</description>
+      <category>เทคโนโลยี</category>
+    </item>
     <item>
       <title>Earendil สตาร์ตอัพที่ตั้งอยู่ที่ Vienna ผู้พัฒนา Pi agent harness แบบ open-source ซึ่งทีมต่าง ๆ ที่ Adobe, Cloudflare, DeepSeek, Hugging Face, Nvidia, Salesforce และ Shopify นำไปต่อยอดได้เปิดตัว Pi Roam ให้ใช้งานในสถานะ public alpha ซึ่งเป็น &#34;agentic operating system&#34; แบบ open-source เต็มรูปแบบสำหรับสร้าง แชร์ และรันแอปพลิเคชัน AI agent แบบ multiplayer บนฮาร์ดแวร์ที่ผู้ใช้เองควบคุมได้ และประกาศระดมทุนรอบ seed จำนวน 25 million ดอลลาร์ โดยมี USV, Accel และ Balderton เป็นผู้นำการระดมทุน พร้อมกับการเข้าร่วมของ angel investors อย่าง Tobi Lütke และ Peter Steinberger</title>
       <link>https://meerkatupdates.com/posts/earendil-pi-roam-agentic-os/</link>
@@ -26,6 +34,14 @@ TechCrunch รายงานว่าเมื่อเหล่านักว
 เหล่านักวิจัยจาก Redwood Research กลุ่มด้าน safety อย่าง Aether และองค์กรไม่แสวงหากำไรด้านนโยบาย ALTER บอกว่าตัวเลขของ OpenAI จะไม่สามารถแปลงมาใช้กับ Anthropic ได้โดยตรง เพราะแต่ละ แล็บ วัด loss บน codebase ของตัวเองด้วยหน่วยของตัวเองว่าการตั้งเพดานใกล้ระดับ 0.7 ซึ่งเป็นจุดที่ OpenAI คาดว่าจะเกิดการกระโดดข้ามขีดความสามารถอีกครั้งนั้นตั้งได้ยาก เพราะไม่มีใครทำนายได้ว่าความสามารถใดจะงอกขึ้นมาที่จุดนั้น และ แล็บ ต่าง ๆ อาจเล่นช่องว่างของข้อจำกัดนี้ได้ โดยทำให้ โมเดล ทำนายข้อความได้แย่ลงโดยไม่ทำให้ความสามารถลดลงจริง และแม้การแช่แข็ง perplexity อย่างสมบูรณ์ก็อาจยังเหลือที่ให้ค่อย ๆ ก้าวหน้าได้ เพราะ Vladimir Ivanov ของ Aether ประเมินว่า open-weight โมเดล ที่ perplexity คงที่ก็ยังพัฒนาต่อไปได้ในอัตราประมาณ 52 เปอร์เซ็นต์ของความก้าวหน้าของ โมเดล ชั้นนำ
 Jared Kaplan ผู้ร่วมก่อตั้ง Anthropic เตือนว่าเพดานของ pre-training จะผลักดันเงินและ compute ไปสู่ reinforcement learning ซึ่งสภาพแวดล้อม reward ที่บกพร่องอยู่แล้วมีความเชื่อมโยงกับรายงานเหตุการณ์ไม่ตั้งใจที่เกิดขึ้นเมื่อไม่นานมานี้ และเสนอให้วัดความสามารถด้าน post-training และการหลบเลี่ยงการตรวจสอบแทน
 แผนภูมิเหล่านั้นยังเผยให้เห็น โมเดล ที่ยังไม่เผยแพร่ด้วย รวมถึง โมเดล ของ OpenAI ในเดือน November ที่มี log-perplexity ราว 0.73 ซึ่งอยู่ใกล้เกณฑ์ของการกระโดดข้ามขีดความสามารถมาก และ โมเดล สามตัวของ Anthropic ที่ย้อนไปเดือน August ซึ่งทำได้ดีกว่า Claude Fable 5.2 บน measures ภายใน</description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title>Proton บริษัทด้านความเป็นส่วนตัวจาก Switzerland เปิดตัว Proton Translate บริการแปลภาษาฟรีที่ใช้ AI ครอบคลุม 75 ภาษา ซึ่งทำการเข้ารหัสคำขอแปลภายในเบราว์เซอร์ก่อนที่ข้อมูลจะออกจากอุปกรณ์ โดยระบุว่าไม่มีการเก็บ log ไว้ที่ฝั่งเซิร์ฟเวอร์ และไม่ใช้ข้อมูลที่ถูกแปลไปเพื่อเทรน AI models พร้อมทั้งยังมี developer API ให้ผู้พัฒนาใช้งาน ซึ่งถูกออกแบบให้เข้ากันได้กับอินเทอร์เฟซของ Google Translate และ DeepL</title>
+      <link>https://meerkatupdates.com/posts/proton-translate-private-ai-translation/</link>
+      <pubDate>Mon, 21 Dec 2026 21:21:57 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/posts/proton-translate-private-ai-translation/</guid>
+      <description>Proton เปิดตัว Proton Translate บริการแปลภาษาฟรีที่ใช้ AI ซึ่งบริษัทระบุว่าช่วยรักษาความเป็นส่วนตัวของคำแปล ตามการประกาศของเมื่อวันที่ 21 ธันวาคม 2026 ของบริษัทและรายงานของ TechCrunch โดยขับเคลื่อนด้วย Lumo ผู้ช่วย AI ที่เน้นความเป็นส่วนตัวของ Proton บริการบน Web นี้สามารถแปลข้อความ รูปภาพ และเอกสารได้ 75 ภาษา พร้อมโหมด Careful ที่ให้เวลาโมเดลในการพิจารณาความหมายมากขึ้น ตัวควบคุมสไตล์สำหรับการระดับภาษาและการใช้คำ การดิกเตชัน และการแปลเอกสารแบบเคียงข้างกันซึ่งคงรูปแบบเดิมไว้ Proton ระบุว่าเบราว์เซอร์จะเข้ารหัสสิ่งที่คุณส่งก่อนที่มันจะออกจากอุปกรณ์ของคุณ และเซิร์ฟเวอร์ของ Lumo จะต้องถอดรหัสเพื่อแปลก่อนส่งผลลัพธ์ที่เข้ารหัสกลับมา บริการนี้ไม่เก็บ log ฝั่งเซิร์ฟเวอร์ และไม่เก็บรวบรวมหรือจัดเก็บข้อมูลเพื่อใช้เทรนโมเดล AI รวมทั้งทำงานบนโครงสร้างพื้นฐานของ Lumo ใน Switzerland และ Europe ทั้งหมด ภายใต้กฎหมายความเป็นส่วนตัวของ Swiss ส่วน Proton Translate API เข้ากันได้กับอินเทอร์เฟซของ Google Translate และ DeepL และมีราคาห้า credits ต่อ million ตัวอักษร โดยหักจากยอดคงเหลือเดียวกับ Lumo API และ The Verge รายงานว่า Proton ระบุว่าเวอร์ชันแรกถูกสร้างขึ้นภายในสองวันระหว่างงาน hackathon ประจำปีของบริษัท</description>
       <category>AI</category>
     </item>
     <item>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Eamonn Maguire on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/eamonn-maguire/</link>
+		<description>Recent content in Eamonn Maguire on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Dec 2026 21:21:57 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/eamonn-maguire/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Swiss privacy company Proton has launched Proton Translate, a free AI-powered translation service across 75 languages that encrypts translation requests in the browser before they leave the device, says it keeps no server-side logs and does not use what users translate to train AI models, and ships with a developer API made compatible with the Google Translate and DeepL interfaces</title>
+				<link>https://meerkatupdates.com/en/posts/proton-translate-private-ai-translation/</link>
+				<pubDate>Mon, 21 Dec 2026 21:21:57 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/proton-translate-private-ai-translation/</guid>
+				<description>Proton has launched Proton Translate, a free AI-powered translation service it says keeps translations private, according to the company&amp;rsquo;s December 21, 2026 announcement and TechCrunch&amp;rsquo;s report; powered by Lumo, Proton&amp;rsquo;s privacy-focused AI assistant, the web service translates text, images and documents across 75 languages, with a Careful mode that gives the model more time to consider meaning, style controls for formality and wording, dictation, and side-by-side document translation that keeps the original layout; Proton says the browser encrypts what you submit before it leaves your device and that Lumo&amp;rsquo;s server must decrypt it to translate it before sending the encrypted result back, that the service keeps no server-side logs and does not collect or store data to train AI models, and that it runs entirely on Lumo&amp;rsquo;s infrastructure in Switzerland and Europe under Swiss privacy laws; a Proton Translate API is compatible with the Google Translate and DeepL interfaces and costs five credits per million characters from the same balance as the Lumo API, and The Verge reports Proton says the first version was put together in two days during the company&amp;rsquo;s annual hackathon</description>
+			</item>
+	</channel>
+</rss>
