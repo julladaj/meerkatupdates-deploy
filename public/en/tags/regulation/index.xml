@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Regulation on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/regulation/</link><description>Recent content in Regulation on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/regulation/index.xml" rel="self" type="application/rss+xml"/><item><title>Four US states sue nine AI companies, asking a court to halt frontier model development until safety is independently verified</title><link>https://meerkatupdates.com/en/posts/four-states-sue-ai-companies/</link><pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/four-states-sue-ai-companies/</guid><description>Four US state attorneys general filed a federal lawsuit against nine AI companies, seeking a court order to pause frontier model development until independent safety verification, with at least 10% of computing power devoted to safety research.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Regulation on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/regulation/</link>
+		<description>Recent content in Regulation on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/regulation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Four US states sue nine AI companies, asking a court to halt frontier model development until safety is independently verified</title>
+				<link>https://meerkatupdates.com/en/posts/four-states-sue-ai-companies/</link>
+				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/four-states-sue-ai-companies/</guid>
+				<description>Four US state attorneys general filed a federal lawsuit against nine AI companies, seeking a court order to pause frontier model development until independent safety verification, with at least 10% of computing power devoted to safety research.</description>
+			</item>
+	</channel>
+</rss>

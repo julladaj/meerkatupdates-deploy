@@ -314,20 +314,25 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   display: grid;
   gap: 1rem;
   grid-template-columns: 1fr;
-  align-items: start;
+  align-items: stretch;
 }
-
-.bento-grid--full { align-items: stretch; }
 
 @media (min-width: 641px) {
   .bento-grid { grid-template-columns: repeat(2, 1fr); }
   .tile-big { grid-column: 1 / -1; }
 }
 
+/* User mock 2026-12-21: big tile left spanning two rows, wide tile top-right,
+   two small tiles bottom-right; every tile image stays 16:9. */
 @media (min-width: 901px) {
-  .bento-grid { grid-template-columns: repeat(4, 1fr); }
-  .tile-big { grid-column: span 2; }
-  .bento-grid--full .tile-big { grid-row: span 2; }
+  .bento-grid:not(.bento-grid--mock) { grid-template-columns: repeat(4, 1fr); }
+  .bento-grid:not(.bento-grid--mock) .tile-big { grid-column: span 2; grid-row: span 2; }
+  /* lead tile ~70% width (user 2026-12-21), right column 30% */
+  .bento-grid--mock { grid-template-columns: repeat(20, 1fr); }
+  .bento-grid--mock .tile { grid-column: span 3; }
+  .bento-grid--mock .tile-wide { grid-column: span 6; }
+  .bento-grid--mock .tile-big { grid-column: span 14; grid-row: span 2; }
+  .bento-grid--mock .tile-title { margin-top: auto; }
 }
 
 .grid3 {
@@ -367,23 +372,51 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   display: block;
 }
 
-.tile-big .tile-media { flex: 1 1 auto; display: flex; min-height: 0; }
+.tile { position: relative; }
+
+.tile-rank {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.85rem;
+  z-index: 2;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55), 0 2px 10px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.tile-rank-big { font-size: 3rem; }
+
+.tile-big .tile-media { flex: 0 0 auto; display: block; }
 
 .tile-big .tile-media img {
-  flex: 1 1 auto;
   width: 100%;
-  height: 100%;
-  aspect-ratio: auto;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
+
+.tile-big .tile-title { margin-top: auto; }
 
 .tile-title {
   margin: 0;
   padding: 0.75rem 0.95rem 0.9rem;
   font-size: 0.98rem;
   line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
-.tile-big .tile-title { font-size: 1.3rem; line-height: 1.35; padding: 0.95rem 1.15rem 1.15rem; }
+.tile-big .tile-title {
+  font-size: 1.3rem;
+  line-height: 1.35;
+  padding: 0.95rem 1.15rem 1.15rem;
+  -webkit-line-clamp: 3;
+}
 
 .tile-title a { color: var(--text); text-decoration: none; }
 .tile-title a:hover { color: var(--accent); }

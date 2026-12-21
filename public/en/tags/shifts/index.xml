@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SHIFTS on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/shifts/</link><description>Recent content in SHIFTS on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 03:48:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/shifts/index.xml" rel="self" type="application/rss+xml"/><item><title>US State Department takes some systems offline after a potential security incident, internal memo shows</title><link>https://meerkatupdates.com/en/posts/state-department-systems-offline-security-incident/</link><pubDate>Fri, 18 Dec 2026 03:48:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/state-department-systems-offline-security-incident/</guid><description>Reuters could not establish the severity or impact of the potential intrusion, what caused it, or whether sensitive information had been accessed, and could not determine whether the incident is linked to the wave of break-ins tied to a Microsoft Internet Information Services flaw that Microsoft disclosed on December 9. Nearly 80 federal, state and local government entities had experienced intrusions connected to that IIS vulnerability, according to Reuters, including NASA, the Department of Energy and the US Patent and Trademark Office, and the Justice Department confirmed on December 16 that it had also been hit. The earlier scare came on December 7, when the department shut down SHIFTS after hackers breached it; officials said that intrusion was identified quickly and patched, with a workaround keeping embassy payments running, and it remains unclear who carried it out.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SHIFTS on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/shifts/</link>
+		<description>Recent content in SHIFTS on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 03:48:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/shifts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>US State Department takes some systems offline after a potential security incident, internal memo shows</title>
+				<link>https://meerkatupdates.com/en/posts/state-department-systems-offline-security-incident/</link>
+				<pubDate>Fri, 18 Dec 2026 03:48:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/state-department-systems-offline-security-incident/</guid>
+				<description>Reuters could not establish the severity or impact of the potential intrusion, what caused it, or whether sensitive information had been accessed, and could not determine whether the incident is linked to the wave of break-ins tied to a Microsoft Internet Information Services flaw that Microsoft disclosed on December 9. Nearly 80 federal, state and local government entities had experienced intrusions connected to that IIS vulnerability, according to Reuters, including NASA, the Department of Energy and the US Patent and Trademark Office, and the Justice Department confirmed on December 16 that it had also been hit. The earlier scare came on December 7, when the department shut down SHIFTS after hackers breached it; officials said that intrusion was identified quickly and patched, with a workaround keeping embassy payments running, and it remains unclear who carried it out.</description>
+			</item>
+	</channel>
+</rss>

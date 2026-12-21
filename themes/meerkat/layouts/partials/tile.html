@@ -4,7 +4,8 @@
        aria-hidden so keyboard users get a single stop per tile.
        dict: page, big (bool: eager LCP image), sizes (string). */ -}}
 {{- $p := .page -}}
-<article class="tile{{ if .big }} tile-big{{ end }}" data-part="tile" data-post-url="{{ $p.RelPermalink }}"{{ if .big }} data-tile="big"{{ end }}>
+<article class="tile{{ if .big }} tile-big{{ end }}{{ if .wide }} tile-wide{{ end }}" data-part="tile" data-post-url="{{ $p.RelPermalink }}"{{ if .big }} data-tile="big"{{ end }}>
+  {{- with .rank }}<span class="tile-rank{{ if $.big }} tile-rank-big{{ end }}" aria-hidden="true">{{ printf "%02d" . }}</span>{{ end -}}
   <a class="tile-media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "article-image.html" (dict "page" $p "hero" .big "sizes" .sizes) }}</a>
   <h3 class="tile-title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
 </article>

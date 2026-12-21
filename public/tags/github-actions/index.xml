@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Actions on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/github-actions/</link><description>Recent content in GitHub Actions on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 02:24:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/github-actions/index.xml" rel="self" type="application/rss+xml"/><item><title>Redis เผยผู้โจมตีขโมยข้อมูลสำรองฐานข้อมูลลูกค้า 8.4 เมกะไบต์ และเปิดเผยข้อมูลรับรองในเหตุกระทบระบบพัฒนา</title><link>https://meerkatupdates.com/posts/redis-development-systems-breach/</link><pubDate>Fri, 18 Dec 2026 02:24:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/redis-development-systems-breach/</guid><description>ตาม Redis ผู้โจมตีเข้าถึงบริการจัดการผลทดสอบซอฟต์แวร์เมื่อ 13 ธันวาคม และเมื่อ 14 ธันวาคมใช้ GitHub token ที่ถูกครอบครองโดยผิดกฎหมายเพื่อรันโค้ดที่ไม่ได้รับอนุญาตบนระบบสร้างและทดสอบของ Redis พร้อมเพิ่มไฟล์ workflow ที่เป็นอันตรายใน repository สาธารณะและภายใน workflow ใน repository สาธารณะไม่เคยรันเพราะ GitHub กันไว้รออนุมัติและไม่มีอันใดถูกรับรอง นักวิจัยความปลอดภัย StepSecurity รายงานว่าบัญชีวิศวกรรม 2 บัญชีถูกใช้โดยไม่ได้รับอนุญาต โดยหนึ่งบัญชี push 27 commit ใน 9 repository ภายใน 15 นาที และ workflow ที่เป็นอันตราย 2 ตัวมีเป้าหมายเข้าถึงสภาพแวดล้อมสร้างที่มีคีย์เซ็นลับของ repository APT ของ Redis Redis เปลี่ยนคีย์ดังกล่าวแล้วและบอกให้ผู้ใช้ที่ติดตั้งหรืออัปเดตผ่าน packages.redis.io กำหนดคีย์ใหม่แทนก่อนติดตั้งหรืออัปเดตครั้งถัดไป</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>GitHub Actions on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/github-actions/</link>
+		<description>Recent content in GitHub Actions on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 02:24:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/github-actions/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Redis เผยผู้โจมตีขโมยข้อมูลสำรองฐานข้อมูลลูกค้า 8.4 เมกะไบต์ และเปิดเผยข้อมูลรับรองในเหตุกระทบระบบพัฒนา</title>
+				<link>https://meerkatupdates.com/posts/redis-development-systems-breach/</link>
+				<pubDate>Fri, 18 Dec 2026 02:24:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/redis-development-systems-breach/</guid>
+				<description>ตาม Redis ผู้โจมตีเข้าถึงบริการจัดการผลทดสอบซอฟต์แวร์เมื่อ 13 ธันวาคม และเมื่อ 14 ธันวาคมใช้ GitHub token ที่ถูกครอบครองโดยผิดกฎหมายเพื่อรันโค้ดที่ไม่ได้รับอนุญาตบนระบบสร้างและทดสอบของ Redis พร้อมเพิ่มไฟล์ workflow ที่เป็นอันตรายใน repository สาธารณะและภายใน workflow ใน repository สาธารณะไม่เคยรันเพราะ GitHub กันไว้รออนุมัติและไม่มีอันใดถูกรับรอง นักวิจัยความปลอดภัย StepSecurity รายงานว่าบัญชีวิศวกรรม 2 บัญชีถูกใช้โดยไม่ได้รับอนุญาต โดยหนึ่งบัญชี push 27 commit ใน 9 repository ภายใน 15 นาที และ workflow ที่เป็นอันตราย 2 ตัวมีเป้าหมายเข้าถึงสภาพแวดล้อมสร้างที่มีคีย์เซ็นลับของ repository APT ของ Redis Redis เปลี่ยนคีย์ดังกล่าวแล้วและบอกให้ผู้ใช้ที่ติดตั้งหรืออัปเดตผ่าน packages.redis.io กำหนดคีย์ใหม่แทนก่อนติดตั้งหรืออัปเดตครั้งถัดไป</description>
+			</item>
+	</channel>
+</rss>

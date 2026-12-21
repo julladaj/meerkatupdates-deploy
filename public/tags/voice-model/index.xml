@@ -1,1 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Voice Model on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/voice-model/</link><description>Recent content in Voice Model on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 23:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/voice-model/index.xml" rel="self" type="application/rss+xml"/><item><title>OpenAI เปิดตัว GPT-Live-1.2 โมเดลเสียงใหม่ที่ฟัง พูด และมองเห็นวิดีโอสดพร้อมกัน</title><link>https://meerkatupdates.com/posts/openai-gpt-live-1-2-live-video/</link><pubDate>Fri, 18 Dec 2026 23:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/openai-gpt-live-1-2-live-video/</guid><description>OpenAI ระบุว่า GPT-Live-1.2 ได้คะแนนสูงกว่าหรือเสมอกับโมเดลอื่นที่ประเมินใน 4 จาก 5 มาตรฐานวิดีโอ และสูงกว่าทุกโมเดลใน 4 จาก 5 มาตรฐานเสียง ซึ่งเป็นการประเมินของบริษัทเอง การเปิดตัวนี้เพิ่มเสียงใหม่ 15 เสียงใน ChatGPT รวมเป็น 41 เสียงใน 11 ภาษา และเพิ่มเสียง API อีก 10 เสียง แอปช่วยการมองเห็น Be My Eyes กำลังทดสอบโมเดลนี้กับผู้ใช้ที่ตาบอดหรือสายตาอ่อน OpenAI ปลดใช้งาน Advanced Voice Mode เก่าเมื่อต้นเดือนนี้</description></item><item><title>Meta เปิดให้ นักพัฒนาใช้ Muse Realtime Voice โมเดลที่แปลงเสียงเป็นเสียงโดยตรง ซึ่งใช้ทำงานด้านเสียงในผู้ช่วย Muse ของบริษัท ผ่าน Meta Model API ในราคาสองเซนต์ต่อนาที</title><link>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</link><pubDate>Fri, 18 Dec 2026 17:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</guid><description>Meta รายงานว่าโมเดลได้คะแนน 87 บนดัชนี Speech-to-Speech ของ Artificial Analysis ที่ต้นทุน 1.41 ดอลลาร์สหรัฐต่อชั่วโมงของเสียงขาเข้า ซึ่ง Meta ตีความว่าให้ประสิทธิภาพระดับสูงในราคาที่ต่ำกว่าคู่แข่ง แต่ตัวเลขคะแนนเป็นของ Meta เอง และการเทียบกับคู่แข่งอ้างอิงจากตารางอันดับสาธารณะ ณ วันที่ 16 ธันวาคม 2026</description></item><item><title>Thinking Machines เปิด preview จำกัดของ Inkling Interaction โมเดลเสียง วิดีโอ และหน้าจอแบบเรียลไทม์</title><link>https://meerkatupdates.com/posts/thinking-machines-inkling-interaction-preview/</link><pubDate>Fri, 18 Dec 2026 08:32:25 +0700</pubDate><guid>https://meerkatupdates.com/posts/thinking-machines-inkling-interaction-preview/</guid><description>บริษัทระบุว่า Inkling Interaction มาจากตระกูล Inkling 2 มีพารามิเตอร์รวมราว 410 พันล้าน และพารามิเตอร์ที่ทำงานอยู่ราว 11.6 พันล้าน กลไกการถอดรหัสแบบแตกกิ่งช่วยให้รันงานเอเจนต์พื้นหลังขนานกับการสนทนาสด บนดัชนี speech-to-speech ของ Artificial Analysis บริษัทรายงาน 86.9 ในโหมดเดี่ยว และ 87.4 เมื่อใช้โมเดล Inkling 2 ภายในเป็นตัวหลัง เทียบกับ 86.6 ของ Gemini 4 Live จาก Google บริษัทระบุข้อจำกัดอย่างตรงไปตรงมา: มักคอยให้ผู้ใช้พูดจบกอน, playground ตรวจวิดีโอแค่ครั้งละวินาที และอาจเดาข้อความที่อ่านได้ไม่ชัดจนผิด</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Voice Model on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/voice-model/</link>
+		<description>Recent content in Voice Model on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 23:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/voice-model/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenAI เปิดตัว GPT-Live-1.2 โมเดลเสียงใหม่ที่ฟัง พูด และมองเห็นวิดีโอสดพร้อมกัน</title>
+				<link>https://meerkatupdates.com/posts/openai-gpt-live-1-2-live-video/</link>
+				<pubDate>Fri, 18 Dec 2026 23:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/openai-gpt-live-1-2-live-video/</guid>
+				<description>OpenAI ระบุว่า GPT-Live-1.2 ได้คะแนนสูงกว่าหรือเสมอกับโมเดลอื่นที่ประเมินใน 4 จาก 5 มาตรฐานวิดีโอ และสูงกว่าทุกโมเดลใน 4 จาก 5 มาตรฐานเสียง ซึ่งเป็นการประเมินของบริษัทเอง การเปิดตัวนี้เพิ่มเสียงใหม่ 15 เสียงใน ChatGPT รวมเป็น 41 เสียงใน 11 ภาษา และเพิ่มเสียง API อีก 10 เสียง แอปช่วยการมองเห็น Be My Eyes กำลังทดสอบโมเดลนี้กับผู้ใช้ที่ตาบอดหรือสายตาอ่อน OpenAI ปลดใช้งาน Advanced Voice Mode เก่าเมื่อต้นเดือนนี้</description>
+			</item>
+			<item>
+				<title>Meta เปิดให้ นักพัฒนาใช้ Muse Realtime Voice โมเดลที่แปลงเสียงเป็นเสียงโดยตรง ซึ่งใช้ทำงานด้านเสียงในผู้ช่วย Muse ของบริษัท ผ่าน Meta Model API ในราคาสองเซนต์ต่อนาที</title>
+				<link>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</link>
+				<pubDate>Fri, 18 Dec 2026 17:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/meta-muse-realtime-voice-developers/</guid>
+				<description>Meta รายงานว่าโมเดลได้คะแนน 87 บนดัชนี Speech-to-Speech ของ Artificial Analysis ที่ต้นทุน 1.41 ดอลลาร์สหรัฐต่อชั่วโมงของเสียงขาเข้า ซึ่ง Meta ตีความว่าให้ประสิทธิภาพระดับสูงในราคาที่ต่ำกว่าคู่แข่ง แต่ตัวเลขคะแนนเป็นของ Meta เอง และการเทียบกับคู่แข่งอ้างอิงจากตารางอันดับสาธารณะ ณ วันที่ 16 ธันวาคม 2026</description>
+			</item>
+			<item>
+				<title>Thinking Machines เปิด preview จำกัดของ Inkling Interaction โมเดลเสียง วิดีโอ และหน้าจอแบบเรียลไทม์</title>
+				<link>https://meerkatupdates.com/posts/thinking-machines-inkling-interaction-preview/</link>
+				<pubDate>Fri, 18 Dec 2026 08:32:25 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/thinking-machines-inkling-interaction-preview/</guid>
+				<description>บริษัทระบุว่า Inkling Interaction มาจากตระกูล Inkling 2 มีพารามิเตอร์รวมราว 410 พันล้าน และพารามิเตอร์ที่ทำงานอยู่ราว 11.6 พันล้าน กลไกการถอดรหัสแบบแตกกิ่งช่วยให้รันงานเอเจนต์พื้นหลังขนานกับการสนทนาสด บนดัชนี speech-to-speech ของ Artificial Analysis บริษัทรายงาน 86.9 ในโหมดเดี่ยว และ 87.4 เมื่อใช้โมเดล Inkling 2 ภายในเป็นตัวหลัง เทียบกับ 86.6 ของ Gemini 4 Live จาก Google บริษัทระบุข้อจำกัดอย่างตรงไปตรงมา: มักคอยให้ผู้ใช้พูดจบกอน, playground ตรวจวิดีโอแค่ครั้งละวินาที และอาจเดาข้อความที่อ่านได้ไม่ชัดจนผิด</description>
+			</item>
+	</channel>
+</rss>

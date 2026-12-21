@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Voice AI on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/voice-ai/</link><description>Recent content in Voice AI on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/voice-ai/index.xml" rel="self" type="application/rss+xml"/><item><title>Google announces Gemini Live 1 and Gemini Live Duplex 1, real-time voice models that see, listen and talk at the same time</title><link>https://meerkatupdates.com/en/posts/gemini-live-duplex-1-realtime-voice/</link><pubDate>Fri, 18 Dec 2026 09:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/gemini-live-duplex-1-realtime-voice/</guid><description>The announcement, written by Slav Petrov, VP of Research at Google DeepMind, and Tara Sainath, Distinguished Research Scientist, says Duplex 1 shares the conversational floor: it listens with short cues like &amp;lsquo;mm-hmm&amp;rsquo;, interjects to catch mistakes, and keeps watching the camera or screen even while it speaks. Live 1 raises task completion on Sierra Tau-Bench 3.0 Voice to 88.0% from 79.2% and powers an update to Gemini Live in the mobile app. Google says Duplex 1 debuts at #1 on the Artificial Analysis Speech-to-Speech Index, both models lead Hume&amp;rsquo;s Real World VoiceEQ leaderboard, and every generated audio stream carries an imperceptible SynthID watermark.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Voice AI on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/voice-ai/</link>
+		<description>Recent content in Voice AI on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/voice-ai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google announces Gemini Live 1 and Gemini Live Duplex 1, real-time voice models that see, listen and talk at the same time</title>
+				<link>https://meerkatupdates.com/en/posts/gemini-live-duplex-1-realtime-voice/</link>
+				<pubDate>Fri, 18 Dec 2026 09:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/gemini-live-duplex-1-realtime-voice/</guid>
+				<description>The announcement, written by Slav Petrov, VP of Research at Google DeepMind, and Tara Sainath, Distinguished Research Scientist, says Duplex 1 shares the conversational floor: it listens with short cues like &amp;lsquo;mm-hmm&amp;rsquo;, interjects to catch mistakes, and keeps watching the camera or screen even while it speaks. Live 1 raises task completion on Sierra Tau-Bench 3.0 Voice to 88.0% from 79.2% and powers an update to Gemini Live in the mobile app. Google says Duplex 1 debuts at #1 on the Artificial Analysis Speech-to-Speech Index, both models lead Hume&amp;rsquo;s Real World VoiceEQ leaderboard, and every generated audio stream carries an imperceptible SynthID watermark.</description>
+			</item>
+	</channel>
+</rss>

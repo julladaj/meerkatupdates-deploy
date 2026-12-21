@@ -1,9 +1,163 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=color-scheme content="light dark"><meta name=theme-color media="(prefers-color-scheme: light)" content="#f4f5f7"><meta name=theme-color media="(prefers-color-scheme: dark)" content="#0f1115"><script>(function(){var e,t=document.documentElement;try{e=localStorage.getItem("mu-theme")}catch{}e!=="dark"&&e!=="light"&&(e="dark"),t.setAttribute("data-theme",e)})()</script><title>Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps · Meerkat Updates</title><meta name=description content="A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps."><link rel=canonical href=https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/><link rel=icon href=/favicon.svg type=image/svg+xml><link rel=preload href=/fonts/noto-sans-thai-thai.woff2 as=font type=font/woff2 crossorigin><link rel=preload href=/fonts/noto-sans-thai-latin.woff2 as=font type=font/woff2 crossorigin><link rel=alternate hreflang=th href=https://meerkatupdates.com/posts/azure-outage-security-scan-cause/><link rel=alternate hreflang=en href=https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/><link rel=stylesheet href=/css/style.min.237f62ca04f6632a76faef48c0fc8e1f8661f1dc03ae66e809aa8f69f5598966.css><meta property="og:site_name" content="Meerkat Updates"><meta property="og:type" content="article"><meta property="og:title" content="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps"><meta property="og:description" content="A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps."><meta property="og:url" content="https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/"><meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/azure-outage-security-scan-cause-480_hu_50b2fe769db0280e.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="625"><meta property="og:image:alt" content="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps"><meta name=twitter:description content="A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps."><meta property="article:published_time" content="2026-12-17T22:00:00+07:00"><meta property="article:modified_time" content="2026-12-17T22:00:00+07:00"><meta property="article:section" content="Technology"><meta property="article:tag" content="Microsoft"><meta property="article:tag" content="Azure"><meta property="article:tag" content="Cloud Outage"><meta property="article:tag" content="Post-Incident Review"><meta property="article:tag" content="IndiGo"><script type=application/ld+json>{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["Technology"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-17T22:00:00+07:00","datePublished":"2026-12-17T22:00:00+07:00","description":"A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.","headline":"Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps","image":["https://meerkatupdates.com/images/azure-outage-security-scan-cause-480_hu_50b2fe769db0280e.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script></head><body><a class=skip-link href=#main>Skip to content</a><header class=site-header><div class="wrap header-inner"><a class=brand href=/en/><svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#fff">MU</text></svg>
-<span class=brand-text>Meerkat Updates</span></a><nav class=site-nav aria-label=Main><a href=/en/>Home</a><a href=/en/categories/ai/>AI</a><a href=/en/categories/technology/>Technology</a><a href=/en/categories/game/>Game</a><a href=/en/contact/>Contact</a></nav><div class=header-tools><form class=search data-part=search role=search action=/en/ method=get data-search-index=/en/index.json data-no-results="No results found"><label class=visually-hidden for=search-input>Search</label>
-<input id=search-input name=q type=search placeholder="Search news..." autocomplete=off data-search-input role=combobox aria-expanded=false aria-controls=search-results aria-autocomplete=list>
-<button type=submit class=search-btn aria-label=Search>
-<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 104.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg></button><ul id=search-results class=search-results role=listbox hidden data-search-results></ul></form><a class=rss-link href=/en/index.xml><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0116 16h-3A13 13 0 004 7V4zm0 6a10 10 0 0110 10h-3A7 7 0 004 13v-3zm2 6.5A1.5 1.5.0 114.5 18 1.5 1.5.0 016 16.5z"/></svg>
-<span>RSS</span>
-</a><button type=button class=theme-toggle data-part=theme-toggle data-theme-toggle aria-label="Toggle light/dark theme">
-<svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v2a1 1 0 01-2 0V3a1 1 0 011-1zm0 18a1 1 0 011 1v2a1 1 0 01-2 0v-2a1 1 0 011-1zM3 11h2a1 1 0 010 2H3a1 1 0 010-2zm16 0h2a1 1 0 010 2h-2a1 1 0 010-2zM5.6 4.2 7 5.6A1 1 0 115.6 7L4.2 5.6a1 1 0 011.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 11-1.4 1.4l-1.4-1.4a1 1 0 111.4-1.4zm2.8-11.3a1 1 0 010 1.4L18.3 7a1 1 0 11-1.4-1.4l1.4-1.4a1 1 0 011.4.0zM7 15.5a1 1 0 010 1.4l-1.4 1.4a1 1 0 01-1.4-1.4l1.4-1.4a1 1 0 011.4.0z"/></svg>
-<svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button><nav class=lang-switch aria-label=Language><a href=/posts/azure-outage-security-scan-cause/ hreflang=th lang=th>ไทย</a><span aria-current=true lang=en>English</span></nav></div></div></header><main id=main><article class=article><header class="article-head wrap-narrow"><p class=article-meta><a class="badge b2" data-part=badge href=/en/categories/technology/>Technology</a><time datetime=2026-12-17>Dec 17, 2026</time><span data-part=read-time>3 min read</span></p><h1>Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps</h1><p class=lede>A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.</p></header><figure class="wrap article-figure"><div class=article-hero-wrap><img src=/images/azure-outage-security-scan-cause-480_hu_84a0ec8d238ae8e.webp srcset="/images/azure-outage-security-scan-cause-480_hu_84a0ec8d238ae8e.webp 480w" sizes="(min-width: 900px) 46vw, 94vw" width=480 height=250 alt="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps" loading=eager decoding=async fetchpriority=high class=article-hero></div><figcaption class=image-credit data-part=image-credit><span class=ic-line data-part=ic-desc>News illustration: News illustration from www.geekwire.com: original image from the source article page</span><span class=ic-line data-part=ic-credit>Image credit: Original image: www.geekwire.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.geekwire.com</span><span class=ic-line data-part=ic-terms>Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class=ic-line data-part=ic-made>Cover made by: Resized and cropped from the source article's original illustration; image content unaltered</span><span class="ic-line ic-links"><a data-part=ic-source href=https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/ rel=noopener>Image source</a> · <a data-part=ic-terms-link href=/en/usage-terms/>Usage terms</a></span></figcaption></figure><div class="prose wrap-narrow"><p>An internal Microsoft security scan set off the Azure outage that disrupted flights, school software and business apps on Sunday, the company said on December 16, 2026 in a preliminary post-incident review, according to GeekWire.</p><h2 id=how-a-security-scan-took-down-storage>How a security scan took down storage</h2><ul><li>The scan triggered a <strong>dormant bug</strong> in the Host Agent, the software that runs on each Azure storage server and monitors its health. When the agent quit unexpectedly, Azure took the affected servers offline as a safety feature to protect the data stored on them.</li><li>Those servers then stopped handling requests for customers&rsquo; data, and the outage spread to <strong>more than two dozen Azure services</strong> that depend on storage, including virtual machines, databases and developer tools.</li><li>Microsoft found <strong>no evidence of malicious activity or unauthorized access</strong>. The scans are part of its work to find and fix potential vulnerabilities in the platform.</li></ul><h2 id=the-recovery-step-by-step>The recovery, step by step</h2><ul><li>The problematic scan ended around 10:25 a.m. Pacific on Sunday, about an hour after the server failures began, but the outage dragged on for hours.</li><li>Each affected server&rsquo;s Host Agent had to be reset before it could safely return to service. The recovery procedure was new, and problems with Microsoft&rsquo;s tools and permissions slowed efforts to automate it. About a third of the affected servers had recovered by 3:46 p.m. Pacific.</li><li>By 8:30 p.m. Sunday, more than 99.9% of the affected data was accessible again; the remaining storage was restored by 3:55 a.m. Monday. Microsoft said there was <strong>no risk of losing customer data</strong>.</li></ul><h2 id=the-fallout>The fallout</h2><ul><li>India&rsquo;s largest airline, <strong>IndiGo, canceled 287 flights</strong> on Monday as a result, according to India&rsquo;s Ministry of Civil Aviation, as cited by GeekWire.</li><li>It is the second major Microsoft cloud outage in about a month, after a global Microsoft 365 outage on November 12. A separate network problem in West Europe disrupted some Microsoft 365 services on Monday morning, which Microsoft has not linked to the Azure outage.</li><li>Microsoft CEO Satya Nadella acknowledged last month that the flood of AI-discovered bugs, and the rush to patch them, is making systems less stable.</li></ul><h2 id=what-changes-next>What changes next</h2><ul><li>Future security scans, including runs of the same scan, will roll out gradually starting with a limited scope, following Azure&rsquo;s staged change process.</li><li>Microsoft expects to finish deploying a <strong>permanent fix for the Host Agent bug in April 2027</strong>, and plans a final review after an internal retrospective that generally takes about two weeks.</li></ul><h2 id=why-this-matters>Why this matters</h2><p>The incident is a concrete example of the stability cost Microsoft itself has warned about: security work, including AI-assisted vulnerability hunting, now collides with the reliability of the cloud infrastructure that airlines, schools and businesses depend on. The slow, server-by-server recovery (all data accessible again within about a day) also shows how carefully Microsoft must balance taking sick servers offline against keeping services up.</p><h2 id=sources>Sources</h2><ul><li><a href=https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/>GeekWire: Microsoft says its own security scan set off Sunday&rsquo;s Azure storage outage, December 16, 2026</a>: primary reporting, citing Microsoft&rsquo;s review</li><li><a href="https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8">Microsoft preliminary post-incident review (Azure update history, tracking ID YG6T-SK8)</a>: underlying primary document, linked by GeekWire</li><li><a href=https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/>GeekWire: Microsoft restores Azure storage after outage disrupts flights, school software and business apps</a>: earlier coverage of the outage and recovery</li></ul><hr><h2 id=about-this-article>About this article</h2><p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p><p>Published: December 17, 2026 · Last updated: December 17, 2026</p><p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p></div><footer class="article-foot wrap-narrow"><p class=tag-list><strong>Tags:</strong> <a href=/en/tags/microsoft/>Microsoft</a>, <a href=/en/tags/azure/>Azure</a>, <a href=/en/tags/cloud-outage/>Cloud Outage</a>, <a href=/en/tags/post-incident-review/>Post-Incident Review</a>, <a href=/en/tags/indigo/>IndiGo</a></p><p class=other-langs><strong>Read this in other languages:</strong> <a href=/posts/azure-outage-security-scan-cause/ hreflang=th lang=th>ไทย</a></p><p class=lastmod>Last modified: <time datetime=2026-12-17>2026-12-17</time></p></footer></article></main><footer class=site-footer data-part=footer><div class="wrap footer-inner"><div class=footer-brand><p class=footer-logo>Meerkat Updates</p><p class=footer-note>A fast, static site. No trackers.</p></div><ul class=footer-links><li><a data-footer-link=about href=/en/about/>About us</a></li><li><a data-footer-link=contact href=/en/contact/>Contact</a></li><li><a data-footer-link=editorial href=/en/editorial-policy/>Editorial policy</a></li><li><a data-footer-link=privacy href=/en/privacy/>Privacy policy</a></li><li><a data-footer-link=rss href=/en/index.xml>RSS feed</a></li></ul><p class=footer-copy>&copy; 2026 Meerkat Updates</p></div></footer><script src=/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps · Meerkat Updates</title><meta name="description" content="A preliminary Microsoft review traces Sunday&#39;s Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/azure-outage-security-scan-cause/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/"><link rel="stylesheet" href="/css/style.min.fdd1d6fc4e53138917d2afb64ceb801b3929bddeb8dafba39d4eac0e44b0440e.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps">
+<meta property="og:description" content="A preliminary Microsoft review traces Sunday&#39;s Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/">
+<meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/azure-outage-security-scan-cause-480_hu_50b2fe769db0280e.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="625">
+<meta property="og:image:alt" content="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps">
+<meta name="twitter:description" content="A preliminary Microsoft review traces Sunday&#39;s Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.">
+<meta property="article:published_time" content="2026-12-17T22:00:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-17T22:00:00&#43;07:00">
+<meta property="article:section" content="Technology">
+<meta property="article:tag" content="Microsoft">
+<meta property="article:tag" content="Azure">
+<meta property="article:tag" content="Cloud Outage">
+<meta property="article:tag" content="Post-Incident Review">
+<meta property="article:tag" content="IndiGo"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["Technology"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-17T22:00:00+07:00","datePublished":"2026-12-17T22:00:00+07:00","description":"A preliminary Microsoft review traces Sunday's Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.","headline":"Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps","image":["https://meerkatupdates.com/images/azure-outage-security-scan-cause-480_hu_50b2fe769db0280e.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/azure-outage-security-scan-cause/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/azure-outage-security-scan-cause/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b2" data-part="badge" href="/en/categories/technology/">Technology</a><time datetime="2026-12-17">Dec 17, 2026</time><span data-part="read-time">3 min read</span></p>
+    <h1>Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps</h1>
+    <p class="lede">A preliminary Microsoft review traces Sunday&#39;s Azure storage outage to an internal security scan that triggered a dormant bug in the Host Agent software, forcing servers offline and disrupting flights, school software and business apps.</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/azure-outage-security-scan-cause-480_hu_84a0ec8d238ae8e.webp"
+  srcset="/images/azure-outage-security-scan-cause-480_hu_84a0ec8d238ae8e.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="250"
+  alt="Microsoft says its own security scan set off the Azure outage that disrupted flights and business apps"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">News illustration: News illustration from www.geekwire.com: original image from the source article page</span><span class="ic-line" data-part="ic-credit">Image credit: Original image: www.geekwire.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with www.geekwire.com</span><span class="ic-line" data-part="ic-terms">Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">Cover made by: Resized and cropped from the source article&#39;s original illustration; image content unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/" rel="noopener">Image source</a> · <a data-part="ic-terms-link" href="/en/usage-terms/">Usage terms</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>An internal Microsoft security scan set off the Azure outage that disrupted flights, school software and business apps on Sunday, the company said on December 16, 2026 in a preliminary post-incident review, according to GeekWire.</p>
+<h2 id="how-a-security-scan-took-down-storage">How a security scan took down storage</h2>
+<ul>
+<li>The scan triggered a <strong>dormant bug</strong> in the Host Agent, the software that runs on each Azure storage server and monitors its health. When the agent quit unexpectedly, Azure took the affected servers offline as a safety feature to protect the data stored on them.</li>
+<li>Those servers then stopped handling requests for customers&rsquo; data, and the outage spread to <strong>more than two dozen Azure services</strong> that depend on storage, including virtual machines, databases and developer tools.</li>
+<li>Microsoft found <strong>no evidence of malicious activity or unauthorized access</strong>. The scans are part of its work to find and fix potential vulnerabilities in the platform.</li>
+</ul>
+<h2 id="the-recovery-step-by-step">The recovery, step by step</h2>
+<ul>
+<li>The problematic scan ended around 10:25 a.m. Pacific on Sunday, about an hour after the server failures began, but the outage dragged on for hours.</li>
+<li>Each affected server&rsquo;s Host Agent had to be reset before it could safely return to service. The recovery procedure was new, and problems with Microsoft&rsquo;s tools and permissions slowed efforts to automate it. About a third of the affected servers had recovered by 3:46 p.m. Pacific.</li>
+<li>By 8:30 p.m. Sunday, more than 99.9% of the affected data was accessible again; the remaining storage was restored by 3:55 a.m. Monday. Microsoft said there was <strong>no risk of losing customer data</strong>.</li>
+</ul>
+<h2 id="the-fallout">The fallout</h2>
+<ul>
+<li>India&rsquo;s largest airline, <strong>IndiGo, canceled 287 flights</strong> on Monday as a result, according to India&rsquo;s Ministry of Civil Aviation, as cited by GeekWire.</li>
+<li>It is the second major Microsoft cloud outage in about a month, after a global Microsoft 365 outage on November 12. A separate network problem in West Europe disrupted some Microsoft 365 services on Monday morning, which Microsoft has not linked to the Azure outage.</li>
+<li>Microsoft CEO Satya Nadella acknowledged last month that the flood of AI-discovered bugs, and the rush to patch them, is making systems less stable.</li>
+</ul>
+<h2 id="what-changes-next">What changes next</h2>
+<ul>
+<li>Future security scans, including runs of the same scan, will roll out gradually starting with a limited scope, following Azure&rsquo;s staged change process.</li>
+<li>Microsoft expects to finish deploying a <strong>permanent fix for the Host Agent bug in April 2027</strong>, and plans a final review after an internal retrospective that generally takes about two weeks.</li>
+</ul>
+<h2 id="why-this-matters">Why this matters</h2>
+<p>The incident is a concrete example of the stability cost Microsoft itself has warned about: security work, including AI-assisted vulnerability hunting, now collides with the reliability of the cloud infrastructure that airlines, schools and businesses depend on. The slow, server-by-server recovery (all data accessible again within about a day) also shows how carefully Microsoft must balance taking sick servers offline against keeping services up.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/">GeekWire: Microsoft says its own security scan set off Sunday&rsquo;s Azure storage outage, December 16, 2026</a>: primary reporting, citing Microsoft&rsquo;s review</li>
+<li><a href="https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8">Microsoft preliminary post-incident review (Azure update history, tracking ID YG6T-SK8)</a>: underlying primary document, linked by GeekWire</li>
+<li><a href="https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/">GeekWire: Microsoft restores Azure storage after outage disrupts flights, school software and business apps</a>: earlier coverage of the outage and recovery</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 17, 2026 · Last updated: December 17, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/microsoft/">Microsoft</a>, <a href="/en/tags/azure/">Azure</a>, <a href="/en/tags/cloud-outage/">Cloud Outage</a>, <a href="/en/tags/post-incident-review/">Post-Incident Review</a>, <a href="/en/tags/indigo/">IndiGo</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/azure-outage-security-scan-cause/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-17">2026-12-17</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>

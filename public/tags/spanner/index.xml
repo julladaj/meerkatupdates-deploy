@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Spanner on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/spanner/</link><description>Recent content in Spanner on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/spanner/index.xml" rel="self" type="application/rss+xml"/><item><title>Google เปิดตัว SpannerCG ตัวดัชนีกราฟโค้ดและเครื่องมือ MCP แบบโอเพนซอร์ส ที่บริษัทบอกว่าเอเจนต์เขียนโค้ดด้วย AI ใช้โทเคนลดลงได้สูงสุด 50% และเรียกเครื่องมือลดลงได้สูงสุด 65% ในรีโปขนาดใหญ่ โดยแทนที่การสแกนไฟล์แบบหลายรอบด้วยคำถามแบบเจาะจงบนกราฟโค้ด</title><link>https://meerkatupdates.com/posts/spannercg-code-graph-ai-coding-agents/</link><pubDate>Sat, 19 Dec 2026 07:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/spannercg-code-graph-ai-coding-agents/</guid><description>SpannerCG ดัชนีโครงสร้างไวยากรณ์ของรีโป นิยามสัญลักษณ์ เส้นทางเรียกและความสัมพันธ์ข้ามรีโป สร้างเป็นกราฟที่สอบถามได้บน Spanner เสิร์ฟผ่าน MCP ไปยังเครื่องมืออย่าง Claude Code, Google Antigravity และ OpenAI Codex และเก็บไฟล์ต้นทางไว้ในสภาพแวดล้อมของลูกค้า ขณะที่ข้อมูลกราฟเก็บในอินสแตนซ์ Spanner ที่ลูกค้าดูแลเอง เครื่องมือเป็นสัญญาอนุญาต MIT บน GitHub สืบทอดจาก CodeGraph ของ Colby Mchenry ทำงานบน Node.js 22.16 ขึ้นไป และแพ็กเกจ npm @google-cloud/spannercg สร้างเมื่อ 2 ธันวาคม 2026 เวอร์ชันล่าสุด 0.1.19</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Spanner on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/spanner/</link>
+		<description>Recent content in Spanner on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/spanner/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google เปิดตัว SpannerCG ตัวดัชนีกราฟโค้ดและเครื่องมือ MCP แบบโอเพนซอร์ส ที่บริษัทบอกว่าเอเจนต์เขียนโค้ดด้วย AI ใช้โทเคนลดลงได้สูงสุด 50% และเรียกเครื่องมือลดลงได้สูงสุด 65% ในรีโปขนาดใหญ่ โดยแทนที่การสแกนไฟล์แบบหลายรอบด้วยคำถามแบบเจาะจงบนกราฟโค้ด</title>
+				<link>https://meerkatupdates.com/posts/spannercg-code-graph-ai-coding-agents/</link>
+				<pubDate>Sat, 19 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/spannercg-code-graph-ai-coding-agents/</guid>
+				<description>SpannerCG ดัชนีโครงสร้างไวยากรณ์ของรีโป นิยามสัญลักษณ์ เส้นทางเรียกและความสัมพันธ์ข้ามรีโป สร้างเป็นกราฟที่สอบถามได้บน Spanner เสิร์ฟผ่าน MCP ไปยังเครื่องมืออย่าง Claude Code, Google Antigravity และ OpenAI Codex และเก็บไฟล์ต้นทางไว้ในสภาพแวดล้อมของลูกค้า ขณะที่ข้อมูลกราฟเก็บในอินสแตนซ์ Spanner ที่ลูกค้าดูแลเอง เครื่องมือเป็นสัญญาอนุญาต MIT บน GitHub สืบทอดจาก CodeGraph ของ Colby Mchenry ทำงานบน Node.js 22.16 ขึ้นไป และแพ็กเกจ npm @google-cloud/spannercg สร้างเมื่อ 2 ธันวาคม 2026 เวอร์ชันล่าสุด 0.1.19</description>
+			</item>
+	</channel>
+</rss>

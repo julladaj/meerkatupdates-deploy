@@ -13,7 +13,10 @@
     {{- $thn = $thn | append $p -}}
   {{- end -}}
 {{- end -}}
-{{- $bento := first 5 $thn -}}
+{{- /* Bento follows the user's 2026-12-21 mock: 4 boxes (big left spanning
+       two rows, wide top-right, two small bottom-right), 16:9 images,
+       title only. The 5th THN story flows into the grid below. */ -}}
+{{- $bento := first 4 $thn -}}
 {{- $burls := slice -}}
 {{- range $p := $bento }}{{- $burls = $burls | append $p.RelPermalink -}}{{- end -}}
 {{- $rest := slice -}}
@@ -24,10 +27,12 @@
 
 <section class="wrap home-section" data-part="bento" aria-labelledby="home-bento-heading">
   <h2 class="home-heading" id="home-bento-heading">{{ i18n "latestNews" }}</h2>
-  <div class="bento-grid{{ if eq (len $bento) 5 }} bento-grid--full{{ end }}">
+  <div class="bento-grid{{ if eq (len $bento) 4 }} bento-grid--mock{{ end }}">
     {{- range $i, $p := $bento }}
     {{- $big := eq $i 0 }}
-    {{ partial "tile.html" (dict "page" $p "big" $big "sizes" (cond $big "(min-width: 901px) 56vw, 94vw" "(min-width: 901px) 19vw, 46vw")) }}
+    {{- $wide := and (eq (len $bento) 4) (eq $i 1) }}
+    {{- $sz := cond $big "(min-width: 901px) 68vw, 94vw" (cond $wide "(min-width: 901px) 28vw, 94vw" "(min-width: 901px) 14vw, 46vw") -}}
+    {{ partial "tile.html" (dict "page" $p "big" $big "wide" $wide "rank" (add $i 1) "sizes" $sz) }}
     {{- end }}
   </div>
 </section>
