@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Zero-Day Vulnerabilities on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/zero-day-vulnerabilities/</link>
+		<description>Recent content in Zero-Day Vulnerabilities on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 04:35:40 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/zero-day-vulnerabilities/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenAI เปิดตัว GPT-6.2 Cyber เมื่อวัน December 21, 2026 โดยเรียกโมเดลนี้ว่าเป็นโมเดลที่ทรงพลังที่สุดของบริษัทสำหรับการค้นหา exploits การแพตช์บั๊กที่เกี่ยวข้อง และการ red-teaming ความทนทานของแพตช์ที่โมเดลสร้างขึ้นเอง พร้อมรายงานอัตราความสำเร็จในการรันโค้ดตามที่ต้องการ (arbitrary-code-execution) ที่ 82.7% บน ExploitBench Plus เทียบกับ 63.5% ของ Gemini Titanium จาก Google และ 36.5% ของ Claude Mythos 5.2 จาก Anthropic ขณะที่บริษัทกำลังผ่อนปรน guardrails ที่เคยกีดกันผู้เชี่ยวชาญด้านความปลอดภัยจากการใช้โมเดลของตนในงานด้านเกมรับ ขยายโครงการให้เข้าถึง Daybreak และประกาศโครงการนำร่อง Daybreak for Cryptography สำหรับนักวิจัยที่คัดเลือกมาโดยเฉพาะ</title>
+				<link>https://meerkatupdates.com/posts/openai-gpt-6-2-cyber-daybreak/</link>
+				<pubDate>Tue, 22 Dec 2026 04:35:40 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/openai-gpt-6-2-cyber-daybreak/</guid>
+				<description>OpenAI เปิดตัว GPT-6.2 Cyber เมื่อวันที่ 21 December 2026 โมเดลที่บริษัทเรียกว่ามันคือโมเดลที่ทรงพลังที่สุดของตนสำหรับการค้นหา exploits การแพตช์บั๊กที่เกี่ยวข้อง และการ red-teaming ความทนทานของแพตช์ที่ตัวเองสร้างขึ้น และระบุว่ากำลังผ่อนปรนมาตรการจำกัดการใช้งานที่เคยกีดกันผู้เชี่ยวชาญด้านความปลอดภัยจากการใช้โมเดลของตนเพื่องานเชิงรับ บน ExploitBench Plus ซึ่งทดสอบว่าโมเดลสามารถใช้ช่องโหว่ที่ทราบอยู่แล้วเพื่อทำให้โค้ดอะไรก็ได้ทำงานใน renderer ของ Chrome ได้หรือไม่ GPT-6.2 Cyber ได้คะแนน 82.7% เทียบกับ 63.5% ของ Gemini Titanium จาก Google และ 36.5% ของ Claude Mythos 5.2 จาก Anthropic โดยใช้เวลา output tokens น้อยกว่าโมเดล Gemini มากกว่า 5 เท่า และบน RemoteExploitBench โมเดลนี้ทำภารกิจสำเร็จ 100% ที่ระดับความพยายามคิดวิเคราะห์สูงสุด เทียบกับ 0% ของ GPT-6.3 Astra ทั้ง GPT-6.2 Cyber และ GPT-6.3 Astra สร้าง exploits ที่ใช้งานได้จริงได้ในมากกว่า 75% ของการลองบน ExploitGym และมากกว่า 90% บน Binary ExploitBench และต่างพบช่องโหว่ใน Windows kernel ที่มีมูลค่า bounty ประเมินมากกว่า 1 ล้านดอลลาร์บน DeepBinary OpenAI บอกว่าโมเดลนี้ทำงานได้ด้วยการชี้แนะจากมนุษย์น้อยมาก โดยยกตัวอย่างการค้นพบช่องโหว่ที่ต่อกันจนโจมตีได้ (exploitable vulnerability chains) ในระบบปฏิบัติการยอดนิยมและอุปกรณ์ความปลอดภัยแบบฮาร์ดแวร์ ซึ่งมาจาก Greg Brockman ประธานของ OpenAI การเข้าถึง root จาก afar บน firewall ขององค์กรโดยไม่ต้องมี credentials และช่องโหว่ต่อเนื่องกันหกชั้นทั้งใน kernel และ userspace ของอุปกรณ์ความปลอดภัยทางเครือข่ายแบบปิด (proprietary) โมเดลนี้มีความเก่งเป็นพิเศษในการวิเคราะห์และแพตช์ software binaries ทำให้สามารถ &amp;ldquo;สแกนสิ่งที่ตัวเองวางขาย&amp;rdquo; ได้แม้ไม่มี source code การเข้าถึงกำลังขยายผ่าน Daybreak โดย GPT-6.2 Cyber เปิดให้ลูกค้า Daybreak Red บางรายใช้ รวมถึงผ่าน Amazon Bedrock ลูกค้า Daybreak Red ทั้งหมดจะได้รับ GPT-6.3 Astra ที่ปฏิเสธคำสั่งน้อยลง และบุคคลและบริษัทจำนวนมากขึ้นได้รับเชิญให้ทดสอบ GPT-6 Astra และ GPT-6.1 Sol ที่ปฏิเสธคำสั่งน้อยลงผ่าน Daybreak Blue ส่วนโครงการนำร่อง Daybreak for Cryptography จะเปิดให้ นักวิจัยที่คัดสรรมาเป็นพิเศษเข้าถึงโมเดลระดับสูง ขณะที่ OpenAI ปรับแต่งมาตรการป้องกันเพื่อรักษาความปลอดภัยของ cryptography ในขณะเดียวกันก็ลดผลบวกปลอม (false positives) สำหรับงานวิจัยด้านคณิตศาสตร์และความปลอดภัย และโปรแกรม private preview รวมถึงบริการสแกน binaries กำลังเปิดให้ design partners เข้าถึง</description>
+			</item>
+	</channel>
+</rss>
