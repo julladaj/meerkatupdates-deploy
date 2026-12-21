@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SEC Filing on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/sec-filing/</link><description>Recent content in SEC Filing on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 05:41:27 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/sec-filing/index.xml" rel="self" type="application/rss+xml"/><item><title>Quest Diagnostics says a breach of its lab-ordering platform exposed personal and medical data of about 2.45 million people</title><link>https://meerkatupdates.com/en/posts/quest-diagnostics-breach-245-million/</link><pubDate>Sat, 19 Dec 2026 05:41:27 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/quest-diagnostics-breach-245-million/</guid><description>The filing, signed December 18, 2026, says the information involved varied by individual and may have included demographic data such as name, contact information, gender and date of birth, Social Security numbers, test information such as tests ordered, diagnosis codes and results, and health insurance plan names or group or member identification numbers. Quest discovered the unauthorized access on October 21, 2026. The company is also notifying regulators, providing substitute notice on its website, and says it has insurance coverage in place for certain potential liabilities and costs, and does not currently believe the incident will have a material impact on its business.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SEC Filing on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/sec-filing/</link>
+		<description>Recent content in SEC Filing on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 05:41:27 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/sec-filing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Quest Diagnostics says a breach of its lab-ordering platform exposed personal and medical data of about 2.45 million people</title>
+				<link>https://meerkatupdates.com/en/posts/quest-diagnostics-breach-245-million/</link>
+				<pubDate>Sat, 19 Dec 2026 05:41:27 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/quest-diagnostics-breach-245-million/</guid>
+				<description>The filing, signed December 18, 2026, says the information involved varied by individual and may have included demographic data such as name, contact information, gender and date of birth, Social Security numbers, test information such as tests ordered, diagnosis codes and results, and health insurance plan names or group or member identification numbers. Quest discovered the unauthorized access on October 21, 2026. The company is also notifying regulators, providing substitute notice on its website, and says it has insurance coverage in place for certain potential liabilities and costs, and does not currently believe the incident will have a material impact on its business.</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Millennium Prize Problems on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/millennium-prize-problems/</link><description>Recent content in Millennium Prize Problems on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Sun, 20 Dec 2026 08:19:35 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/millennium-prize-problems/index.xml" rel="self" type="application/rss+xml"/><item><title>คลังคณิตศาสตร์สาธารณะของ OpenAI ขณะนี้มีงานที่อ้างเป็นการพิสูจน์สมมติฐาน Birch and Swinnerton-Dyer สำหรับเส้นโค้งเชิงวงรีทุกเส้นบนจำนวนตรรกยะ ซึ่งเพิ่มเมื่อวันที่ 19 ธันวาคม 2026 พร้อมกับการพิสูจน์สมมติฐานรีมันน์สำหรับเส้นโค้งเหล่านั้น ทฤษฎีบทความเป็นจำนวนจำกัดสำหรับกลุ่ม Tate-Shafarevich และสูตร BSD ฉบับสมบูรณ์บนฟังก์ชันฟิลด์ทั่วโลก ทั้งหมดเขียนโดยโมเดลภายในของ OpenAI ที่ไม่เปิดเผยชื่อ</title><link>https://meerkatupdates.com/posts/openai-math-bsd-rank-conjecture/</link><pubDate>Sun, 20 Dec 2026 08:19:35 +0700</pubDate><guid>https://meerkatupdates.com/posts/openai-math-bsd-rank-conjecture/</guid><description>ที่เก็บโค้ด openai/math ได้เพิ่มต้นฉบับใหม่สี่ฉบับเมื่อวันที่ 19 ธันวาคม 2026 ได้แก่ การพิสูจน์ว่าสำหรับเส้นโค้งเชิงวงรีทุกเส้นบนจำนวนตรรกยะ อันดับของจุดตรรกยะของมันเท่ากับอันดับการเป็นศูนย์ของฟังก์ชัน L ของมันที่ s=1 (สมมติฐาน BSD หนึ่งในเจ็ดปัญหา Millennium Prize Problems), สมมติฐานของรีมันน์สำหรับเส้นโค้งเหล่านั้นและกำลังสมมาตรของมัน, ความเป็นจำกัดของกลุ่ม Tate-Shafarevich บนฟิลด์จำนวน และสูตร BSD ฉบับสมบูรณ์บนฟังก์ชันฟิลด์ทั่วโลก README ของที่เก็บโค้ดระบุว่างานนี้มาจากโมเดลภายในของ OpenAI ที่ไม่เปิดเผยชื่อ ซึ่งตั้งคำถามเปิดประมาณ 4,000 ข้อ โดยใช้การคำนวณการคิดของ ChatGPT Pro โดยเฉลี่ยประมาณสามชั่วโมงต่อผลลัพธ์ ผลลัพธ์หลักประมาณ 42 เปอร์เซ็นต์ของชุดข้อมูลมีการทำให้เป็นทางการด้วย Lean และผลลัพธ์เรื่องอันดับยังคงทำให้สัมประสิทธิ์นำของ BSD ไม่ถูกกำหนดในกรณีทั่วไป วัสดุนี้ถูกเผยแพร่สู่สาธารณะเมื่อการปล่อยถูก merge เข้ากับที่เก็บโค้ดในวันที่ 20 ธันวาคม 2026 เวลา 01:19 UTC (08:19 น. ตามเวลาในกรุงเทพฯ) โดยไม่มีโพสต์ในบล็อกหรือการประกาศใดๆ และข้อกล่าวอ้างดังกล่าวยังไม่ผ่านการตรวจสอบโดยผู้ทรงคุณวุฒิ</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Millennium Prize Problems on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/millennium-prize-problems/</link>
+		<description>Recent content in Millennium Prize Problems on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 08:19:35 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/millennium-prize-problems/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>คลังคณิตศาสตร์สาธารณะของ OpenAI ขณะนี้มีงานที่อ้างเป็นการพิสูจน์สมมติฐาน Birch and Swinnerton-Dyer สำหรับเส้นโค้งเชิงวงรีทุกเส้นบนจำนวนตรรกยะ ซึ่งเพิ่มเมื่อวันที่ 19 ธันวาคม 2026 พร้อมกับการพิสูจน์สมมติฐานรีมันน์สำหรับเส้นโค้งเหล่านั้น ทฤษฎีบทความเป็นจำนวนจำกัดสำหรับกลุ่ม Tate-Shafarevich และสูตร BSD ฉบับสมบูรณ์บนฟังก์ชันฟิลด์ทั่วโลก ทั้งหมดเขียนโดยโมเดลภายในของ OpenAI ที่ไม่เปิดเผยชื่อ</title>
+				<link>https://meerkatupdates.com/posts/openai-math-bsd-rank-conjecture/</link>
+				<pubDate>Sun, 20 Dec 2026 08:19:35 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/openai-math-bsd-rank-conjecture/</guid>
+				<description>ที่เก็บโค้ด openai/math ได้เพิ่มต้นฉบับใหม่สี่ฉบับเมื่อวันที่ 19 ธันวาคม 2026 ได้แก่ การพิสูจน์ว่าสำหรับเส้นโค้งเชิงวงรีทุกเส้นบนจำนวนตรรกยะ อันดับของจุดตรรกยะของมันเท่ากับอันดับการเป็นศูนย์ของฟังก์ชัน L ของมันที่ s=1 (สมมติฐาน BSD หนึ่งในเจ็ดปัญหา Millennium Prize Problems), สมมติฐานของรีมันน์สำหรับเส้นโค้งเหล่านั้นและกำลังสมมาตรของมัน, ความเป็นจำกัดของกลุ่ม Tate-Shafarevich บนฟิลด์จำนวน และสูตร BSD ฉบับสมบูรณ์บนฟังก์ชันฟิลด์ทั่วโลก README ของที่เก็บโค้ดระบุว่างานนี้มาจากโมเดลภายในของ OpenAI ที่ไม่เปิดเผยชื่อ ซึ่งตั้งคำถามเปิดประมาณ 4,000 ข้อ โดยใช้การคำนวณการคิดของ ChatGPT Pro โดยเฉลี่ยประมาณสามชั่วโมงต่อผลลัพธ์ ผลลัพธ์หลักประมาณ 42 เปอร์เซ็นต์ของชุดข้อมูลมีการทำให้เป็นทางการด้วย Lean และผลลัพธ์เรื่องอันดับยังคงทำให้สัมประสิทธิ์นำของ BSD ไม่ถูกกำหนดในกรณีทั่วไป วัสดุนี้ถูกเผยแพร่สู่สาธารณะเมื่อการปล่อยถูก merge เข้ากับที่เก็บโค้ดในวันที่ 20 ธันวาคม 2026 เวลา 01:19 UTC (08:19 น. ตามเวลาในกรุงเทพฯ) โดยไม่มีโพสต์ในบล็อกหรือการประกาศใดๆ และข้อกล่าวอ้างดังกล่าวยังไม่ผ่านการตรวจสอบโดยผู้ทรงคุณวุฒิ</description>
+			</item>
+	</channel>
+</rss>

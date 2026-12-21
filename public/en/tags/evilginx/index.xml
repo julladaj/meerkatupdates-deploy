@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>EvilGinx on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/evilginx/</link><description>Recent content in EvilGinx on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 15:30:11 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/evilginx/index.xml" rel="self" type="application/rss+xml"/><item><title>A suspected hack-for-hire group spent months cultivating Gulf government and energy targets with patient credential phishing, Proofpoint says</title><link>https://meerkatupdates.com/en/posts/ta393-gulf-hack-for-hire-phishing/</link><pubDate>Thu, 17 Dec 2026 15:30:11 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/ta393-gulf-hack-for-hire-phishing/</guid><description>Proofpoint Threat Research tracked TA393 between November 2025 and September 2026 targeting government, energy, and finance organizations in the United Arab Emirates and Saudi Arabia, along with consultancies, law firms, and advisory institutions. More than a third of observed campaigns were benign conversation starters used as relationship maintenance, with phishing links delivered only after targets responded. The credential pages are built on the EvilGinx adversary-in-the-middle kit and harvest Microsoft credentials in real time, while SMS lures harvest Apple credentials and a Signal pairing QR code would have given attackers read access to chats. Evidence points to a division of labor consistent with a hacker-for-hire operation working for one or more unidentified clients.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>EvilGinx on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/evilginx/</link>
+		<description>Recent content in EvilGinx on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 15:30:11 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/evilginx/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A suspected hack-for-hire group spent months cultivating Gulf government and energy targets with patient credential phishing, Proofpoint says</title>
+				<link>https://meerkatupdates.com/en/posts/ta393-gulf-hack-for-hire-phishing/</link>
+				<pubDate>Thu, 17 Dec 2026 15:30:11 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/ta393-gulf-hack-for-hire-phishing/</guid>
+				<description>Proofpoint Threat Research tracked TA393 between November 2025 and September 2026 targeting government, energy, and finance organizations in the United Arab Emirates and Saudi Arabia, along with consultancies, law firms, and advisory institutions. More than a third of observed campaigns were benign conversation starters used as relationship maintenance, with phishing links delivered only after targets responded. The credential pages are built on the EvilGinx adversary-in-the-middle kit and harvest Microsoft credentials in real time, while SMS lures harvest Apple credentials and a Signal pairing QR code would have given attackers read access to chats. Evidence points to a division of labor consistent with a hacker-for-hire operation working for one or more unidentified clients.</description>
+			</item>
+	</channel>
+</rss>

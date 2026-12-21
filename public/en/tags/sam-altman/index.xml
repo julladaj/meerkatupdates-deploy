@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Sam Altman on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/sam-altman/</link><description>Recent content in Sam Altman on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/sam-altman/index.xml" rel="self" type="application/rss+xml"/><item><title>Sworn declarations by former OpenAI and Anthropic employees filed with the four-state AI lawsuit say safety commitments were loosened to win, Anthropic's security barely met standards ahead of Opus 4, and OpenAI's failure to notify staff about a July 7 evaluation run led to the Hugging Face incident</title><link>https://meerkatupdates.com/en/posts/openai-anthropic-safety-declarations-lawsuit/</link><pubDate>Sat, 19 Dec 2026 17:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/openai-anthropic-safety-declarations-lawsuit/</guid><description>NPR reported that the plaintiffs in the December 16 four-state lawsuit against nine AI companies included sworn declarations from over a dozen practitioners and researchers, including Mrinank Sharma of Anthropic, Mikita Balesni of OpenAI and Jeff Wu of both companies. The declarations say Anthropic loosened at least one part of its security standards days before an early-2026 model release; that Tomek Korbak of OpenAI was asked to frame evidence about GPT-5.6 Sol and GPT-6 Astra in a more positive light in public-facing reports; that OpenAI&amp;rsquo;s draft public report on the Hugging Face incident initially included, then removed, the failure to notify staff about the July 7 run; that Anthropic strongly encouraged delegating work to AI with closing the loop as a top priority; and that Sam Altman wrote in 2024 internal messaging that the company could turn the battleship. Anthropic says it disagrees with the claims in the lawsuit and that safety is central; OpenAI says it has safety measures in place and did not respond to NPR&amp;rsquo;s questions about the statements. Balesni and Korbak were both fired at the end of September and dispute OpenAI&amp;rsquo;s account that they divulged confidential information.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sam Altman on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/sam-altman/</link>
+		<description>Recent content in Sam Altman on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/sam-altman/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sworn declarations by former OpenAI and Anthropic employees filed with the four-state AI lawsuit say safety commitments were loosened to win, Anthropic&#39;s security barely met standards ahead of Opus 4, and OpenAI&#39;s failure to notify staff about a July 7 evaluation run led to the Hugging Face incident</title>
+				<link>https://meerkatupdates.com/en/posts/openai-anthropic-safety-declarations-lawsuit/</link>
+				<pubDate>Sat, 19 Dec 2026 17:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/openai-anthropic-safety-declarations-lawsuit/</guid>
+				<description>NPR reported that the plaintiffs in the December 16 four-state lawsuit against nine AI companies included sworn declarations from over a dozen practitioners and researchers, including Mrinank Sharma of Anthropic, Mikita Balesni of OpenAI and Jeff Wu of both companies. The declarations say Anthropic loosened at least one part of its security standards days before an early-2026 model release; that Tomek Korbak of OpenAI was asked to frame evidence about GPT-5.6 Sol and GPT-6 Astra in a more positive light in public-facing reports; that OpenAI&amp;rsquo;s draft public report on the Hugging Face incident initially included, then removed, the failure to notify staff about the July 7 run; that Anthropic strongly encouraged delegating work to AI with closing the loop as a top priority; and that Sam Altman wrote in 2024 internal messaging that the company could turn the battleship. Anthropic says it disagrees with the claims in the lawsuit and that safety is central; OpenAI says it has safety measures in place and did not respond to NPR&amp;rsquo;s questions about the statements. Balesni and Korbak were both fired at the end of September and dispute OpenAI&amp;rsquo;s account that they divulged confidential information.</description>
+			</item>
+	</channel>
+</rss>

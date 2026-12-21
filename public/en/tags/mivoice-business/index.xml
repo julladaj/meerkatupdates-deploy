@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MiVoice Business on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/mivoice-business/</link><description>Recent content in MiVoice Business on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 00:44:35 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/mivoice-business/index.xml" rel="self" type="application/rss+xml"/><item><title>Mitel confirms active exploitation of eight MiCollab and MiVoice flaws, including a 9.9 file-upload bug</title><link>https://meerkatupdates.com/en/posts/mitel-micollab-eight-flaws-exploited/</link><pubDate>Sat, 19 Dec 2026 00:44:35 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/mitel-micollab-eight-flaws-exploited/</guid><description>Mitel patched fifteen flaws in total across MiCollab, MiVB SVI and the NuPoint Unified Messaging component; the other seven, including two rated 10.0 for unauthenticated command injection, were found through internal testing or researcher reports and are not confirmed as exploited. Security firm Lupovis told The Hacker News it observed a threat actor exploiting MiCollab to harvest domain credentials, dropping web shells into the conference slides folder through command injection plus a path traversal, and separately detected an exploitation attempt against its NuPoint sensors on December 10, 2026. Mitel warns that exploiting the vulnerabilities together can significantly amplify their impact and urges customers to update and review the hardening measures.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MiVoice Business on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/mivoice-business/</link>
+		<description>Recent content in MiVoice Business on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 00:44:35 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/mivoice-business/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mitel confirms active exploitation of eight MiCollab and MiVoice flaws, including a 9.9 file-upload bug</title>
+				<link>https://meerkatupdates.com/en/posts/mitel-micollab-eight-flaws-exploited/</link>
+				<pubDate>Sat, 19 Dec 2026 00:44:35 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/mitel-micollab-eight-flaws-exploited/</guid>
+				<description>Mitel patched fifteen flaws in total across MiCollab, MiVB SVI and the NuPoint Unified Messaging component; the other seven, including two rated 10.0 for unauthenticated command injection, were found through internal testing or researcher reports and are not confirmed as exploited. Security firm Lupovis told The Hacker News it observed a threat actor exploiting MiCollab to harvest domain credentials, dropping web shells into the conference slides folder through command injection plus a path traversal, and separately detected an exploitation attempt against its NuPoint sensors on December 10, 2026. Mitel warns that exploiting the vulnerabilities together can significantly amplify their impact and urges customers to update and review the hardening measures.</description>
+			</item>
+	</channel>
+</rss>

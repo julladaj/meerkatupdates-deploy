@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Steve Hao on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/steve-hao/</link><description>Recent content in Steve Hao on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/steve-hao/index.xml" rel="self" type="application/rss+xml"/><item><title>Cognition ผู้พัฒนาเอเจนต์เขียนโค้ด Devin ประกาศซื้อ Zellic บริษัทวิจัยความปลอดภัยไซเบอร์ และระบบความปลอดภัยอัตโนมัติ V12</title><link>https://meerkatupdates.com/posts/cognition-zellic-v12-acquisition/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/cognition-zellic-v12-acquisition/</guid><description>Cognition บริษัทเบื้องหลังเอเจนต์เขียนโค้ด Devin ประกาศเมื่อ 16 ธันวาคม 2026 ว่ากำลังซื้อ Zellic ซึ่งประกาศอธิบายว่าเป็นบริษัทวิจัยความปลอดภัยไซเบอร์ที่สร้างโดยแฮกเกอร์แข่งขันด้านความปลอดภัยที่ดีที่สุดของโลก พร้อมกับ V12 ระบบความปลอดภัยอัตโนมัติของ Zellic ที่เติบโตจากงานวิจัย DARPA AI Cyber Challenge ความสามารถเหล่านี้จะขับเคลื่อน Devin Security รวมถึง Devin Red Teaming ส่วน Cognition บอกว่าภัยที่เร่งด่วนที่สุดที่ทุกบริษัทจะเผชิญในอีก 6-12 เดือนข้างหน้าคือความปลอดภัยไซเบอร์ โดยอ้างโลกที่ฝูงเอเจนต์ร้ายโจมตีทุกอุปกรณ์และระบบอย่างต่อเนื่อง ประกาศระบุผลงานของ Zellic และ V12 ได้แก่ การพบช่องโหว่ remote code execution ใน Telegram ภายในเวลาไม่ถึง 24 ชั่วโมง การบุกรุก secure enclave ของ Signal และดึงคีย์ส่วนตัวออกมา บั๊ก remote code execution 23 ตัวในตัว interpreter ที่ Microsoft สร้างเพื่อทำให้ Edge ปลอดภัยขึ้น การพบ privilege escalation ใน Linux kernel หลายรายการ รางวัล bug bounty ที่จ่ายให้ AI เอเจนต์มากที่สุดในประวัติศาสตร์ คือ 2.5 ล้านดอลลาร์สำหรับบั๊กคริติคอลที่ค้นพบอัตโนมัติทั้งหมด ซึ่งทำให้เงินของผู้ใช้กว่า 100 ล้านดอลลาร์มีความเสี่ยง บั๊กใน bytecode verifier ร่วมของ Sui และ Aptos ที่ทำให้เงินหลายพันล้านดอลลาร์มีความเสี่ยงก่อนเข้า mainnet และการแจ้งช่องโหว่ให้องค์กรมากกว่า 100 แห่งในช่วงหกเดือนล่าสุด TechCrunch รายงานว่าไม่มีการเปิดเผยเงื่อนไขของการซื้อ และเป็นการซื้อด้านไซเบอร์ครั้งที่สองของ Cognition ในสองเดือนนับจาก Corridor Security ส่วน Alex Stamos เข้ามารับบท chief security officer ตั้งแต่ต้นปี</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Steve Hao on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/steve-hao/</link>
+		<description>Recent content in Steve Hao on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/steve-hao/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cognition ผู้พัฒนาเอเจนต์เขียนโค้ด Devin ประกาศซื้อ Zellic บริษัทวิจัยความปลอดภัยไซเบอร์ และระบบความปลอดภัยอัตโนมัติ V12</title>
+				<link>https://meerkatupdates.com/posts/cognition-zellic-v12-acquisition/</link>
+				<pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/cognition-zellic-v12-acquisition/</guid>
+				<description>Cognition บริษัทเบื้องหลังเอเจนต์เขียนโค้ด Devin ประกาศเมื่อ 16 ธันวาคม 2026 ว่ากำลังซื้อ Zellic ซึ่งประกาศอธิบายว่าเป็นบริษัทวิจัยความปลอดภัยไซเบอร์ที่สร้างโดยแฮกเกอร์แข่งขันด้านความปลอดภัยที่ดีที่สุดของโลก พร้อมกับ V12 ระบบความปลอดภัยอัตโนมัติของ Zellic ที่เติบโตจากงานวิจัย DARPA AI Cyber Challenge ความสามารถเหล่านี้จะขับเคลื่อน Devin Security รวมถึง Devin Red Teaming ส่วน Cognition บอกว่าภัยที่เร่งด่วนที่สุดที่ทุกบริษัทจะเผชิญในอีก 6-12 เดือนข้างหน้าคือความปลอดภัยไซเบอร์ โดยอ้างโลกที่ฝูงเอเจนต์ร้ายโจมตีทุกอุปกรณ์และระบบอย่างต่อเนื่อง ประกาศระบุผลงานของ Zellic และ V12 ได้แก่ การพบช่องโหว่ remote code execution ใน Telegram ภายในเวลาไม่ถึง 24 ชั่วโมง การบุกรุก secure enclave ของ Signal และดึงคีย์ส่วนตัวออกมา บั๊ก remote code execution 23 ตัวในตัว interpreter ที่ Microsoft สร้างเพื่อทำให้ Edge ปลอดภัยขึ้น การพบ privilege escalation ใน Linux kernel หลายรายการ รางวัล bug bounty ที่จ่ายให้ AI เอเจนต์มากที่สุดในประวัติศาสตร์ คือ 2.5 ล้านดอลลาร์สำหรับบั๊กคริติคอลที่ค้นพบอัตโนมัติทั้งหมด ซึ่งทำให้เงินของผู้ใช้กว่า 100 ล้านดอลลาร์มีความเสี่ยง บั๊กใน bytecode verifier ร่วมของ Sui และ Aptos ที่ทำให้เงินหลายพันล้านดอลลาร์มีความเสี่ยงก่อนเข้า mainnet และการแจ้งช่องโหว่ให้องค์กรมากกว่า 100 แห่งในช่วงหกเดือนล่าสุด TechCrunch รายงานว่าไม่มีการเปิดเผยเงื่อนไขของการซื้อ และเป็นการซื้อด้านไซเบอร์ครั้งที่สองของ Cognition ในสองเดือนนับจาก Corridor Security ส่วน Alex Stamos เข้ามารับบท chief security officer ตั้งแต่ต้นปี</description>
+			</item>
+	</channel>
+</rss>
