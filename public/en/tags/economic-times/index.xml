@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Economic Times on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/economic-times/</link>
+		<description>Recent content in Economic Times on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Dec 2026 20:30:16 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/economic-times/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Amazon and the personal AI assistant Instinct have launched an official shopping integration that lets Instinct&#39;s agent draw product recommendations from Amazon&#39;s store through Alexa for Shopping over iMessage and RCS in the United States, making Instinct the first third-party AI assistant with an approved Amazon tie-up after the company blocked other agents, including Meta&#39;s Muse, from shopping on its platform</title>
+				<link>https://meerkatupdates.com/en/posts/instinct-amazon-agentic-shopping/</link>
+				<pubDate>Mon, 21 Dec 2026 20:30:16 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/instinct-amazon-agentic-shopping/</guid>
+				<description>Amazon and Instinct, a personal AI assistant valued at $10 billion, announced an official shopping integration on December 21, 2026 that lets Instinct&amp;rsquo;s agent draw product recommendations from Amazon&amp;rsquo;s store using the capabilities of Alexa for Shopping; the experience works through agent-to-agent conversation enabled by Amazon&amp;rsquo;s Shopping Model Context Protocol, requires no setup and no Amazon-account linking, and is available to all U.S. Instinct users over iMessage and RCS and in the assistant&amp;rsquo;s iOS and Android apps; when a conversation moves to shopping, recommendations may include Amazon products, users can refine their search and then continue with Alexa for Shopping on the Amazon app or website to check out securely, and an Amazon account is needed only to complete a purchase, not to browse; an Amazon spokesperson told The Read the Aisle that Instinct will remember users&amp;rsquo; retailer preferences across conversations and that Amazon products, including paid product placements from brands and sellers who advertise on the platform, will appear only when the user asks to shop on Amazon or has previously indicated a preference for it, and will not appear alongside other retailers; The Verge reports the tie-up makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration after Amazon blocked other agents from shopping on its platform, including Meta&amp;rsquo;s Muse in September; the deal extends a run of commerce partnerships Instinct has struck in recent weeks, including DoorDash on December 7 and Google Messages on December 9, and comes days after Meta blocked Instinct from WhatsApp in the United States and most other markets</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IMessage on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/imessage/</link>
+		<description>Recent content in IMessage on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Dec 2026 20:30:16 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/imessage/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Amazon และผู้ช่วย AI ส่วนตัว Instinct ได้เปิดตัว shopping integration ทางการ ซึ่งช่วยให้ agent ของ Instinct สามารถดึง product recommendations จากร้านค้าของ Amazon ผ่าน Alexa for Shopping ทาง iMessage และ RCS ในสหรัฐอเมริกา ทำให้ Instinct เป็นผู้ช่วย AI ภายนอก (third-party) รายแรกที่ได้ tie-up อย่างเป็นทางการกับ Amazon หลังจากบริษัทปิดกั้น agent อื่น ๆ รวมถึง Muse ของ Meta ไม่ให้ซื้อสินค้าบน platform ของตน</title>
+				<link>https://meerkatupdates.com/posts/instinct-amazon-agentic-shopping/</link>
+				<pubDate>Mon, 21 Dec 2026 20:30:16 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/instinct-amazon-agentic-shopping/</guid>
+				<description>Amazon และ Instinct ผู้ช่วย AI ส่วนตัวที่มีมูลค่า 10 billion ดอลลาร์ ประกาศ integration การช้อปปิ้งอย่างเป็นทางการเมื่อวันที่ 21 ธันวาคม 2026 ซึ่งช่วยให้ agent ของ Instinct ดึง product recommendations จากร้านค้าของ Amazon โดยใช้ขีดความสามารถของ Alexa for Shopping ประสบการณ์นี้ทำงานผ่านการสนทนาระหว่าง agent กับ agent ที่เปิดใช้งานด้วย Shopping Model Context Protocol ของ Amazon ไม่ต้องตั้งค่าใด ๆ และไม่ต้องเชื่อมต่อบัญชี Amazon พร้อมเปิดให้ผู้ใช้ Instinct ในสหรัฐฯทุกคนใช้งานผ่าน iMessage และ RCS รวมถึงใน app ของผู้ช่วยบน iOS และ Android เมื่อการสนทนาเปลี่ยนไปสู่เรื่องช้อปปิ้ง recommendations อาจรวมสินค้าของ Amazon ด้วย ผู้ใช้สามารถปรับผลการค้นหาให้เจาะจงขึ้นแล้วไปต่อด้วย Alexa for Shopping บน app หรือเว็บไซต์ของ Amazon เพื่อ checkout อย่างปลอดภัย และบัญชี Amazon จำเป็นเพียงสำหรับขั้นตอนการซื้อเท่านั้น ไม่ใช่สำหรับการเรียกดูสินค้า spokesperson ของ Amazon บอกกับ The Read the Aisle ว่า Instinct จะจำความชอบด้าน retailer ของผู้ใช้ไว้ข้ามการสนทนา และสินค้าของ Amazon รวมถึงการวางตำแหน่งสินค้าแบบจ่ายเงินจากแบรนด์และผู้ขายที่ลงโฆษณาบน platform จะปรากฏเฉพาะเมื่อผู้ใช้ขอช้อปปิ้งบน Amazon หรือเคยแสดงความต้องการเกี่ยวกับ Amazon ไว้ก่อนหน้านี้เท่านั้น และจะไม่ปรากฏร่วมกับ retailer อื่น ๆ The Verge รายงานว่า tie-up นี้ทำให้ Instinct เป็นผู้ช่วย AI ส่วนตัวจากบุคคลที่สามรายแรกที่เสนอ integration การช้อปปิ้งของ Amazon ที่ได้รับอนุมัติ หลังจาก Amazon บล็อก agent อื่น ๆ ไม่ให้ช้อปปิ้งบน platform ของตน รวมถึง Muse ของ Meta ในเดือนกันยายน ดีลนี้เป็นการต่อยอดของความร่วมมือด้าน commerce ที่ Instinct ทำไว้ในช่วงไม่กี่สัปดาห์ที่ผ่านมา ทั้ง DoorDash เมื่อ 7 ธันวาคม และ Google Messages เมื่อ 9 ธันวาคม และเกิดขึ้นไม่กี่วันหลังจาก Meta บล็อก Instinct ออกจาก WhatsApp ในสหรัฐฯและตลาดอื่น ๆ ส่วนใหญ่</description>
+			</item>
+	</channel>
+</rss>
