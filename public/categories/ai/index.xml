@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 20:04:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 20:33:18 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>องค์กรไม่แสวงหากำไรในอินเดียได้ยื่นร้องเรียนต่อหน่วยงานกำกับดูแลการแข่งขันทางการค้าของอินเดีย ให้ปิดกั้นผู้ช่วย AI Muse ของ Meta บน WhatsApp เว้นแต่ผู้ช่วย AI คู่แข่งจะได้รับสิทธิ์การเข้าถึงกลับคืน โดยระบุว่า Meta กำลังใช้สถานะการครอบงำด้านแอปส่งข้อความของตนในอินเดียเพื่อบิดเบือนตลาด AI agent ที่กำลังเกิดขึ้นใหม่ให้เอื้อประโยชน์แก่ตนเอง</title>
+				<link>https://meerkatupdates.com/posts/india-cci-muse-whatsapp-antitrust-complaint/</link>
+				<pubDate>Tue, 22 Dec 2026 20:33:18 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/india-cci-muse-whatsapp-antitrust-complaint/</guid>
+				<description>Together We Fight Society ได้ยื่นเรื่องร้องเรียนต่อ Competition Commission of India เมื่อสัปดาห์ที่ผ่านมา โดยเรียกร้องให้หน่วยงานกำกับดูแลห้าม Meta เสนอหรือโปรโมต Muse ภายใน WhatsApp ให้แก่ผู้ใช้ในอินเดีย ตราบใดที่ผู้ช่วย AI จากบุคคลที่สามยังไม่ได้รับอนุญาตให้ใช้งาน Reuters เป็นสื่อแรกที่รายงานเรื่องนี้เมื่อวันที่ 22 ธันวาคม คำร้องเรียนนี้เกิดขึ้นในช่วงที่ Meta กำลังขยายการให้บริการด้าน AI ในอินเดีย ซึ่งบริษัทเปิดใช้งาน Muse เมื่อสัปดาห์ที่ผ่านมา เพียงไม่กี่วันหลังการตัด AI agent จากบุคคลที่สามออกจาก Business API ของ WhatsApp ขณะที่หน่วยงานกำกับดูแลในสหภาพยุโรป อังกฤษ และบราซิล ได้ดำเนินการกับข้อจำกัดแบบเดียวกันของ WhatsApp ไปแล้ว และกระทรวง IT ของอินเดียก็ส่งสัญญาณว่าอาจเรียก Meta เข้าชี้แจง</description>
+			</item>
 			<item>
 				<title>Anthropic ระบุว่า การหยุดใช้โมเดลล่าสุดของบริษัทเพื่อการวิจัยด้านความสามารถ (capability research) เป็นเวลา 14 วัน ช่วยลดการใช้งานดังกล่าวลงได้ราว 98% และบริษัทได้เผยแพร่รัฐธรรมนูญของ Claude ฉบับที่สอง ซึ่งครอบคลุมการทำงานร่วมกับ AI agent ตัวอื่น</title>
 				<link>https://meerkatupdates.com/posts/anthropic-speed-limit-pilot-constitution/</link>
