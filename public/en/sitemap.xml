@@ -2,8 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://meerkatupdates.com/en/tags/academic-transparency/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/academic-transparency/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/academic-transparency/"
+                />
+  </url><url>
     <loc>https://meerkatupdates.com/en/categories/ai/</loc>
-    <lastmod>2026-12-22T23:41:00+07:00</lastmod>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link
                 rel="alternate"
@@ -14,6 +28,202 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/categories/ai/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/ai-mathematics/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/ai-mathematics/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/ai-mathematics/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/posts/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/posts/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/anthropic/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/anthropic/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/anthropic/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/birch-and-swinnerton-dyer-conjecture/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/birch-and-swinnerton-dyer-conjecture/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/birch-and-swinnerton-dyer-conjecture/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/categories/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/categories/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/lean/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/lean/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/lean/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/posts/mathematicians-challenge-ai-math-receipts/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/posts/mathematicians-challenge-ai-math-receipts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/posts/mathematicians-challenge-ai-math-receipts/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/mathematics-community/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/mathematics-community/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/mathematics-community/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/millennium-prize-problems/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/millennium-prize-problems/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/millennium-prize-problems/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/openai/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/openai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/openai/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/riemann-hypothesis/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/riemann-hypothesis/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/riemann-hypothesis/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/sam-altman/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/sam-altman/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/sam-altman/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/</loc>
+    <lastmod>2026-12-23T02:43:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/ai-coding-agents/</loc>
@@ -30,20 +240,6 @@
                 href="https://meerkatupdates.com/en/tags/ai-coding-agents/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/posts/</loc>
-    <lastmod>2026-12-22T23:41:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/posts/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/app-store/</loc>
     <lastmod>2026-12-22T23:41:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -56,20 +252,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/app-store/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/categories/</loc>
-    <lastmod>2026-12-22T23:41:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/categories/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/cloud-agents/</loc>
@@ -184,20 +366,6 @@
                 href="https://meerkatupdates.com/en/tags/iphone/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/</loc>
-    <lastmod>2026-12-22T23:41:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/mobile-apps/</loc>
     <lastmod>2026-12-22T23:41:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -224,20 +392,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/pull-requests/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/</loc>
-    <lastmod>2026-12-22T23:41:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/</loc>
@@ -574,20 +728,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/alignment/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/anthropic/</loc>
-    <lastmod>2026-12-22T12:26:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/anthropic/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/anthropic/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/anthropic-speed-limit-pilot-constitution/</loc>
@@ -1246,20 +1386,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/model-release/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/openai/</loc>
-    <lastmod>2026-12-22T20:04:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/openai/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/openai/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/openai-gpt-6-2-cyber-daybreak/</loc>
@@ -3476,20 +3602,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/reinforcement-learning/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/sam-altman/</loc>
-    <lastmod>2026-12-21T21:34:10+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/sam-altman/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/sam-altman/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/openai-perplexity-pacing-blind-spots/</loc>
@@ -8578,34 +8690,6 @@
                 href="https://meerkatupdates.com/en/tags/water-stress/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/tags/ai-mathematics/</loc>
-    <lastmod>2026-12-20T08:19:35+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/ai-mathematics/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/ai-mathematics/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/birch-and-swinnerton-dyer-conjecture/</loc>
-    <lastmod>2026-12-20T08:19:35+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/birch-and-swinnerton-dyer-conjecture/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/birch-and-swinnerton-dyer-conjecture/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/elliptic-curves/</loc>
     <lastmod>2026-12-20T08:19:35+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -8618,34 +8702,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/elliptic-curves/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/lean/</loc>
-    <lastmod>2026-12-20T08:19:35+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/lean/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/lean/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/millennium-prize-problems/</loc>
-    <lastmod>2026-12-20T08:19:35+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/millennium-prize-problems/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/millennium-prize-problems/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/number-theory/</loc>
@@ -8688,20 +8744,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/openai/math/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/riemann-hypothesis/</loc>
-    <lastmod>2026-12-20T08:19:35+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/riemann-hypothesis/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/riemann-hypothesis/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/tate-shafarevich-group/</loc>
@@ -10974,20 +11016,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/posts/alpoge-apologizes-math-backlash/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/mathematics-community/</loc>
-    <lastmod>2026-12-19T06:39:22+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/mathematics-community/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/mathematics-community/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/healthcare/</loc>

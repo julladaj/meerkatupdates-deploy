@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 20:04:00 +0700</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 02:43:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/tags/openai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>นักคณิตศาสตร์กำลังท้าทาย OpenAI และ Anthropic ให้แสดงงานเกี่ยวกับบทพิสูจน์ที่ AI สร้างขึ้นอันเป็นเบื้องหลังการประกาศความสำเร็จเพื่อรับ Millennium Prize ของพวกเขา ขณะที่นักวิจัยคนหนึ่งจาก University of Illinois เสนอจะจ่ายค่าตั๋วเครื่องบินให้ Sam Altman มานำเสนอวิธีแก้ Birch and Swinnerton-Dyer ที่ OpenAI อ้างว่าทำได้ หลังจาก Altman ปฏิเสธคำเชิญดังกล่าว</title>
+				<link>https://meerkatupdates.com/posts/mathematicians-challenge-ai-math-receipts/</link>
+				<pubDate>Wed, 23 Dec 2026 02:43:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/mathematicians-challenge-ai-math-receipts/</guid>
+				<description>The Verge รายงานว่า นักคณิตศาสตร์ที่รู้สึกหงุดหงิดกำลังเรียกร้องให้ lab AI ต่าง ๆ แสดงให้เห็นงานของพวกเขาเกี่ยวกับคณิตศาสตร์ที่ AI สร้างขึ้น นักวิจัย Deniz Genlik ได้เชิญ Sam Altman มานำเสนอการแก้ Birch and Swinnerton-Dyer ที่ OpenAI อ้างว่าทำได้ ที่ University of Illinois และเสนอจะรับผิดชอบค่าเดินทางของเขา แต่ Altman ปฏิเสธ Genlik จึงขยายคำเชิญไปยังบุคคลใดก็ได้ในบริษัท และ OpenAI กับ Anthropic ก็ไม่ได้ตอบกลับ ซึ่งยิ่งหล่อเลี้ยงความไม่พอใจที่กว้างขึ้นว่า lab เหล่านี้ขุดค้นวิชาวิชาการเพื่อเก็บเกี่ยวรางวัล โดยไม่มีส่วนร่วมหรือทำงานร่วมกับชุมชนที่ผลิตข้อมูลเหล่านั้น</description>
+			</item>
 			<item>
 				<title>OpenAI เปิดตัว GPT-6.2 Cyber เมื่อวันที่ 21 ธันวาคม 2026 โดยเรียกโมเดลนี้ว่าเป็นโมเดลที่ทรงพลังที่สุดของบริษัทสำหรับการค้นหา exploits การแพตช์บั๊กที่เกี่ยวข้อง และการ red-teaming ความทนทานของแพตช์ที่โมเดลสร้างขึ้นเอง พร้อมรายงานอัตราความสำเร็จในการรันโค้ดตามที่ต้องการ (arbitrary-code-execution) ที่ 82.7% บน ExploitBench Plus เทียบกับ 63.5% ของ Gemini Titanium จาก Google และ 36.5% ของ Claude Mythos 5.2 จาก Anthropic ขณะที่บริษัทกำลังผ่อนปรน guardrails ที่เคยกีดกันผู้เชี่ยวชาญด้านความปลอดภัยจากการใช้โมเดลของตนในงานด้านเกมรับ ขยายโครงการให้เข้าถึง Daybreak และประกาศโครงการนำร่อง Daybreak for Cryptography สำหรับนักวิจัยที่คัดเลือกมาโดยเฉพาะ</title>
 				<link>https://meerkatupdates.com/posts/openai-gpt-6-2-cyber-daybreak/</link>

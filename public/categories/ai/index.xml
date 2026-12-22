@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 23:41:00 +0700</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 02:43:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>นักคณิตศาสตร์กำลังท้าทาย OpenAI และ Anthropic ให้แสดงงานเกี่ยวกับบทพิสูจน์ที่ AI สร้างขึ้นอันเป็นเบื้องหลังการประกาศความสำเร็จเพื่อรับ Millennium Prize ของพวกเขา ขณะที่นักวิจัยคนหนึ่งจาก University of Illinois เสนอจะจ่ายค่าตั๋วเครื่องบินให้ Sam Altman มานำเสนอวิธีแก้ Birch and Swinnerton-Dyer ที่ OpenAI อ้างว่าทำได้ หลังจาก Altman ปฏิเสธคำเชิญดังกล่าว</title>
+				<link>https://meerkatupdates.com/posts/mathematicians-challenge-ai-math-receipts/</link>
+				<pubDate>Wed, 23 Dec 2026 02:43:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/mathematicians-challenge-ai-math-receipts/</guid>
+				<description>The Verge รายงานว่า นักคณิตศาสตร์ที่รู้สึกหงุดหงิดกำลังเรียกร้องให้ lab AI ต่าง ๆ แสดงให้เห็นงานของพวกเขาเกี่ยวกับคณิตศาสตร์ที่ AI สร้างขึ้น นักวิจัย Deniz Genlik ได้เชิญ Sam Altman มานำเสนอการแก้ Birch and Swinnerton-Dyer ที่ OpenAI อ้างว่าทำได้ ที่ University of Illinois และเสนอจะรับผิดชอบค่าเดินทางของเขา แต่ Altman ปฏิเสธ Genlik จึงขยายคำเชิญไปยังบุคคลใดก็ได้ในบริษัท และ OpenAI กับ Anthropic ก็ไม่ได้ตอบกลับ ซึ่งยิ่งหล่อเลี้ยงความไม่พอใจที่กว้างขึ้นว่า lab เหล่านี้ขุดค้นวิชาวิชาการเพื่อเก็บเกี่ยวรางวัล โดยไม่มีส่วนร่วมหรือทำงานร่วมกับชุมชนที่ผลิตข้อมูลเหล่านั้น</description>
+			</item>
 			<item>
 				<title>Cognition นำ AI coding agent ของตัวเองอย่าง Devin มาสู่ iPhone และ iPad: เริ่มเซสชันเขียนโค้ดบน cloud ตอบคำถาม และรีวิวหรือ merge pull requests จากโทรศัพท์</title>
 				<link>https://meerkatupdates.com/posts/cognition-devin-mobile-app-iphone-ipad/</link>
