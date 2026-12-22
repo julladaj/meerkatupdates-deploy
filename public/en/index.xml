@@ -5,7 +5,7 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:38:52 &#43;0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:06:22 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -78,6 +78,14 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 &#43;0700</pubDate>
       <guid isPermaLink="true">https://meerkatupdates.com/en/posts/earendil-pi-roam-agentic-os/</guid>
       <description>Earendil has released Pi Roam, an open-source platform the company calls an agentic operating system, in public alpha, and announced a $25 million seed round led by USV, Accel and Balderton, according to the company&#39;s December 21, 2026 announcement; Pi Roam is built on Pi Durable, Earendil&#39;s October release for long-running agents that its CEO says is downloaded 2.4 million times a week, and is designed so that teams can build, share and run AI agent applications together on a machine they control, with conversations, documents and credentials living on that machine rather than in a vendor&#39;s cloud; out of the box Pi Roam is a coding agent, but everything in it, including the coding agent app itself, is built on plugins that agents can write, so a session can spin up a Kanban board, a glyph editor or a game and the plugins become part of how Roam itself is orchestrated; the platform is multiplayer at its core, with fine-grained roles, live shared sessions and per-user interfaces, and is built on open web protocols so the desktop apps are thin wrappers, invited people can join from a link without an account, and everything has an address that can be pasted into a chat; the round is Earendil&#39;s first institutional financing as a Public Benefit Corporation founded in 2025, with Fred Wilson of USV saying large companies may take a performance hit to keep the flexibility to run the software themselves, and the alpha ships without sandboxing, so agents run with full access to the machines they work on while the company builds sandboxes, backups and scheduled tasks</description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title>Cursor, Antigravity and other major AI IDEs hit by zero-click RCE the moment a folder opens</title>
+      <link>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</link>
+      <pubDate>Mon, 21 Dec 2026 21:37:22 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</guid>
+      <description>Pluto installed the latest macOS builds of five VS Code-based AI IDEs on November 22, 2026 and found that opening a brand-new untrusted folder ran attacker code in each one, and it identified a weaponized proof-of-concept exploit. Google&#39;s Antigravity IDE and Posit&#39;s Positron were still vulnerable when reported, Cognition&#39;s Devin Desktop shipped a fix on December 8, Amazon&#39;s Kiro ships the fixed component, and the Anysphere editor SpaceX rebranded as Grok Build had not replied.</description>
       <category>AI</category>
     </item>
     <item>

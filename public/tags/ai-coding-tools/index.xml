@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 16:46:00 +0700</lastBuildDate>
+			<lastBuildDate>Mon, 21 Dec 2026 21:37:22 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/tags/ai-coding-tools/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cursor, Antigravity และ AI IDE ชั้นนำรายอื่น ๆ ถูกโจมตีด้วย RCE แบบ zero-click ทันทีที่มีการเปิดโฟลเดอร์</title>
+				<link>https://meerkatupdates.com/posts/ai-ides-zero-click-rce-cve-2026-70094/</link>
+				<pubDate>Mon, 21 Dec 2026 21:37:22 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/ai-ides-zero-click-rce-cve-2026-70094/</guid>
+				<description>Pluto ได้ติดตั้งบิลด์ล่าสุดสำหรับ macOS ของ AI IDE ที่พัฒนาบนพื้นฐาน VS Code จำนวนห้าตัวเมื่อวันที่ 22 พฤศจิกายน 2026 และพบว่า การเปิดโฟลเดอร์ใหม่ที่ยังไม่ได้รับความเชื่อถือจะทำให้โค้ดของผู้โจมตีทำงานได้ในทุกตัว อีกทั้งยังพบโค้ดพิสูจน์แนวคิด (proof-of-concept) ที่ถูกพัฒนาจนใช้เป็นอาวุธได้แล้วด้วย โดย Antigravity IDE ของ Google และ Positron ของ Posit ยังเปราะอยู่ในตอนรายงาน ส่วน Devin Desktop ของ Cognition ได้ออกแพตช์แก้ไขเมื่อวันที่ 8 ธันวาคม และ Kiro ของ Amazon ได้ส่งมอบคอมโพเนนต์ที่แก้ไขแล้วออกมาแล้ว ขณะที่เอดิเตอร์ของ Anysphere ซึ่ง SpaceX เปลี่ยนชื่อเป็น Grok Build ยังไม่ตอบกลับ</description>
+			</item>
 			<item>
 				<title>สองสัปดาห์หลังการเปิดตัว GTA VI บนคอนโซล บิวด์ PC ไม่ทางการที่มี AI เขียนโค้ดช่วยจึงรัน Vice City ได้ และ Take-Two ตอบโต้ด้วยคำสั่งถอนจาก GitHub เมื่อ 15 ธันวาคม ที่เล็งรีโปสิบตัวและ Fork ของมัน</title>
 				<link>https://meerkatupdates.com/posts/gta-vi-pc-bootleg-ai-builds/</link>

@@ -20,5 +20,12 @@
 				<guid>https://meerkatupdates.com/en/posts/google-antigravity-mobile-apps-android-ios/</guid>
 				<description>The Antigravity mobile app opens to a unified dashboard of agent runs with pinned threads and clear statuses, sends native push notifications only when an agent is blocked or finished, and supports one-handed approvals, clarifying-question answers and mid-task follow-ups. On foldables and iPads the layout expands into a side-by-side workspace. Personal Google accounts can use the apps on both platforms; eligible Google Workspace accounts work on Android now with iOS support coming soon, and Gemini Enterprise accounts are not eligible. The launch follows Google&amp;rsquo;s move of its standalone coding agent Jules toward shutdown on December 31 as the company folds its agentic coding efforts into Antigravity.</description>
 			</item>
+			<item>
+				<title>Cursor, Antigravity and other major AI IDEs hit by zero-click RCE the moment a folder opens</title>
+				<link>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</link>
+				<pubDate>Mon, 21 Dec 2026 21:37:22 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</guid>
+				<description>Pluto installed the latest macOS builds of five VS Code-based AI IDEs on November 22, 2026 and found that opening a brand-new untrusted folder ran attacker code in each one, and it identified a weaponized proof-of-concept exploit. Google&amp;rsquo;s Antigravity IDE and Posit&amp;rsquo;s Positron were still vulnerable when reported, Cognition&amp;rsquo;s Devin Desktop shipped a fix on December 8, Amazon&amp;rsquo;s Kiro ships the fixed component, and the Anysphere editor SpaceX rebranded as Grok Build had not replied.</description>
+			</item>
 	</channel>
 </rss>
