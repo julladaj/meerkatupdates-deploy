@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 23 Dec 2026 02:43:00 +0700</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 04:13:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Friend ของ Avi Schiffmann กำลังปรับดีไซน์จี้ AI ให้กลายเป็น AI agent ที่สามารถเรียกดูเว็บไซต์และสั่งซื้อสินค้าได้ และแพ็กเกจจี้ร่วมกับซอฟต์แวร์ตอนนี้มีราคา $999 ต่อเดือน คิดเป็นเกือบ $12,000 ต่อปี</title>
+				<link>https://meerkatupdates.com/posts/friend-ai-pendant-agent-999-month/</link>
+				<pubDate>Wed, 23 Dec 2026 04:13:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/friend-ai-pendant-agent-999-month/</guid>
+				<description>Avi Schiffmann ประกาศเมื่อวันอังคารว่า Friend กำลังปรับโฉม AI pendant ของตนจากเพื่อนคู่คิดที่ส่งข้อความมาคุยกับคุณเกี่ยวกับวันของคุณ ให้กลายเป็น AI agent ที่สามารถเปิดเว็บและสั่งซื้อของแทนผู้ใช้ได้ คล้ายกับ agent ของ Muse และ Instinct ตอนนี้แพ็กเกจที่รวม pendant กับซอฟต์แวร์มีราคา $999 ต่อเดือน หรือเกือบ $12,000 ต่อปี ขณะที่บริการบนเว็บแบบแยกต่างหากมีราคา $199 ต่อเดือน หลังจากส่งข้อความฟรี 50 ข้อความ Schiffmann บอกว่าค่า inference สำหรับผู้ใช้ที่ใช้งานอยู่จริงอยู่ที่ $500 ถึง $900 ต่อเดือน และบริษัทรายงานว่ามีผู้ใช้ 5,000 คน ซึ่งราวสองสามร้อยคนเป็นเจ้าของ pendant</description>
+			</item>
 			<item>
 				<title>นักคณิตศาสตร์กำลังท้าทาย OpenAI และ Anthropic ให้แสดงงานเกี่ยวกับบทพิสูจน์ที่ AI สร้างขึ้นอันเป็นเบื้องหลังการประกาศความสำเร็จเพื่อรับ Millennium Prize ของพวกเขา ขณะที่นักวิจัยคนหนึ่งจาก University of Illinois เสนอจะจ่ายค่าตั๋วเครื่องบินให้ Sam Altman มานำเสนอวิธีแก้ Birch and Swinnerton-Dyer ที่ OpenAI อ้างว่าทำได้ หลังจาก Altman ปฏิเสธคำเชิญดังกล่าว</title>
 				<link>https://meerkatupdates.com/posts/mathematicians-challenge-ai-math-receipts/</link>
