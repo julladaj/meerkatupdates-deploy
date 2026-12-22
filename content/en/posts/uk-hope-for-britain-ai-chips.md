@@ -10,7 +10,7 @@ image_credit:
   made: "Resized and cropped from the source article's original illustration; image content unaltered"
   source: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
 categories: ["Technology"]
-tags: ["UK", "Andy Burnham", "Hope for Britain", "sovereign AI", "chip manufacturing", "Spending Review", "AI Safety", "G20"]
+tags: ["UK", "Andy Burnham", "Hope for Britain", "sovereign AI", "chip manufacturing", "Spending Review", "AI safety", "G20"]
 description: "British prime minister Andy Burnham has set out Hope for Britain, a ten-year plan that treats AI as foundational to the economy. The government says it will end dependence on AI developed and owned overseas, become one of the world's leading manufacturers of AI chips, and take strategic stakes in British AI companies at the next Spending Review."
 summary: "The plan unveiled December 17 pledges sovereign AI capability and flagship chip-manufacturing clusters in north-east England, Scotland, Wales and Northern Ireland, built on the £1.1 billion AI Hardware Plan that has already drawn more than £300 million in six months. At the next Spending Review the government will take strategic stakes in British AI companies and raise the share of public procurement for home-grown AI. A companion release two days earlier set out four Trusted AI guardrails, credited the AI Security Institute for testing more than 55 frontier systems, and pointed to the UK's 2027 G20 presidency as the venue for pushing international AI safeguards. Reuters' factbox notes the obvious obstacles: data centres still struggle to get grid connections, and the global chip supply chain remains dominated by other countries."
 ---

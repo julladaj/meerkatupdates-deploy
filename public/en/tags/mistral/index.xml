@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/mistral/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mistral announces Mistral Discovery, a Bell Labs-style science research team building open frontier AI</title>
+				<link>https://meerkatupdates.com/en/posts/mistral-discovery-science-research-team/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/mistral-discovery-science-research-team/</guid>
+				<description>Mistral Discovery combines domain scientists, AI researchers and engineers to conduct fundamental research and shape the next generation of open models. The team has operated for a few months; Mistral says its Mistral 5 models lead open-weight physics and mathematics benchmarks ahead of Claude Fable 5.1 on CritPt and RiemannBench, and it is building a CERN physics model trained on billions of simulated LHC collisions.</description>
+			</item>
 			<item>
 				<title>Mistral previews Mistral 5 Nano and Flash, open-weight models built with Nvidia that challenge China&#39;s open frontier</title>
 				<link>https://meerkatupdates.com/en/posts/mistral-5-nano-flash-open-weights/</link>

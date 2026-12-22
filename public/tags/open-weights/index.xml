@@ -21,6 +21,13 @@
 				<description>Kimi K3.2 Flash มีราคาค่าใช้ที่ $0.30 ต่อ tokens อินพุตหนึ่งล้านตัว และ $1.20 ต่อ tokens เอาต์พุตหนึ่งล้านตัว โดยอินพุตที่แคชไว้คิดเพียง $0.006 และโพสต์ดังกล่าวระบุว่าโมเดลนี้ได้รับการปรับให้เข้ากับชิป Huawei Ascend 950DT และ T-Head Zhenwu M890 แล้ว Moonshot ก็เปิดใจตรงไปตรงมาเกี่ยวกับช่องว่างที่ยังมีอยู่ โดยระบุว่า K3.1 Pro ยังเก่งกว่าในงานที่ต้องใช้ศักยภาพสูง และโพสต์ก็ได้ระบุข้อจำกัดที่ทราบกันอยู่แล้วไว้ ได้แก่ การอธิบายมากเกินจำเป็น การคิดมากเกินจำเป็นเมื่ออยู่ที่ระดับ effort Max และการขยายขอบเขตงานเกินจำเป็น</description>
 			</item>
 			<item>
+				<title>Mistral เปิดตัว Mistral Discovery ทีมวิจัยทางวิทยาศาสตร์สไตล์ Bell Labs ที่กำลังพัฒนา AI แนวหน้าแบบเปิด</title>
+				<link>https://meerkatupdates.com/posts/mistral-discovery-science-research-team/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/mistral-discovery-science-research-team/</guid>
+				<description>Mistral Discovery รวมเหลือนักวิทยาศาสตร์เฉพาะทาง นักวิจัย AI และวิศวกรเข้าด้วยกันเพื่อดำเนินการวิจัยพื้นฐานและกำหนดทิศทางของโมเดลเปิดรุ่นต่อไป ทีมนี้ทำงานมาเพียงไม่กี่เดือน โดย Mistral ระบุว่าโมเดล Mistral 5 ของตนนั้นนำหน้า Claude Fable 5.1 ในด้าน benchmarks แบบ open-weight ฝั่งฟิสิกส์และคณิตศาสตร์ ทั้งบน CritPt และ RiemannBench และทางทีมกำลังสร้างโมเดลฟิสิกส์ของ CERN ที่เทรนจากข้อมูลการชนจำลองใน LHC จำนวนหลายพันล้านครั้ง</description>
+			</item>
+			<item>
 				<title>Meta ปล่อย Muse Glimmer 1.5 โมเดลเปิดน้ำหนัก 30B ที่ Meta อ้างว่าทำงานด้าน agentic และการเขียนโค้ดได้บน GPU ผู้ใช้ทั่วไปเพียงตัวเดียว</title>
 				<link>https://meerkatupdates.com/posts/meta-muse-glimmer-1-5-local-agentic-model/</link>
 				<pubDate>Fri, 18 Dec 2026 21:00:00 +0700</pubDate>

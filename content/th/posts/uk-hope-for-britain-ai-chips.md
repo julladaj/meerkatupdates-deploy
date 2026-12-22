@@ -10,7 +10,7 @@ image_credit:
   made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ www.gov.uk ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
 categories: ["เทคโนโลยี"]
-tags: ["UK", "Andy Burnham", "Hope for Britain", "sovereign AI", "chip manufacturing", "Spending Review", "AI Safety", "G20"]
+tags: ["UK", "Andy Burnham", "Hope for Britain", "sovereign AI", "chip manufacturing", "Spending Review", "AI safety", "G20"]
 description: "นาย Andy Burnham นายกรัฐมนตรีสหราชอาณาจักร เผยแผน 10 ปี Hope for Britain ที่วาง AI เป็นรากฐานของเศรษฐกิจ รัฐบาลบอกว่าจะเลิกพึ่งพา AI ที่พัฒนาและครอบครองโดยต่างประเทศ และกลายเป็นผู้ผลิตชิปสำหรับ AI รายนำของโลก"
 summary: "แผนดังกล่าวเปิดเผยเมื่อ 17 ธันวาคม ตั้งเป้าสร้างขีดความสามารถด้าน AI ของสหราชอาณาจักรเอง ให้เป็นรายนำของโลกในการผลิตชิปที่ AI ต้องการ ตั้งกลุ่มโรงงานผลิตชิปในภูมิภาคสี่แห่ง และประกาศจะลงทุนในบริษัท AI ของสหราชอาณาจักรโดยตรงในการทบทวนงบประมาณครั้งถัดไป แผนรองลงเมื่อสองวันก่อนตั้งหลักประกัน AI ที่เชื่อถือได้ 4 ข้อ และชี้ไปที่การเป็นประธาน G20 ปี 2027 ที่สหราชอาณาจักรจะผลักดันข้อตกลงด้าน AI ระดับนานาชาติ สรุปข่าวของ Reuters ชี้อุปสรรคไว้ด้วย: ศูนย์ข้อมูลยังต่อไฟฟ้าได้ยาก และซัพพลายเชนชิปโลกยังครอบครองโดยประเทศอื่น"
 ---

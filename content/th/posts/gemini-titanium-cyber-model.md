@@ -10,7 +10,7 @@ image_credit:
   made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ blog.google ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
 categories: ["AI"]
-tags: ["Google", "Gemini", "ความปลอดภัยไซเบอร์", "Zero-day"]
+tags: ["Google", "Gemini", "ความปลอดภัยไซเบอร์", "zero-day"]
 description: "กูเกิลเปิดตัว Gemini Titanium โมเดล AI เฉพาะด้านความปลอดภัยไซเบอร์ เปิดให้เฉพาะองค์กรที่ผ่านการคัดกรอง ทีมวิจัยใช้พบช่องโหว่ zero-day กว่า 100 จุดภายใน 48 ชั่วโมง"
 summary: "กูเกิลเปิดตัว Gemini Titanium โมเดล AI สำหรับงานด้านความปลอดภัยไซเบอร์ เปิดให้ผู้ใช้กลุ่มที่ผ่านการคัดกรองเท่านั้น ทีมวิจัยรายงานพบช่องโหว่ zero-day กว่า 100 จุดภายใน 48 ชั่วโมง"
 ---

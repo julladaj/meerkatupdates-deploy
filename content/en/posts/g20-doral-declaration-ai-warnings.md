@@ -10,7 +10,7 @@ image_credit:
   made: "Resized and cropped from the source article's original illustration; image content unaltered"
   source: "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
 categories: ["AI"]
-tags: ["G20", "Doral Declaration", "AI regulation", "Super Intelligence", "Trump", "AI safety"]
+tags: ["G20", "Doral Declaration", "AI regulation", "super intelligence", "Trump", "AI safety"]
 description: "G20 leaders wrapped up their December 14-15 summit at Trump National Doral in Florida after repeated warnings about AI, but emerged without any concrete plan to regulate the technology. The post-summit Doral Declaration, adopted December 15, refers to AI throughout as Super Intelligence (SI), a footnote says out of respect for the presidency."
 summary: "The declaration says each country will govern AI its own way and points new regulation only at issues existing frameworks cannot address, and it sets up no international AI body. Finland's President Stubb warned of an AI catastrophe within six months, UK PM Burnham said a dangerous incident is months or possibly weeks away, and Canada's Carney called for a new international body, while Trump said the US totally rejects any globalist regime to restrict or over-regulate super intelligence."
 ---

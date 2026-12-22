@@ -10,7 +10,7 @@ image_credit:
   made: "Resized and cropped from the source article's original illustration; image content unaltered"
   source: "https://store.steampowered.com/app/4402330/The_9th_Dragon/"
 categories: ["Game"]
-tags: ["The 9th Dragon", "FrameOver", "Headup", "voxel", "beat em up", "Kowloon Walled City", "release date"]
+tags: ["The 9th Dragon", "FrameOver", "Headup", "voxel", "beat 'em up", "Kowloon Walled City", "release date"]
 description: "FrameOver and Headup have dated their story-driven 3D voxel action game The 9th Dragon for January 28, 2027 on PC via Steam, the Epic Games Store and GOG, revealing the date in a new trailer; PlayStation 5, Nintendo Switch 2 and Xbox Series X|S versions follow at a later date."
 summary: "The game casts players as Rookie, an undercover police officer in the criminal underworld of 1980s Kowloon Walled City, blending free-style beat 'em up combat with a story shaped by the player's choices."
 ---

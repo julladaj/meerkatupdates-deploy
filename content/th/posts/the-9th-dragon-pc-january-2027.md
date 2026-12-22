@@ -10,7 +10,7 @@ image_credit:
   made: "ย่อขนาดและครอปจากภาพประกอบต้นฉบับของ store.steampowered.com ไม่เปลี่ยนเนื้อหาภาพ"
   source: "https://store.steampowered.com/app/4402330/The_9th_Dragon/"
 categories: ["เกมส์"]
-tags: ["The 9th Dragon", "FrameOver", "Headup", "voxel", "beat em up", "Kowloon Walled City", "release date"]
+tags: ["The 9th Dragon", "FrameOver", "Headup", "voxel", "beat 'em up", "Kowloon Walled City", "release date"]
 description: "FrameOver และ Headup กำหนดวันวางขาย The 9th Dragon เกมแอ็กชัน 3D ภาพว็อกเซลที่เน้นเรื่องบนพีซี วันที่ 28 มกราคม 2027 ผ่าน Steam, Epic Games Store และ GOG พร้อมเผยเทรลเลอร์ใหม่ ส่วนเวอร์ชัน PlayStation 5, Nintendo Switch 2 และ Xbox Series X|S จะตามมาทีหลัง"
 summary: "ผู้เล่นจะรับบทเป็นตำรวจสายลับในโลกอาชญากรรมของคอวูลูนซิตีทศวรรษ 1980 เกมผสมการต่อสู้บีนเอ็มอัพอิสระกับเรื่องเล่าที่เปลี่ยนไปตามการตัดสินใจของผู้เล่น"
 ---
