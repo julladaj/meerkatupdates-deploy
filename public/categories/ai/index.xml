@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 05:00:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 09:10:43 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Moonshot AI เปิดตัว Kimi K3.2 Flash โมเดลขนาดเล็กที่รองรับบริบท 1M สำหรับงานประจำวัน</title>
+				<link>https://meerkatupdates.com/posts/kimi-k3-2-flash-everyday-work/</link>
+				<pubDate>Tue, 22 Dec 2026 09:10:43 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/kimi-k3-2-flash-everyday-work/</guid>
+				<description>Kimi K3.2 Flash มีราคาค่าใช้ที่ $0.30 ต่อ tokens อินพุตหนึ่งล้านตัว และ $1.20 ต่อ tokens เอาต์พุตหนึ่งล้านตัว โดยอินพุตที่แคชไว้คิดเพียง $0.006 และโพสต์ดังกล่าวระบุว่าโมเดลนี้ได้รับการปรับให้เข้ากับชิป Huawei Ascend 950DT และ T-Head Zhenwu M890 แล้ว Moonshot ก็เปิดใจตรงไปตรงมาเกี่ยวกับช่องว่างที่ยังมีอยู่ โดยระบุว่า K3.1 Pro ยังเก่งกว่าในงานที่ต้องใช้ศักยภาพสูง และโพสต์ก็ได้ระบุข้อจำกัดที่ทราบกันอยู่แล้วไว้ ได้แก่ การอธิบายมากเกินจำเป็น การคิดมากเกินจำเป็นเมื่ออยู่ที่ระดับ effort Max และการขยายขอบเขตงานเกินจำเป็น</description>
+			</item>
 			<item>
 				<title>OpenAI เปิดตัว GPT-6.2 Cyber เมื่อวันที่ 21 ธันวาคม 2026 โดยเรียกโมเดลนี้ว่าเป็นโมเดลที่ทรงพลังที่สุดของบริษัทสำหรับการค้นหา exploits การแพตช์บั๊กที่เกี่ยวข้อง และการ red-teaming ความทนทานของแพตช์ที่โมเดลสร้างขึ้นเอง พร้อมรายงานอัตราความสำเร็จในการรันโค้ดตามที่ต้องการ (arbitrary-code-execution) ที่ 82.7% บน ExploitBench Plus เทียบกับ 63.5% ของ Gemini Titanium จาก Google และ 36.5% ของ Claude Mythos 5.2 จาก Anthropic ขณะที่บริษัทกำลังผ่อนปรน guardrails ที่เคยกีดกันผู้เชี่ยวชาญด้านความปลอดภัยจากการใช้โมเดลของตนในงานด้านเกมรับ ขยายโครงการให้เข้าถึง Daybreak และประกาศโครงการนำร่อง Daybreak for Cryptography สำหรับนักวิจัยที่คัดเลือกมาโดยเฉพาะ</title>
 				<link>https://meerkatupdates.com/posts/openai-gpt-6-2-cyber-daybreak/</link>

@@ -1,18 +1,25 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Kimi K3.1-Pro on Meerkat Updates</title>
+		<title>Kimi K3.1 Pro on Meerkat Updates</title>
 		<link>https://meerkatupdates.com/en/tags/kimi-k3.1-pro/</link>
-		<description>Recent content in Kimi K3.1-Pro on Meerkat Updates</description>
+		<description>Recent content in Kimi K3.1 Pro on Meerkat Updates</description>
 		<generator>Hugo</generator>
 		<language>en</language>
 		
 		
 		
 		
-			<lastBuildDate>Mon, 21 Dec 2026 18:35:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 09:10:43 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/kimi-k3.1-pro/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Moonshot AI releases Kimi K3.2 Flash, a 1M-context small model for everyday work</title>
+				<link>https://meerkatupdates.com/en/posts/kimi-k3-2-flash-everyday-work/</link>
+				<pubDate>Tue, 22 Dec 2026 09:10:43 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/kimi-k3-2-flash-everyday-work/</guid>
+				<description>Kimi K3.2 Flash is priced at $0.30 per million input tokens and $1.20 per million output tokens, with cached input at $0.006, and the post says it has been adapted to Huawei Ascend 950DT and T-Head Zhenwu M890 chips. Moonshot is candid about the gaps: K3.1 Pro is still stronger on demanding tasks, and the post lists over-explaining, overthinking at Max effort and scope overreach as known limitations.</description>
+			</item>
 			<item>
 				<title>OpenAI has launched Voyager, a gated program giving a small group of companies and research organizations early access to unreleased frontier models led by GPT-Ada, a model the company says designed a 64-bit RISC-V CPU core from scratch and helped build a working JavaScript engine in two days, while Axios reports that OpenAI and Anthropic have also floated selling access to unreleased models in deals some potential partners see as coercive, with discussions of nine-figure partnerships</title>
 				<link>https://meerkatupdates.com/en/posts/openai-voyager-gpt-ada-partner-access/</link>
