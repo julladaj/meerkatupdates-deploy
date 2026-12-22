@@ -5,9 +5,17 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:10:10 &#43;0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:14:55 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cognition brings its AI coding agent Devin to iPhone and iPad: start cloud coding sessions, answer questions and review or merge pull requests from a phone</title>
+      <link>https://meerkatupdates.com/en/posts/cognition-devin-mobile-app-iphone-ipad/</link>
+      <pubDate>Tue, 22 Dec 2026 23:41:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/cognition-devin-mobile-app-iphone-ipad/</guid>
+      <description>The Devin mobile app lets developers kick off cloud coding sessions from an iPhone or iPad and follow them while the agent keeps working on Devin&#39;s cloud computers after the app is closed; when a session needs the developer&#39;s input, the app sends a push notification. Devin&#39;s Bots, an always-on team of agents, surface anything needing a decision under a &#39;Needs&#39; section in the app with the pull request attached, and Devin can analyze a PR, review its changes and merge the code when finished. The app supports live voice sessions for hands-free use. It is free to download, with in-app purchases for the Pro ($25.99 per month) and Max ($259.99 per month) plans, a little higher than the $20 and $200 per month web prices, likely to account for App Store fees. The launch follows Apple&#39;s earlier tightening on vibe-coding apps that tried to act as runtime platforms; Devin runs in the cloud, so the app is a client rather than a runtime. Cognition, backed by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz and Accel, said its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion.</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data</title>
       <link>https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/</link>

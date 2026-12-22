@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 15:03:02 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 23:41:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/tags/ai-coding-agents/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cognition นำ AI coding agent ของตัวเองอย่าง Devin มาสู่ iPhone และ iPad: เริ่มเซสชันเขียนโค้ดบน cloud ตอบคำถาม และรีวิวหรือ merge pull requests จากโทรศัพท์</title>
+				<link>https://meerkatupdates.com/posts/cognition-devin-mobile-app-iphone-ipad/</link>
+				<pubDate>Tue, 22 Dec 2026 23:41:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/cognition-devin-mobile-app-iphone-ipad/</guid>
+				<description>แอปมือถือ Devin ช่วยให้นักพัฒนาเริ่มเซสชันเขียนโค้ดบน cloud ได้จาก iPhone หรือ iPad และติดตามความคืบหน้าได้ แม้ agent จะยังทำงานอยู่บนเครื่อง cloud ของ Devin ต่อไปหลังจากปิดแอปไปแล้ว และเมื่อเซสชันใดต้องการข้อมูลจากนักพัฒนา แอปจะส่ง push notification มาแจ้ง Devin&amp;rsquo;s Bots ซึ่งเป็นทีม agent ที่ทำงานตลอดเวลา จะแสดงสิ่งที่ต้องมีการตัดสินใจไว้ในหัวข้อ &amp;lsquo;Needs&amp;rsquo; ในแอป พร้อมแนบ pull request มาด้วย และ Devin สามารถวิเคราะห์ PR ตรวจสอบการเปลี่ยนแปลงต่าง ๆ และ merge โค้ดเมื่อเสร็จสิ้น แอปนี้รองรับเซสชันเสียงแบบสดสำหรับการใช้งานแบบไม่ต้องใช้มือ ดาวน์โหลดได้ฟรี โดยมี in-app purchase สำหรับแพ็กเกจ Pro ($25.99 ต่อเดือน) และ Max ($259.99 ต่อเดือน) ซึ่งสูงกว่าราคาบนเว็บที่ $20 และ $200 ต่อเดือนเล็กน้อย น่าจะเป็นเพื่อรองรับค่าธรรมเนียมของ App Store การเปิดตัวครั้งนี้เกิดขึ้นหลังจากที่ Apple เข้มงวดขึ้นกับแอป vibe-coding ที่พยายามทำงานเป็นแพลตฟอร์ม runtime มาก่อน เนื่องจาก Devin ทำงานบน cloud แอปจึงเป็นเพียง client ไม่ใช่ runtime Cognition ซึ่งได้รับการซัพพอร์ตจาก Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz และ Accel ระบุว่าอัตรารายได้แบบ annualized ของบริษัทเพิ่มขึ้นจากเกือบ $900 ล้านในเดือนกันยายน เป็นมากกว่า $1.4 พันล้านดอลลาร์</description>
+			</item>
 			<item>
 				<title>Google เปิดตัวแอปมือถือ Antigravity: ศูนย์ควบคุมภารกิจสำหรับเอเจนต์เขียนโค้ดด้วย AI ของบริษัท บน Android และ iOS</title>
 				<link>https://meerkatupdates.com/posts/google-antigravity-mobile-apps-android-ios/</link>
