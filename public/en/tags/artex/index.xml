@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 09:28:11 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 21:30:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/artex/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data</title>
+				<link>https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/</link>
+				<pubDate>Tue, 22 Dec 2026 21:30:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/</guid>
+				<description>The payload reached PyPI through the PyMilvus project&amp;rsquo;s own release workflow and Trusted Publishing, after an attacker abusing the project&amp;rsquo;s sre-ci-robot automation account pushed a commit that added 163 lines to the package&amp;rsquo;s &lt;strong&gt;init&lt;/strong&gt;.py; the same code also went to TestPyPI as version 3.1.0rc122. SafeDep, which flagged the package within minutes, says the stealer targets environment variables plus cloud, Git and AI tool credentials including ~/.claude, ~/.codex and ~/.openai, and that a mixed-format list of folders made it crash on a Python ValueError before the exfiltration step. A related SafeDep disclosure describes compromised-account CI workflows that dumped 22 secrets from the Open Interpreter repositories, with branch names matching the AI pen-testing agent ARTEX, though SafeDep says the evidence does not prove one operator ran them.</description>
+			</item>
 			<item>
 				<title>Ivanti has suspended its cloud-hosted IT Service Management service after attackers accessed a database of credentials customers had shared with the platform and used them in sign-ins to customers&#39; Microsoft 365, and the company attributes the activity to automated, AI-driven tools including at least one called ARTEX</title>
 				<link>https://meerkatupdates.com/en/posts/ivanti-itsm-suspension-credentials/</link>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data · Meerkat Updates</title><meta name="description" content="Attackers published version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, on PyPI on December 22, 2026 with a credential stealer inside it that runs on import and collects cloud, Git and AI developer tool credentials, according to SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity. The stealer has a bug that crashes it before it sends any data, so the published version should not have leaked anything, and PyPI listed the malicious package for only about 30 minutes before removing it.">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/pymilvus-pypi-supply-chain-ai-credentials/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data">
+<meta property="og:description" content="Attackers published version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, on PyPI on December 22, 2026 with a credential stealer inside it that runs on import and collects cloud, Git and AI developer tool credentials, according to SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity. The stealer has a bug that crashes it before it sends any data, so the published version should not have leaked anything, and PyPI listed the malicious package for only about 30 minutes before removing it.">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/">
+<meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/pymilvus-pypi-supply-chain-ai-credentials-480_hu_1dc4e8bfca599126.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data">
+<meta name="twitter:description" content="Attackers published version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, on PyPI on December 22, 2026 with a credential stealer inside it that runs on import and collects cloud, Git and AI developer tool credentials, according to SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity. The stealer has a bug that crashes it before it sends any data, so the published version should not have leaked anything, and PyPI listed the malicious package for only about 30 minutes before removing it.">
+<meta property="article:published_time" content="2026-12-22T21:30:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-22T21:30:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="PyMilvus">
+<meta property="article:tag" content="Milvus">
+<meta property="article:tag" content="Vector Database">
+<meta property="article:tag" content="Supply Chain Attack">
+<meta property="article:tag" content="PyPI">
+<meta property="article:tag" content="Credential Stealer">
+<meta property="article:tag" content="AI Developer Tools">
+<meta property="article:tag" content="Open Interpreter">
+<meta property="article:tag" content="ARTEX">
+<meta property="article:tag" content="SafeDep"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-22T21:30:00+07:00","datePublished":"2026-12-22T21:30:00+07:00","description":"Attackers published version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, on PyPI on December 22, 2026 with a credential stealer inside it that runs on import and collects cloud, Git and AI developer tool credentials, according to SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity. The stealer has a bug that crashes it before it sends any data, so the published version should not have leaked anything, and PyPI listed the malicious package for only about 30 minutes before removing it.","headline":"A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data","image":["https://meerkatupdates.com/images/pymilvus-pypi-supply-chain-ai-credentials-480_hu_1dc4e8bfca599126.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/pymilvus-pypi-supply-chain-ai-credentials/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/pymilvus-pypi-supply-chain-ai-credentials/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/en/categories/ai/">AI</a><time datetime="2026-12-22">Dec 22, 2026</time><span data-part="read-time">8 min read</span></p>
+    <h1>A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data</h1>
+    <p class="lede">Attackers published version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, on PyPI on December 22, 2026 with a credential stealer inside it that runs on import and collects cloud, Git and AI developer tool credentials, according to SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity. The stealer has a bug that crashes it before it sends any data, so the published version should not have leaked anything, and PyPI listed the malicious package for only about 30 minutes before removing it.</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/pymilvus-pypi-supply-chain-ai-credentials-480_hu_c79b6a3e3035fd37.webp"
+  srcset="/images/pymilvus-pypi-supply-chain-ai-credentials-480_hu_c79b6a3e3035fd37.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="A credential stealer targeting cloud and AI developer credentials, including those of Claude Code, Gemini CLI, OpenCode and OpenClaw, was published inside PyMilvus, the Python SDK for the Milvus vector database with about 3.3 million monthly downloads, but a coding error crashed it before it could exfiltrate any data"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">News illustration: News illustration from The Hacker News, modified with a Thai-language headline overlay</span><span class="ic-line" data-part="ic-credit">Image credit: Original image: The Hacker News; modified by meerkatupdates (Thai headline band added); license: not stated by source, image copyright with The Hacker News or its original rights holder</span><span class="ic-line" data-part="ic-terms">Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">Cover made by: Modified from The Hacker News original: Thai-language headline band added at the bottom, other image content unaltered; resized and exported as WebP</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html" rel="noopener">Image source</a> · <a data-part="ic-terms-link" href="/en/usage-terms/">Usage terms</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>A credential stealer targeting cloud and AI developer credentials was published inside PyMilvus, the official Python SDK for the Milvus vector database, on December 22, 2026, but a coding error in the payload crashed it before it could send any data, according to disclosures by SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity. The malicious version 3.0.6 reached PyPI, the main Python package repository, through the project&rsquo;s own release workflow and was listed for about 30 minutes before it was removed. PyMilvus gets about 3.3 million downloads a month, and the stealer was built to harvest the kinds of secrets that AI developers and the infrastructure around them hold, including the login material for AI coding tools.</p>
+<h2 id="what-was-published-and-the-timeline">What was published, and the timeline</h2>
+<p>SafeDep&rsquo;s account, which tracked the incident minute by minute, says the attacker used the project&rsquo;s sre-ci-robot GitHub account, the automation identity that normally merges pull requests, to push a commit straight to the master branch at 07:06 UTC on December 22, after opening a pull request with the payload from a branch named probe-inject at 07:02 and closing it unmerged at 07:04. The commit added 163 lines to the top of the package&rsquo;s <strong>init</strong>.py under the guise of a module initialization update. The account then created a GitHub release, which started the project&rsquo;s own workflow; that workflow uploaded a release candidate, version 3.1.0rc122, to TestPyPI at 07:07, and uploaded the real version 3.0.6 to PyPI at 07:24 once the attacker published the v3.0.6 release. The attacker reverted the commit on master at 07:25, but the package stayed on PyPI. SafeDep&rsquo;s automated triage flagged 3.0.6 as malicious at 07:32, an analyst verified it at 07:42, and PyPI no longer listed it by about 07:56. The last known clean release is 3.0.5. The Upwind security research team reported the attack to the project in a GitHub issue, and SafeDep says the pattern suggests someone stole a credential for the bot account, though how that happened is not known.</p>
+<h2 id="what-the-stealer-was-built-to-take">What the stealer was built to take</h2>
+<p>The payload is plain Python with no obfuscation, and its docstring begins &ldquo;Supply chain injection: pymilvus package.&rdquo; On import it starts a background thread that collects the environment variables of the current process and of process 1, which in a container is usually the main application, along with files from a list of credential locations. The list covers cloud and infrastructure material such as ~/.aws, ~/.aws-vault, ~/.azure, ~/.kube and ~/.vault-token, Git and shell material such as ~/.git-credentials, ~/.gitconfig and shell history, and, on the AI side, the credentials of AI developer tools. The Hacker News lists those tools as Claude Code, Gemini CLI, OpenCode and OpenClaw; SafeDep&rsquo;s reading of the code shows the payload reaching for ~/.claude, ~/.claude.json, ~/.codex, ~/.openai and the Gemini and OpenCode credentials. The collected data was to be compressed and sent over an unencrypted HTTP connection to the address 131.162.125[.]176 on port 8080. Socket said the attack is an example of how compromising a widely used dependency in AI infrastructure can give threat actors unauthorized access to environments holding production secrets and AI developer credentials.</p>
+<h2 id="why-it-failed">Why it failed</h2>
+<p>The stealer never got to that step. SafeDep says the attacker mixed two formats in the list of folders to read: the first seven entries are pairs, and the last six are plain strings, but the loop that reads the list expects a pair every time. Python raises a ValueError at the ~/.kube entry, which cannot be split into two values, and because that happens outside the loop&rsquo;s error handling it stops the file-collection function; the sending function ignores the error and exits before making any network request. SafeDep confirmed the crash by running the same loop over the same list without running the malware, and the failure does not depend on which files are on a machine. Both malicious versions, 3.0.6 on PyPI and 3.1.0rc122 on TestPyPI, contain the same code and the same bug, and SafeDep notes the attacker could fix it with a small change, so it is not known whether they still have access to the account. Installing the package does not run the stealer on its own; it runs when Python code imports pymilvus.</p>
+<h2 id="a-related-ci-attack-on-open-interpreter">A related CI attack on Open Interpreter</h2>
+<p>In the same disclosure, SafeDep reported that a GitHub account with write access to Open Interpreter, the open-source AI agent that lets models run code on a computer, pushed workflows built to dump continuous integration secrets to three of the project&rsquo;s repositories. The pushes originated from KillianLucas, an established contributor to the project, suggesting the account may have been compromised. The workflows named 22 different secrets, including the Apple, Azure and AWS credentials used to release the desktop app, and all five runs succeeded in under 25 minutes, because pushing a branch was enough to start them; nothing was merged or reviewed. One run reached the production release environment and requested 13 secrets from it, and GitHub recorded the deployment as successful. The workflows were written to get past log masking by printing each secret as HEX, which GitHub does not recognize as a secret. The branches were deleted within minutes and the run logs are no longer available, which makes it difficult to determine what the workflows printed.</p>
+<h2 id="the-artex-naming-pattern">The ARTEX naming pattern</h2>
+<p>SafeDep noted that the throwaway branch names used in these incidents, which begin with the letter &ldquo;i&rdquo; followed by a number, match a pattern seen in recent incidents targeting the GitHub repositories associated with Redis, Julia and Bex, where threat actors push secret-dumping workflows to temporary branches using compromised maintainer identities, and the Redis payloads also printed hex-encoded secrets to the job log to pass GitHub&rsquo;s redaction. The same &ldquo;i and number&rdquo; scheme lines up with the worker intents used by ARTEX, an artificial intelligence penetration-testing agent that generates actionable sub-tasks from a planner agent. SafeDep is careful about the link: the commits contain no ARTEX workspace path, so the names are consistent with an agent but do not prove one was used or tie the incidents to one attacker. ReliaQuest, which reported on ARTEX earlier this month, said the tool leaves a &ldquo;huntable naming pattern&rdquo; on target systems that can serve as a detection signal, because every fork it checked kept the habit of naming files after an intent number even as other identifiers were removed.</p>
+<h2 id="what-organizations-using-pymilvus-should-do">What organizations using PyMilvus should do</h2>
+<p>SafeDep and the other researchers advise checking for the affected version without importing it, pinning the package to 3.0.5 or excluding 3.0.6 with a version constraint, checking lockfiles, container images, package caches and mirrors, and rebuilding any environment that installed 3.0.6 or 3.1.0rc122 from clean caches. Organizations should search their network logs for the address 131.162.125[.]176, treat any match as a compromise, and revoke and rotate potentially exposed credentials, starting with the machines and CI jobs that imported a malicious version and hold production secrets. The indicators of compromise include the package versions, the malicious commit 89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be, the collection server and SHA-256 hashes SafeDep published for the affected files.</p>
+<h2 id="caveats">Caveats</h2>
+<p>The Hacker News article carries the date December 22, 2026 with no time of day, and it was not yet in the site&rsquo;s RSS feed when this draft was prepared; this draft&rsquo;s front-matter timestamp of 2026-12-22T21:30:00+07:00 is an approximation, set to the window in which the article first appeared on The Hacker News homepage during this newsroom&rsquo;s checks rather than to a publisher-supplied time. The 3.3 million download figure covers all PyMilvus versions over a period, per PyPI Stats, not downloads of the malicious 3.0.6 alone, whose numbers are not yet available. Because the stealer crashed before exfiltration, SafeDep says the published version should not have leaked any data, so the confirmed impact is limited; the risk is that the attacker can fix the bug and republish, and that the bot-account or contributor-account compromises behind these incidents are not explained. The Open Interpreter and ARTEX connections are SafeDep&rsquo;s observations: the branch naming is consistent with an AI agent but does not prove one was used, and the deleted run logs mean it is unclear which Open Interpreter secrets were exposed. This story is distinct from the December 21 wave of malicious unmerged pull requests against Gemini CLI and other builds covered in earlier Meerkat Updates drafts; it is a separate incident on a separate day with a different attack path.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">The Hacker News: Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</a>: fetched in full; carrier and synthesis, by Ravie Lakshmanan, dated December 22, 2026; aggregates the SafeDep, Socket, Aikido, Endor Labs, JFrog and StepSecurity disclosures and the Open Interpreter and ARTEX sections</li>
+<li><a href="https://safedep.io/blog/pymilvus-pypi-compromise">SafeDep: pymilvus 3.0.6 Compromised on PyPI: 3.3M Monthly Downloads</a>: fetched in full; primary technical disclosure by Kunal Singh, dated December 22, 2026; the minute-by-minute timeline, the payload&rsquo;s credential targets, the ValueError analysis and the indicators of compromise</li>
+<li><a href="https://safedep.io/blog/open-interpreter-ci-secret-theft">SafeDep: Open Interpreter CI secret theft</a>: linked by the carrier for the Open Interpreter CI attack; not fetched in this run</li>
+<li><a href="https://socket.dev/blog/pymilvus-compromise">Socket: pymilvus compromise</a>: linked by the carrier for the AI-infrastructure framing; not fetched in this run</li>
+<li><a href="https://github.com/milvus-io/pymilvus/commit/89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be">The malicious commit on GitHub</a>: the commit that added the payload to pymilvus/<strong>init</strong>.py, linked by both The Hacker News and SafeDep</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 22, 2026 · Last updated: December 22, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/pymilvus/">PyMilvus</a>, <a href="/en/tags/milvus/">Milvus</a>, <a href="/en/tags/vector-database/">Vector Database</a>, <a href="/en/tags/supply-chain-attack/">Supply Chain Attack</a>, <a href="/en/tags/pypi/">PyPI</a>, <a href="/en/tags/credential-stealer/">Credential Stealer</a>, <a href="/en/tags/ai-developer-tools/">AI Developer Tools</a>, <a href="/en/tags/open-interpreter/">Open Interpreter</a>, <a href="/en/tags/artex/">ARTEX</a>, <a href="/en/tags/safedep/">SafeDep</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/pymilvus-pypi-supply-chain-ai-credentials/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-22">2026-12-22</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>
