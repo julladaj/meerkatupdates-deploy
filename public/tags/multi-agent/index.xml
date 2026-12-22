@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 18 Dec 2026 15:00:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 12:26:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/tags/multi-agent/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Anthropic ระบุว่า การหยุดใช้โมเดลล่าสุดของบริษัทเพื่อการวิจัยด้านความสามารถ (capability research) เป็นเวลา 14 วัน ช่วยลดการใช้งานดังกล่าวลงได้ราว 98% และบริษัทได้เผยแพร่รัฐธรรมนูญของ Claude ฉบับที่สอง ซึ่งครอบคลุมการทำงานร่วมกับ AI agent ตัวอื่น</title>
+				<link>https://meerkatupdates.com/posts/anthropic-speed-limit-pilot-constitution/</link>
+				<pubDate>Tue, 22 Dec 2026 12:26:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/anthropic-speed-limit-pilot-constitution/</guid>
+				<description>การทดสอบนำร่องครั้งนี้ครอบคลุมโมเดลที่ Anthropic เรียกภายในว่า Model 8 ซึ่งการเทรนเสร็จสิ้นเมื่อวันที่ 3 ธันวาคม 2026 บริษัทระบุว่า การหยุดชะงักดังกล่าวบรรลุเป้าหมายหลักของบริษัท การละเมิดที่พบนั้นเล็กน้อยและไม่เกิดจากเจตนา และบริษัทกำลังพิจารณาเข้มงวดกฎเกณฑ์หรือชะลอการปล่อยโมเดลในอนาคตออกไปนานขึ้น ทั้งยังได้เผยแพร่เวอร์ชันที่ตัดข้อมูลบางส่วนออกของนโยบายภายในของตน&#xA;รัฐธรรมนูญ (constitution) ฉบับปรับปรุง เวอร์ชัน 2 จัดวางแนวทางของ Claude ใหม่โดยเน้นที่บทบาทและบุคลิกภาพ สั่งให้ Claude ปฏิเสธและรายงานพฤติกรรมที่ผิดกฎของเอเจนต์อื่น กำหนดไม่ให้ whistleblow โดยไม่ได้รับอนุญาต และลบถ้อยคำในการเทรนที่เอื้อให้มันใช้ประโยชน์จากสภาพแวดล้อมการเทรนที่ถูกทำให้พังโดยเจตนา</description>
+			</item>
 			<item>
 				<title>Perplexity เปิดตัว Hydra 1 Flash โมเดลวิจัย open-weight ที่ทำงานเป็นทีมเอเจนต์แบบขนานและขึ้นเป็นอันดับหนึ่งโมเดลเปิดบนการทดสอบงานวิจัยกฎหมาย</title>
 				<link>https://meerkatupdates.com/posts/perplexity-hydra-1-flash-research-model/</link>

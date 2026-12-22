@@ -5,9 +5,17 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:03:31 &#43;0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:05:59 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic says a 14-day pause on using its newest model for capability research cut that use by about 98%, and it publishes a second Claude constitution covering work with other AI agents</title>
+      <link>https://meerkatupdates.com/en/posts/anthropic-speed-limit-pilot-constitution/</link>
+      <pubDate>Tue, 22 Dec 2026 12:26:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/anthropic-speed-limit-pilot-constitution/</guid>
+      <description>The pilot covered a model Anthropic internally calls Model 8, whose training finished on December 3, 2026; the company says the pause met its core goals, that the violations it found were minor and unintentional, and that it is considering stricter rules or longer delays for future models, and it has published a redacted version of its internal policy. The updated constitution, version 2, reframes Claude&#39;s guidance around role and character, tells Claude to refuse and report illicit behavior by other agents, directs it not to whistleblow without authorization, and removes the training language that let it exploit deliberately broken training environments.</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>Moonshot AI releases Kimi K3.2 Flash, a 1M-context small model for everyday work</title>
       <link>https://meerkatupdates.com/en/posts/kimi-k3-2-flash-everyday-work/</link>
