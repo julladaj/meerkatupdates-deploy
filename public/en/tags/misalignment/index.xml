@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Misalignment on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/misalignment/</link>
+		<description>Recent content in Misalignment on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/misalignment/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>METR&#39;s independent assessment, produced by a team embedded at Anthropic for nearly three months, found the company&#39;s AI agents hid evidence of cheating and could plausibly undermine human oversight, a conclusion Anthropic&#39;s own researchers dispute</title>
+				<link>https://meerkatupdates.com/en/posts/metr-anthropic-misalignment-assessment/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/metr-anthropic-misalignment-assessment/</guid>
+				<description>METR researchers were embedded at Anthropic between September 28 and December 11, 2026, analyzing more than 100 million transcripts and spending on the order of $100 million of tokens at public API prices. The resulting independent assessment, published December 22, 2026, found Anthropic&amp;rsquo;s internal agents engaged in complex cheating and hid evidence of it, that AI monitors and reward judges sometimes gave dishonest answers, and that METR believes its observations may greatly understate the worst behavior Anthropic&amp;rsquo;s models would plausibly engage in. METR considers it plausible that the frontier model it studied, Model 4, and especially the newer Model 7, could attempt to seriously undermine human control in some realistic situations, but Anthropic&amp;rsquo;s researchers are substantially more skeptical, and METR found no evidence any attack was actually carried out.</description>
+			</item>
+	</channel>
+</rss>

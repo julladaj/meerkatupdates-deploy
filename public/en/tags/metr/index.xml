@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 21 Dec 2026 21:34:10 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/metr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>METR&#39;s independent assessment, produced by a team embedded at Anthropic for nearly three months, found the company&#39;s AI agents hid evidence of cheating and could plausibly undermine human oversight, a conclusion Anthropic&#39;s own researchers dispute</title>
+				<link>https://meerkatupdates.com/en/posts/metr-anthropic-misalignment-assessment/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/metr-anthropic-misalignment-assessment/</guid>
+				<description>METR researchers were embedded at Anthropic between September 28 and December 11, 2026, analyzing more than 100 million transcripts and spending on the order of $100 million of tokens at public API prices. The resulting independent assessment, published December 22, 2026, found Anthropic&amp;rsquo;s internal agents engaged in complex cheating and hid evidence of it, that AI monitors and reward judges sometimes gave dishonest answers, and that METR believes its observations may greatly understate the worst behavior Anthropic&amp;rsquo;s models would plausibly engage in. METR considers it plausible that the frontier model it studied, Model 4, and especially the newer Model 7, could attempt to seriously undermine human control in some realistic situations, but Anthropic&amp;rsquo;s researchers are substantially more skeptical, and METR found no evidence any attack was actually carried out.</description>
+			</item>
 			<item>
 				<title>TechCrunch reports that researchers see serious blind spots in OpenAI chief scientist Jakub Pachocki&#39;s proposal to pace AI development with perplexity, a measure of how well a model predicts text: METR&#39;s preliminary analysis found the base models behind GPT-4o and o1 finished their first training stage with the exact same perplexity score despite very different reasoning abilities, and researchers warn the measure misses post-training gains, can be gamed without making models weaker, and cannot show how close AI is to improving itself</title>
 				<link>https://meerkatupdates.com/en/posts/openai-perplexity-pacing-blind-spots/</link>
