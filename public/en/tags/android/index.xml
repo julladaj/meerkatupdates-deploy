@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 01:09:44 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 01:44:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/android/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google launches Antigravity mobile apps: mission control for its AI coding agents, on Android and iOS</title>
+				<link>https://meerkatupdates.com/en/posts/google-antigravity-mobile-apps-android-ios/</link>
+				<pubDate>Tue, 22 Dec 2026 01:44:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/google-antigravity-mobile-apps-android-ios/</guid>
+				<description>The Antigravity mobile app opens to a unified dashboard of agent runs with pinned threads and clear statuses, sends native push notifications only when an agent is blocked or finished, and supports one-handed approvals, clarifying-question answers and mid-task follow-ups. On foldables and iPads the layout expands into a side-by-side workspace. Personal Google accounts can use the apps on both platforms; eligible Google Workspace accounts work on Android now with iOS support coming soon, and Gemini Enterprise accounts are not eligible. The launch follows Google&amp;rsquo;s move of its standalone coding agent Jules toward shutdown on December 31 as the company folds its agentic coding efforts into Antigravity.</description>
+			</item>
 			<item>
 				<title>A path-traversal flaw in how Google Messages saves incoming RCS attachments can be chained into zero-click native code execution inside the app on an Android phone, security researcher Gabriele Digregorio has shown in a technical analysis, and Google has since fixed the entry point and removed the TinyScheme interpreter the chain used while leaving two underlying bugs in current versions</title>
 				<link>https://meerkatupdates.com/en/posts/google-messages-rcs-zero-click/</link>

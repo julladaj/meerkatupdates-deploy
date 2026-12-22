@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Jules on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/jules/</link>
+		<description>Recent content in Jules on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 01:44:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/jules/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google launches Antigravity mobile apps: mission control for its AI coding agents, on Android and iOS</title>
+				<link>https://meerkatupdates.com/en/posts/google-antigravity-mobile-apps-android-ios/</link>
+				<pubDate>Tue, 22 Dec 2026 01:44:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/google-antigravity-mobile-apps-android-ios/</guid>
+				<description>The Antigravity mobile app opens to a unified dashboard of agent runs with pinned threads and clear statuses, sends native push notifications only when an agent is blocked or finished, and supports one-handed approvals, clarifying-question answers and mid-task follow-ups. On foldables and iPads the layout expands into a side-by-side workspace. Personal Google accounts can use the apps on both platforms; eligible Google Workspace accounts work on Android now with iOS support coming soon, and Gemini Enterprise accounts are not eligible. The launch follows Google&amp;rsquo;s move of its standalone coding agent Jules toward shutdown on December 31 as the company folds its agentic coding efforts into Antigravity.</description>
+			</item>
+	</channel>
+</rss>
