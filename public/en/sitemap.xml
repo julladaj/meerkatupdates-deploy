@@ -1388,6 +1388,20 @@
                 href="https://meerkatupdates.com/en/tags/cnrs/"
                 />
   </url><url>
+    <loc>https://meerkatupdates.com/en/tags/control-room/</loc>
+    <lastmod>2026-12-22T07:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/control-room/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/control-room/"
+                />
+  </url><url>
     <loc>https://meerkatupdates.com/en/tags/gemini/</loc>
     <lastmod>2026-12-22T07:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -1626,6 +1640,20 @@
                 href="https://meerkatupdates.com/en/tags/misalignment/"
                 />
   </url><url>
+    <loc>https://meerkatupdates.com/en/tags/misalignment-report/</loc>
+    <lastmod>2026-12-22T07:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/misalignment-report/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/misalignment-report/"
+                />
+  </url><url>
     <loc>https://meerkatupdates.com/en/tags/mistral/</loc>
     <lastmod>2026-12-22T07:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -1724,6 +1752,20 @@
                 href="https://meerkatupdates.com/en/tags/open-source/"
                 />
   </url><url>
+    <loc>https://meerkatupdates.com/en/posts/openai-mandatory-safety-cases-control-room/</loc>
+    <lastmod>2026-12-22T07:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/posts/openai-mandatory-safety-cases-control-room/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/posts/openai-mandatory-safety-cases-control-room/"
+                />
+  </url><url>
     <loc>https://meerkatupdates.com/en/tags/over-the-air-update/</loc>
     <lastmod>2026-12-22T07:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -1764,6 +1806,48 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/quantum-matter/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/red-teaming/</loc>
+    <lastmod>2026-12-22T20:04:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/red-teaming/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/red-teaming/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/reinforcement-learning/</loc>
+    <lastmod>2026-12-22T07:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/reinforcement-learning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/reinforcement-learning/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/safety-cases/</loc>
+    <lastmod>2026-12-22T07:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/safety-cases/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/safety-cases/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/categories/technology/</loc>
@@ -2048,20 +2132,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/posts/openai-gpt-6-2-cyber-daybreak/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/red-teaming/</loc>
-    <lastmod>2026-12-22T20:04:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/red-teaming/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/red-teaming/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/remoteexploitbench/</loc>
@@ -4176,20 +4246,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/redwood-research/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/reinforcement-learning/</loc>
-    <lastmod>2026-12-21T21:34:10+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/reinforcement-learning/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/reinforcement-learning/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/openai-perplexity-pacing-blind-spots/</loc>
@@ -9390,20 +9446,6 @@
                 href="https://meerkatupdates.com/en/tags/ci-security/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/tags/control-room/</loc>
-    <lastmod>2026-12-20T07:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/control-room/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/control-room/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/eim1/</loc>
     <lastmod>2026-12-20T07:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -9472,20 +9514,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/internal-model/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/misalignment-report/</loc>
-    <lastmod>2026-12-20T07:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/misalignment-report/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/misalignment-report/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/netlify/</loc>
