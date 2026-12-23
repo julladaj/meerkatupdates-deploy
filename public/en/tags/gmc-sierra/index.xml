@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>GMC Sierra on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/gmc-sierra/</link>
+		<description>Recent content in GMC Sierra on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/gmc-sierra/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>General Motors starts rolling out the Gemini-powered OnStar AI Assistant, first in the 2027 Cadillac LYRIQ with more GM vehicles next year</title>
+				<link>https://meerkatupdates.com/en/posts/gm-onstar-ai-assistant-cadillac-lyriq-rollout/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/gm-onstar-ai-assistant-cadillac-lyriq-rollout/</guid>
+				<description>The OnStar AI Assistant is rolling out now to eligible 2027 Cadillac LYRIQ vehicles through an over-the-air update, at no extra subscription cost because it is included with OnStar Basics, which is standard on every new GM vehicle. Built through Google Cloud&amp;rsquo;s Automotive agent in Gemini for customer experience, it uses Gemini frontier models for natural conversation and broad world knowledge, while its deep integration with GM&amp;rsquo;s own vehicle data lets it handle climate and comfort controls, the charge-port door, camera views, window locks, feature explanations, live tire-pressure, range and charging checks, message drafts and hands-free lookups, and hand a driver over to a live OnStar Advisor. A hybrid architecture keeps conversations going in connectivity dead zones. Drivers opt in from a setup prompt, can keep using the previous assistant, and control microphone, location, contacts, phone and message access; supported navigation features need a Google Maps sign-in. The 2027 Chevrolet Silverado and GMC Sierra light-duty pickups get the assistant next year alongside a new OnStar mobile app.</description>
+			</item>
+	</channel>
+</rss>

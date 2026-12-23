@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/gemini/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>General Motors starts rolling out the Gemini-powered OnStar AI Assistant, first in the 2027 Cadillac LYRIQ with more GM vehicles next year</title>
+				<link>https://meerkatupdates.com/en/posts/gm-onstar-ai-assistant-cadillac-lyriq-rollout/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/gm-onstar-ai-assistant-cadillac-lyriq-rollout/</guid>
+				<description>The OnStar AI Assistant is rolling out now to eligible 2027 Cadillac LYRIQ vehicles through an over-the-air update, at no extra subscription cost because it is included with OnStar Basics, which is standard on every new GM vehicle. Built through Google Cloud&amp;rsquo;s Automotive agent in Gemini for customer experience, it uses Gemini frontier models for natural conversation and broad world knowledge, while its deep integration with GM&amp;rsquo;s own vehicle data lets it handle climate and comfort controls, the charge-port door, camera views, window locks, feature explanations, live tire-pressure, range and charging checks, message drafts and hands-free lookups, and hand a driver over to a live OnStar Advisor. A hybrid architecture keeps conversations going in connectivity dead zones. Drivers opt in from a setup prompt, can keep using the previous assistant, and control microphone, location, contacts, phone and message access; supported navigation features need a Google Maps sign-in. The 2027 Chevrolet Silverado and GMC Sierra light-duty pickups get the assistant next year alongside a new OnStar mobile app.</description>
+			</item>
 			<item>
 				<title>Security researcher Paul Koeck says Google&#39;s Gemini app leaked the auto-generated chat titles of other users, together with stable pseudonymous user IDs, to anyone who subscribed to its Punctual notification feed - including browsers with no Google account signed in - a flaw he reported on September 7, 2026, that Google fixed on November 19 and rewarded with $31,337, as detailed in his December 19 write-up that reached the Hacker News front page on December 20 with 226 points</title>
 				<link>https://meerkatupdates.com/en/posts/gemini-chat-titles-leak-punctual-feed/</link>

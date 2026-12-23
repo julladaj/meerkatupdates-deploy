@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>OnStar on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/onstar/</link>
+		<description>Recent content in OnStar on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/onstar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>General Motors เริ่มทยอยเปิดใช้งาน OnStar AI Assistant ที่ขับเคลื่อนด้วย Gemini โดยเริ่มใน Cadillac LYRIQ ปี 2027 ก่อน และจะขยายไปยังรถของ GM อื่น ๆ ในปีหน้า</title>
+				<link>https://meerkatupdates.com/posts/gm-onstar-ai-assistant-cadillac-lyriq-rollout/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/gm-onstar-ai-assistant-cadillac-lyriq-rollout/</guid>
+				<description>OnStar AI Assistant เริ่มเปิดให้ใช้งานแล้วในตอนนี้ สำหรับรถ Cadillac LYRIQ ปี 2027 ที่เข้าเกณฑ์ ผ่านการอัปเดตแบบ over-the-air โดยไม่มีค่าใช้จ่ายในการสมัครเพิ่มเติม เนื่องจากมีรวมอยู่ใน OnStar Basics ซึ่งเป็นอุปกรณ์มาตรฐานในรถใหม่ทุกคันของ GM ระบบนี้พัฒนาขึ้นผ่าน Automotive agent ของ Google Cloud ใน Gemini สำหรับประสบการณ์ของลูกค้า โดยใช้โมเดล frontier ของ Gemini เพื่อการสนทนาที่เป็นธรรมชาติและความรู้รอบโลกอย่างกว้างขวาง ขณะเดียวกันการเชื่อมต่ออย่างลึกกับข้อมูลรถของ GM เอง ทำให้สามารถควบคุมระบบอากาศและสิ่งอำนวยความสะดวก ประตูช่องชาร์จ มุมมองกล้อง ล็อกหน้าต่าง อธิบายฟีเจอร์ต่าง ๆ ตรวจสอบแรงดันลมยาง ระยะทางที่วิ่งได้ และการชาร์จแบบเรียลไทม์ ร่างข้อความ และค้นหาข้อมูลแบบไม่ต้องใช้มือ รวมถึงส่งต่อผู้ขับขี่ไปยัง OnStar Advisor แบบเจ้าหน้าที่จริง สถาปัตยกรรมแบบไฮบริดช่วยให้การสนทนาดำเนินต่อไปได้แม้ใน dead zone ที่ไม่มีการเชื่อมต่อ ผู้ขับขี่สามารถเลือกเปิดใช้งานได้จากข้อความแจ้งในการตั้งค่า และยังคงใช้ผู้ช่วยตัวเดิมต่อไปได้ พร้อมควบคุมการเข้าถึงไมโครโฟน ตำแหน่งที่ตั้ง รายชื่อ โทรศัพท์ และข้อความ ส่วนฟีเจอร์นำทางที่รองรับนั้นต้องเข้าสู่ระบบ Google Maps รถกระบะ light-duty Chevrolet Silverado และ GMC Sierra ปี 2027 จะได้รับผู้ช่วยตัวนี้ในปีหน้า พร้อมกันกับแอป OnStar บนมือถือตัวใหม่</description>
+			</item>
+	</channel>
+</rss>
