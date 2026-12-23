@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 02:37:00 +0700</lastBuildDate>
+			<lastBuildDate>Mon, 21 Dec 2026 21:00:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/google-deepmind/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google DeepMind has published its built-in security oversight agent, a checker that inspects what an AI agent is about to do before it runs, already live on more than 30 million internal tool calls a week and rolling out in Antigravity and the Gemini app</title>
+				<link>https://meerkatupdates.com/en/posts/deepmind-security-oversight-agent/</link>
+				<pubDate>Mon, 21 Dec 2026 21:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/deepmind-security-oversight-agent/</guid>
+				<description>Google DeepMind has shared an early assessment of its built-in security oversight agent, an active defense that governs what an autonomous AI agent does before it acts, inspecting real actions across multi-step workflows rather than just prompts and outputs, in a blog post dated December 21, 2026 with a technical white paper. The design is hybrid on purpose: deterministic rules settle routine actions in under a millisecond, live environment checks verify URLs, packages and host files without a language model, and only unresolved semantic or opaque-script questions escalate to targeted AI checks, with a session-scoped security state tracking where files and data came from, what the host has changed, and what the user has approved. Over a seven-day production window the agent checked more than 30 million deduplicated tool calls across thousands of internal Google developers, flagging 1.43 percent (0.23 percent clear policy violations, 0.91 percent uncertain, 0.28 percent fail-closed errors or timeouts) at a median latency under one millisecond and an average defense cost of $0.0014 per call. In Gray Swan AI&amp;rsquo;s human red-teaming competition on an agent using Gemini 3.8 Flash, adding the agent to existing safeguards lowered the attack success rate from 0.999 percent to 0.445 percent, and ten-attempt adaptive attacks fell from 18.2 to 10.2 percent; the paper is candid that attacks spanning a session reset still succeeded about 80 percent as often as with no defense, and that 39.5 percent of audited non-error blocks had already been authorized by the developer&amp;rsquo;s own earlier messages. The agent is rolling out to individuals in Google Antigravity&amp;rsquo;s Auto mode and for code execution in the Gemini app.</description>
+			</item>
 			<item>
 				<title>Google DeepMind interpretability lead Neel Nanda resigns, joins AI evaluator METR and warns the industry risks an &#34;AI Chernobyl&#34;</title>
 				<link>https://meerkatupdates.com/en/posts/neel-nanda-leaves-google-deepmind-metr/</link>

@@ -5,7 +5,7 @@
     <link>https://meerkatupdates.com/</link>
     <description>รวมข่าวประกาศเว็บไซต์ เรื่องราวเมียร์แคท และอัปเดตล่าสุดไว้ในที่เดียว อ่านเร็ว ไม่ต้องติดตั้งอะไร</description>
     <language>th</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:07:38 &#43;0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:07:39 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/index.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -221,6 +221,14 @@ Jared Kaplan ผู้ร่วมก่อตั้ง Anthropic เตือ�
       <pubDate>Mon, 21 Dec 2026 21:21:57 &#43;0700</pubDate>
       <guid isPermaLink="true">https://meerkatupdates.com/posts/proton-translate-private-ai-translation/</guid>
       <description>Proton เปิดตัว Proton Translate บริการแปลภาษาฟรีที่ใช้ AI ซึ่งบริษัทระบุว่าช่วยรักษาความเป็นส่วนตัวของคำแปล ตามการประกาศของเมื่อวันที่ 21 ธันวาคม 2026 ของบริษัทและรายงานของ TechCrunch โดยขับเคลื่อนด้วย Lumo ผู้ช่วย AI ที่เน้นความเป็นส่วนตัวของ Proton บริการบน Web นี้สามารถแปลข้อความ รูปภาพ และเอกสารได้ 75 ภาษา พร้อมโหมด Careful ที่ให้เวลาโมเดลในการพิจารณาความหมายมากขึ้น ตัวควบคุมสไตล์สำหรับการระดับภาษาและการใช้คำ การดิกเตชัน และการแปลเอกสารแบบเคียงข้างกันซึ่งคงรูปแบบเดิมไว้ Proton ระบุว่าเบราว์เซอร์จะเข้ารหัสสิ่งที่คุณส่งก่อนที่มันจะออกจากอุปกรณ์ของคุณ และเซิร์ฟเวอร์ของ Lumo จะต้องถอดรหัสเพื่อแปลก่อนส่งผลลัพธ์ที่เข้ารหัสกลับมา บริการนี้ไม่เก็บ log ฝั่งเซิร์ฟเวอร์ และไม่เก็บรวบรวมหรือจัดเก็บข้อมูลเพื่อใช้เทรนโมเดล AI รวมทั้งทำงานบนโครงสร้างพื้นฐานของ Lumo ใน Switzerland และ Europe ทั้งหมด ภายใต้กฎหมายความเป็นส่วนตัวของ Swiss ส่วน Proton Translate API เข้ากันได้กับอินเทอร์เฟซของ Google Translate และ DeepL และมีราคาห้า credits ต่อ million ตัวอักษร โดยหักจากยอดคงเหลือเดียวกับ Lumo API และ The Verge รายงานว่า Proton ระบุว่าเวอร์ชันแรกถูกสร้างขึ้นภายในสองวันระหว่างงาน hackathon ประจำปีของบริษัท</description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title>Google DeepMind ได้เผยแพร่ security oversight agent ในตัว (built-in) ของบริษัท ซึ่งเป็นตัวตรวจสอบ (checker) ที่ตรวจดูว่า AI agent กำลังจะทำอะไรก่อนที่มันจะทำงานจริง ปัจจุบันใช้งานจริงแล้วกับ tool calls ภายในองค์กรมากกว่า 30 ล้านครั้งต่อสัปดาห์ และกำลังทยอยเปิดใช้งานใน Antigravity และแอป Gemini</title>
+      <link>https://meerkatupdates.com/posts/deepmind-security-oversight-agent/</link>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/posts/deepmind-security-oversight-agent/</guid>
+      <description>Google DeepMind ได้เผยแพร่การประเมินผลเบื้องต้นของ security oversight agent ที่ติดตั้งมาในตัว ซึ่งเป็นกลไกการป้องกันเชิงรุกที่ควบคุมว่า autonomous AI agent จะทำอะไรก่อนลงมือปฏิบัติ โดยตรวจสอบการกระทำจริงตลอด multi-step workflows แทนที่จะพิจารณาเพียง prompts และ outputs ในโพสต์บนบล็อกเมื่อวันที่ 21 ธันวาคม 2026 พร้อม technical white paper และการออกแบบนี้จงใจใช้แนวทางลูกผสม: กฎแบบ deterministic ตัดสินการกระทำตามปกติได้ภายในเวลาไม่ถึงหนึ่งมิลลิวินาที การตรวจสอบสภาพแวดล้อมแบบสดช่วยยืนยัน URLs packages และไฟล์บน host โดยไม่ต้องใช้ language model และมีเพียงคำถามเชิง semantic ที่ยังหาคำตอบไม่ได้ หรือสคริปต์ที่ไม่สามารถตรวจดูเนื้อหาภายในเท่านั้นที่ต้องถูกส่งต่อไปยังการตรวจสอบด้วย AI ที่เจาะจงเป้าหมาย พร้อม security state ขอบเขตระดับ session ที่ติดตามว่าไฟล์และข้อมูลมาจากที่ใด host มีการเปลี่ยนแปลงอะไร และผู้ใช้ได้อนุมัติอะไรไปแล้ว ในช่วงการใช้งานจริงยาวเจ็ดวัน agent ตัวนี้ตรวจสอบ tool calls ที่ตัดซ้ำแล้วมากกว่า 30 ล้านครั้ง จากนักพัฒนาภายในของ Google หลายพันคน โดย flag ไว้ที่ 1.43 เปอร์เซ็นต์ (0.23 เปอร์เซ็นต์เป็น policy violation ที่ชัดเจน 0.91 เปอร์เซ็นต์ที่ไม่แน่ใจ 0.28 เปอร์เซ็นต์เป็นข้อผิดพลาดแบบ fail-closed หรือ timeout) ที่ latency มัธยฐานต่ำกว่าหนึ่งมิลลิวินาที และต้นทุนการป้องกันเฉลี่ย 0.0014 ดอลลาร์ต่อครั้ง ในการแข่งขัน human red-teaming ของ Gray Swan AI กับ agent ที่ใช้ Gemini 3.8 Flash การเพิ่ม agent นี้เข้าไปในมาตรการป้องกันที่มีอยู่เดิมช่วยลดอัตราความสำเร็จของ attack จาก 0.999 เปอร์เซ็นต์เหลือ 0.445 เปอร์เซ็นต์ และ adaptive attacks แบบ 10 ครั้งต่อเป้าหมายลดลงจาก 18.2 เหลือ 10.2 เปอร์เซ็นต์ ทั้งยังระบุอย่างตรงไปตรงมาในเอกสารว่า attack ที่ต่อเนื่องข้ามการ reset session ยังคงสำเร็จในอัตราประมาณ 80 เปอร์เซ็นต์ของกรณีที่ไม่มีการป้องกันเลย และ 39.5 เปอร์เซ็นต์ของบล็อกที่ไม่ใช่ข้อผิดพลาดซึ่งถูกตรวจสอบนั้นได้รับการอนุมัติไปแล้วจากข้อความก่อนหน้าของนักพัฒนาเอง agent นี้กำลังทยอยเปิดให้ผู้ใช้รายบุคคลในโหมด Auto ของ Google Antigravity และสำหรับการรันโค้ดในแอป Gemini</description>
       <category>AI</category>
     </item>
     <item>
