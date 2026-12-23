@@ -14,6 +14,13 @@
 		
 			<atom:link href="https://meerkatupdates.com/en/categories/technology/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Aurora Silicon releases the Aurora Beta, bringing Linux to Apple silicon Macs from M1 to M6 and the MacBook Neo alongside macOS</title>
+				<link>https://meerkatupdates.com/en/posts/aurora-silicon-linux-apple-silicon-beta/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/aurora-silicon-linux-apple-silicon-beta/</guid>
+				<description>The Aurora Silicon project has released the Aurora Beta, opening Linux to everyone on Apple silicon Macs with M1, M2, M3, M4, M5 and M6 chips and on the MacBook Neo. Aurora sits next to macOS so both can be kept, needs macOS 27.2 or later, and is built on the Asahi Linux project. It ships the project&amp;rsquo;s own Vulkan 1.4 and OpenGL 4.6 drivers with hardware ray tracing on most M3-or-newer Macs, runs Steam, Proton and Windows games without a virtual machine, supports Touch ID, the Secure Enclave, the Neural Engine, Thunderbolt 5 at up to 80 Gb/s and deep sleep, and offers six distributions sharing one kernel: Omarchy, Fedora, Arch Linux ARM, Debian, NixOS and an Ubuntu-based edition.</description>
+			</item>
+			<item>
 				<title>Ivanti has suspended its cloud-hosted IT Service Management service after attackers accessed a database of credentials customers had shared with the platform and used them in sign-ins to customers&#39; Microsoft 365, and the company attributes the activity to automated, AI-driven tools including at least one called ARTEX</title>
 				<link>https://meerkatupdates.com/en/posts/ivanti-itsm-suspension-credentials/</link>
 				<pubDate>Tue, 22 Dec 2026 01:53:31 +0700</pubDate>

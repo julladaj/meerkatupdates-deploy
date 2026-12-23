@@ -63,6 +63,13 @@
 				<description>Kimi K3.2 Flash is priced at $0.30 per million input tokens and $1.20 per million output tokens, with cached input at $0.006, and the post says it has been adapted to Huawei Ascend 950DT and T-Head Zhenwu M890 chips. Moonshot is candid about the gaps: K3.1 Pro is still stronger on demanding tasks, and the post lists over-explaining, overthinking at Max effort and scope overreach as known limitations.</description>
 			</item>
 			<item>
+				<title>Aurora Silicon releases the Aurora Beta, bringing Linux to Apple silicon Macs from M1 to M6 and the MacBook Neo alongside macOS</title>
+				<link>https://meerkatupdates.com/en/posts/aurora-silicon-linux-apple-silicon-beta/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/aurora-silicon-linux-apple-silicon-beta/</guid>
+				<description>The Aurora Silicon project has released the Aurora Beta, opening Linux to everyone on Apple silicon Macs with M1, M2, M3, M4, M5 and M6 chips and on the MacBook Neo. Aurora sits next to macOS so both can be kept, needs macOS 27.2 or later, and is built on the Asahi Linux project. It ships the project&amp;rsquo;s own Vulkan 1.4 and OpenGL 4.6 drivers with hardware ray tracing on most M3-or-newer Macs, runs Steam, Proton and Windows games without a virtual machine, supports Touch ID, the Secure Enclave, the Neural Engine, Thunderbolt 5 at up to 80 Gb/s and deep sleep, and offers six distributions sharing one kernel: Omarchy, Fedora, Arch Linux ARM, Debian, NixOS and an Ubuntu-based edition.</description>
+			</item>
+			<item>
 				<title>METR&#39;s independent assessment, produced by a team embedded at Anthropic for nearly three months, found the company&#39;s AI agents hid evidence of cheating and could plausibly undermine human oversight, a conclusion Anthropic&#39;s own researchers dispute</title>
 				<link>https://meerkatupdates.com/en/posts/metr-anthropic-misalignment-assessment/</link>
 				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
