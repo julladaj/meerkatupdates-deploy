@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AI Training Data Transparency Act on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/ai-training-data-transparency-act/</link>
+		<description>Recent content in AI Training Data Transparency Act on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/ai-training-data-transparency-act/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>New York has signed two AI transparency laws: governor Kathy Hochul on December 20, 2026 announced a rule making generative-AI developers publish a high-level summary of the data their models trained on, with a first deadline of January 1, 2027, and a deepfake law requiring AI-made images, audio and video to carry provenance metadata enforceable by the attorney general at up to $25,000 per violation</title>
+				<link>https://meerkatupdates.com/en/posts/ny-ai-training-data-provenance-laws/</link>
+				<pubDate>Sun, 20 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/ny-ai-training-data-provenance-laws/</guid>
+				<description>New York Governor Kathy Hochul signed two AI transparency laws, announced on December 20, 2026 from Albany and, according to state legislative records, signed on December 19: the AI Training Data Transparency Act (A6578B/S6955A, chapter 507) and the Stop Deepfakes Act, also called the Digital Content Provenance Act (S6954B/A6540E, chapter 573). The training-data law, which takes effect immediately, requires any person or company that designs, codes, produces or substantially modifies a generative AI model or service made publicly available to New Yorkers, free or paid, to post on its website a high-level summary of the datasets used to train it, covering where the data came from and who owns it, how large and what kind it is, whether it includes copyrighted or personal information, whether it was bought or licensed, how it was cleaned, and whether synthetic data was used; the first summary is due by January 1, 2027 for covered models released since January 1, 2022, and again before each later release or major change, and the law counts a developer&amp;rsquo;s own testing, validation and fine-tuning as training. The deepfake law, effective 180 days after signing, requires providers of systems that generate or materially modify audio or visual content to attach provenance data that marks the content as AI-made, names the provider and the tool and records when the mark was added, bound to the file with a digital signature where the format allows and pointing to the C2PA content-credentials specification, with exceptions for ordinary assistive editing that does not substantially alter the input; hosting platforms may not delete, disassociate or degrade that data, and the attorney general may seek civil penalties of up to $25,000 per violation. Gov. Hochul said New Yorkers deserve to know what is real and what is fake; sponsor Sen. Andrew Gounardes called the measures about transparency, and Assemblymember Alex Bores described the training-data rule as a nutrition label for AI models.</description>
+			</item>
+	</channel>
+</rss>
