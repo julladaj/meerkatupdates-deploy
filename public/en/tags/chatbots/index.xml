@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Chatbots on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/chatbots/</link>
+		<description>Recent content in Chatbots on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Dec 2026 19:17:42 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/chatbots/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>DeepSeek will reportedly begin charging everyday users of its chatbot for the first time: the Chinese AI lab is preparing a pay-as-you-go paid mode priced off its developer API rates, with the web and app staying free by default, according to a December 21, 2026 exclusive by the Chinese outlet LatePost that DeepSeek has not confirmed, as it prepares a stock listing in Shanghai</title>
+				<link>https://meerkatupdates.com/en/posts/deepseek-pay-as-you-go-consumer-pricing/</link>
+				<pubDate>Mon, 21 Dec 2026 19:17:42 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/deepseek-pay-as-you-go-consumer-pricing/</guid>
+				<description>According to a December 21, 2026 exclusive by LatePost, fetched this run via a NetEase repost, DeepSeek will soon offer paid features on its web and app. Unlike the subscription plans most AI assistants sell, DeepSeek has chosen pay-as-you-go billing: the web and app stay free by default, and users who exhaust a free allowance can switch on a paid mode themselves, move between free and paid, and pay rates that reference DeepSeek&amp;rsquo;s developer API prices, with extra benefits for paying users promised later. It would be the first time since the company&amp;rsquo;s founding that it charges ordinary web and app users, which until now have been free while DeepSeek earned most of its revenue from developer API calls. LatePost says DeepSeek began laying the groundwork on November 27, when it started showing a price on each conversation turn (tokens used and the cost at API rates, still labelled free), and had already tightened free usage on November 16 with a roughly 40,000-character single-input cap, a seven-day cutoff for inactive long conversations and daily quotas that hit heavy users. LatePost frames pay-as-you-go as a more restrained choice than the subscriptions ChatGPT, Claude, Gemini, ByteDance&amp;rsquo;s Doubao and Kimi sell, and says the move helps DeepSeek tier its users and ease pressure on inference compute, which the December 14 V4.1 Flash model strained by handling 3.81 trillion tokens on OpenRouter in its first 24 hours. DeepSeek has not confirmed the report; the timing, the size of the free allowance and the exact consumer prices have not been announced. The shift comes as DeepSeek prepares a Shanghai listing that coverage citing Reuters this month pegs at a $250 billion valuation.</description>
+			</item>
+	</channel>
+</rss>
