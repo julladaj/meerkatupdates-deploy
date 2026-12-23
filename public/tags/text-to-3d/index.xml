@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Text-to-3D on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/text-to-3d/</link>
+		<description>Recent content in Text-to-3D on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/text-to-3d/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tencent Hunyuan เปิดตัว Hy World 3 เปลี่ยนข้อความหรือรูปภาพให้กลายเป็นโลก 3D ที่แก้ไขได้ ซึ่งคุณสามารถเดินสำรวจได้จริง</title>
+				<link>https://meerkatupdates.com/posts/tencent-hy-world-3-editable-3d-worlds/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/tencent-hy-world-3-editable-3d-worlds/</guid>
+				<description>Tencent Hunyuan เปิดตัว Hy World 3 เมื่อวันที่ 22 ธันวาคม 2026 ซึ่งเป็น world model แบบ multimodal ที่สร้าง 3D scene ซึ่งสามารถเดินสำรวจได้ จาก text prompt ภาพอ้างอิงหนึ่งภาพหรือมากกว่า หรือ panorama โดยใช้การแทนค่าแบบ 3D Gaussian Splatting ที่ผู้ใช้สามารถเดินเข้าไปสำรวจได้ รายงานทางเทคนิคที่ HyWorld Team ยื่นต่อ arXiv เมื่อวันที่ 21 ธันวาคม ได้อธิบายถึงโมดูลสามส่วน ได้แก่ generator ที่สร้าง panorama ความละเอียด 8K และ novel view พร้อมการเข้ารหัสตำแหน่งแบบ rotary ที่อ้างอิงตามกล้อง (camera-indexed rotary position encoding) reconstructor ที่กู้คืน camera pose ความลึก และ geometry ได้ใน forward pass เดียว และ composer ที่ใช้ coding agent เพื่อแยกองค์ประกอบของ scene เปลี่ยนวัตถุเป็น mesh ที่แก้ไขได้ และประกอบห้องขึ้นมาจาก 3D blockout ในการประเมินผลโดยมนุษย์ของบุคคลภายนอกที่รายงานไว้ในรายงาน เทียบกับ Hy-World 2.1, Marble 1.1-Plus ของ World Labs และ Lyra 2.0 บน benchmark จำนวน 200 scene นั้น Hy World 3 ได้คะแนนสูงสุดในทุกมิติ โดยมีค่าเฉลี่ยรวม 3.07 บน five-point scale แม้ว่าคุณภาพทางเรขาคณิต (geometric quality) จะเป็นมิติที่ได้คะแนนต่ำสุดที่ 2.66 หน้า demo ของทาง Tencent เองเป็นตัวโฮสต์โลกที่สร้างขึ้น และการเปิดตัวครั้งนี้เป็นการต่อยอดจากผลิตภัณฑ์ 3D ระดับวัตถุ (object-level 3D) ชื่อ Hy3D ของบริษัท</description>
+			</item>
+	</channel>
+</rss>

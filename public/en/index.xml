@@ -5,7 +5,7 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:04:59 &#43;0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:04:17 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -94,6 +94,14 @@
       <pubDate>Tue, 22 Dec 2026 07:00:00 &#43;0700</pubDate>
       <guid isPermaLink="true">https://meerkatupdates.com/en/posts/mistral-discovery-science-research-team/</guid>
       <description>Mistral Discovery combines domain scientists, AI researchers and engineers to conduct fundamental research and shape the next generation of open models. The team has operated for a few months; Mistral says its Mistral 5 models lead open-weight physics and mathematics benchmarks ahead of Claude Fable 5.1 on CritPt and RiemannBench, and it is building a CERN physics model trained on billions of simulated LHC collisions.</description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title>Tencent Hunyuan releases Hy World 3, turning text or images into editable 3D worlds you can walk through</title>
+      <link>https://meerkatupdates.com/en/posts/tencent-hy-world-3-editable-3d-worlds/</link>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/tencent-hy-world-3-editable-3d-worlds/</guid>
+      <description>Tencent Hunyuan released Hy World 3 on December 22, 2026, a multimodal world model that generates navigable 3D scenes from a text prompt, one or more reference images or a panorama, using a 3D Gaussian Splatting representation that users can walk through. The technical report, submitted to arXiv on December 21 by the HyWorld Team, describes three modules: a generator that produces 8K panoramas and novel views with camera-indexed rotary position encoding, a reconstructor that recovers camera poses, depth and geometry in a single forward pass, and a composer that uses coding agents to decompose scenes, replace objects with editable meshes and compose rooms from 3D blockouts. In the report&#39;s third-party human evaluation against Hy-World 2.1, World Labs&#39; Marble 1.1-Plus and Lyra 2.0 across a 200-scene benchmark, Hy World 3 scored highest on all five dimensions with an overall mean of 3.07 on a five-point scale, though geometric quality remained its lowest-rated dimension at 2.66. Tencent&#39;s own demo pages host the generated worlds, and the release follows the company&#39;s Hy3D object-level 3D line.</description>
       <category>AI</category>
     </item>
     <item>
