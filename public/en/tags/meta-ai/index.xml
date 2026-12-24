@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Meta AI on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/meta-ai/</link>
+		<description>Recent content in Meta AI on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 20:08:03 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/meta-ai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Entrepreneur magazine&#39;s copyright lawsuit against Meta has produced an unredacted motion for partial summary judgment quoting Meta employees on the traffic their AI answers take from publishers - &#39;we are disintermediating websites&#39; and &#39;we&#39;re benefitting from their content without sharing the benefits($$)&#39; - and alleging Meta used 715,000 pages of its sites to train Llama 4</title>
+				<link>https://meerkatupdates.com/en/posts/entrepreneur-meta-ai-lawsuit-summary-judgment/</link>
+				<pubDate>Thu, 24 Dec 2026 20:08:03 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/entrepreneur-meta-ai-lawsuit-summary-judgment/</guid>
+				<description>The copyright lawsuit Entrepreneur magazine&amp;rsquo;s publisher filed against Meta over AI training has produced an unredacted motion for partial summary judgment, filed December 23, 2026 in the U.S. District Court for the Northern District of California (case 3:25-cv-09579-VC, Judge Vince Chhabria, hearing set for February 25, 2027), that directly quotes Meta employees discussing the risk their AI models pose to the websites used for training: one acknowledged that &amp;lsquo;we are disintermediating websites&amp;rsquo;, another that &amp;lsquo;[w]e drive traffic away from publishers&amp;rsquo; links&amp;rsquo; and that &amp;lsquo;we&amp;rsquo;re benefitting from their content without sharing the benefits($$)&amp;rsquo;, and one participant summed it up as &amp;lsquo;Value to users is in opposition to value to publishers&amp;rsquo;. The 38-page motion - reported by The Verge on December 24 and analyzed by Jason Kint - asks the court to hold that Meta&amp;rsquo;s reproduction of Entrepreneur&amp;rsquo;s 597 works in suit (424 books and 173 magazine issues) for Llama training was not fair use, that its shadow-library copies never used for training were not fair use either, and that its BitTorrent clients uploading the works to strangers was distribution; in support it cites an internal Meta backtest in which only 0.24% of Meta AI responses shared any external citation, an employee line that Meta would be &amp;lsquo;DOA if we get users to click through at a high rate to some non-monetized surface&amp;rsquo;, evidence that books tracking Llama&amp;rsquo;s answers most closely lost about 60% of their sales relative to other books after Llama 3 shipped, a drop in Entrepreneur&amp;rsquo;s global organic page views from more than 9 million in August 2023 to 3.8 million in August 2024, and figures showing Meta downloaded about 236 terabytes in 2024 across more than 2,000 cloud servers while its torrent clients left uploading on and sent nearly 83 terabytes to other users.</description>
+			</item>
+	</channel>
+</rss>

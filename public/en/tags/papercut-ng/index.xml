@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>PaperCut NG on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/papercut-ng/</link>
+		<description>Recent content in PaperCut NG on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 20:02:50 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/papercut-ng/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>PaperCut warns that AI-generated multi-step attack chains are being used against its internet-facing NG and MF print servers, with Anthropic&#39;s security research lab among the parties that reported the flaws, and ships an emergency-style advance notice for a December 28 fix because automated bots are said to weaponize patches within 24 to 48 hours</title>
+				<link>https://meerkatupdates.com/en/posts/papercut-ng-mf-ai-assisted-attacks-advisory/</link>
+				<pubDate>Thu, 24 Dec 2026 20:02:50 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/papercut-ng-mf-ai-assisted-attacks-advisory/</guid>
+				<description>Print and IT management software vendor PaperCut has issued an advance notice, published December 24, 2026, saying it received confidential briefings from security intelligence groups and from Anthropic&amp;rsquo;s security research lab that complex AI-generated multi-step attacks are currently being developed and used against internet-facing PaperCut NG and MF servers, and that it is aware of targeted exploitation of those servers. The notice schedules versions 26.0.8 and 25.0.15 for release on Tuesday, December 29, 2026 at 10:00 AM AEDT (23:00 UTC on December 28), says the fixes address complex exploit chains found by Anthropic&amp;rsquo;s security research lab and external security experts, and explains the unusual pre-announcement: PaperCut says attackers across the industry use advanced AI techniques to reverse engineer patches and that the industry finds automated bots reverse engineering and weaponizing fixes within 24 to 48 hours, so customers need to be prepared to update immediately. The notice calls this the second significant AI-assisted attack targeting PaperCut in the past few months, says the timing may be deliberate to exploit low holiday staffing, notes that Anthropic&amp;rsquo;s researchers identified and reproduced potential exploits with the assistance of Claude and shared them under a coordinated vulnerability disclosure policy, and urges administrators to block internet access to reachable servers, check a published list of indicators of compromise, and take servers offline even over the holidays; versions 26.0.7 and 25.0.14 are affected, fixes cannot be backported to version 24 or earlier, and no CVE identifiers have been published yet.</description>
+			</item>
+	</channel>
+</rss>
