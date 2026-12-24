@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์ · เมียร์แคท อัพเดต</title><meta name="description" content="Z.ai (Zhipu) ได้เผยแพร่ open weights ของ GLM-5.4 บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ซึ่งประมาณหนึ่งเดือนหลังจากที่โมเดลนี้เปิดให้ใช้งานผ่าน API เป็นครั้งแรก ครบตามคำสัญญาของบริษัทที่จะปล่อย weights อย่างมีความรับผิดชอบหลังการปรับปรุงความมั่นคงปลอดภัย GLM-5.4 เป็นโมเดล flagship ตัวแรกของ Z.ai ที่สร้างบนสถาปัตยกรรม Loop Transformer ซึ่งใช้บล็อกเลเยอร์จำนวน 28 เลเยอร์ของโมเดลฐาน GLM-5 ซ้ำกันสองรอบต่อการประมวลผลหนึ่งครั้ง ทำให้โมเดลให้เหตุผลได้ลึกขึ้นโดยไม่ต้องเพิ่มพารามิเตอร์ โดย Z.ai ระบุว่าโมเดลนี้มีความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T โมเดลที่ปล่อยออกมามี context window ขนาด 1M token ใช้การออกแบบแบบ mixture-of-experts พร้อม 256 routed experts รองรับอินพุต video, image, text และ file และจัดจำหน่ายในรูป weights ที่ถูก quantize ด้วย MXFP8 จำนวน 282 shards รวมทั้งหมด 780.24 GB พร้อมการรองรับการใช้งานจริงตั้งแต่วันแรกเปิดตัวใน vLLM, SGLang, TokenSpeed และ Transformers ส่วน License แบบกำหนดเองของ GLM-5.4 ยังคงให้สิทธิ์ในแบบ MIT แต่กำหนดให้ธุรกิจรูปแบบ Model-as-a-Service ที่มีรายได้รวมเกิน 1 พันล้านดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ก่อนการใช้งานเชิงพาณิชย์ ซึ่งเป็นเกณฑ์ที่ต่ำกว่าข้อกำหนดเดียวกันใน GLM-5.3 License ถึงสิบเท่า">
+
+<link rel="canonical" href="https://meerkatupdates.com/posts/zai-glm-5-4-open-weights-loop-transformer/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/zai-glm-5-4-open-weights-loop-transformer/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/zai-glm-5-4-open-weights-loop-transformer/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="เมียร์แคท อัพเดต">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์">
+<meta property="og:description" content="Z.ai (Zhipu) ได้เผยแพร่ open weights ของ GLM-5.4 บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ซึ่งประมาณหนึ่งเดือนหลังจากที่โมเดลนี้เปิดให้ใช้งานผ่าน API เป็นครั้งแรก ครบตามคำสัญญาของบริษัทที่จะปล่อย weights อย่างมีความรับผิดชอบหลังการปรับปรุงความมั่นคงปลอดภัย GLM-5.4 เป็นโมเดล flagship ตัวแรกของ Z.ai ที่สร้างบนสถาปัตยกรรม Loop Transformer ซึ่งใช้บล็อกเลเยอร์จำนวน 28 เลเยอร์ของโมเดลฐาน GLM-5 ซ้ำกันสองรอบต่อการประมวลผลหนึ่งครั้ง ทำให้โมเดลให้เหตุผลได้ลึกขึ้นโดยไม่ต้องเพิ่มพารามิเตอร์ โดย Z.ai ระบุว่าโมเดลนี้มีความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T โมเดลที่ปล่อยออกมามี context window ขนาด 1M token ใช้การออกแบบแบบ mixture-of-experts พร้อม 256 routed experts รองรับอินพุต video, image, text และ file และจัดจำหน่ายในรูป weights ที่ถูก quantize ด้วย MXFP8 จำนวน 282 shards รวมทั้งหมด 780.24 GB พร้อมการรองรับการใช้งานจริงตั้งแต่วันแรกเปิดตัวใน vLLM, SGLang, TokenSpeed และ Transformers ส่วน License แบบกำหนดเองของ GLM-5.4 ยังคงให้สิทธิ์ในแบบ MIT แต่กำหนดให้ธุรกิจรูปแบบ Model-as-a-Service ที่มีรายได้รวมเกิน 1 พันล้านดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ก่อนการใช้งานเชิงพาณิชย์ ซึ่งเป็นเกณฑ์ที่ต่ำกว่าข้อกำหนดเดียวกันใน GLM-5.3 License ถึงสิบเท่า">
+<meta property="og:url" content="https://meerkatupdates.com/posts/zai-glm-5-4-open-weights-loop-transformer/">
+<meta property="og:locale" content="th"><meta property="og:image" content="https://meerkatupdates.com/images/zai-glm-5-4-open-weights-loop-transformer-480_hu_c2c4195140e97e8d.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์">
+<meta name="twitter:description" content="Z.ai (Zhipu) ได้เผยแพร่ open weights ของ GLM-5.4 บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ซึ่งประมาณหนึ่งเดือนหลังจากที่โมเดลนี้เปิดให้ใช้งานผ่าน API เป็นครั้งแรก ครบตามคำสัญญาของบริษัทที่จะปล่อย weights อย่างมีความรับผิดชอบหลังการปรับปรุงความมั่นคงปลอดภัย GLM-5.4 เป็นโมเดล flagship ตัวแรกของ Z.ai ที่สร้างบนสถาปัตยกรรม Loop Transformer ซึ่งใช้บล็อกเลเยอร์จำนวน 28 เลเยอร์ของโมเดลฐาน GLM-5 ซ้ำกันสองรอบต่อการประมวลผลหนึ่งครั้ง ทำให้โมเดลให้เหตุผลได้ลึกขึ้นโดยไม่ต้องเพิ่มพารามิเตอร์ โดย Z.ai ระบุว่าโมเดลนี้มีความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T โมเดลที่ปล่อยออกมามี context window ขนาด 1M token ใช้การออกแบบแบบ mixture-of-experts พร้อม 256 routed experts รองรับอินพุต video, image, text และ file และจัดจำหน่ายในรูป weights ที่ถูก quantize ด้วย MXFP8 จำนวน 282 shards รวมทั้งหมด 780.24 GB พร้อมการรองรับการใช้งานจริงตั้งแต่วันแรกเปิดตัวใน vLLM, SGLang, TokenSpeed และ Transformers ส่วน License แบบกำหนดเองของ GLM-5.4 ยังคงให้สิทธิ์ในแบบ MIT แต่กำหนดให้ธุรกิจรูปแบบ Model-as-a-Service ที่มีรายได้รวมเกิน 1 พันล้านดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ก่อนการใช้งานเชิงพาณิชย์ ซึ่งเป็นเกณฑ์ที่ต่ำกว่าข้อกำหนดเดียวกันใน GLM-5.3 License ถึงสิบเท่า">
+<meta property="article:published_time" content="2026-12-23T07:00:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-23T07:00:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="Z.ai">
+<meta property="article:tag" content="Zhipu">
+<meta property="article:tag" content="GLM-5.4">
+<meta property="article:tag" content="GLM-5">
+<meta property="article:tag" content="Loop Transformer">
+<meta property="article:tag" content="Open Weights">
+<meta property="article:tag" content="Hugging Face">
+<meta property="article:tag" content="MoE">
+<meta property="article:tag" content="Mixture-of-Experts">
+<meta property="article:tag" content="Multimodal">
+<meta property="article:tag" content="1M Context">
+<meta property="article:tag" content="AI Coding">
+<meta property="article:tag" content="Model Release">
+<meta property="article:tag" content="China AI">
+<meta property="article:tag" content="AI Benchmarks">
+<meta property="article:tag" content="VLLM">
+<meta property="article:tag" content="SGLang"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"เมียร์แคท อัพเดต"},"dateModified":"2026-12-23T07:00:00+07:00","datePublished":"2026-12-23T07:00:00+07:00","description":"Z.ai (Zhipu) ได้เผยแพร่ open weights ของ GLM-5.4 บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ซึ่งประมาณหนึ่งเดือนหลังจากที่โมเดลนี้เปิดให้ใช้งานผ่าน API เป็นครั้งแรก ครบตามคำสัญญาของบริษัทที่จะปล่อย weights อย่างมีความรับผิดชอบหลังการปรับปรุงความมั่นคงปลอดภัย GLM-5.4 เป็นโมเดล flagship ตัวแรกของ Z.ai ที่สร้างบนสถาปัตยกรรม Loop Transformer ซึ่งใช้บล็อกเลเยอร์จำนวน 28 เลเยอร์ของโมเดลฐาน GLM-5 ซ้ำกันสองรอบต่อการประมวลผลหนึ่งครั้ง ทำให้โมเดลให้เหตุผลได้ลึกขึ้นโดยไม่ต้องเพิ่มพารามิเตอร์ โดย Z.ai ระบุว่าโมเดลนี้มีความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T โมเดลที่ปล่อยออกมามี context window ขนาด 1M token ใช้การออกแบบแบบ mixture-of-experts พร้อม 256 routed experts รองรับอินพุต video, image, text และ file และจัดจำหน่ายในรูป weights ที่ถูก quantize ด้วย MXFP8 จำนวน 282 shards รวมทั้งหมด 780.24 GB พร้อมการรองรับการใช้งานจริงตั้งแต่วันแรกเปิดตัวใน vLLM, SGLang, TokenSpeed และ Transformers ส่วน License แบบกำหนดเองของ GLM-5.4 ยังคงให้สิทธิ์ในแบบ MIT แต่กำหนดให้ธุรกิจรูปแบบ Model-as-a-Service ที่มีรายได้รวมเกิน 1 พันล้านดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ก่อนการใช้งานเชิงพาณิชย์ ซึ่งเป็นเกณฑ์ที่ต่ำกว่าข้อกำหนดเดียวกันใน GLM-5.3 License ถึงสิบเท่า","headline":"Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์","image":["https://meerkatupdates.com/images/zai-glm-5-4-open-weights-loop-transformer-480_hu_c2c4195140e97e8d.webp"],"inLanguage":"th","mainEntityOfPage":{"@id":"https://meerkatupdates.com/posts/zai-glm-5-4-open-weights-loop-transformer/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"เมียร์แคท อัพเดต"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">เมียร์แคท อัพเดต</span>
+    </a>
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <a href="/">หน้าแรก</a><a href="/categories/ai/">AI</a><a href="/categories/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5/">เทคโนโลยี</a><a href="/categories/%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AA%E0%B9%8C/">เกมส์</a><a href="/contact/">ติดต่อเรา</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/" method="get"
+            data-search-index="/index.json" data-no-results="ไม่พบบทความ">
+        <label class="visually-hidden" for="search-input">ค้นหา</label>
+        <input id="search-input" name="q" type="search" placeholder="ค้นหาข่าว"
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="ค้นหา">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="สลับโหมด">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="ภาษา"><span aria-current="true" lang="th">ไทย</span><a href="/en/posts/zai-glm-5-4-open-weights-loop-transformer/" hreflang="en" lang="en">English</a></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/categories/ai/">AI</a><time datetime="2026-12-23">23 ธันวาคม 2569</time><span data-part="read-time">อ่าน 19 นาที</span></p>
+    <h1>Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์</h1>
+    <p class="lede">Z.ai (Zhipu) ได้เผยแพร่ open weights ของ GLM-5.4 บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ซึ่งประมาณหนึ่งเดือนหลังจากที่โมเดลนี้เปิดให้ใช้งานผ่าน API เป็นครั้งแรก ครบตามคำสัญญาของบริษัทที่จะปล่อย weights อย่างมีความรับผิดชอบหลังการปรับปรุงความมั่นคงปลอดภัย GLM-5.4 เป็นโมเดล flagship ตัวแรกของ Z.ai ที่สร้างบนสถาปัตยกรรม Loop Transformer ซึ่งใช้บล็อกเลเยอร์จำนวน 28 เลเยอร์ของโมเดลฐาน GLM-5 ซ้ำกันสองรอบต่อการประมวลผลหนึ่งครั้ง ทำให้โมเดลให้เหตุผลได้ลึกขึ้นโดยไม่ต้องเพิ่มพารามิเตอร์ โดย Z.ai ระบุว่าโมเดลนี้มีความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T โมเดลที่ปล่อยออกมามี context window ขนาด 1M token ใช้การออกแบบแบบ mixture-of-experts พร้อม 256 routed experts รองรับอินพุต video, image, text และ file และจัดจำหน่ายในรูป weights ที่ถูก quantize ด้วย MXFP8 จำนวน 282 shards รวมทั้งหมด 780.24 GB พร้อมการรองรับการใช้งานจริงตั้งแต่วันแรกเปิดตัวใน vLLM, SGLang, TokenSpeed และ Transformers ส่วน License แบบกำหนดเองของ GLM-5.4 ยังคงให้สิทธิ์ในแบบ MIT แต่กำหนดให้ธุรกิจรูปแบบ Model-as-a-Service ที่มีรายได้รวมเกิน 1 พันล้านดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ก่อนการใช้งานเชิงพาณิชย์ ซึ่งเป็นเกณฑ์ที่ต่ำกว่าข้อกำหนดเดียวกันใน GLM-5.3 License ถึงสิบเท่า</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/zai-glm-5-4-open-weights-loop-transformer-480_hu_a9b1464e291d4888.webp"
+  srcset="/images/zai-glm-5-4-open-weights-loop-transformer-480_hu_a9b1464e291d4888.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">ภาพประกอบข่าว: News illustration from z.ai: original image from the source blog page (the GLM-5.4 announcement&#39;s header art, source file 20261123-173242.jpeg).</span><span class="ic-line" data-part="ic-credit">เครดิตภาพ: Original image: z.ai (blog header art); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with Z.ai</span><span class="ic-line" data-part="ic-terms">การใช้ภาพ: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">ภาพปกสร้างโดย: Resized and cropped from the source blog&#39;s original header image; image content unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://z.ai/blog/glm-5.4" rel="noopener">ที่มาภาพ</a> · <a data-part="ic-terms-link" href="/usage-terms/">ดูเงื่อนไขการใช้งาน</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>Z.ai (Zhipu) บริษัท AI ในกรุง Beijing ซึ่งเป็นผู้พัฒนาโมเดลตระกูล GLM ได้เผยแพร่ weights แบบเปิดของ GLM-5.4 บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 หรือประมาณหนึ่งเดือนหลังจากที่โมเดลนี้เปิดให้ใช้งานผ่าน API เป็นครั้งแรก การปล่อยครั้งนี้เป็นไปตามแผนของบริษัทที่ประกาศไว้ว่าจะเปิด weights เป็น open source อย่างรับผิดชอบหลังเสร็จสิ้นการปรับปรุงด้านความปลอดภัยที่จำเป็น และทำให้ GLM-5.4 กลายเป็นโมเดลที่มีขนาดใหญ่ที่สุดในกลุ่มการปล่อย weights แบบเปิดของจีน ซึ่งรวมถึง GLM-5.3 ของบริษัทเองที่ปล่อยออกมาในเดือนตุลาคม</p>
+<h2 id="สถาปตยกรรม-loop-transformer">สถาปัตยกรรม Loop Transformer</h2>
+<p>GLM-5.4 คือโมเดล flagship ตัวแรกของ Z.ai ที่สร้างบนสถาปัตยกรรม Loop Transformer แทนที่จะประมวลผลทุก layer หนึ่งครั้งต่อ token ที่ถูกสร้างขึ้นแบบที่ Transformer มาตรฐานทำ โมเดลนี้ใช้ซ้ำบล็อกของ layer จำนวน 28 ชั้นจากโมเดล base GLM-5 โดยวนซ้ำสองรอบต่อหนึ่งการประมวลผล: รอบแรกจะสร้าง context ขึ้นมา และรอบที่สองจะปรับแต่ง hidden states ที่มันสร้างขึ้นให้ละเอียดขึ้น ทำให้เครือข่ายให้เหตุผลได้ลึกขึ้นโดยไม่เพิ่มจำนวนพารามิเตอร์ ไฟล์ configuration ของโมเดลแสดงให้เห็นโครงสร้างทั้งหมดของการออกแบบนี้: รวม 78 layer ประกอบด้วย prelude ขนาด 26 layer, loop ขนาด 28 layer ที่ทำงานสองรอบ และ coda ขนาด 24 layer บนโครงสร้างแบบ mixture-of-experts ที่มี routed experts 256 ตัว และทำงานแบบ active 8 ตัวต่อ token</p>
+<p>Z.ai ระบุว่าดีไซน์นี้มีความสามารถด้านความฉลาดเทียบเท่ากับโมเดลพารามิเตอร์ 2T-3T และในช่วงสามเดือนที่ผ่านมา บริษัทได้ขยายทั้งความลึกของ loop และขนาดโมเดลไปพร้อมกัน บริษัทให้เครดิตกับการปรับ KV caching ให้มีประสิทธิภาพสูงและ sparse attention ที่ช่วยควบคุมต้นทุนการติดตั้งใช้งานให้อยู่ในกรอบ โดยเฉพาะที่ context length 1M token ของโมเดล โดยไฟล์ configuration ยืนยันว่า position embedding สูงสุดอยู่ที่ 1,048,576 tokens และเอกสารทางเทคนิคระบุเอาต์พุตสูงสุดที่ 128K tokens Z.ai ยังกล่าวด้วยว่าแนวคิดนี้ไม่ใช่เรื่องใหม่ เพราะ Universal Transformer ในปี 2018 ได้เสนอแนวคิดความลึกที่ใช้ weight ร่วมกัน และงานล่าสุดเกี่ยวกับ recurrent depth และ looped language models ก็เคยแสดงให้เห็นถึงประโยชน์ที่เพิ่มขึ้นในระดับขนาดเล็กมาแล้ว</p>
+<p>Nvidia&rsquo;s Nemotron Labs ได้เปิดตัวโมเดลภาษาแบบวนซ้ำแนวขนาน (parallel looped) ชื่อ Dory2.0 ซึ่งเว็บไซต์นี้ได้รายงานไปแล้ว การเปิดตัวทั้งสองครั้งทำให้การออกแบบแบบวนซ้ำและใช้ weights ร่วมกัน (looped, weight-shared) กลายเป็นเส้นเรื่องที่เห็นได้ชัดในกระแสโมเดล open-weight ระลอกนี้</p>
+<h2 id="generalized-coding">Generalized Coding</h2>
+<p>Z.ai วางตำแหน่งการเปิดตัวครั้งนี้ว่าเป็นจุดเริ่มต้นของ &ldquo;Generalized Coding&rdquo; ที่โค้ดกลายเป็นรากฐานสำหรับการแก้ปัญหาในขอบเขตที่กว้างขึ้นมาก ด้วยการพัฒนาไปทั้งด้าน coding และ vision GLM-5.4 จึงขยายขอบเขตออกไปกว่าการพัฒนาซอฟต์แวร์แบบดั้งเดิม กล่าวคือ สามารถเขียนโค้ดเพื่อสร้างและแก้ไข video สร้างเกมที่สมบูรณ์ รวมถึงจัดการงาน 3D modeling และการออกแบบทางกลไก ตามเอกสารของ Z.ai โมเดลนี้รับ input เป็น video, image, text และ file และให้ output เป็น text</p>
+<p>ในส่วนของประสิทธิภาพ Z.ai รายงานว่าความยาวเอาต์พุตเฉลี่ยลดลง 10-14 เปอร์เซ็นต์ใน benchmark ส่วนใหญ่ เช่น GPQA-Diamond และ MMLU-Pro ซึ่งส่วนใหญ่มาจากห่วงโซ่การคิดที่สั้นลง โดยมี tokens ใช้จ่ายไปกับการให้เหตุผลน้อยลง บริษัทก็เปิดใจพูดถึงข้อจำกัดอย่างตรงไปตรงมาเช่นกัน คือโมเดลนี้มักติดอยู่ในลูป &ldquo;marathon thinking&rdquo; ที่ยาวเกินไป แม้ว่าการตรวจสอบและแก้ไขตนเองที่ยืดเยื้อนี้จะช่วยเพิ่มความแม่นยำได้อย่างสม่ำเสมอเกินกว่าจำนวน parameter ของโมเดล Z.ai กล่าว</p>
+<p>ตัวติดตามข้อมูลอิสระหลายแหล่งรายงานว่ามีพารามิเตอร์รวมของโมเดลนี้ประมาณ 754 พันล้านพารามิเตอร์ ซึ่งเป็นตัวเลขที่ปรากฏในข่าวการประกาศเปิดตัว แต่ไม่ปรากฏในหน้าของ Z.ai ที่ newsroom นี้ดึงข้อมูลมา ในที่นี้จึงระบุไว้ว่า tracker-reported</p>
+<h2 id="weights-และ-license-ทมเกณฑใหม">weights และ license ที่มีเกณฑ์ใหม่</h2>
+<p>weights ของโมเดลอยู่บน Hugging Face ในชื่อ zai-org/GLM-5.4 ถูก quantize ด้วย MXFP8 และกระจายอยู่ในไฟล์ safetensors จำนวน 282 ชาร์ด รวมทั้งหมด 780.24 GB ซึ่งขนาดการดาวน์โหลดนี้ตรวจสอบแล้วกับรายการไฟล์ของ repository ที่ดึงมาในรอบนี้ repository ที่เกี่ยวข้องมีเวอร์ชัน FP8 และ BF16 และการรองรับการใช้งานจริงมีตั้งแต่วันแรกใน vLLM, SGLang, TokenSpeed และ Transformers โดยแต่ละตัวลิงก์ไว้บน model card ของโมเดล model card ยังอ้างอิงรายงานทางเทคนิค GLM-5 บน arXiv (2602.15763, &ldquo;GLM-5: จาก Vibe Coding ไปจนถึง Agentic Engineering&rdquo;)</p>
+<p>License ที่กำหนดขึ้นเองของ GLM-5.4 ซึ่งดึงมาจาก repository อย่างครบถ้วน ให้สิทธิ์ในแบบ MIT สำหรับการใช้ ทำสำเนา แก้ดัดแปลง รวมรวม เผยแพร่ แจกจ่าย ให้สิทธิ์ย่อย (sublicense) และจำหน่ายโมเดล โดยมีเงื่อนไขสามข้อ ได้แก่ ต้องเก็บรักษาข้อความแจ้งลิขสิทธิ์และข้อความแจ้งสิทธิ์ไว้ และปฏิบัติตามกฎหมายที่เกี่ยวข้อง มีข้อบัญญัติเรื่อง Model-as-a-Service และข้อความปฏิเสธการรับประกันแบบมาตรฐานว่าให้ตามสภาพที่เป็นจริง ส่วนที่เป็นเอกลักษณ์คือเงื่อนไขข้อที่สอง ผู้รับสิทธิ์ใดที่ดำเนินธุรกิจแบบ Model-as-a-Service ร่วมกับบริษัทในเครือ และมีรายได้รวมเกิน 1 พันล้านดอลลาร์สหรัฐในช่วงเวลา 12 เดือนติดต่อกันใด ๆ ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ซึ่งอยู่ในขอบเขตที่ Z.AI พิจารณาตามความเหมาะสมอย่างมีเหตุผล ก่อนที่จะใช้โมเดลหรืองานที่ดัดแปลงจากโมเดลเพื่อวัตถุประสงค์ทางการค้าใด ๆ ข้อบัญญัติเดียวกันใน GLM-5.3 License ซึ่งดึงมาและเปรียบเทียบในรอบนี้ กำหนดเกณฑ์ไว้ที่ 10 พันล้านดอลลาร์ ดังนั้น license ใหม่จึงลดเกณฑ์ลงสิบเท่า ส่วนผลิตภัณฑ์และบริการสำหรับผู้ใช้ปลายทางที่เพียงส่งต่อคำขอไปยังโมเดลที่ผู้อื่นเป็นโฮสต์ไว้ ถูกยกเว้นจากข้อบัญญัตินี้ และข้อความของ license ได้จัดไว้ทั้งภาษาอังกฤษและภาษาจีน พร้อมที่อยู่สำหรับการติดต่อสอบถาม</p>
+<p>โมเดลนี้เปิดให้ใช้งานผ่านแพลตฟอร์ม API ของ Z.ai ซึ่งเอกสารประกอบระบุว่าพารามิเตอร์ text สอดคล้องกับ GLM-5.3 และแพ็กเกจแบบโควตารายสัปดาห์จะได้รับโควตาเป็น 1.5 เท่าของ GLM-5.3</p>
+<h2 id="ขอควรระวง">ข้อควรระวัง</h2>
+<p>วันที่เปิดตัว (23 ธันวาคม 2026) อ้างอิงจากสถานะของ repository บน Hugging Face กล่าวคือ API ของโมเดลรายงานเวลาแก้ไขล่าสุดเป็น 2026-12-23T15:32:13Z สำหรับ zai-org/GLM-5.4 และ repository ของ GLM-5.4-FP8 กับ GLM-5.4-BF16 ก็มีวันที่เดียวกัน ขณะที่ tracker ต่าง ๆ รายงานการอัปโหลดครั้งแรกเมื่อเวลา 11:21 UTC ของวันนั้น เนื่องจากแหล่งข้อมูลหลักไม่ได้ระบุเวลาโพสต์ที่แน่นอน วันที่ใน front matter จึงใช้แบบ convention วันที่อย่างเดียว (date-only) ของวันที่ 23 ธันวาคม (เวลา 07:00 ตามเวลากรุงเทพฯ ซึ่งตรงกับเที่ยงคืน UTC) รายละเอียดสถาปัตยกรรมของโมเดล context 1M token เอาต์พุตสูงสุด 128K modality ของอินพุต การตั้งค่าแบบ 256 expert ข้ออ้างเรื่องความยาวเอาต์พุตใน benchmark ข้อจำกัดของ marathon thinking การวางตำแหน่งของ Generalized Coding การเปรียบเทียบ 2T-3T และสายทางของ Universal Transformer ล้วนได้รับการตรวจสอบกับหน้าเอกสารของ Z.ai สำหรับ GLM-5.4 (docs.z.ai) ซึ่งสะท้อนเนื้อหาเดียวกับโพสต์ประกาศของบริษัทและถูกดึงมาอย่างครบถ้วน ส่วนหน้า blog ของ z.ai เองถูกเรนเดอร์ด้วย JavaScript และไม่ได้ส่งข้อความเนื้อหาหลักกลับมาที่ newsroom นี้ ขณะที่แผน &ldquo;open-source responsibly after safety hardening&rdquo; ถูกอ้างอิงจากส่วน Getting Started ของ blog ผ่าน snippet ผลลัพธ์การค้นหาของหน้านั้น ขนาดของ weights จำนวน shard และการ quantize แบบ MXFP8 ได้รับการตรวจสอบกับรายการ repository บน Hugging Face ที่ดึงมาในรอบนี้ ส่วนตัวเลขประมาณ 754 พันล้านพารามิเตอร์นั้นรายงานโดย tracker อิสระหลายแหล่ง และไม่ได้ปรากฏบนหน้าแหล่งข้อมูลหลักที่ดึงมา จึงถูกป้ายกำกับว่า &ldquo;รายงานโดย tracker&rdquo; ไว้ตลอดทั้งบทความ ข้อความ license ของ GLM-5.3 และ GLM-5.4 รวมถึงเกณฑ์ 10 พันล้านดอลลาร์และ 1 พันล้านดอลลาร์ ถูกดึงมาจาก repository บน Hugging Face ทั้งสองชุดและเปรียบเทียบกันโดยตรง ข้ออ้างว่าการเปิดตัวเกิดขึ้นประมาณหนึ่งเดือนหลังจากที่มี API ให้ใช้งานนั้น อาศัยการรายงานของ tracker และการเปรียบเทียบ GLM-5.4 กับ GLM-5.3 ในเอกสารของ Z.ai (ซึ่ง weights ของ GLM-5.3 มีวันที่อยู่ในองค์กร Hugging Face เดียวกันคือ ตุลาคม 2026) ขณะที่วันที่เปิดใช้งาน API อย่างแน่นอนไม่ได้ระบุไว้บนหน้าที่ดึงมา ภาพปกของบทความนี้คือภาพส่วนหัว (header image) ของ blog ต้นทางเอง ซึ่งถูกปรับขนาดและครอปให้เข้ากับเลย์เอาต์ของเว็บไซต์ ตามนโยบายภาพปกแบบ source-images-only ลงวันที่ 2026-12-20</p>
+<h2 id="แหลงขอมล">แหล่งข้อมูล</h2>
+<ul>
+<li>
+<p><a href="https://huggingface.co/zai-org/GLM-5.4">Hugging Face: zai-org/GLM-5.4 model repository</a>: การปล่อย weights จากแหล่งข้อมูลหลัก ซึ่งได้รับการตรวจสอบอย่างครบถ้วนในรอบนี้ (model card, configuration, ชาร์ด MXFP8 safetensors จำนวน 282 ชาร์ด รวม 780.24 GB, last-modified December 23, 2026, ลิงก์การให้บริการตั้งแต่วันแรก)</p>
+</li>
+<li>
+<p><a href="https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE">Hugging Face: zai-org/GLM-5.4 LICENSE file</a>: ข้อความ License ของ GLM-5.4 ที่กำหนดเอง ดึงมาแบบเต็มรูปแบบ รวมถึงข้อกำหนดการตรวจสอบความปลอดภัยสำหรับ Model-as-a-Service มูลค่า 1 พันล้านดอลลาร์</p>
+</li>
+<li>
+<p><a href="https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE">Hugging Face: zai-org/GLM-5.3 LICENSE file</a>: license ก่อนหน้า ซึ่งถูกดึงมาและเปรียบเทียบในรอบนี้; ข้อกำหนดที่เหมือนกันเป๊ะในนั้นกำหนดเกณฑ์การตรวจสอบความปลอดภัยไว้ที่ 10 พันล้านดอลลาร์</p>
+</li>
+<li>
+<p><a href="https://docs.z.ai/guides/llm/glm-5.4">Z.ai documentation: GLM-5.4 model guide</a>: หน้าเว็บ Z.ai ที่เป็นแหล่งข้อมูลปฐมภูมิ (ซึ่งมีเนื้อหาตรงกับโพสต์ประกาศ) ดึงมาแบบเต็มรูปแบบ; เป็นแหล่งที่มาของคำอธิบาย Loop Transformer, การรันบล็อก 28 ชั้นซ้ำสองครั้ง, สเปก 1M-context และ 128K-output, รูปแบบอินพุต, การวางตำแหน่งด้าน Generalized Coding, การระบุความยาวเอาต์พุตของ GPQA-Diamond/MMLU-Pro, ข้อจำกัดด้าน marathon thinking และสายพัฒนาการของ Universal Transformer</p>
+</li>
+<li>
+<p><a href="https://z.ai/blog/glm-5.4">Z.ai blog: &ldquo;GLM-5.4: Toward Generalized Coding with Our First Loop Transformer&rdquo;</a>: โพสต์ประกาศของบริษัท (เรนเดอร์ด้วย JavaScript; ข้อความใน body ที่ newsroom นี้ดึงข้อมูลไม่ได้ จึงอ้างอิงผ่าน snippet ผลการค้นหาสำหรับแผน open-weights)</p>
+</li>
+<li>
+<p><a href="https://arxiv.org/abs/2602.15763">arXiv: &ldquo;GLM-5: from Vibe Coding to Agentic Engineering&rdquo; (2602.15763)</a>: รายงานทางเทคนิคของ GLM-5 ที่ model card ของ GLM-5.4 อ้างถึง ยืนยัน abstract แล้วในรอบนี้</p>
+</li>
+<li>
+<p><a href="https://huggingface.co/api/models?author=zai-org">Hugging Face: zai-org model list</a>: รายการ repository ขององค์กร ซึ่งแสดง GLM-5.4, GLM-5.4-FP8 และ GLM-5.4-BF16 ทั้งหมดมีวันที่ 23 ธันวาคม 2026 และ GLM-5.3 มีวันที่เดือนตุลาคม 2026</p>
+</li>
+</ul>
+<hr>
+<h2 id="เกยวกบบทความน">เกี่ยวกับบทความนี้</h2>
+<p>บทความนี้เรียบเรียงด้วยความช่วยจาก AI (AI-assisted) โดยสรุปและแปลจากแหล่งข้อมูลต้นทางที่ลิงก์ไว้ข้างต้น ข้อเท็จจริงและตัวเลขทั้งหมดอ้างอิงจากรายงานต้นทางเหล่านั้น</p>
+<p>เผยแพร่: 23 ธันวาคม 2026 · อัพเดตล่าสุด: 23 ธันวาคม 2026</p>
+<p><strong>แจ้งแก้ไข:</strong> หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ Meerkat Updates ผ่านช่องทางติดต่อของเว็บไซต์ (อีเมลรับแจ้งแก้ไข: กำลังเตรียมการโดยทีม)</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>แท็ก:</strong> <a href="/tags/z.ai/">Z.ai</a>, <a href="/tags/zhipu/">Zhipu</a>, <a href="/tags/glm-5.4/">GLM-5.4</a>, <a href="/tags/glm-5/">GLM-5</a>, <a href="/tags/loop-transformer/">Loop Transformer</a>, <a href="/tags/open-weights/">Open Weights</a>, <a href="/tags/hugging-face/">Hugging Face</a>, <a href="/tags/moe/">MoE</a>, <a href="/tags/mixture-of-experts/">Mixture-of-Experts</a>, <a href="/tags/multimodal/">Multimodal</a>, <a href="/tags/1m-context/">1M Context</a>, <a href="/tags/ai-coding/">AI Coding</a>, <a href="/tags/model-release/">Model Release</a>, <a href="/tags/china-ai/">China AI</a>, <a href="/tags/ai-benchmarks/">AI Benchmarks</a>, <a href="/tags/vllm/">VLLM</a>, <a href="/tags/sglang/">SGLang</a></p>
+    <p class="other-langs"><strong>ภาษาอื่น:</strong> <a href="/en/posts/zai-glm-5-4-open-weights-loop-transformer/" hreflang="en" lang="en">English</a></p>
+    <p class="lastmod">แก้ไขล่าสุด: <time datetime="2026-12-23">2026-12-23</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">เมียร์แคท อัพเดต</p>
+      <p class="footer-note">เว็บไซต์แบบ static อ่านเร็ว ไม่มีตัวติดตาม</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/about/">เกี่ยวกับเรา</a></li>
+      <li><a data-footer-link="contact" href="/contact/">ติดต่อเรา</a></li>
+      <li><a data-footer-link="editorial" href="/editorial-policy/">หลักการกองบรรณาธิการ</a></li>
+      <li><a data-footer-link="privacy" href="/privacy/">ความเป็นส่วนตัว</a></li>
+      <li><a data-footer-link="rss" href="/index.xml">ฟีด RSS</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 เมียร์แคท อัพเดต</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>

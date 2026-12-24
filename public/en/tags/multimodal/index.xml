@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 09:10:43 +0700</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/multimodal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Z.ai has released the open weights for GLM-5.4, its first flagship model built on a Loop Transformer architecture that reuses a 28-layer block twice per pass to reach intelligence levels comparable to 2T-3T parameter models, under a custom license that cuts the security-review threshold for large model-as-a-service businesses from 10 billion to 1 billion dollars</title>
+				<link>https://meerkatupdates.com/en/posts/zai-glm-5-4-open-weights-loop-transformer/</link>
+				<pubDate>Wed, 23 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/zai-glm-5-4-open-weights-loop-transformer/</guid>
+				<description>Z.ai has released the open weights for GLM-5.4, the Beijing company&amp;rsquo;s first flagship model built on a Loop Transformer architecture, on Hugging Face on December 23, 2026, about a month after the model became available through its API. The Loop Transformer reuses a block of 28 layers of the GLM-5 base model across two iterations per forward pass, refining the hidden states from the previous pass so the model reasons more deeply without increasing its parameter count; Z.ai says GLM-5.4 reaches intelligence levels comparable to 2T-3T parameter models and marks the start of what it calls Generalized Coding, where code becomes the foundation for a wider range of tasks, including writing code to generate and edit videos, build complete games, and handle 3D modeling and mechanical design. The model accepts video, image, text and file inputs, supports a 1M-token context window with a maximum output of 128K tokens, and uses a mixture-of-experts design with 256 routed experts and eight active per token, per the model&amp;rsquo;s configuration file. Z.ai says optimized KV caching and sparse attention keep deployment costs under control at 1M context lengths, and reports that average output length drops by 10-14 percent across most benchmarks such as GPQA-Diamond and MMLU-Pro, mostly from shorter thinking chains. The company also flags a limitation: the model tends to get caught in overly long marathon-thinking loops, though that prolonged reflection does consistently improve accuracy beyond its parameter count. Multiple independent trackers report the model at roughly 754 billion total parameters, a figure Z.ai&amp;rsquo;s own fetched pages do not state. The weights ship as MXFP8-quantized shards, 282 files totaling 780.24 GB, with FP8 and BF16 variants in sibling repositories and day-one serving support in vLLM, SGLang, TokenSpeed and Transformers. The custom GLM-5.4 License grants MIT-style rights to use, modify and sell the model, but any Model-as-a-Service business whose aggregate revenue with affiliates exceeds 1 billion US dollars over any consecutive 12 months must pass a Z.AI security review before commercial use; the same clause in the GLM-5.3 License set the threshold at 10 billion dollars, so the new license lowers it tenfold.</description>
+			</item>
 			<item>
 				<title>Moonshot AI releases Kimi K3.2 Flash, a 1M-context small model for everyday work</title>
 				<link>https://meerkatupdates.com/en/posts/kimi-k3-2-flash-everyday-work/</link>

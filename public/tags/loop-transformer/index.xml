@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Loop Transformer on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/loop-transformer/</link>
+		<description>Recent content in Loop Transformer on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/loop-transformer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Z.ai ได้ปล่อย open weights ของ GLM-5.4 โมเดล flagship ตัวแรกของบริษัท ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer ที่ใช้ block ขนาด 28 เลเยอร์ทำงานซ้ำสองครั้งต่อหนึ่งรอบการประมวลผล เพื่อให้ความสามารถด้านความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T ภายใต้ license แบบกำหนดเองที่ลดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับธุรกิจ model-as-a-service ขนาดใหญ่จาก 10 พันล้านดอลลาร์ลงเหลือ 1 พันล้านดอลลาร์</title>
+				<link>https://meerkatupdates.com/posts/zai-glm-5-4-open-weights-loop-transformer/</link>
+				<pubDate>Wed, 23 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/zai-glm-5-4-open-weights-loop-transformer/</guid>
+				<description>Z.ai ได้ปล่อย weights แบบเปิดของ GLM-5.4 โมเดลเรือธงตัวแรกของบริษัทจากกรุง Beijing ซึ่งสร้างบนสถาปัตยกรรม Loop Transformer บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ประมาณหนึ่งเดือนหลังจากที่โมเดลเปิดให้ใช้งานผ่าน API ของบริษัท Loop Transformer จะใช้ซ้ำบล็อกของ 28 ชั้นจากโมเดลฐาน GLM-5 ต่อสองรอบต่อการประมวลผลไปข้างหน้าหนึ่งครั้ง โดยปรับแต่ง hidden states จากรอบก่อนหน้าให้ละเอียดขึ้น ทำให้โมเดลให้เหตุผลได้ลึกซึ้งขึ้นโดยไม่ต้องเพิ่มจำนวนพารามิเตอร์ Z.ai ระบุว่า GLM-5.4 มีระดับความฉลาดเทียบเท่ากับโมเดลที่มีพารามิเตอร์ 2T-3T และถือเป็นจุดเริ่มต้นของสิ่งที่บริษัทเรียกว่า Generalized Coding ซึ่งโค้ดจะกลายเป็นรากฐานของงานที่กว้างขึ้น รวมถึงการเขียนโค้ดเพื่อสร้างและแก้ไข video สร้างเกมที่สมบูรณ์ และจัดการงานการจำลอง 3 มิติและการออกแบบทางกล โมเดลนี้รับ input ได้ทั้ง video, image, text และ file รองรับ context window ขนาด 1M token พร้อมผลลัพธ์สูงสุด 128K tokens และใช้การออกแบบแบบ mixture-of-experts โดยมี routed experts 256 ตัว และทำงานแบบ active 8 ตัวต่อ token ตามไฟล์ configuration ของโมเดล Z.ai ระบุว่า KV caching ที่ปรับให้เหมาะสมและ sparse attention ช่วยควบคุมต้นทุนการติดตั้งใช้งานไว้ได้แม้ที่ context ยาว 1M และรายงานความยาวผลลัพธ์เฉลี่ยลดลง 10-14 เปอร์เซ็นต์ใน benchmark ส่วนใหญ่ เช่น GPQA-Diamond และ MMLU-Pro ซึ่งส่วนใหญ่มาจากสายการคิดที่สั้นลง บริษัทระบุข้อจำกัดด้วยว่า โมเดลมักติดอยู่ในลูป marathon thinking ที่ยาวเกินไป แม้ว่าการตรวจสอบที่ยาวนานนั้นจะเพิ่มความแม่นยำได้จริงอย่างสม่ำเสมอเกินกว่าจำนวนพารามิเตอร์ของโมเดล ตัวติดตามข้อมูลอิสระหลายแหล่งรายงานว่ามีพารามิเตอร์รวมประมาณ 754 พันล้าน ซึ่งเป็นตัวเลขที่หน้าเว็บที่ Z.ai ดึงมาเองไม่ได้ระบุไว้ weights ถูกเผยแพร่เป็น shard ที่ quantize ด้วย MXFP8 จำนวน 282 ไฟล์ รวม 780.24 GB โดยมีเวอร์ชัน FP8 และ BF16 อยู่ใน repository ที่เกี่ยวข้อง และรองรับการให้บริการตั้งแต่วันแรกใน vLLM, SGLang, TokenSpeed และ Transformers License แบบกำหนดเองของ GLM-5.4 ให้สิทธิ์ในสไตล์ MIT ในการใช้ แก้ไข และขายโมเดล แต่ธุรกิจแบบ Model-as-a-Service ใดที่มีรายได้รวมพร้อมบริษัทในเครือเกิน 1 พันล้านดอลลาร์สหรัฐในช่วง 12 เดือนต่อเนื่องกัน ต้องผ่านการตรวจสอบด้านความปลอดภัยของ Z.AI ก่อนใช้งานเชิงพาณิชย์ ขณะที่ข้อกำหนดเดียวกันใน GLM-5.3 License กำหนดเกณฑ์ไว้ที่ 10 พันล้านดอลลาร์ ดังนั้น License ใหม่จึงลดเกณฑ์ลงสิบเท่า</description>
+			</item>
+	</channel>
+</rss>
