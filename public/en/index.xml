@@ -5,9 +5,17 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:08:15 &#43;0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:07:38 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rabbit has given its poorly received R1 AI gadget a &#39;rebirth&#39; with OS3, the agentic operating system it shipped to computers in September: the device becomes a voice remote for up to 20 connected computers running local agents, gains native vibe-coded apps, and a standby battery claimed to reach 30 to 40 hours</title>
+      <link>https://meerkatupdates.com/en/posts/rabbit-r1-os3-rebirth-update/</link>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/rabbit-r1-os3-rebirth-update/</guid>
+      <description>Rabbit has updated the R1, one of the first dedicated AI gadgets, with OS3 - the &#39;agentic operating system&#39; it released for macOS, Windows and Linux on September 22, 2026 - in an update founder and CEO Jesse Lyu calls a &#39;rebirth&#39; for the 2024 device The Verge rated 3/10 in its review. Under OS3, the R1 stops being a standalone gadget and becomes one node in a network: an OS3 account can enable up to 20 devices, each running OS3 agents - called Rabbits - with their own access to that machine&#39;s files and apps, and the R1 becomes a remote voice interface to manage those agents on the go and direct them to use files and apps across the other connected devices. Lyu&#39;s thesis is that local agents running on a user&#39;s device with access to its files are cheaper, more private and more useful than agents running in a virtual machine, although the model behind them will likely run in the cloud anyway: Rabbit offers hosted models from $20 per month, or users can plug in a third-party API key or connect a local model. The update also adds on-device vibe-coding - building apps and games natively on the R1 from natural-language prompts and stick-figure sketches, previewed and updated live from a computer - and fixes the R1&#39;s battery life, with standby time claimed to reach 30 to 40 hours versus the roughly six hours it managed at launch. No new R1 hardware is coming: Lyu says there is &#39;limited inventory left&#39; and the reception to the new software will decide whether more is made; the hardware team&#39;s focus is a planned cyberdeck, a chunky colorful miniature laptop with a 40 percent keyboard inspired by the Sony Vaio P, with a compact stick-shaped AI voice tool and a possible R2 further out.</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>Roblox has agreed to pay Texas $75 million and accept sweeping child-safety reforms - mandatory age checks before chat, adult-to-child chat only between &#39;Trusted Friends&#39;, nighttime notification silencing and parent controls - to settle the state&#39;s 2025 lawsuit, with the money paid in five annual installments and no admission of liability</title>
       <link>https://meerkatupdates.com/en/posts/roblox-texas-child-safety-settlement/</link>

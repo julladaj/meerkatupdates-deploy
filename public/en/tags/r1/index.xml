@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>R1 on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/r1/</link>
+		<description>Recent content in R1 on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 01:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/r1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Rabbit has given its poorly received R1 AI gadget a &#39;rebirth&#39; with OS3, the agentic operating system it shipped to computers in September: the device becomes a voice remote for up to 20 connected computers running local agents, gains native vibe-coded apps, and a standby battery claimed to reach 30 to 40 hours</title>
+				<link>https://meerkatupdates.com/en/posts/rabbit-r1-os3-rebirth-update/</link>
+				<pubDate>Fri, 25 Dec 2026 01:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/rabbit-r1-os3-rebirth-update/</guid>
+				<description>Rabbit has updated the R1, one of the first dedicated AI gadgets, with OS3 - the &amp;lsquo;agentic operating system&amp;rsquo; it released for macOS, Windows and Linux on September 22, 2026 - in an update founder and CEO Jesse Lyu calls a &amp;lsquo;rebirth&amp;rsquo; for the 2024 device The Verge rated 3/10 in its review. Under OS3, the R1 stops being a standalone gadget and becomes one node in a network: an OS3 account can enable up to 20 devices, each running OS3 agents - called Rabbits - with their own access to that machine&amp;rsquo;s files and apps, and the R1 becomes a remote voice interface to manage those agents on the go and direct them to use files and apps across the other connected devices. Lyu&amp;rsquo;s thesis is that local agents running on a user&amp;rsquo;s device with access to its files are cheaper, more private and more useful than agents running in a virtual machine, although the model behind them will likely run in the cloud anyway: Rabbit offers hosted models from $20 per month, or users can plug in a third-party API key or connect a local model. The update also adds on-device vibe-coding - building apps and games natively on the R1 from natural-language prompts and stick-figure sketches, previewed and updated live from a computer - and fixes the R1&amp;rsquo;s battery life, with standby time claimed to reach 30 to 40 hours versus the roughly six hours it managed at launch. No new R1 hardware is coming: Lyu says there is &amp;rsquo;limited inventory left&amp;rsquo; and the reception to the new software will decide whether more is made; the hardware team&amp;rsquo;s focus is a planned cyberdeck, a chunky colorful miniature laptop with a 40 percent keyboard inspired by the Sony Vaio P, with a compact stick-shaped AI voice tool and a possible R2 further out.</description>
+			</item>
+	</channel>
+</rss>
