@@ -2,7 +2,7 @@
 title: "PHP patches 15 flaws across supported versions, five critical, including command-execution bugs alive in its Apache module since 2003 and 2005"
 date: 2026-12-18T03:00:00+07:00
 lastmod: 2026-12-18T03:00:00+07:00
-images: ["images/php-patches-critical-flaws-apache-800.webp"]
+images: ["images/php-patches-critical-flaws-apache-480.webp", "images/php-patches-critical-flaws-apache-800.webp", "images/php-patches-critical-flaws-apache-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"PHP patches 15 flaws across supported versions, five critical, including command-execution bugs alive in its Apache module since 2003 and 2005\" (source file php-rces.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

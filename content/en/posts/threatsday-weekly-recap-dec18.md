@@ -2,7 +2,7 @@
 title: "Weekly security roundup: an 18-second account hijack, AI-driven bank hacks, and more than 100 critical flaws found in 48 hours"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/threatsday-weekly-recap-dec18-800.webp"]
+images: ["images/threatsday-weekly-recap-dec18-480.webp", "images/threatsday-weekly-recap-dec18-800.webp", "images/threatsday-weekly-recap-dec18-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"Weekly security roundup: an 18-second account hijack, AI-driven bank hacks, and more than 100 critical flaws found in 48 hours\" (source file recap-2026.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

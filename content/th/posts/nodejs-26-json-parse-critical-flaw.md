@@ -2,7 +2,7 @@
 title: "ช่องโหว่วิกฤตของ JSON.parse ใน Node.js 26 อาจทำให้รันคำสั่งระยะไกลได้โดยไม่ต้องเข้าสู่ระบบ แก้แล้วใน 26.15.1"
 date: 2026-12-18T04:00:00+07:00
 lastmod: 2026-12-18T04:00:00+07:00
-images: ["images/nodejs-26-json-parse-critical-flaw-800.webp"]
+images: ["images/nodejs-26-json-parse-critical-flaw-480.webp", "images/nodejs-26-json-parse-critical-flaw-800.webp", "images/nodejs-26-json-parse-critical-flaw-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"Critical Node.js 26 JSON.parse flaw could allow unauthenticated remote code execution, fixed in 26.15.1\" (source file nodejs-rce.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

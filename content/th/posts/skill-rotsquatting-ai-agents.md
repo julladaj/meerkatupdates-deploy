@@ -2,7 +2,7 @@
 title: "เอเจนต์ AI ในบริษัท Fortune 500 ดาวน์โหลดแพ็กเกจที่นักวิจัยวางไว้กว่า 200,000 ครั้งภายใน 48 ชั่วโมง"
 date: 2026-12-18T01:00:00+07:00
 lastmod: 2026-12-18T01:00:00+07:00
-images: ["images/skill-rotsquatting-ai-agents-800.webp"]
+images: ["images/skill-rotsquatting-ai-agents-480.webp", "images/skill-rotsquatting-ai-agents-800.webp", "images/skill-rotsquatting-ai-agents-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"Security firm says AI agents at Fortune 500 firms downloaded researcher-planted packages more than 200,000 times in 48 hours\" (source file skill.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

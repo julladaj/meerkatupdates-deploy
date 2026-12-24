@@ -2,7 +2,7 @@
 title: "อัลกอริทึมที่ AI เขียนเป็นส่วนใหญ่ อ้างวิธีทลายรหัสเข้ารหัสที่ปกป้อง Bitcoin และ Ethereum เผยแพร่แบบยังไม่มีมนุษย์ตรวจครบถ้วน Ethereum จึงเข้าสู่โหมดสงคราม"
 date: 2026-12-18T02:00:00+07:00
 lastmod: 2026-12-18T02:00:00+07:00
-images: ["images/ai-generated-ecc-attack-ethereum-response-800.webp"]
+images: ["images/ai-generated-ecc-attack-ethereum-response-480.webp", "images/ai-generated-ecc-attack-ethereum-response-800.webp", "images/ai-generated-ecc-attack-ethereum-response-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"A mostly-AI-written algorithm claiming a new attack on the cryptography that protects Bitcoin and Ethereum goes public unchecked; Ethereum switches to war mode\" (source file crypto.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

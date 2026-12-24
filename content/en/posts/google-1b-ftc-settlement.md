@@ -2,7 +2,7 @@
 title: "Google pays $1 billion to let schools switch off AI in Search, settling the FTC's child-privacy case"
 date: 2026-12-17T22:00:00+07:00
 lastmod: 2026-12-17T22:00:00+07:00
-images: ["images/google-1b-ftc-settlement-800.webp"]
+images: ["images/google-1b-ftc-settlement-480.webp", "images/google-1b-ftc-settlement-800.webp", "images/google-1b-ftc-settlement-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"Google pays $1 billion to let schools switch off AI in Search, settling the FTC's child-privacy case\" (source file google-gemini.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

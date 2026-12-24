@@ -2,7 +2,7 @@
 title: "Hackers abused the jsDelivr CDN and a tampered Lowe's file to deploy payment card skimmers, and researchers say one campaign behind them is still running"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/jsdelivr-lowes-webrtc-card-skimmers-800.webp"]
+images: ["images/jsdelivr-lowes-webrtc-card-skimmers-480.webp", "images/jsdelivr-lowes-webrtc-card-skimmers-800.webp", "images/jsdelivr-lowes-webrtc-card-skimmers-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"Hackers abused the jsDelivr CDN and a tampered Lowe's file to deploy payment card skimmers, and researchers say one campaign behind them is still running\" (source file payment.jpg)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"

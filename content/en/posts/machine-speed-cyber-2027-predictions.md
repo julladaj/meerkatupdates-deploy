@@ -2,7 +2,7 @@
 title: "Seven predictions for cybersecurity in 2027 as attackers move at machine speed, by SANS's Ed Skoudis"
 date: 2026-12-18T12:00:00+07:00
 lastmod: 2026-12-18T12:00:00+07:00
-images: ["images/machine-speed-cyber-2027-predictions-800.webp"]
+images: ["images/machine-speed-cyber-2027-predictions-480.webp", "images/machine-speed-cyber-2027-predictions-800.webp", "images/machine-speed-cyber-2027-predictions-900.webp"]
 image_credit:
   description: "Hero image accompanying The Hacker News article \"Seven predictions for cybersecurity in 2027 as attackers move at machine speed, by SANS's Ed Skoudis\" (source file sans-predict.png)."
   credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
