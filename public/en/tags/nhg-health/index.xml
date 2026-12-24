@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>NHG Health on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/nhg-health/</link>
+		<description>Recent content in NHG Health on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 14:59:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/nhg-health/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Singapore&#39;s public healthcare cluster NHG Health and national health-tech agency Synapxe say personal information of about 1.1 million individuals was accessed without authorisation in a breach of NHG Health&#39;s customer relationship management system, discovered on December 22 with unauthorized access dating back to August and September 2026, and the health minister says it &#39;may have been yet another opportunistic attack using AI tools&#39;</title>
+				<link>https://meerkatupdates.com/en/posts/nhg-health-synapxe-crm-breach-singapore/</link>
+				<pubDate>Thu, 24 Dec 2026 14:59:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/nhg-health-synapxe-crm-breach-singapore/</guid>
+				<description>Singapore&amp;rsquo;s public healthcare cluster NHG Health and the national health-technology agency Synapxe disclosed on December 24, 2026 that personal information relating to approximately 1.1 million individuals was accessed without authorisation in a cybersecurity incident involving NHG Health&amp;rsquo;s customer relationship management (CRM) system, which the two organisations use to manage administrative interactions with residents and patients. The incident was detected on December 22, 2026 during a check for cybersecurity threats, and analysis of historical system logs revealed suspicious activity dating to August and September 2026, with preliminary findings placing the unauthorized access on three occasions across those two months; the activity appears to have involved an application weakness associated with a vendor service used to support customer experience surveys, and a misused session key made it harder to distinguish authorized from unauthorized access. The accessed information - names, contact details, NRIC numbers, ages and administrative codes for chronic diseases - is used for operational and administrative purposes; patient medical records, credit card details and banking details are held in separate systems and were not accessed, and the affected CRM system is hosted in an external cloud environment physically separated from critical healthcare systems or medical records. NHG Health and Synapxe disabled the affected account, took customer experience surveys offline and put further checks and safeguards in place for internet-facing systems, and reported the incident to the Cyber Security Agency of Singapore and the Personal Data Protection Commission, with a police report lodged. Health Minister Ong Ye Kung said in a Facebook post that there was no evidence so far that data had been tampered with, corrupted, downloaded or extracted and that no ransom demands had been received, suggesting &amp;lsquo;it may have been yet another opportunistic attack using AI tools to exploit vulnerabilities&amp;rsquo;; the breached entry point was an internet-facing feedback survey app commissioned in June 2026, and he named NTT, Avanade, Microsoft, Sitecore and Vercel among the vendors involved. The disclosure lands a day after Singapore raised its National Cyber Threat Alert Level to a heightened state of alert.</description>
+			</item>
+	</channel>
+</rss>
