@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Yum! Brands on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/yum-brands/</link>
+		<description>Recent content in Yum! Brands on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 21:00:43 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/yum-brands/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>KFC Japan says hackers reached a third-party cloud analytics service it uses, and the personal information of up to about 17.45 million KFC app members may have leaked - membership numbers, names, phone numbers, dates of birth, email addresses, KFC card numbers and PINs - days before the chain&#39;s busiest day of the year</title>
+				<link>https://meerkatupdates.com/en/posts/kfc-japan-data-breach-app-members/</link>
+				<pubDate>Thu, 24 Dec 2026 21:00:43 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/kfc-japan-data-breach-app-members/</guid>
+				<description>KFC Japan has disclosed that hackers breached a third-party cloud-based data analytics service used by the company and that some customers&amp;rsquo; personal information may have leaked, with unauthorized access and data extraction on December 18, 2026 discovered the following day according to the company&amp;rsquo;s notice dated December 23, 2026. The potentially affected group is KFC app members, up to about 17.45 million records - the scale of member information under investigation rather than a confirmed leak count - and the data types listed are membership numbers, names (kana and some kanji), telephone numbers, dates of birth, email addresses for some customers, KFC card (prepaid card) numbers and PINs, and information linking accounts to external services such as Ponta member IDs and V member numbers; personal information of employees and related persons may also be affected, with the scope still under investigation. The company notes it does not store credit card numbers and that its app uses email-based authentication, so no login passwords were held; it has blocked the unauthorized access route together with the service provider, suspended some prepaid card functions in light of possible misuse, reported the incident to Japan&amp;rsquo;s Personal Information Protection Commission, and says app ordering, online reservations and in-store pickups - including Christmas reservations - continue normally. KFC Japan operates 1,335 restaurants across all 47 prefectures under a master franchise agreement with Yum! Brands, making it KFC&amp;rsquo;s third-largest national market, and the disclosure lands just ahead of Christmas Eve, the chain&amp;rsquo;s busiest day of the year in Japan.</description>
+			</item>
+	</channel>
+</rss>

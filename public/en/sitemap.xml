@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://meerkatupdates.com/en/categories/ai/</loc>
-    <lastmod>2026-12-24T20:08:03+07:00</lastmod>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link
                 rel="alternate"
@@ -17,7 +17,7 @@
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/</loc>
-    <lastmod>2026-12-24T20:08:03+07:00</lastmod>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link
                 rel="alternate"
@@ -28,6 +28,360 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/posts/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/categories/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/categories/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/chatgpt/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/chatgpt/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/chatgpt/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/claude/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/claude/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/claude/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/cultured-code/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/cultured-code/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/cultured-code/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/grok/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/grok/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/grok/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/mcp/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/mcp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/mcp/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/mcp-server/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/mcp-server/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/mcp-server/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/model-context-protocol/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/model-context-protocol/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/model-context-protocol/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/productivity/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/productivity/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/productivity/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/public-beta/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/public-beta/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/public-beta/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/things/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/things/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/things/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/posts/things-3-26-mcp-ai-integrations/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/posts/things-3-26-mcp-ai-integrations/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/posts/things-3-26-mcp-ai-integrations/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/to-do-apps/</loc>
+    <lastmod>2026-12-24T22:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/to-do-apps/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/to-do-apps/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/customer-data/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/customer-data/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/customer-data/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/data-breach/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/data-breach/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/data-breach/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/japan/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/japan/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/japan/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/kentucky-fried-chicken-japan/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/kentucky-fried-chicken-japan/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/kentucky-fried-chicken-japan/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/kfc/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/kfc/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/kfc/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/kfc-japan/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/kfc-japan/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/kfc-japan/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/posts/kfc-japan-data-breach-app-members/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/posts/kfc-japan-data-breach-app-members/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/posts/kfc-japan-data-breach-app-members/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/personal-information-protection-commission/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/personal-information-protection-commission/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/personal-information-protection-commission/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/prepaid-card/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/prepaid-card/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/prepaid-card/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/categories/technology/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/yum-brands/</loc>
+    <lastmod>2026-12-24T21:00:43+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/yum-brands/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/yum-brands/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/annas-archive/</loc>
@@ -56,20 +410,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/bittorrent/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/categories/</loc>
-    <lastmod>2026-12-24T20:08:03+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/categories/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/copyright/</loc>
@@ -170,20 +510,6 @@
                 href="https://meerkatupdates.com/en/tags/llama-4/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/</loc>
-    <lastmod>2026-12-24T20:08:03+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/meta/</loc>
     <lastmod>2026-12-24T20:08:03+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -240,20 +566,6 @@
                 href="https://meerkatupdates.com/en/tags/summary-judgment/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/tags/</loc>
-    <lastmod>2026-12-24T20:08:03+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/z-library/</loc>
     <lastmod>2026-12-24T20:08:03+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -294,20 +606,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/anthropic/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/claude/</loc>
-    <lastmod>2026-12-24T20:02:50+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/claude/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/claude/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/exploit-chain/</loc>
@@ -421,10 +719,6 @@
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/security-advisory/"
                 />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/categories/technology/</loc>
-    <lastmod>2026-12-24T20:02:50+07:00</lastmod>
-    <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/zero-day/</loc>
     <lastmod>2026-12-24T20:02:50+07:00</lastmod>
@@ -1838,20 +2132,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/cybersecurity/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/data-breach/</loc>
-    <lastmod>2026-12-23T17:40:05+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/data-breach/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/data-breach/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/financial-advisors/</loc>
@@ -7678,20 +7958,6 @@
                 href="https://meerkatupdates.com/en/tags/instinct/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/tags/model-context-protocol/</loc>
-    <lastmod>2026-12-21T20:30:16+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/model-context-protocol/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/model-context-protocol/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/noah-shinn/</loc>
     <lastmod>2026-12-21T20:30:16+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -8418,20 +8684,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/mazda/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/mcp/</loc>
-    <lastmod>2026-12-21T18:35:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/mcp/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/mcp/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/model-access/</loc>
@@ -10060,20 +10312,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/astrotalk/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/chatgpt/</loc>
-    <lastmod>2026-12-21T08:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/chatgpt/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/chatgpt/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/dating-apps/</loc>
@@ -22508,20 +22746,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/frontia/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/japan/</loc>
-    <lastmod>2026-12-18T08:55:42+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/japan/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/japan/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/posts/noetra-japan-physical-ai-llms/</loc>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MCP Server on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/mcp-server/</link>
+		<description>Recent content in MCP Server on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 22:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/mcp-server/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Things แอปจัดการรายการสิ่งที่ต้องทำบนแพลตฟอร์ม Apple ที่เป็นที่นิยม ได้เปิดให้ทดสอบเวอร์ชัน beta สาธารณะ ซึ่งช่วยให้ ChatGPT, Claude และ Grok สามารถอ่านและจัดการรายการของคุณผ่าน Model Context Protocol โดยมีเซิร์ฟเวอร์บน Mac ในเครื่องที่ทำได้เกือบทุกอย่าง และเซิร์ฟเวอร์บนคลาวด์ที่จำกัดไว้เพียงการเพิ่มรายการใหม่ พร้อมกันนั้น การเชื่อมต่อทุกแบบจะถูกปิดไว้จนกว่าคุณจะเปิดใช้งานเอง</title>
+				<link>https://meerkatupdates.com/posts/things-3-26-mcp-ai-integrations/</link>
+				<pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/things-3-26-mcp-ai-integrations/</guid>
+				<description>Things ตัวจัดการงานที่ใช้งานมายาวนานบนแพลตฟอร์มของ Apple ได้เพิ่มการรองรับ Model Context Protocol (MCP) เป็นแบบ public beta สำหรับผู้ใช้ทุกคนในเวอร์ชัน 3.26 ซึ่ง Cultured Code ประกาศเมื่อวันที่ 22 ธันวาคม 2026 และ TechCrunch รายงานเมื่อวันที่ 24 ธันวาคม การอัพเดตครั้งนี้มาพร้อม MCP server สองตัว ตัวแรกเป็นแบบ local ที่ฝังมาใน Things สำหรับ Mac ซึ่งแอป AI ที่ทำงานอยู่บน Mac สามารถใช้สร้างรายการ to-do พร้อมบันทึก notes, checklists, tags และวันที่ สร้างโปรเจกต์แบบเต็มรูปแบบ อัพเดต กำหนดเวลา และทำรายการให้เสร็จ อ่านและจัดการรายการใดก็ได้ เปิดและจัดตำแหน่งหน้าต่าง Things รวมถึงจัดการการตั้งค่าของแอป โดยบริษัทเตือนไว้อย่างชัดเจนว่าการเปิดใช้งานการเชื่อมต่อนี้จะเปิดให้แอป AI และบริษัทผู้ให้บริการนั้นเข้าถึงข้อมูล Things ของคุณได้อย่างเต็มรูปแบบ และข้อมูลที่ดึงมาในระหว่างการแชทจะกลายเป็นส่วนหนึ่งของประวัติการแชทที่จัดเก็บอยู่บนเซิร์ฟเวอร์ของผู้ให้บริการ ส่วนตัวที่สองเป็น cloud MCP server ที่ทำงานใน Things Cloud สำหรับใช้จาก iPhone, iPad, เว็บ และผู้ช่วยแบบ background เช่น Dot ของ ChatGPT ซึ่งในตอนนี้เน้นไปที่การกรอกข้อมูลเป็นหลัก คือสามารถเพิ่ม to-do และโปรเจกต์ และทำงานกับรายการเหล่านั้นต่อได้ในระหว่างการสนทนา แต่ไม่สามารถอ่านข้อมูล Things ที่มีอยู่ได้ แอป AI ที่รองรับอยู่ในปัจจุบันคือ ChatGPT, Claude และ Grok การตั้งค่าต้องทำด้วยตนเองหลายขั้นตอน ได้แก่ คำสั่ง thingscli สำหรับ ChatGPT Desktop และ Codex CLI, ส่วนขยายสำหรับเดสก์ท็อปที่ดาวน์โหลดได้สำหรับ Claude Desktop, คำสั่ง Claude Code และ custom connector URL สำหรับ cloud server ทั้งการเชื่อมต่อและการยกเลิกสิทธิ์สามารถตรวจสอบได้ในการตั้งค่าบัญชี Things Cloud เมื่อเชื่อมต่อ cloud server แล้ว จะไม่รองรับการซิงก์กับเวอร์ชันก่อนหน้า 3.26 อีกต่อไป และ Cultured Code เตือนอย่างหนักแน่นไม่ให้ใช้ MCP server ของบุคคลที่สามที่แก้ไขฐานข้อมูล Things โดยตรง เพราะการเข้าถึงที่ไม่ได้รับการรองรับเคยทำให้ฐานข้อมูลเสียหายและข้อมูลสูญหาย</description>
+			</item>
+	</channel>
+</rss>
