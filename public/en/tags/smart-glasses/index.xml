@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Smart Glasses on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/smart-glasses/</link>
+		<description>Recent content in Smart Glasses on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 19:34:55 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/smart-glasses/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>An Amsterdam court has ordered Meta to stop selling its camera glasses in the Netherlands and barred the company from processing recordings of Dutch residents, including for AI training, with penalties of €100,000 per day from January 18, 2027 if the orders are not obeyed, while the ruling takes effect immediately and stands even if Meta appeals</title>
+				<link>https://meerkatupdates.com/en/posts/meta-glasses-sales-ban-netherlands-court/</link>
+				<pubDate>Thu, 24 Dec 2026 19:34:55 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/meta-glasses-sales-ban-netherlands-court/</guid>
+				<description>The Amsterdam District Court has ordered Meta to stop selling its camera glasses in the Netherlands with immediate effect and barred Meta&amp;rsquo;s Irish entities from processing or further processing recordings made with the glasses that can be traced to people residing in the Netherlands - explicitly including their use to train AI models - unless there is a valid legal basis under the GDPR, in judgments delivered on December 24, 2026 in cases brought by the foundations Offlimits and The Firewall and, in a parallel case, by the Dutch consumer association Consumentenbond. The court found it foreseeable that everyday use of the glasses leads to &amp;rsquo;large-scale and structural&amp;rsquo; privacy intrusion because the camera is discreet, the recording LED is not an effective signal, and bystanders cannot tell whether a &amp;rsquo;normal-looking&amp;rsquo; pair of glasses is recording; the technical safeguards, Meta argued, amount to minimal restrictions. The claims against eyewear maker Luxottica were dismissed, the court also declined to force Meta to modify glasses already sold, and the judgment - which requires written confirmation of compliance by January 17, 2027 and carries penalties of €100,000 per day, capped at €10 million per order, from January 18, 2027 - is provisionally enforceable, meaning it stands even if Meta appeals. Meta said it fundamentally disagrees with the ruling and will appeal; the BBC, reporting on the case, notes that selling the glasses has stopped but that use of previously purchased pairs is not thought to have been made illegal.</description>
+			</item>
+	</channel>
+</rss>
