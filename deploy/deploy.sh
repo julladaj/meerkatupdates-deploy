@@ -102,6 +102,10 @@ install_hugo() {
 install_hugo
 HUGO_BIN="/usr/local/bin/hugo"
 
+# This VM's default umask is 0077, which would create 0600 files that
+# nginx (www-data) cannot read; use 022 for the build/publish steps.
+umask 022
+
 # --- 3. build ------------------------------------------------------------------
 log "Building the site ..."
 cd "$SITE_DIR"
@@ -111,6 +115,11 @@ cd "$SITE_DIR"
 log "Syncing public/ -> ${WEB_ROOT}/"
 mkdir -p "$WEB_ROOT"
 rsync -a --delete "${SITE_DIR}/public/" "${WEB_ROOT}/"
+# Normalize modes/ownership so files created under any umask stay readable
+# by nginx (www-data) and by the openbot user.
+chown -R openbot:openbot "${WEB_ROOT}" 2>/dev/null || true
+find "${WEB_ROOT}" -type d -exec chmod 755 {} +
+find "${WEB_ROOT}" -type f -exec chmod 644 {} +
 
 # --- 5. nginx config -------------------------------------------------------------
 # Shared location/gzip block used by every server block.
