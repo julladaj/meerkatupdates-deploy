@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>DotNetAgent on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/dotnetagent/</link><description>Recent content in DotNetAgent on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 18:37:38 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/dotnetagent/index.xml" rel="self" type="application/rss+xml"/><item><title>กลุ่มที่สงสัยว่าเชื่อมโยงกับอิหร่านใช้หน้า Atlantic Council และ CBS News ปลอมเพื่อส่ง backdoor ไปยัง macOS และ Windows ตามการค้นพบของ Iru</title><link>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</link><pubDate>Fri, 18 Dec 2026 18:37:38 +0700</pubDate><guid>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</guid><description>พอร์ทัล Atlantic Council ปลอมแสดงการตรวจสอบ Cloudflare ปลอมในแบบ ClickFix ที่บอกผู้ใช้งาน Mac ให้วางคำสั่งใน Terminal คำสั่งนั้นดาวน์โหลด RandApp และติดตั้ง DotNetAgent backdoor ที่สร้างด้วย .NET NativeAOT เป็น LaunchAgent แฝงตัวเป็นตัวตรวจอัปเดต หน้าเหยื่อล่อเดียวกันส่ง backdoor C++ แยกต่างหากชื่อ umpdc.dll ให้ผู้ใช้งาน Windows ที่ไม่ใช้โค้ดร่วมกับ DotNetAgent แต่ทำหน้าที่ 4 อย่าง ควบคุมและ Command อย่างเดียวกับ DotNetAgent ตัว classifier ของ Iru ตรวจจับ build เดือนธันวาคมเมื่อ 8 ธันวาคม และเครื่องตรวจไวรัส 0 จาก 59 ตัวบน VirusTotal ตรวจพบมัน ณ วันที่ 10 ธันวาคม</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>DotNetAgent on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/dotnetagent/</link>
+		<description>Recent content in DotNetAgent on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 18:37:38 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/dotnetagent/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>กลุ่มที่สงสัยว่าเชื่อมโยงกับอิหร่านใช้หน้า Atlantic Council และ CBS News ปลอมเพื่อส่ง backdoor ไปยัง macOS และ Windows ตามการค้นพบของ Iru</title>
+				<link>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</link>
+				<pubDate>Fri, 18 Dec 2026 18:37:38 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</guid>
+				<description>พอร์ทัล Atlantic Council ปลอมแสดงการตรวจสอบ Cloudflare ปลอมในแบบ ClickFix ที่บอกผู้ใช้งาน Mac ให้วางคำสั่งใน Terminal คำสั่งนั้นดาวน์โหลด RandApp และติดตั้ง DotNetAgent backdoor ที่สร้างด้วย .NET NativeAOT เป็น LaunchAgent แฝงตัวเป็นตัวตรวจอัปเดต หน้าเหยื่อล่อเดียวกันส่ง backdoor C++ แยกต่างหากชื่อ umpdc.dll ให้ผู้ใช้งาน Windows ที่ไม่ใช้โค้ดร่วมกับ DotNetAgent แต่ทำหน้าที่ 4 อย่าง ควบคุมและ Command อย่างเดียวกับ DotNetAgent ตัว classifier ของ Iru ตรวจจับ build เดือนธันวาคมเมื่อ 8 ธันวาคม และเครื่องตรวจไวรัส 0 จาก 59 ตัวบน VirusTotal ตรวจพบมัน ณ วันที่ 10 ธันวาคม</description>
+			</item>
+	</channel>
+</rss>

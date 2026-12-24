@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Compiler Explorer on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/compiler-explorer/</link><description>Recent content in Compiler Explorer on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Sun, 20 Dec 2026 06:38:45 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/compiler-explorer/index.xml" rel="self" type="application/rss+xml"/><item><title>Compiler Explorer ถูกแฮ็กในช่วงวันที่ 17-19 ธันวาคม 2026 ด้วยช่องโหว่เคอร์เนลแบบใหม่ และ Matt Godbolt ผู้สร้างระบุในโพสต์มอร์เทอมที่เผยแพร่เมื่อ 19 ธันวาคม 2026 ว่าผู้โจมตีทำงานอัตโนมัติและมีแนวโน้มสูงว่าใช้ความช่วยเหลือจาก AI รัน DeepSeek บนเครื่อง GPU ที่ขโมยมา และถูกตัดการเข้าถึงออกบางส่วนด้วยมาตรการตอบโต้ด้วยเอเจนต์ Mythos ของทีมเอง</title><link>https://meerkatupdates.com/posts/compiler-explorer-ai-assisted-hack/</link><pubDate>Sun, 20 Dec 2026 06:38:45 +0700</pubDate><guid>https://meerkatupdates.com/posts/compiler-explorer-ai-assisted-hack/</guid><description>โพสต์มอร์เทอมของ Matt Godbolt ระบุว่าช่องโหว่เคอร์เนลแบบใหม่เจาะเข้า Compiler Explorer เมื่อ 17 ธันวาคม และทีมต้องใช้เวลากว่าหนึ่งวันจึงตรวจพบ ตอนนั้นผู้โจมตีได้ตั้งเครื่อง GPU ราคาแพงและรัน DeepSeek ผ่านอุโมงค์ในฐานะส่วนหนึ่งของแผนการภายนอก ผู้โจมตีเข้าถึงเครื่องดูแลระบบและอ่านความลับกับค่ากำหนดที่เก็บไว้ส่วนใหญ่ กลับมาด้วยช่องโหว่เคอร์เนลเก่ากว่าที่ยังไม่แพตช์ในเคอร์เนล Ubuntu ของเว็บไซต์ และใช้สายบั๊กใหม่ในชุด Conan รั่วกู้ความลับใหม่; Conan ออฟไลน์หลายชั่วโมง ซึ่งเป็นการหยุดบริการที่ผู้ใช้เห็นหลัก</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Compiler Explorer on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/compiler-explorer/</link>
+		<description>Recent content in Compiler Explorer on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 06:38:45 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/compiler-explorer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Compiler Explorer ถูกแฮ็กในช่วงวันที่ 17-19 ธันวาคม 2026 ด้วยช่องโหว่เคอร์เนลแบบใหม่ และ Matt Godbolt ผู้สร้างระบุในโพสต์มอร์เทอมที่เผยแพร่เมื่อ 19 ธันวาคม 2026 ว่าผู้โจมตีทำงานอัตโนมัติและมีแนวโน้มสูงว่าใช้ความช่วยเหลือจาก AI รัน DeepSeek บนเครื่อง GPU ที่ขโมยมา และถูกตัดการเข้าถึงออกบางส่วนด้วยมาตรการตอบโต้ด้วยเอเจนต์ Mythos ของทีมเอง</title>
+				<link>https://meerkatupdates.com/posts/compiler-explorer-ai-assisted-hack/</link>
+				<pubDate>Sun, 20 Dec 2026 06:38:45 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/compiler-explorer-ai-assisted-hack/</guid>
+				<description>โพสต์มอร์เทอมของ Matt Godbolt ระบุว่าช่องโหว่เคอร์เนลแบบใหม่เจาะเข้า Compiler Explorer เมื่อ 17 ธันวาคม และทีมต้องใช้เวลากว่าหนึ่งวันจึงตรวจพบ ตอนนั้นผู้โจมตีได้ตั้งเครื่อง GPU ราคาแพงและรัน DeepSeek ผ่านอุโมงค์ในฐานะส่วนหนึ่งของแผนการภายนอก ผู้โจมตีเข้าถึงเครื่องดูแลระบบและอ่านความลับกับค่ากำหนดที่เก็บไว้ส่วนใหญ่ กลับมาด้วยช่องโหว่เคอร์เนลเก่ากว่าที่ยังไม่แพตช์ในเคอร์เนล Ubuntu ของเว็บไซต์ และใช้สายบั๊กใหม่ในชุด Conan รั่วกู้ความลับใหม่; Conan ออฟไลน์หลายชั่วโมง ซึ่งเป็นการหยุดบริการที่ผู้ใช้เห็นหลัก</description>
+			</item>
+	</channel>
+</rss>

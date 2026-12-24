@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MacOS on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/macos/</link><description>Recent content in MacOS on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/macos/index.xml" rel="self" type="application/rss+xml"/><item><title>Aurora Silicon เปิดตัว Aurora Beta นำ Linux มาสู่ Mac ชิป Apple silicon ตั้งแต่ M1 ถึง M6 และ MacBook Neo ควบคู่ไปกับ macOS</title><link>https://meerkatupdates.com/posts/aurora-silicon-linux-apple-silicon-beta/</link><pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/aurora-silicon-linux-apple-silicon-beta/</guid><description>โปรเจกต์ Aurora Silicon ได้ปล่อย Aurora Beta ออกมา เปิดโอกาสให้ Linux เข้าถึงได้ทุกคนบน Mac ที่ใช้ชิป Apple silicon พร้อมชิป M1, M2, M3, M4, M5 และ M6 รวมถึงบน MacBook Neo โดย Aurora จะทำงานเคียงข้าง macOS เพื่อให้เก็บทั้งสองระบบไว้ได้ ต้องใช้ macOS 27.2 ขึ้นไป และสร้างบนพื้นฐานของโปรเจกต์ Asahi Linux ตัวระบบมาพร้อมไดรเวอร์ Vulkan 1.4 และ OpenGL 4.6 ที่พัฒนาขึ้นเองโดยโปรเจกต์ พร้อมการประมวลผล ray tracing ด้วยฮาร์ดแวร์บน Mac ส่วนใหญ่ที่เป็น M3 ขึ้นไป ใช้งาน Steam, Proton และเกม Windows ได้โดยไม่ต้องมี virtual machine รองรับ Touch ID, Secure Enclave, Neural Engine, Thunderbolt 5 ที่ความเร็วสูงสุด 80 Gb/s และโหมด deep sleep อีกทั้งยังมี distribution ให้เลือกหกรุ่นที่ใช้ kernel ตัวเดียวกัน ได้แก่ Omarchy, Fedora, Arch Linux ARM, Debian, NixOS และรุ่นที่พัฒนาบนพื้นฐานของ Ubuntu</description></item><item><title>กลุ่มที่สงสัยว่าเชื่อมโยงกับอิหร่านใช้หน้า Atlantic Council และ CBS News ปลอมเพื่อส่ง backdoor ไปยัง macOS และ Windows ตามการค้นพบของ Iru</title><link>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</link><pubDate>Fri, 18 Dec 2026 18:37:38 +0700</pubDate><guid>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</guid><description>พอร์ทัล Atlantic Council ปลอมแสดงการตรวจสอบ Cloudflare ปลอมในแบบ ClickFix ที่บอกผู้ใช้งาน Mac ให้วางคำสั่งใน Terminal คำสั่งนั้นดาวน์โหลด RandApp และติดตั้ง DotNetAgent backdoor ที่สร้างด้วย .NET NativeAOT เป็น LaunchAgent แฝงตัวเป็นตัวตรวจอัปเดต หน้าเหยื่อล่อเดียวกันส่ง backdoor C++ แยกต่างหากชื่อ umpdc.dll ให้ผู้ใช้งาน Windows ที่ไม่ใช้โค้ดร่วมกับ DotNetAgent แต่ทำหน้าที่ 4 อย่าง ควบคุมและ Command อย่างเดียวกับ DotNetAgent ตัว classifier ของ Iru ตรวจจับ build เดือนธันวาคมเมื่อ 8 ธันวาคม และเครื่องตรวจไวรัส 0 จาก 59 ตัวบน VirusTotal ตรวจพบมัน ณ วันที่ 10 ธันวาคม</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MacOS on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/macos/</link>
+		<description>Recent content in MacOS on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/macos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aurora Silicon เปิดตัว Aurora Beta นำ Linux มาสู่ Mac ชิป Apple silicon ตั้งแต่ M1 ถึง M6 และ MacBook Neo ควบคู่ไปกับ macOS</title>
+				<link>https://meerkatupdates.com/posts/aurora-silicon-linux-apple-silicon-beta/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/aurora-silicon-linux-apple-silicon-beta/</guid>
+				<description>โปรเจกต์ Aurora Silicon ได้ปล่อย Aurora Beta ออกมา เปิดโอกาสให้ Linux เข้าถึงได้ทุกคนบน Mac ที่ใช้ชิป Apple silicon พร้อมชิป M1, M2, M3, M4, M5 และ M6 รวมถึงบน MacBook Neo โดย Aurora จะทำงานเคียงข้าง macOS เพื่อให้เก็บทั้งสองระบบไว้ได้ ต้องใช้ macOS 27.2 ขึ้นไป และสร้างบนพื้นฐานของโปรเจกต์ Asahi Linux ตัวระบบมาพร้อมไดรเวอร์ Vulkan 1.4 และ OpenGL 4.6 ที่พัฒนาขึ้นเองโดยโปรเจกต์ พร้อมการประมวลผล ray tracing ด้วยฮาร์ดแวร์บน Mac ส่วนใหญ่ที่เป็น M3 ขึ้นไป ใช้งาน Steam, Proton และเกม Windows ได้โดยไม่ต้องมี virtual machine รองรับ Touch ID, Secure Enclave, Neural Engine, Thunderbolt 5 ที่ความเร็วสูงสุด 80 Gb/s และโหมด deep sleep อีกทั้งยังมี distribution ให้เลือกหกรุ่นที่ใช้ kernel ตัวเดียวกัน ได้แก่ Omarchy, Fedora, Arch Linux ARM, Debian, NixOS และรุ่นที่พัฒนาบนพื้นฐานของ Ubuntu</description>
+			</item>
+			<item>
+				<title>กลุ่มที่สงสัยว่าเชื่อมโยงกับอิหร่านใช้หน้า Atlantic Council และ CBS News ปลอมเพื่อส่ง backdoor ไปยัง macOS และ Windows ตามการค้นพบของ Iru</title>
+				<link>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</link>
+				<pubDate>Fri, 18 Dec 2026 18:37:38 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/iran-randapp-fake-council-cbs-backdoors/</guid>
+				<description>พอร์ทัล Atlantic Council ปลอมแสดงการตรวจสอบ Cloudflare ปลอมในแบบ ClickFix ที่บอกผู้ใช้งาน Mac ให้วางคำสั่งใน Terminal คำสั่งนั้นดาวน์โหลด RandApp และติดตั้ง DotNetAgent backdoor ที่สร้างด้วย .NET NativeAOT เป็น LaunchAgent แฝงตัวเป็นตัวตรวจอัปเดต หน้าเหยื่อล่อเดียวกันส่ง backdoor C++ แยกต่างหากชื่อ umpdc.dll ให้ผู้ใช้งาน Windows ที่ไม่ใช้โค้ดร่วมกับ DotNetAgent แต่ทำหน้าที่ 4 อย่าง ควบคุมและ Command อย่างเดียวกับ DotNetAgent ตัว classifier ของ Iru ตรวจจับ build เดือนธันวาคมเมื่อ 8 ธันวาคม และเครื่องตรวจไวรัส 0 จาก 59 ตัวบน VirusTotal ตรวจพบมัน ณ วันที่ 10 ธันวาคม</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>JsDelivr on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/jsdelivr/</link><description>Recent content in JsDelivr on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/jsdelivr/index.xml" rel="self" type="application/rss+xml"/><item><title>Hackers abused the jsDelivr CDN and a tampered Lowe's file to deploy payment card skimmers, and researchers say one campaign behind them is still running</title><link>https://meerkatupdates.com/en/posts/jsdelivr-lowes-webrtc-card-skimmers/</link><pubDate>Fri, 18 Dec 2026 12:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/jsdelivr-lowes-webrtc-card-skimmers/</guid><description>Reflectiz found a loader on eight websites that serves malicious JavaScript from the genuine jsDelivr domain under names like Vue, jQuery, and Bootstrap, then opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval. On six of the eight sites the code entered the platform&amp;rsquo;s own HTML, triggered by a footer image, before any checkout step. Separately, Report URI found that a JavaScript file on Lowe&amp;rsquo;s CDN had been modified on December 15 to load a skimmer that collects card numbers, expiry dates, CVVs, and customer details and sends them over an encrypted WebRTC channel. Guardio&amp;rsquo;s Yuval Barkan confirmed the same operator is behind both the Lowe&amp;rsquo;s infection and the November PaperCut campaign, which he says has been active since at least November 10.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>JsDelivr on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/jsdelivr/</link>
+		<description>Recent content in JsDelivr on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/jsdelivr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hackers abused the jsDelivr CDN and a tampered Lowe&#39;s file to deploy payment card skimmers, and researchers say one campaign behind them is still running</title>
+				<link>https://meerkatupdates.com/en/posts/jsdelivr-lowes-webrtc-card-skimmers/</link>
+				<pubDate>Fri, 18 Dec 2026 12:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/jsdelivr-lowes-webrtc-card-skimmers/</guid>
+				<description>Reflectiz found a loader on eight websites that serves malicious JavaScript from the genuine jsDelivr domain under names like Vue, jQuery, and Bootstrap, then opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval. On six of the eight sites the code entered the platform&amp;rsquo;s own HTML, triggered by a footer image, before any checkout step. Separately, Report URI found that a JavaScript file on Lowe&amp;rsquo;s CDN had been modified on December 15 to load a skimmer that collects card numbers, expiry dates, CVVs, and customer details and sends them over an encrypted WebRTC channel. Guardio&amp;rsquo;s Yuval Barkan confirmed the same operator is behind both the Lowe&amp;rsquo;s infection and the November PaperCut campaign, which he says has been active since at least November 10.</description>
+			</item>
+	</channel>
+</rss>

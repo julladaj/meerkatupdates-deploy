@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SQL Injection on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/sql-injection/</link><description>Recent content in SQL Injection on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 18 Dec 2026 03:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/sql-injection/index.xml" rel="self" type="application/rss+xml"/><item><title>PHP patches 15 flaws across supported versions, five critical, including command-execution bugs alive in its Apache module since 2003 and 2005</title><link>https://meerkatupdates.com/en/posts/php-patches-critical-flaws-apache/</link><pubDate>Fri, 18 Dec 2026 03:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/php-patches-critical-flaws-apache/</guid><description>PHP&amp;rsquo;s December 17 security release fixes 15 flaws, five critical, in every supported branch (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1). Two Apache-module bugs date to 2003 and 2005 and allow unauthenticated crashes, with command execution demonstrated. Five of the 15 bug reports were submitted with AI assistance. This is the third consecutive month of critical PHP fixes; PHP 8.2 security support ends December 31.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SQL Injection on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/sql-injection/</link>
+		<description>Recent content in SQL Injection on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 12:48:28 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/sql-injection/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Attackers exploited two zero-day flaws in Quantum CatDV to create admin accounts and write files, CISA says, and added them plus two Six Apart Movable Type flaws to its known-exploited catalog</title>
+				<link>https://meerkatupdates.com/en/posts/catdv-movetype-zero-days-kev/</link>
+				<pubDate>Thu, 24 Dec 2026 12:48:28 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/catdv-movetype-zero-days-kev/</guid>
+				<description>CISA added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on December 23, 2026, citing evidence of active exploitation, and gave federal civilian agencies until December 26, 2026 to apply the fixes. Two affect Quantum CatDV Server, the media-asset management server used by video and media teams: CVE-2026-156441 (CVSS 9.1), a missing-authentication flaw that lets a remote unauthenticated attacker create a user account, including an administrator account, and CVE-2026-156442 (CVSS 7.7), an SQL injection flaw. Quantum says it identified the two CatDV flaws as previously unknown, exploited as zero-days during a confirmed security incident involving a customer running CatDV Server 10.8.0: unknown threat actors created unauthorized administrator user accounts, used them to obtain authenticated access, and then exploited CatDV&amp;rsquo;s reporting functionality to write files to the underlying server, with no confirmed evidence of data deletion or corruption so far. Quantum observed exploitation against a single customer environment and fixed the flaws in CatDV Server 10.8.1, released December 4, 2026, urging customers to take the server offline until the update can be applied. The other two additions affect Six Apart&amp;rsquo;s Movable Type: CVE-2026-125615 (CVSS 4 score 9.3), an OS command injection flaw in the installation wizard that lets an unauthenticated remote attacker run arbitrary commands, and CVE-2026-144980 (CVSS 4 score 8.7), an information-disclosure flaw in the Data API. Japan&amp;rsquo;s JVN has revealed that attacks exploiting the Movable Type flaws have been detected in the wild, though the exact nature of the attacks is unknown; Six Apart patched them across versions 9.3.2/9.0.12/8.8.8 and 9.3.3/9.0.13/8.8.9 in December.</description>
+			</item>
+			<item>
+				<title>PHP patches 15 flaws across supported versions, five critical, including command-execution bugs alive in its Apache module since 2003 and 2005</title>
+				<link>https://meerkatupdates.com/en/posts/php-patches-critical-flaws-apache/</link>
+				<pubDate>Fri, 18 Dec 2026 03:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/php-patches-critical-flaws-apache/</guid>
+				<description>PHP&amp;rsquo;s December 17 security release fixes 15 flaws, five critical, in every supported branch (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1). Two Apache-module bugs date to 2003 and 2005 and allow unauthenticated crashes, with command execution demonstrated. Five of the 15 bug reports were submitted with AI assistance. This is the third consecutive month of critical PHP fixes; PHP 8.2 security support ends December 31.</description>
+			</item>
+	</channel>
+</rss>

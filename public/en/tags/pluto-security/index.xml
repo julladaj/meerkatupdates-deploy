@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pluto Security on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/pluto-security/</link><description>Recent content in Pluto Security on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 21:37:22 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/pluto-security/index.xml" rel="self" type="application/rss+xml"/><item><title>Cursor, Antigravity and other major AI IDEs hit by zero-click RCE the moment a folder opens</title><link>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</link><pubDate>Mon, 21 Dec 2026 21:37:22 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</guid><description>Pluto installed the latest macOS builds of five VS Code-based AI IDEs on November 22, 2026 and found that opening a brand-new untrusted folder ran attacker code in each one, and it identified a weaponized proof-of-concept exploit. Google&amp;rsquo;s Antigravity IDE and Posit&amp;rsquo;s Positron were still vulnerable when reported, Cognition&amp;rsquo;s Devin Desktop shipped a fix on December 8, Amazon&amp;rsquo;s Kiro ships the fixed component, and the Anysphere editor SpaceX rebranded as Grok Build had not replied.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pluto Security on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/pluto-security/</link>
+		<description>Recent content in Pluto Security on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Dec 2026 21:37:22 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/pluto-security/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cursor, Antigravity and other major AI IDEs hit by zero-click RCE the moment a folder opens</title>
+				<link>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</link>
+				<pubDate>Mon, 21 Dec 2026 21:37:22 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/ai-ides-zero-click-rce-cve-2026-70094/</guid>
+				<description>Pluto installed the latest macOS builds of five VS Code-based AI IDEs on November 22, 2026 and found that opening a brand-new untrusted folder ran attacker code in each one, and it identified a weaponized proof-of-concept exploit. Google&amp;rsquo;s Antigravity IDE and Posit&amp;rsquo;s Positron were still vulnerable when reported, Cognition&amp;rsquo;s Devin Desktop shipped a fix on December 8, Amazon&amp;rsquo;s Kiro ships the fixed component, and the Anysphere editor SpaceX rebranded as Grok Build had not replied.</description>
+			</item>
+	</channel>
+</rss>

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Google AI Studio on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/google-ai-studio/</link><description>Recent content in Google AI Studio on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Fri, 18 Dec 2026 22:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/google-ai-studio/index.xml" rel="self" type="application/rss+xml"/><item><title>Google เปิดตัว Gemini Decision 2 โมเดลตัดสินใจเวอร์ชันใหม่ ที่เร็วกว่าเดิมและราคาเท่าเดิม 0.10 ดอลลาร์ต่อ 1 ล้านโทเคนขาเข้า</title><link>https://meerkatupdates.com/posts/gemini-decision-2-frontier-decision-model/</link><pubDate>Fri, 18 Dec 2026 22:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/gemini-decision-2-frontier-decision-model/</guid><description>โมเดลตัดสินใจรับข้อมูลเข้าพร้อมคำถามปิด เช่น ใช่หรือไม่ ไม่ใช่ เลือกหนึ่งคำตอบ หรือให้คะแนนตามเกณฑ์ แล้วคืนค่าความน่าจะเป็นของแต่ละตัวเลือกในขั้นตอนเดียวโดยไม่ต้องสร้างข้อความ Google ระบุว่ามีการตัดสินมากกว่า 30 พันล้านครั้งผ่าน Gemini Decisions API นับตั้งแต่เปิดให้บริการเดือนก่อน การพัฒนาที่เห็นชัดที่สุดคือ การให้เหตุผลหลายขั้น การประเมินเอกสารยาวถึง 256 พันโทเคน การให้คะแนนตามเกณฑ์ ความเข้าใจหลายภาษา และงานหลายประเภทรูปแบบข้อมูลเดิม ทีมของ Google ใช้โมเดลนี้ประเมินคุณภาพเนื้อหาสำหรับการแนะนำของ YouTube และเลือกข้อเสนอใน Shopping ส่วนข้อมูลเข้าร่วมกันจะเรียกเก็บเงินครั้งเดียวต่อคำขอ ไม่ว่าจะมีกี่คำถาม</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Google AI Studio on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/google-ai-studio/</link>
+		<description>Recent content in Google AI Studio on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 22:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/google-ai-studio/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google เปิดตัว Gemini Decision 2 โมเดลตัดสินใจเวอร์ชันใหม่ ที่เร็วกว่าเดิมและราคาเท่าเดิม 0.10 ดอลลาร์ต่อ 1 ล้านโทเคนขาเข้า</title>
+				<link>https://meerkatupdates.com/posts/gemini-decision-2-frontier-decision-model/</link>
+				<pubDate>Fri, 18 Dec 2026 22:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/gemini-decision-2-frontier-decision-model/</guid>
+				<description>โมเดลตัดสินใจรับข้อมูลเข้าพร้อมคำถามปิด เช่น ใช่หรือไม่ ไม่ใช่ เลือกหนึ่งคำตอบ หรือให้คะแนนตามเกณฑ์ แล้วคืนค่าความน่าจะเป็นของแต่ละตัวเลือกในขั้นตอนเดียวโดยไม่ต้องสร้างข้อความ Google ระบุว่ามีการตัดสินมากกว่า 30 พันล้านครั้งผ่าน Gemini Decisions API นับตั้งแต่เปิดให้บริการเดือนก่อน การพัฒนาที่เห็นชัดที่สุดคือ การให้เหตุผลหลายขั้น การประเมินเอกสารยาวถึง 256 พันโทเคน การให้คะแนนตามเกณฑ์ ความเข้าใจหลายภาษา และงานหลายประเภทรูปแบบข้อมูลเดิม ทีมของ Google ใช้โมเดลนี้ประเมินคุณภาพเนื้อหาสำหรับการแนะนำของ YouTube และเลือกข้อเสนอใน Shopping ส่วนข้อมูลเข้าร่วมกันจะเรียกเก็บเงินครั้งเดียวต่อคำขอ ไม่ว่าจะมีกี่คำถาม</description>
+			</item>
+	</channel>
+</rss>

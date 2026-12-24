@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Post-Quantum Encryption on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/post-quantum-encryption/</link><description>Recent content in Post-Quantum Encryption on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Tue, 22 Dec 2026 04:01:36 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/post-quantum-encryption/index.xml" rel="self" type="application/rss+xml"/><item><title>Meta เปิดตัว Muse Network: AI agent ของคุณวางแผนร่วมกับ agent ของคนที่คุณไว้ใจ</title><link>https://meerkatupdates.com/posts/meta-muse-network-launch/</link><pubDate>Tue, 22 Dec 2026 04:01:36 +0700</pubDate><guid>https://meerkatupdates.com/posts/meta-muse-network-launch/</guid><description>Muse Network ทำให้เอเจนต์ Muse ของสองคนเจรจาจัดการรายละเอียดเชิงปฏิบัติของแผนที่ใช้ร่วมกัน ตั้งแต่การไปรับลูกที่โรงเรียนไปจนถึงการวางแผนเดินทาง โดยแต่ละคนยังคงรักษาเอเจนต์ ความชอบ และบริบทของตนเองไว้ โพสต์ของฝ่ายวิศวกรรม Meta อธิบายการออกแบบไว้อย่างละเอียด: ไม่มีเซิร์ฟเวอร์ใดรับส่งข้อความ แต่ละบทสนทนาดำเนินการในคอนเทนเนอร์แบบ sandbox ของตัวเอง การอ่านแยกจากการส่ง มีโมเดล reviewer และการตรวจสอบแบบ deterministic คั่นอยู่ระหว่างข้อความที่ถูกเสนอขึ้นกับเครือข่าย และช่องทางที่เข้ารหัสใช้การแลกเปลี่ยนคีย์แบบ post-quantum ด้วย ML-KEM-768 ฟีเจอร์นี้พร้อมใช้งานทุกที่ที่ Muse ใช้งานได้ รวมถึง WhatsApp และอยู่ภายใต้โปรแกรม bug bounty ของ Meta ตั้งแต่ วันที่เปิดใช้งาน</description></item><item><title>Cloudflare Radar เผยรายงานสิ้นปี 2026: บอทส่งคำขอหน้าเว็บราวสามในห้า และ Claude แซง ChatGPT ในกลุ่มเอเจนต์ AI</title><link>https://meerkatupdates.com/posts/cloudflare-radar-2026-year-in-review/</link><pubDate>Fri, 18 Dec 2026 11:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/cloudflare-radar-2026-year-in-review/</guid><description>เคราวเลอร์ค้นหาเพิ่มขึ้นสามเท่าของส่วนแบ่งคำขอของบอทที่ตรวจสอบตัวตน เป็นราว 19% ถึงเดือนพฤศจิกายน โดยมีเคราวเลอร์เทรน AI ตามมาติดที่ราว 18% และส่วนแบ่งของ Google ลดลงจาก 37% ในเดือนมกราคม เหลือ 26% ในเดือนพฤศจิกายน ขณะที่ Meta และ Anthropic ส่งคำขอมากขึ้น ด้าน Starlink กลายเป็นหนึ่งในห้าผู้ให้บริการอันดับหนึ่งของอินเทอร์เน็ตใน 114 ประเทศ การขัดข้องสามในสี่ของปีเกิดจากไฟฟ้าขัดข้อง สงคราม หรือคำสั่งปิดของรัฐบาล และการเชื่อมต่อ HTTPS ของมนุษย์ 73% ได้รับการเข้ารหัสต้านควอนตัมปกป้องแล้ว</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Post-Quantum Encryption on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/post-quantum-encryption/</link>
+		<description>Recent content in Post-Quantum Encryption on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 04:01:36 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/post-quantum-encryption/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Meta เปิดตัว Muse Network: AI agent ของคุณวางแผนร่วมกับ agent ของคนที่คุณไว้ใจ</title>
+				<link>https://meerkatupdates.com/posts/meta-muse-network-launch/</link>
+				<pubDate>Tue, 22 Dec 2026 04:01:36 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/meta-muse-network-launch/</guid>
+				<description>Muse Network ทำให้เอเจนต์ Muse ของสองคนเจรจาจัดการรายละเอียดเชิงปฏิบัติของแผนที่ใช้ร่วมกัน ตั้งแต่การไปรับลูกที่โรงเรียนไปจนถึงการวางแผนเดินทาง โดยแต่ละคนยังคงรักษาเอเจนต์ ความชอบ และบริบทของตนเองไว้ โพสต์ของฝ่ายวิศวกรรม Meta อธิบายการออกแบบไว้อย่างละเอียด: ไม่มีเซิร์ฟเวอร์ใดรับส่งข้อความ แต่ละบทสนทนาดำเนินการในคอนเทนเนอร์แบบ sandbox ของตัวเอง การอ่านแยกจากการส่ง มีโมเดล reviewer และการตรวจสอบแบบ deterministic คั่นอยู่ระหว่างข้อความที่ถูกเสนอขึ้นกับเครือข่าย และช่องทางที่เข้ารหัสใช้การแลกเปลี่ยนคีย์แบบ post-quantum ด้วย ML-KEM-768 ฟีเจอร์นี้พร้อมใช้งานทุกที่ที่ Muse ใช้งานได้ รวมถึง WhatsApp และอยู่ภายใต้โปรแกรม bug bounty ของ Meta ตั้งแต่ วันที่เปิดใช้งาน</description>
+			</item>
+			<item>
+				<title>Cloudflare Radar เผยรายงานสิ้นปี 2026: บอทส่งคำขอหน้าเว็บราวสามในห้า และ Claude แซง ChatGPT ในกลุ่มเอเจนต์ AI</title>
+				<link>https://meerkatupdates.com/posts/cloudflare-radar-2026-year-in-review/</link>
+				<pubDate>Fri, 18 Dec 2026 11:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/cloudflare-radar-2026-year-in-review/</guid>
+				<description>เคราวเลอร์ค้นหาเพิ่มขึ้นสามเท่าของส่วนแบ่งคำขอของบอทที่ตรวจสอบตัวตน เป็นราว 19% ถึงเดือนพฤศจิกายน โดยมีเคราวเลอร์เทรน AI ตามมาติดที่ราว 18% และส่วนแบ่งของ Google ลดลงจาก 37% ในเดือนมกราคม เหลือ 26% ในเดือนพฤศจิกายน ขณะที่ Meta และ Anthropic ส่งคำขอมากขึ้น ด้าน Starlink กลายเป็นหนึ่งในห้าผู้ให้บริการอันดับหนึ่งของอินเทอร์เน็ตใน 114 ประเทศ การขัดข้องสามในสี่ของปีเกิดจากไฟฟ้าขัดข้อง สงคราม หรือคำสั่งปิดของรัฐบาล และการเชื่อมต่อ HTTPS ของมนุษย์ 73% ได้รับการเข้ารหัสต้านควอนตัมปกป้องแล้ว</description>
+			</item>
+	</channel>
+</rss>

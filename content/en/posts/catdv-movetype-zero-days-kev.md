@@ -1,0 +1,62 @@
+---
+title: "Attackers exploited two zero-day flaws in Quantum CatDV to create admin accounts and write files, CISA says, and added them plus two Six Apart Movable Type flaws to its known-exploited catalog"
+date: 2026-12-24T12:48:28+07:00
+lastmod: 2026-12-24T12:48:28+07:00
+draft: false
+images: ["images/catdv-movetype-zero-days-kev-480.webp", "images/catdv-movetype-zero-days-kev-800.webp", "images/catdv-movetype-zero-days-kev-900.webp"]
+image_credit:
+  description: "Hero image accompanying The Hacker News article \"Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files\" (source file dv.jpg)."
+  credit: "Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered"
+  source: "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+categories: ["Technology"]
+tags: ["CISA", "CISA KEV", "KEV", "Quantum", "CatDV", "Movable Type", "Six Apart", "zero-day", "SQL injection", "CVE-2026-156441", "CVE-2026-156442", "CVE-2026-125615", "CVE-2026-144980"]
+description: "The U.S. Cybersecurity and Infrastructure Security Agency added four vulnerabilities to its Known Exploited Vulnerabilities catalog on December 23, 2026, citing evidence of active exploitation: two in Quantum's CatDV media-asset server (CVE-2026-156441, a missing-authentication flaw rated 9.1 that lets a remote attacker create an administrator account, and CVE-2026-156442, an SQL injection flaw rated 7.7) and two in Six Apart's Movable Type blogging platform (CVE-2026-125615, an OS command injection flaw in the installation wizard rated 9.3, and CVE-2026-144980, an information-disclosure flaw in the Data API rated 8.7). Quantum says attackers exploited the CatDV flaws as zero-days in a confirmed incident at a customer running CatDV Server 10.8.0, creating unauthorized administrator accounts and writing files to the server; the flaws are fixed in version 10.8.1, released December 4, 2026. Federal agencies must apply the fixes by December 26, 2026."
+summary: "CISA added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on December 23, 2026, citing evidence of active exploitation, and gave federal civilian agencies until December 26, 2026 to apply the fixes. Two affect Quantum CatDV Server, the media-asset management server used by video and media teams: CVE-2026-156441 (CVSS 9.1), a missing-authentication flaw that lets a remote unauthenticated attacker create a user account, including an administrator account, and CVE-2026-156442 (CVSS 7.7), an SQL injection flaw. Quantum says it identified the two CatDV flaws as previously unknown, exploited as zero-days during a confirmed security incident involving a customer running CatDV Server 10.8.0: unknown threat actors created unauthorized administrator user accounts, used them to obtain authenticated access, and then exploited CatDV's reporting functionality to write files to the underlying server, with no confirmed evidence of data deletion or corruption so far. Quantum observed exploitation against a single customer environment and fixed the flaws in CatDV Server 10.8.1, released December 4, 2026, urging customers to take the server offline until the update can be applied. The other two additions affect Six Apart's Movable Type: CVE-2026-125615 (CVSS 4 score 9.3), an OS command injection flaw in the installation wizard that lets an unauthenticated remote attacker run arbitrary commands, and CVE-2026-144980 (CVSS 4 score 8.7), an information-disclosure flaw in the Data API. Japan's JVN has revealed that attacks exploiting the Movable Type flaws have been detected in the wild, though the exact nature of the attacks is unknown; Six Apart patched them across versions 9.3.2/9.0.12/8.8.8 and 9.3.3/9.0.13/8.8.9 in December."
+---
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on December 23, 2026, citing evidence of active exploitation, and gave Federal Civilian Executive Branch agencies until December 26, 2026 to apply the fixes. Two of the four are previously unknown flaws in Quantum's CatDV Server, the media-asset management server used by video and media teams, that attackers exploited as zero-days to create administrator accounts and write files to the server.
+
+## The CatDV attack
+
+Quantum says it identified the two vulnerabilities as previously unknown during a confirmed security incident involving a customer running CatDV Server 10.8.0. In the observed attack, unknown threat actors weaponized the flaws to create unauthorized administrator user accounts and then abuse them to obtain authenticated access to the application. Once authenticated, the attackers exploited CatDV's reporting functionality, enabling them to write files to the underlying server, according to Quantum's security bulletin. There is currently no confirmed evidence of data deletion or corruption, the bulletin says, and Quantum observed exploitation against a single customer environment.
+
+The two flaws are CVE-2026-156441, a missing-authentication flaw rated 9.1 on the CVSS v3 scale that lets a remote unauthenticated attacker create a user account, including an administrator account, and use it to obtain authenticated access, and CVE-2026-156442, an SQL injection flaw rated 7.7 that lets a highly privileged authenticated user affect the application's confidentiality and integrity over the network. Successful exploitation could allow an attacker to execute unauthorized commands on the server, access sensitive system information, obtain credentials and authentication information available to the compromised server, and modify server configuration or data, per the bulletin.
+
+Quantum addressed the flaws in CatDV Server 10.8.1, released December 4, 2026, and is urging customers to take the server offline until the patch can be applied, particularly for installations accessible from the public internet. Beyond upgrading, the bulletin recommends running the CatDV background service as a non-system user, reviewing user accounts and administrative privileges, restricting direct internet access to the server, reviewing server logs for suspicious activity, and inspecting the server for unexpected executable files.
+
+## The Movable Type additions
+
+The other two catalog additions affect Six Apart's Movable Type blogging platform: CVE-2026-125615, an operating-system command injection flaw in the installation wizard (mt-wizard.cgi) rated 9.3 on the CVSS v4 scale that lets an unauthenticated remote attacker execute arbitrary commands with a specially crafted request, and CVE-2026-144980, an observable-discrepancy flaw in the Data API rated 8.7 that lets a remote unauthenticated attacker obtain sensitive information through list endpoints.
+
+Japan's Vulnerability Notes (JVN) has revealed in a pair of advisories that attacks exploiting the Movable Type flaws have been detected in the wild, though the exact specifics of the attacks are unknown, according to The Hacker News. Six Apart patched CVE-2026-125615 in Movable Type 9.3.2, 9.0.12 and 8.8.8 (announced December 1, 2026), and patched CVE-2026-144980 along with three related flaws in versions 9.3.3, 9.0.13 and 8.8.9 (announced December 22, 2026).
+
+As temporary mitigations, Six Apart recommends deleting mt-wizard.cgi from the server, since it is only required during initial installation, and disabling the Data API (mt-data-api.cgi) if it is not in use, by removing its execution permissions or deleting the file, plus limiting access to the admin panel and Data API to trusted IP addresses only. PowerCMS, a CMS built on Movable Type, has confirmed it is impacted by both vulnerabilities; it has applied countermeasures for CVE-2026-125615 on PowerCMS Cloud and plans to temporarily suspend the Data API across all PowerCMS Cloud environments in light of the confirmed attacks on CVE-2026-144980, which will make Data API features and external integrations unavailable during the downtime.
+
+## What CISA requires
+
+Under Binding Operational Directive 26-04, CISA's risk-based patching directive for federal agencies, KEV-listed vulnerabilities on publicly exposed assets that grant total control post-exploitation get priority remediation; the four additions carry a December 26, 2026 due date in the catalog, and three of the four (both CatDV flaws and the Movable Type command injection) also carry CISA's forensics-triage requirement, which sets expectations for checking whether a system was compromised before the patch was applied. CISA encourages all organizations, not just federal agencies, to prioritize the same remediation.
+
+## Caveats
+
+The CISA alert (December 23, 2026), the KEV catalog entries (added December 23, 2026, due December 26, 2026, including the forensics-triage flags) and Quantum's security bulletin were fetched and verified in full by this newsroom. The JVN advisories, the Six Apart patch announcements and the PowerCMS statements are as reported by The Hacker News on December 24, 2026, which links each of them; this newsroom did not fetch those pages directly. The nature of the in-the-wild Movable Type attacks is unknown per JVN, and the CatDV exploitation Quantum describes was observed against a single customer environment; neither fact should be read as a claim about the broader scale of either campaign. The article's publication date uses The Hacker News post time (December 24, 2026, 11:18 India time, 12:48 Bangkok time) per the date rule. This article's cover is the source article's own hero image, resized and converted to WebP, per the 2026-12-20 source-images-only cover policy.
+
+## Sources
+
+- [CISA Alert: "CISA Adds Four Known Exploited Vulnerabilities to Catalog" (December 23, 2026)](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog): the primary-source CISA alert announcing the four KEV additions, verified in full
+- [CISA Known Exploited Vulnerabilities catalog, KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json): the catalog entries for CVE-2026-156441, CVE-2026-156442, CVE-2026-125615 and CVE-2026-144980 (added 2026-12-23, due 2026-12-26, with required actions and forensics-triage flags), verified in full
+- [Quantum: "Zero-day CatDV Vulnerability Allowing Unauthorized Administrator Account Creation" security bulletin](https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability): the primary-source vendor bulletin describing the confirmed incident, the attack sequence, the affected version (CatDV Server 10.8.0), the fix (10.8.1, released December 4, 2026) and the recommended security measures, verified in full
+- [Six Apart: Movable Type 9.3.2 release news (December 1, 2026)](https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html): the patch announcement for CVE-2026-125615, as linked by The Hacker News and the KEV entry
+- [Six Apart: Movable Type 9.3.3 release news (December 22, 2026)](https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html): the patch announcement for CVE-2026-144980 and three related flaws, as linked by The Hacker News and the KEV entry
+- [The Hacker News: "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files" (December 24, 2026)](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html): the carrier report by Ravie Lakshmanan, which links the JVN advisories, the Six Apart announcements and the PowerCMS statements
+
+---
+
+## About this article
+
+This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
+
+Published: December 24, 2026 · Last updated: December 24, 2026
+
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).

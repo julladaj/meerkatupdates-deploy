@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1Password on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/1password/</link><description>Recent content in 1Password on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 02:54:51 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/1password/index.xml" rel="self" type="application/rss+xml"/><item><title>Terra researchers show 1Password's autofill menu leaked names, emails and card digits to any website, and email addresses still leak on default settings</title><link>https://meerkatupdates.com/en/posts/1password-autofill-side-channel-leak/</link><pubDate>Sat, 19 Dec 2026 02:54:51 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/1password-autofill-side-channel-leak/</guid><description>The attack works one character at a time: a malicious page writes a guess into its own form field and checks whether the autofill menu is still rendered, because the menu shrinks as entries that do not match drop out; each try takes a single rendering frame, and Terra says it extracted the first and last four digits of three cards in about 15 seconds and a full email address in under 30. Yomtov reported the issue through 1Password&amp;rsquo;s HackerOne bug bounty in October 2026; 1Password confirmed the inference path, kept field matching for names and emails with what it called accepted residual exposure, then removed name matching and added an optional setting in 8.12.50.20. BleepingComputer tested Terra&amp;rsquo;s demo page in Chrome and Edge and could not reproduce the leak, while observing the demo report that 1Password had stopped responding before activity resumed.</description></item><item><title>1Password says a fake job interview, not a vault break-in, led to the theft of some customer account records in its November incident</title><link>https://meerkatupdates.com/en/posts/1password-fake-job-interview-breach/</link><pubDate>Fri, 18 Dec 2026 13:04:58 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/1password-fake-job-interview-breach/</guid><description>The root-cause report says the attacker moved from a developer&amp;rsquo;s personal computer to a corporate Linux device, tagged unreviewed code as a release, and reached production in 24 minutes; it lists the fixes and notes a separate class action and an unrelated browser-extension flaw.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1Password on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/1password/</link>
+		<description>Recent content in 1Password on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 02:54:51 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/1password/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Terra researchers show 1Password&#39;s autofill menu leaked names, emails and card digits to any website, and email addresses still leak on default settings</title>
+				<link>https://meerkatupdates.com/en/posts/1password-autofill-side-channel-leak/</link>
+				<pubDate>Sat, 19 Dec 2026 02:54:51 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/1password-autofill-side-channel-leak/</guid>
+				<description>The attack works one character at a time: a malicious page writes a guess into its own form field and checks whether the autofill menu is still rendered, because the menu shrinks as entries that do not match drop out; each try takes a single rendering frame, and Terra says it extracted the first and last four digits of three cards in about 15 seconds and a full email address in under 30. Yomtov reported the issue through 1Password&amp;rsquo;s HackerOne bug bounty in October 2026; 1Password confirmed the inference path, kept field matching for names and emails with what it called accepted residual exposure, then removed name matching and added an optional setting in 8.12.50.20. BleepingComputer tested Terra&amp;rsquo;s demo page in Chrome and Edge and could not reproduce the leak, while observing the demo report that 1Password had stopped responding before activity resumed.</description>
+			</item>
+			<item>
+				<title>1Password says a fake job interview, not a vault break-in, led to the theft of some customer account records in its November incident</title>
+				<link>https://meerkatupdates.com/en/posts/1password-fake-job-interview-breach/</link>
+				<pubDate>Fri, 18 Dec 2026 13:04:58 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/1password-fake-job-interview-breach/</guid>
+				<description>The root-cause report says the attacker moved from a developer&amp;rsquo;s personal computer to a corporate Linux device, tagged unreviewed code as a release, and reached production in 24 minutes; it lists the fixes and notes a separate class action and an unrelated browser-extension flaw.</description>
+			</item>
+	</channel>
+</rss>

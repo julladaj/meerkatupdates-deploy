@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ASML on เมียร์แคท อัพเดต</title><link>https://meerkatupdates.com/tags/asml/</link><description>Recent content in ASML on เมียร์แคท อัพเดต</description><generator>Hugo</generator><language>th</language><lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/tags/asml/index.xml" rel="self" type="application/rss+xml"/><item><title>Mistral เปิดตัว Mistral Discovery ทีมวิจัยทางวิทยาศาสตร์สไตล์ Bell Labs ที่กำลังพัฒนา AI แนวหน้าแบบเปิด</title><link>https://meerkatupdates.com/posts/mistral-discovery-science-research-team/</link><pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate><guid>https://meerkatupdates.com/posts/mistral-discovery-science-research-team/</guid><description>Mistral Discovery รวมเหลือนักวิทยาศาสตร์เฉพาะทาง นักวิจัย AI และวิศวกรเข้าด้วยกันเพื่อดำเนินการวิจัยพื้นฐานและกำหนดทิศทางของโมเดลเปิดรุ่นต่อไป ทีมนี้ทำงานมาเพียงไม่กี่เดือน โดย Mistral ระบุว่าโมเดล Mistral 5 ของตนนั้นนำหน้า Claude Fable 5.1 ในด้าน benchmarks แบบ open-weight ฝั่งฟิสิกส์และคณิตศาสตร์ ทั้งบน CritPt และ RiemannBench และทางทีมกำลังสร้างโมเดลฟิสิกส์ของ CERN ที่เทรนจากข้อมูลการชนจำลองใน LHC จำนวนหลายพันล้านครั้ง</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>ASML on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/asml/</link>
+		<description>Recent content in ASML on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/asml/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mistral เปิดตัว Mistral Discovery ทีมวิจัยทางวิทยาศาสตร์สไตล์ Bell Labs ที่กำลังพัฒนา AI แนวหน้าแบบเปิด</title>
+				<link>https://meerkatupdates.com/posts/mistral-discovery-science-research-team/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/mistral-discovery-science-research-team/</guid>
+				<description>Mistral Discovery รวมเหลือนักวิทยาศาสตร์เฉพาะทาง นักวิจัย AI และวิศวกรเข้าด้วยกันเพื่อดำเนินการวิจัยพื้นฐานและกำหนดทิศทางของโมเดลเปิดรุ่นต่อไป ทีมนี้ทำงานมาเพียงไม่กี่เดือน โดย Mistral ระบุว่าโมเดล Mistral 5 ของตนนั้นนำหน้า Claude Fable 5.1 ในด้าน benchmarks แบบ open-weight ฝั่งฟิสิกส์และคณิตศาสตร์ ทั้งบน CritPt และ RiemannBench และทางทีมกำลังสร้างโมเดลฟิสิกส์ของ CERN ที่เทรนจากข้อมูลการชนจำลองใน LHC จำนวนหลายพันล้านครั้ง</description>
+			</item>
+	</channel>
+</rss>

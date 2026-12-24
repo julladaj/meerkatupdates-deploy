@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Trusted Execution Environment on Meerkat Updates</title><link>https://meerkatupdates.com/en/tags/trusted-execution-environment/</link><description>Recent content in Trusted Execution Environment on Meerkat Updates</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0700</lastBuildDate><atom:link href="https://meerkatupdates.com/en/tags/trusted-execution-environment/index.xml" rel="self" type="application/rss+xml"/><item><title>OpenRouter has launched Verified ZDR, a new zero-data-retention tier that routes AI requests only to providers passing independent quarterly audits or a stringent vendor security assessment, across 127 models on the first day and free on every plan, as part of a wider push to canary-test and audit the inference supply chain and offer hardware-enclave TEE endpoints</title><link>https://meerkatupdates.com/en/posts/openrouter-verified-zdr-zero-data-retention/</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0700</pubDate><guid>https://meerkatupdates.com/en/posts/openrouter-verified-zdr-zero-data-retention/</guid><description>The AI model router OpenRouter has introduced Verified ZDR, a higher zero-data-retention bar that sends requests only to providers passing a quarterly independent audit, with Modal first, or a stringent vendor security assessment, with Google Vertex, Amazon Bedrock and OpenAI. The launch, part of OpenRouter&amp;rsquo;s December 21 inference-security push, also brings canary probes and fingerprinting across 1,436 endpoints, four provider tiers effective December 24, and TEE endpoints for 16 models, all free on every plan.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Trusted Execution Environment on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/trusted-execution-environment/</link>
+		<description>Recent content in Trusted Execution Environment on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/trusted-execution-environment/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenRouter has launched Verified ZDR, a new zero-data-retention tier that routes AI requests only to providers passing independent quarterly audits or a stringent vendor security assessment, across 127 models on the first day and free on every plan, as part of a wider push to canary-test and audit the inference supply chain and offer hardware-enclave TEE endpoints</title>
+				<link>https://meerkatupdates.com/en/posts/openrouter-verified-zdr-zero-data-retention/</link>
+				<pubDate>Mon, 21 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/openrouter-verified-zdr-zero-data-retention/</guid>
+				<description>The AI model router OpenRouter has introduced Verified ZDR, a higher zero-data-retention bar that sends requests only to providers passing a quarterly independent audit, with Modal first, or a stringent vendor security assessment, with Google Vertex, Amazon Bedrock and OpenAI. The launch, part of OpenRouter&amp;rsquo;s December 21 inference-security push, also brings canary probes and fingerprinting across 1,436 endpoints, four provider tiers effective December 24, and TEE endpoints for 16 models, all free on every plan.</description>
+			</item>
+	</channel>
+</rss>
