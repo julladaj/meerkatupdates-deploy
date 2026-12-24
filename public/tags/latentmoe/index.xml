@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>LatentMoE on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/latentmoe/</link>
+		<description>Recent content in LatentMoE on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/latentmoe/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก</title>
+				<link>https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/</link>
+				<pubDate>Thu, 24 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/</guid>
+				<description>ทีม Hunyuan ของ Tencent เผยแพร่ open weights ของ Hy4.1 Flash เมื่อวันที่ 24 ธันวาคม 2026 บน Hugging Face, ModelScope และ AtomGit พร้อมเวอร์ชันย่อยที่ quantize เป็น INT4 และ serving recipes ตั้งแต่วันแรกจาก vLLM และ SGLang การเผยแพร่ครั้งนี้ตามหลังการเปิดให้ทดลองใช้แบบ public beta เฉพาะรายชื่อ (whitelist) ที่เปิดผ่าน WorkBuddy desktop agent ของ Tencent ในช่วงวันที่ 21-22 ธันวาคม โมเดลนี้เป็นการออกแบบแบบ multimodal mixture-of-experts ที่มีพารามิเตอร์รวม 220 พันล้านตัว ซึ่งรวมถึงพารามิเตอร์ embedding แบบ n-gram ของ Engram จำนวน 63.5 พันล้านตัว และเปิดใช้งานพารามิเตอร์ 12 พันล้านตัวต่อ token โดยไฟล์ configuration ที่ดึงมาและอ่านในรอบนี้ยืนยันว่ามีโครงร่าง (backbone) 42 ชั้น ประกอบด้วยชั้น dense feed-forward 1 ชั้น และชั้น MoE 41 ชั้น มี routed experts 512 ตัว บวกกับ shared expert 1 ตัว โดยเปิดใช้งาน routed experts 16 ตัวต่อ token มีขีดจำกัด position-embedding ที่ 1,048,576 token (context 1M) มีชุดชั้น sliding-window attention ขนาด 512 token และมีโมดูล Engram n-gram embedding บนชั้น backbone สี่ชั้น drafter DFly2.1 ในตัวขนาด 5 ชั้น จำนวน 0.85 พันล้านพารามิเตอร์ ใช้ซ้ำ KV cache และการเลือกแบบ sparse-attention ของโมเดลเป้าหมายสำหรับการทำ speculative decoding ด้วยต้นทุนคงที่ และหน้า recipe ของโปรเจกต์ vLLM เองที่ดึงมาในรอบนี้ยืนยันว่ามี serving image เฉพาะทางที่ผ่านการตรวจสอบแล้วบนโหนด 8x H200 และ 4x GB200 โดยตาราง Engram ขนาด 127 GB ถูกเก็บไว้ใน host memory&#xA;Tencent วางตำแหน่ง Hy4.1 Flash เป็นโมเดล Hy ที่คุ้มค่าต้นทุนที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และระบุว่าโมเดลนี้เก่งขึ้นอย่างชัดเจนในการแก้ไขสไลด์ เอกสาร และตารางคำนวณ เนื่องจาก Tencent นำ WorkBuddy Harness เข้ามาไว้ในวงจร reinforcement learning บน benchmark computer-use OSWorld 2.1 โมเดลได้คะแนน 74.9% เพิ่มขึ้น 6.8 จุดจาก Hy4 Flash ตามที่ระบุใน model card ส่วนตาราง few-shot ของ base model ใน model card เองก็แสดงว่า Hy4.1 Flash Base ได้คะแนนต่ำกว่า Hy4 Base ในส่วนใหญ่ของแถวที่เกี่ยวกับความรู้และการให้เหตุผล และ model card เตือนด้วยว่าข้อมูล instruction สังเคราะห์ในช่วง mid-training อาจทำให้คะแนน few-shot เหล่านั้นบิดเพี้ยนได้&#xA;Tencent Hy License เวอร์ชัน 1.0 ซึ่งดัดแปลงมาจาก Apache 2.0 ให้สิทธิ์การใช้งานและการดัดแปลงตามปกติ แต่กำหนดให้ธุรกิจแบบ Model-as-a-Service ที่มีรายได้รวมทั่วโลกเกิน 50 ล้านดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์มีผู้ใช้ใช้งานต่อเดือนเกิน 100 ล้านคน ต้องขอ license เป็นลายลักษณ์อักษรแยกต่างหาก ส่วนการใช้งานภายในองค์กรได้รับการยกเว้น การรายงานข่าวรองจากประกาศของ Tencent ระบุว่าราคา API อยู่ที่ 0.5 RMB ต่อ input tokens หนึ่งล้าน token และ 2 RMB ต่อ output tokens หนึ่งล้าน token โดยให้บริการผ่าน Tencent Cloud TokenHub และ OpenRouter</description>
+			</item>
+	</channel>
+</rss>

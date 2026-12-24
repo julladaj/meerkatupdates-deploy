@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users · Meerkat Updates</title><meta name="description" content="Tencent&#39;s Hunyuan team published the open weights of Hy4.1 Flash on Hugging Face, ModelScope and AtomGit on December 24, 2026, with an INT4-quantized sibling and day-zero serving images from vLLM and SGLang, roughly two days after a whitelist public beta ran through Tencent&#39;s WorkBuddy desktop agent. Hy4.1 Flash is a multimodal mixture-of-experts model with 220 billion total parameters, of which 63.5 billion are n-gram Engram embedding tables, activating 12 billion parameters per token (11.3 billion for text, 0.43 billion for vision) across a 42-layer backbone of one dense and 41 MoE layers, a 1M-token context window, hybrid sparse and sliding-window attention, and a built-in 5-layer DFly2.1 drafter for speculative decoding; the BF16 weights ship as 132 safetensors shards totaling 440.53 GB. Tencent calls it the most cost-effective Hy model to date, priced the same as Hy4 Flash, and reports a 74.9% task success rate on the OSWorld 2.1 computer-use benchmark, 6.8 points above Hy4 Flash. The custom Tencent Hy License, derived from Apache 2.0, keeps standard permissions but requires a separate written license from any Model-as-a-Service business whose aggregate worldwide gross revenue exceeds 50 million US dollars over any consecutive 12 months, or whose product exceeds 100 million monthly active users.">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users">
+<meta property="og:description" content="Tencent&#39;s Hunyuan team published the open weights of Hy4.1 Flash on Hugging Face, ModelScope and AtomGit on December 24, 2026, with an INT4-quantized sibling and day-zero serving images from vLLM and SGLang, roughly two days after a whitelist public beta ran through Tencent&#39;s WorkBuddy desktop agent. Hy4.1 Flash is a multimodal mixture-of-experts model with 220 billion total parameters, of which 63.5 billion are n-gram Engram embedding tables, activating 12 billion parameters per token (11.3 billion for text, 0.43 billion for vision) across a 42-layer backbone of one dense and 41 MoE layers, a 1M-token context window, hybrid sparse and sliding-window attention, and a built-in 5-layer DFly2.1 drafter for speculative decoding; the BF16 weights ship as 132 safetensors shards totaling 440.53 GB. Tencent calls it the most cost-effective Hy model to date, priced the same as Hy4 Flash, and reports a 74.9% task success rate on the OSWorld 2.1 computer-use benchmark, 6.8 points above Hy4 Flash. The custom Tencent Hy License, derived from Apache 2.0, keeps standard permissions but requires a separate written license from any Model-as-a-Service business whose aggregate worldwide gross revenue exceeds 50 million US dollars over any consecutive 12 months, or whose product exceeds 100 million monthly active users.">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/">
+<meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/tencent-hy4-1-flash-open-weights-480_hu_83ae828d9a258bb1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users">
+<meta name="twitter:description" content="Tencent&#39;s Hunyuan team published the open weights of Hy4.1 Flash on Hugging Face, ModelScope and AtomGit on December 24, 2026, with an INT4-quantized sibling and day-zero serving images from vLLM and SGLang, roughly two days after a whitelist public beta ran through Tencent&#39;s WorkBuddy desktop agent. Hy4.1 Flash is a multimodal mixture-of-experts model with 220 billion total parameters, of which 63.5 billion are n-gram Engram embedding tables, activating 12 billion parameters per token (11.3 billion for text, 0.43 billion for vision) across a 42-layer backbone of one dense and 41 MoE layers, a 1M-token context window, hybrid sparse and sliding-window attention, and a built-in 5-layer DFly2.1 drafter for speculative decoding; the BF16 weights ship as 132 safetensors shards totaling 440.53 GB. Tencent calls it the most cost-effective Hy model to date, priced the same as Hy4 Flash, and reports a 74.9% task success rate on the OSWorld 2.1 computer-use benchmark, 6.8 points above Hy4 Flash. The custom Tencent Hy License, derived from Apache 2.0, keeps standard permissions but requires a separate written license from any Model-as-a-Service business whose aggregate worldwide gross revenue exceeds 50 million US dollars over any consecutive 12 months, or whose product exceeds 100 million monthly active users.">
+<meta property="article:published_time" content="2026-12-24T07:00:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-24T07:00:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="Tencent">
+<meta property="article:tag" content="Hunyuan">
+<meta property="article:tag" content="Hy4.1 Flash">
+<meta property="article:tag" content="Hy4">
+<meta property="article:tag" content="Open Weights">
+<meta property="article:tag" content="Hugging Face">
+<meta property="article:tag" content="MoE">
+<meta property="article:tag" content="Mixture-of-Experts">
+<meta property="article:tag" content="Multimodal">
+<meta property="article:tag" content="1M Context">
+<meta property="article:tag" content="LatentMoE">
+<meta property="article:tag" content="Engram">
+<meta property="article:tag" content="Speculative Decoding">
+<meta property="article:tag" content="DFly2.1">
+<meta property="article:tag" content="VLLM">
+<meta property="article:tag" content="SGLang">
+<meta property="article:tag" content="Tencent Hy License">
+<meta property="article:tag" content="China AI">
+<meta property="article:tag" content="Model Release">
+<meta property="article:tag" content="Computer Use">
+<meta property="article:tag" content="WorkBuddy">
+<meta property="article:tag" content="OSWorld"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-24T07:00:00+07:00","datePublished":"2026-12-24T07:00:00+07:00","description":"Tencent's Hunyuan team published the open weights of Hy4.1 Flash on Hugging Face, ModelScope and AtomGit on December 24, 2026, with an INT4-quantized sibling and day-zero serving images from vLLM and SGLang, roughly two days after a whitelist public beta ran through Tencent's WorkBuddy desktop agent. Hy4.1 Flash is a multimodal mixture-of-experts model with 220 billion total parameters, of which 63.5 billion are n-gram Engram embedding tables, activating 12 billion parameters per token (11.3 billion for text, 0.43 billion for vision) across a 42-layer backbone of one dense and 41 MoE layers, a 1M-token context window, hybrid sparse and sliding-window attention, and a built-in 5-layer DFly2.1 drafter for speculative decoding; the BF16 weights ship as 132 safetensors shards totaling 440.53 GB. Tencent calls it the most cost-effective Hy model to date, priced the same as Hy4 Flash, and reports a 74.9% task success rate on the OSWorld 2.1 computer-use benchmark, 6.8 points above Hy4 Flash. The custom Tencent Hy License, derived from Apache 2.0, keeps standard permissions but requires a separate written license from any Model-as-a-Service business whose aggregate worldwide gross revenue exceeds 50 million US dollars over any consecutive 12 months, or whose product exceeds 100 million monthly active users.","headline":"Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users","image":["https://meerkatupdates.com/images/tencent-hy4-1-flash-open-weights-480_hu_83ae828d9a258bb1.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/tencent-hy4-1-flash-open-weights/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/en/categories/ai/">AI</a><time datetime="2026-12-24">Dec 24, 2026</time><span data-part="read-time">9 min read</span></p>
+    <h1>Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users</h1>
+    <p class="lede">Tencent&#39;s Hunyuan team published the open weights of Hy4.1 Flash on Hugging Face, ModelScope and AtomGit on December 24, 2026, with an INT4-quantized sibling and day-zero serving images from vLLM and SGLang, roughly two days after a whitelist public beta ran through Tencent&#39;s WorkBuddy desktop agent. Hy4.1 Flash is a multimodal mixture-of-experts model with 220 billion total parameters, of which 63.5 billion are n-gram Engram embedding tables, activating 12 billion parameters per token (11.3 billion for text, 0.43 billion for vision) across a 42-layer backbone of one dense and 41 MoE layers, a 1M-token context window, hybrid sparse and sliding-window attention, and a built-in 5-layer DFly2.1 drafter for speculative decoding; the BF16 weights ship as 132 safetensors shards totaling 440.53 GB. Tencent calls it the most cost-effective Hy model to date, priced the same as Hy4 Flash, and reports a 74.9% task success rate on the OSWorld 2.1 computer-use benchmark, 6.8 points above Hy4 Flash. The custom Tencent Hy License, derived from Apache 2.0, keeps standard permissions but requires a separate written license from any Model-as-a-Service business whose aggregate worldwide gross revenue exceeds 50 million US dollars over any consecutive 12 months, or whose product exceeds 100 million monthly active users.</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/tencent-hy4-1-flash-open-weights-480_hu_30eb858ef0d6450e.webp"
+  srcset="/images/tencent-hy4-1-flash-open-weights-480_hu_30eb858ef0d6450e.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="Tencent has released the open weights for Hy4.1 Flash, a 220-billion-parameter multimodal mixture-of-experts model that activates 12 billion parameters per token over a 1M-token context and carries a built-in speculative-decoding drafter, under a Tencent Hy License that requires separate authorization from Model-as-a-Service businesses above 50 million dollars in revenue or 100 million monthly active users"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">News illustration: News illustration from Tencent: chart from the Hy4.1 Flash model card (Internal WorkIndex 2.0 score versus cost per task, source file assets/performance-cost-workindex-en.png).</span><span class="ic-line" data-part="ic-credit">Image credit: Original image: Tencent Hy Team (model card asset); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with Tencent</span><span class="ic-line" data-part="ic-terms">Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">Cover made by: Resized and cropped from the model card&#39;s original chart image; image content unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://huggingface.co/tencent/Hy4.1-flash" rel="noopener">Image source</a> · <a data-part="ic-terms-link" href="/en/usage-terms/">Usage terms</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>Tencent&rsquo;s Hunyuan team published the open weights of Hy4.1 Flash on December 24, 2026, on Hugging Face, ModelScope and AtomGit, together with an INT4-quantized sibling model and day-zero serving support from vLLM and SGLang. The release comes about two days after Tencent opened a whitelist public beta of the model through WorkBuddy, its desktop AI agent, according to TechNode and other outlets that covered the beta applications. The weights themselves were verified this run against the repository&rsquo;s file listing: 132 safetensors shards totaling 440.53 GB in bfloat16.</p>
+<h2 id="the-architecture-in-the-configuration-file">The architecture in the configuration file</h2>
+<p>Hy4.1 Flash is a multimodal mixture-of-experts model. The model card&rsquo;s specification table puts the total at 220 billion parameters: 155.5 billion in the language backbone excluding the embedding tables, vision encoder and drafter, plus 63.5 billion Engram n-gram embedding parameters, 0.43 billion for the vision encoder and 0.85 billion for the drafter. Per token it activates 12 billion parameters: 11.3 billion for text and 0.43 billion for vision. The model accepts text and image inputs and generates text, over a context window of up to 1M tokens; the configuration file fetched this run confirms a maximum position embedding of 1,048,576.</p>
+<p>The backbone has 42 layers: one dense feed-forward layer followed by 41 mixture-of-experts layers, per the card and confirmed by the configuration&rsquo;s first_k_dense_replace setting. Each MoE layer routes each token to 16 of 512 routed experts plus one shared expert, with the experts operating in a 1,536-dimensional latent space (LatentMoE), and residual information flows through identity Hyper-Connections with four residual streams.</p>
+<p>Attention is hybrid. Sparse attention, which selects up to 2,048 tokens per group, and 512-token sliding-window attention alternate in a 1:3 pattern across the backbone: 12 sparse layers and 30 sliding-window layers, per the card&rsquo;s table. Both use Multi-head Latent Attention, and the model applies interleaved MRoPE for multimodal position encoding.</p>
+<p>The distinctive component is Engram. The backbone is augmented with learned bigram and trigram representations retrieved through multi-head hash lookups: 8 hash heads per n-gram order over a 10.3-million-entry vocabulary per head, with 768-dimensional embeddings per order, according to the card&rsquo;s specification table. The configuration file confirms the Engram modules on four of the 42 backbone layers. Tencent describes these tables as carrying 63.4 billion parameters in the embedding-table row of the same specification.</p>
+<p>A vision encoder adapted from SigLIP2-So400m-Patch16-Res512, 27 layers with 16x16 patches, connects to the backbone through an MLP projector.</p>
+<h2 id="dfly21-and-how-to-run-it">DFly2.1, and how to run it</h2>
+<p>Serving the model is where Tencent&rsquo;s design pays off. Hy4.1 Flash ships with a built-in speculative-decoding drafter, DFly2.1: a 5-layer, 0.85-billion-parameter draft model trained with Tencent&rsquo;s AngelSpec toolkit that reuses the target model&rsquo;s KV cache and the sparse-attention indexer&rsquo;s selection of up to 2,048 positions, so each draft token attends to at most about 2,000 keys regardless of context length and the drafter keeps no separate KV cache, per the model card.</p>
+<p>The vLLM project&rsquo;s own recipe page for the model, fetched in full this run, confirms day-zero support: a dedicated serving image, vllm/vllm-openai:hy41-flash, validated on one 8x H200 node and one 4x GB200 tray, with the recipe noting that the 127 GB of Engram tables are kept in host RAM by default. The recipe serves 131,072 tokens of context, the longest it tested, against the checkpoint&rsquo;s 1,048,576-token capability. SGLang ships a matching prebuilt image, and the model card says support will be merged into the Transformers main branch soon; until then it points to an open pull request. The INT4 variant uses INT4 experts with FP8 attention projections, and third-party GGUF quantizations appeared on Hugging Face within hours of the release.</p>
+<h2 id="what-tencent-claims-and-what-the-base-table-shows">What Tencent claims, and what the base table shows</h2>
+<p>Tencent calls Hy4.1 Flash the most cost-effective Hy model to date and says it is priced the same as Hy4 Flash. The company attributes the office-task gains to bringing the WorkBuddy Harness into the reinforcement-learning loop: the model is, per the card, significantly stronger at editing slides, working with documents and handling spreadsheets than Hy4 Flash, and better than the flagship Hy4 at turning a single prompt into a working frontend, including SVGs, 2D animations and visual design. For computer use, now available in WorkBuddy, the card reports a 74.9% task success rate on the OSWorld 2.1 benchmark, 6.8 points above Hy4 Flash, while noting that multi-app coordination and specialized professional workflows remain areas of improvement.</p>
+<p>The card&rsquo;s own few-shot base-model table is candid about the trade-off: Hy4.1 Flash Base scores below Hy4 Base on most knowledge and reasoning rows (88.7 versus 91.6 on MMLU, 71.1 versus 73.9 on MMLU-Pro), which is expected for a model activating a fraction of its parameters per token; the gains are in post-training, not the base. The card also carries its own disclaimer that the base model saw a large amount of synthetic instruction data during mid-training, which can distort few-shot answer-format scores. Tencent says it is also shipping an update to the flagship Hy4 that reduces overthinking and improves token efficiency, with no price change.</p>
+<p>Secondary reporting of Tencent&rsquo;s announcement, not independently verified here, adds the commercial details: API pricing of 0.5 RMB per million input tokens and 2 RMB per million output tokens with a 0.02 RMB cached-hit rate, availability through Tencent Cloud TokenHub and OpenRouter, WorkBuddy access free until January 31, 2027, an internal WorkIndex evaluation pass rate of 95.24%, and a company-stated comparison in which the model costs about 83% less per task than DeepSeek&rsquo;s V4.1 Flash at similar overall performance. Leaderboard trackers reported by aggregator Neural Daily News place the model tenth among open models on Code Arena WebDev at a median cost of 0.04 US dollars per task; those leaderboard figures are third-party and labelled as such.</p>
+<h2 id="the-license-and-a-lower-commercial-trigger-than-the-chinese-norm">The license, and a lower commercial trigger than the Chinese norm</h2>
+<p>The weights ship under the Tencent Hy License, version 1.0, which the license file describes as derived from the Apache License 2.0 with modifications: additional commercial terms for large Model-as-a-Service businesses in Section 10. Standard permissions to use, modify and distribute remain, with the Apache-style warranty disclaimer.</p>
+<p>Section 10 is the distinctive part, and it was fetched and read in full this run. A business that operates a MaaS service, meaning giving third parties remote access to model inference or fine-tuning, must obtain a separate written license from Tencent before using the model or its derivatives if its aggregate worldwide gross revenue exceeds 50 million US dollars over any consecutive 12-month period, or if it provides a product or service with more than 100 million monthly active users in any calendar month. End-user products whose model capabilities are confined to specific features, and services that merely relay requests to independently operated model services, are excluded, as is purely internal use. Licensing requests go to a published Tencent email address.</p>
+<p>For comparison, this site&rsquo;s December 23 article on Z.ai&rsquo;s GLM-5.4 license, also fetched and read in full, set its Model-as-a-Service security-review threshold at 1 billion US dollars in aggregate revenue; Tencent&rsquo;s clause is a separate-license requirement at a 20-times-lower revenue trigger and adds a user-scale trigger. The two licenses show Chinese labs converging on commercial-use conditions for open weights while differing in mechanism and threshold.</p>
+<h2 id="caveats">Caveats</h2>
+<p>The release date (December 24, 2026) rests on the repository states: the Hugging Face repository&rsquo;s first content commit is timestamped 2026-12-24T04:05:16Z with a follow-up update the same day at 08:06:30Z, and the GitHub repository was pushed at 2026-12-24T08:06:13Z; both repositories were created on December 22, 2026 (Hugging Face 12:27 UTC, GitHub 07:17 UTC), consistent with the whitelist beta having opened around then. No single official announcement timestamp was fetchable by this newsroom, so the front-matter date uses the date-only convention for December 24 (07:00 Bangkok time, midnight UTC). The beta timeline (applications opening December 21 with a December 22 cutoff, access through WorkBuddy) is from TechNode, TokenPost and BlockBeats coverage of Tencent&rsquo;s announcement and is labelled secondary. The API pricing, WorkIndex pass rate, DeepSeek cost comparison, OpenCode task results and product-availability details are company-stated figures carried by secondary outlets (BlockBeats, OhMyI digests) and are labelled as such in the body. The Code Arena leaderboard figures come from aggregator coverage of third-party leaderboard posts and are labelled. The architecture numbers, the 1M-context and 512-expert configuration, the 74.9% OSWorld figure, the base-model benchmark table and its disclaimer, the DFly2.1 description and the license text including the 50-million-dollar and 100-million-user triggers were all verified against the Hugging Face repository (model card, configuration file, license file, file tree) and the vLLM recipe page fetched this run. The transformers support status is as stated by the model card (pending merge). This article&rsquo;s cover is the model card&rsquo;s own performance-versus-cost chart (assets/performance-cost-workindex-en.png), resized and cropped to the site layout, per the 2026-12-20 source-images-only cover policy.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face: tencent/Hy4.1-flash model repository</a>: the primary-source weight release, verified in full this run (model card specification table, configuration file, 132-shard 440.53 GB BF16 file tree, day-one serving links, DFly2.1 and license sections)</li>
+<li><a href="https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE">Hugging Face: tencent/Hy4.1-flash LICENSE file</a>: the Tencent Hy License version 1.0 text, fetched in full, including the Section 10 Model-as-a-Service terms at the 50-million-dollar and 100-million-user triggers</li>
+<li><a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">GitHub: Tencent-Hunyuan/Hy4.1-flash</a>: the company&rsquo;s repository (created December 22, 2026, pushed December 24, 2026), carrying the same model card and license</li>
+<li><a href="https://recipes.vllm.ai/tencent/Hy4.1-flash">vLLM recipes: tencent/Hy4.1-flash serving recipe</a>: the vLLM project&rsquo;s own recipe page, fetched in full this run (dedicated image, validated hardware, 127 GB host-RAM Engram tables, 131,072-token tested context)</li>
+<li><a href="https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/">TechNode: &ldquo;Tencent opens Hy4.1 Flash beta, claiming better performance at one-twelfth the cost of Hy4&rdquo;</a>: the December 22 beta report (secondary; WorkBuddy whitelist beta)</li>
+<li><a href="https://en.theblockbeats.news/flash/384548">BlockBeats: &ldquo;Tencent Hunyuan releases and open-sources Hy4.1 flash&rdquo;</a>: the December 24 release flash carrying the company-stated pricing, WorkIndex and cost-comparison figures (secondary; labelled in Caveats)</li>
+<li><a href="https://neuraldailynews.com/tencent-releases-open-weight-hy4-1-flash-220b-moe-model-vllm-support.html">Neural Daily News: &ldquo;Tencent releases open-weight Hy4.1 Flash 220B MoE model&rdquo;</a>: aggregator coverage carrying the third-party leaderboard figures (secondary; labelled in Caveats)</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 24, 2026 · Last updated: December 24, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/tencent/">Tencent</a>, <a href="/en/tags/hunyuan/">Hunyuan</a>, <a href="/en/tags/hy4.1-flash/">Hy4.1 Flash</a>, <a href="/en/tags/hy4/">Hy4</a>, <a href="/en/tags/open-weights/">Open Weights</a>, <a href="/en/tags/hugging-face/">Hugging Face</a>, <a href="/en/tags/moe/">MoE</a>, <a href="/en/tags/mixture-of-experts/">Mixture-of-Experts</a>, <a href="/en/tags/multimodal/">Multimodal</a>, <a href="/en/tags/1m-context/">1M Context</a>, <a href="/en/tags/latentmoe/">LatentMoE</a>, <a href="/en/tags/engram/">Engram</a>, <a href="/en/tags/speculative-decoding/">Speculative Decoding</a>, <a href="/en/tags/dfly2.1/">DFly2.1</a>, <a href="/en/tags/vllm/">VLLM</a>, <a href="/en/tags/sglang/">SGLang</a>, <a href="/en/tags/tencent-hy-license/">Tencent Hy License</a>, <a href="/en/tags/china-ai/">China AI</a>, <a href="/en/tags/model-release/">Model Release</a>, <a href="/en/tags/computer-use/">Computer Use</a>, <a href="/en/tags/workbuddy/">WorkBuddy</a>, <a href="/en/tags/osworld/">OSWorld</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/tencent-hy4-1-flash-open-weights/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-24">2026-12-24</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>

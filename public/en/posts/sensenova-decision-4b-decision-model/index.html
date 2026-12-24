@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24 · Meerkat Updates</title><meta name="description" content="SenseTime released SenseNova-Decision-4B on Hugging Face on December 23, 2026 under Apache 2.0: a 4-billion-parameter multimodal decision model, built on the Qwen3.5-4B base, that takes text, image and video inputs plus candidate answers and returns structured JSON instead of prose (the probability of each option, true/false statement probabilities, expected scores, object bounding boxes in images and start/end timestamps of events in videos), with a context window of up to 256,000 tokens. Quantized GGUF builds (Q8 at 4.502 GB and Q4_K_M at 2.763 GB, sharing a 0.672 GB vision projector) followed on December 24, and the model card reports a Decision Index score of 79.02 on its Vision Public set, first among 4B-scale models per the card, and 75.80 on Text Public.">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/sensenova-decision-4b-decision-model/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/sensenova-decision-4b-decision-model/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/sensenova-decision-4b-decision-model/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24">
+<meta property="og:description" content="SenseTime released SenseNova-Decision-4B on Hugging Face on December 23, 2026 under Apache 2.0: a 4-billion-parameter multimodal decision model, built on the Qwen3.5-4B base, that takes text, image and video inputs plus candidate answers and returns structured JSON instead of prose (the probability of each option, true/false statement probabilities, expected scores, object bounding boxes in images and start/end timestamps of events in videos), with a context window of up to 256,000 tokens. Quantized GGUF builds (Q8 at 4.502 GB and Q4_K_M at 2.763 GB, sharing a 0.672 GB vision projector) followed on December 24, and the model card reports a Decision Index score of 79.02 on its Vision Public set, first among 4B-scale models per the card, and 75.80 on Text Public.">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/sensenova-decision-4b-decision-model/">
+<meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/sensenova-decision-4b-decision-model-480_hu_b29a0d86453c3bdc.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24">
+<meta name="twitter:description" content="SenseTime released SenseNova-Decision-4B on Hugging Face on December 23, 2026 under Apache 2.0: a 4-billion-parameter multimodal decision model, built on the Qwen3.5-4B base, that takes text, image and video inputs plus candidate answers and returns structured JSON instead of prose (the probability of each option, true/false statement probabilities, expected scores, object bounding boxes in images and start/end timestamps of events in videos), with a context window of up to 256,000 tokens. Quantized GGUF builds (Q8 at 4.502 GB and Q4_K_M at 2.763 GB, sharing a 0.672 GB vision projector) followed on December 24, and the model card reports a Decision Index score of 79.02 on its Vision Public set, first among 4B-scale models per the card, and 75.80 on Text Public.">
+<meta property="article:published_time" content="2026-12-23T07:00:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-23T07:00:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="SenseTime">
+<meta property="article:tag" content="SenseNova">
+<meta property="article:tag" content="Decision Model">
+<meta property="article:tag" content="Structured Output">
+<meta property="article:tag" content="Image Grounding">
+<meta property="article:tag" content="Video Temporal Grounding">
+<meta property="article:tag" content="Open Weights">
+<meta property="article:tag" content="Apache 2.0">
+<meta property="article:tag" content="Qwen3.5-4B">
+<meta property="article:tag" content="Hugging Face">
+<meta property="article:tag" content="GGUF">
+<meta property="article:tag" content="Multimodal">
+<meta property="article:tag" content="256K Context">
+<meta property="article:tag" content="Model Release">
+<meta property="article:tag" content="China AI">
+<meta property="article:tag" content="Video Understanding"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-23T07:00:00+07:00","datePublished":"2026-12-23T07:00:00+07:00","description":"SenseTime released SenseNova-Decision-4B on Hugging Face on December 23, 2026 under Apache 2.0: a 4-billion-parameter multimodal decision model, built on the Qwen3.5-4B base, that takes text, image and video inputs plus candidate answers and returns structured JSON instead of prose (the probability of each option, true/false statement probabilities, expected scores, object bounding boxes in images and start/end timestamps of events in videos), with a context window of up to 256,000 tokens. Quantized GGUF builds (Q8 at 4.502 GB and Q4_K_M at 2.763 GB, sharing a 0.672 GB vision projector) followed on December 24, and the model card reports a Decision Index score of 79.02 on its Vision Public set, first among 4B-scale models per the card, and 75.80 on Text Public.","headline":"SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24","image":["https://meerkatupdates.com/images/sensenova-decision-4b-decision-model-480_hu_b29a0d86453c3bdc.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/sensenova-decision-4b-decision-model/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/sensenova-decision-4b-decision-model/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/en/categories/ai/">AI</a><time datetime="2026-12-23">Dec 23, 2026</time><span data-part="read-time">5 min read</span></p>
+    <h1>SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24</h1>
+    <p class="lede">SenseTime released SenseNova-Decision-4B on Hugging Face on December 23, 2026 under Apache 2.0: a 4-billion-parameter multimodal decision model, built on the Qwen3.5-4B base, that takes text, image and video inputs plus candidate answers and returns structured JSON instead of prose (the probability of each option, true/false statement probabilities, expected scores, object bounding boxes in images and start/end timestamps of events in videos), with a context window of up to 256,000 tokens. Quantized GGUF builds (Q8 at 4.502 GB and Q4_K_M at 2.763 GB, sharing a 0.672 GB vision projector) followed on December 24, and the model card reports a Decision Index score of 79.02 on its Vision Public set, first among 4B-scale models per the card, and 75.80 on Text Public.</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/sensenova-decision-4b-decision-model-480_hu_f8c05ff715cea08b.webp"
+  srcset="/images/sensenova-decision-4b-decision-model-480_hu_f8c05ff715cea08b.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">News illustration: News illustration from SenseTime: grounding demo from the SenseNova-Decision-4B model card (multi-object desk scene with bounding boxes, source file assets/showcase/desk.png).</span><span class="ic-line" data-part="ic-credit">Image credit: Original image: SenseTime (model card showcase asset); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with SenseTime</span><span class="ic-line" data-part="ic-terms">Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">Cover made by: Resized and cropped from the model card&#39;s original showcase image; image content unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://huggingface.co/sensenova/SenseNova-Decision-4B" rel="noopener">Image source</a> · <a data-part="ic-terms-link" href="/en/usage-terms/">Usage terms</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>SenseTime released SenseNova-Decision-4B on Hugging Face on December 23, 2026, under the Apache 2.0 license: a 4-billion-parameter multimodal model whose job is not to talk but to decide. The repository, built on the Qwen3.5-4B base model per its Hugging Face metadata, carries BF16 weights, Python inference code and a GitHub runtime, and supports Chinese and English. Quantized GGUF builds followed on December 24: a Q8 at 4.502 GB and a Q4_K_M at 2.763 GB, both loading a shared 0.672 GB F16 vision projector.</p>
+<h2 id="a-model-that-answers-in-json">A model that answers in JSON</h2>
+<p>SenseNova-Decision-4B is what its card calls a lightweight multimodal decision model unifying structured prediction, spatial grounding and temporal grounding. The input is a context, a question and a set of candidate answers, optionally accompanied by an image or one video; the output is JSON, not prose. Depending on the task the model returns the probability of each option, probabilities for true/false statements, expected scores, bounding boxes locating an object in an image, or the start and end times of an event in a video. The context window runs to 256,000 tokens.</p>
+<p>The card frames the intended use as pipeline work rather than conversation: classify intent, route requests to tools, select evidence, verify content. Given a natural-language description, the model locates an object in an image or an event in a video; the repository&rsquo;s task table shows the request type and output shape for each case. The Hugging Face repository tags the model with a text-classification pipeline, which fits the design: this is a component for agent and application pipelines, not a chat assistant.</p>
+<h2 id="benchmarks-and-what-the-demos-show">Benchmarks, and what the demos show</h2>
+<p>On SenseTime&rsquo;s own Decision Index benchmark the card reports 79.02 on the Vision Public set, which the card places first among 4B-scale models, and 75.80 on Text Public. Both figures are company-reported on a benchmark the company defines; no independent evaluation accompanied the release.</p>
+<p>The card&rsquo;s showcase images show the two grounding halves. In the desk demo, which this article uses as its cover, a staged tabletop scene carries six colored bounding boxes with Chinese labels: a dark-blue thermos, a white ceramic mug, an upright transparent water bottle, a bottle lying on its side, black scissors and a glass of iced coffee at the table&rsquo;s right edge, matching fine-grained Chinese referring expressions to the right objects. In the timeline demos, the model watches a long video and predicts the time range of a described event: for a news-anchor segment and for a hand-held product demonstration, the predicted ranges land close to the ground-truth annotations shown beside them, with temporal-alignment scores of 0.872 and 0.737 printed on the card&rsquo;s figures.</p>
+<h2 id="running-it">Running it</h2>
+<p>The main repository ships the BF16 safetensors weights with a safetensors inference entry point; the GitHub repository adds the GGUF runtime. The quantized builds are small enough for local use: 4.502 GB at Q8 and 2.763 GB at Q4_K_M, plus the 0.672 GB shared vision projector, which the card says must be passed to the command line even for text-only requests. Lower-precision versions were released on December 24, per the card&rsquo;s news list, the day after the base weights.</p>
+<h2 id="caveats">Caveats</h2>
+<p>The release date (December 23, 2026) is taken from the model card&rsquo;s own news list, which dates the release to 2026-12-23; the Hugging Face repository record was created on December 21, 2026 (12:38 UTC), two days earlier, presumably as a staging point before the public release, and was last modified December 24, 2026 (03:55 UTC) when the GGUF variants landed. No single announcement timestamp was fetchable by this newsroom, so the front-matter date uses the date-only convention for December 23 (07:00 Bangkok time, midnight UTC). The Decision Index scores, including the first-among-4B-scale-models placement, are SenseTime&rsquo;s own figures on its own benchmark and are labelled as company-reported; the temporal-alignment scores (0.872, 0.737) appear on the card&rsquo;s showcase figures. The base-model relationship (Qwen3.5-4B) comes from the repository&rsquo;s Hugging Face metadata tags. TechNode reported the release on December 24 (secondary). The model&rsquo;s license file was not re-read beyond the Apache 2.0 tag on the repository; the GGUF file sizes and the shared-projector requirement are from the card&rsquo;s tables. This article&rsquo;s cover is the model card&rsquo;s own desk-grounding showcase image (assets/showcase/desk.png), resized and cropped to the site layout, per the 2026-12-20 source-images-only cover policy.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://huggingface.co/sensenova/SenseNova-Decision-4B">Hugging Face: sensenova/SenseNova-Decision-4B model repository</a>: the primary-source weight release, verified in full this run (model card overview, task table, GGUF download table with file sizes, news list with the December 23 and December 24 dates, showcase assets)</li>
+<li><a href="https://github.com/OpenSenseNova/SenseNova-Decision">GitHub: OpenSenseNova/SenseNova-Decision</a>: the company&rsquo;s repository, linked from the model card for the inference entry point, runtime and Decision Index evaluation</li>
+<li><a href="https://technode.com/2026/12/24/sensetime-open-sources-4b-ai-model-for-real-time-decision-making/">TechNode: &ldquo;SenseTime open-sources 4B AI model for real-time decision-making&rdquo;</a>: the December 24 media report on the release (secondary)</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 23, 2026 · Last updated: December 23, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/sensetime/">SenseTime</a>, <a href="/en/tags/sensenova/">SenseNova</a>, <a href="/en/tags/decision-model/">Decision Model</a>, <a href="/en/tags/structured-output/">Structured Output</a>, <a href="/en/tags/image-grounding/">Image Grounding</a>, <a href="/en/tags/video-temporal-grounding/">Video Temporal Grounding</a>, <a href="/en/tags/open-weights/">Open Weights</a>, <a href="/en/tags/apache-2.0/">Apache 2.0</a>, <a href="/en/tags/qwen3.5-4b/">Qwen3.5-4B</a>, <a href="/en/tags/hugging-face/">Hugging Face</a>, <a href="/en/tags/gguf/">GGUF</a>, <a href="/en/tags/multimodal/">Multimodal</a>, <a href="/en/tags/256k-context/">256K Context</a>, <a href="/en/tags/model-release/">Model Release</a>, <a href="/en/tags/china-ai/">China AI</a>, <a href="/en/tags/video-understanding/">Video Understanding</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/sensenova-decision-4b-decision-model/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-23">2026-12-23</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>

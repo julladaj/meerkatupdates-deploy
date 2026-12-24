@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SenseNova on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/sensenova/</link>
+		<description>Recent content in SenseNova on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/sensenova/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SenseTime ได้เปิดตัว SenseNova-Decision-4B โมเดลการตัดสินใจแบบ multimodal ขนาด 4 พันล้านพารามิเตอร์ ที่ไม่ต้องเขียนอธิบายเป็นข้อความยาว แต่ตอบกลับด้วย JSON ที่มีโครงสร้าง (ความน่าจะเป็นของแต่ละตัวเลือก bounding box และ timestamp ของเหตุการณ์ใน video) ภายใต้สัญญาอนุญาต Apache 2.0 โดยจะมีไฟล์ GGUF แบบ quantized ตามมาในวันที่ 24 ธันวาคม</title>
+				<link>https://meerkatupdates.com/posts/sensenova-decision-4b-decision-model/</link>
+				<pubDate>Wed, 23 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/sensenova-decision-4b-decision-model/</guid>
+				<description>SenseTime ได้เปิดตัว SenseNova-Decision-4B โมเดลการตัดสินใจแบบมัลติโมดัลน้ำหนักเบาที่รวมการพยากรณ์แบบมีโครงสร้าง (structured prediction) การระบุตำแหน่งในมิติภาพ (spatial grounding) และการระบุตำแหน่งตามเวลา (temporal grounding) ไว้ในโมเดลเดียว บน Hugging Face เมื่อวันที่ 23 ธันวาคม 2026 ภายใต้ไลเซนส์ Apache 2.0 โดย repository นี้สร้างบนโมเดลฐาน Qwen3.5-4B และรองรับทั้งภาษาจีนและภาษาอังกฤษ โมเดลนี้ไม่ได้ใช้สร้างบทสนทนาแบบแชต: เมื่อได้รับบริบท คำถาม และตัวเลือกคำตอบ โดยมีอิมเมจหรือ video หนึ่งตัวเป็นตัวเลือกได้ มันจะส่งคืน JSON ที่มีค่าความน่าจะเป็นของตัวเลือก ความน่าจะเป็นของข้อความจริง/เท็จ คะแนนที่คาดหวัง bounding boxes ของวัตถุในอิมเมจ รวมทั้งเวลาเริ่มต้นและสิ้นสุดของเหตุการณ์ใน video ภายใน context window ที่สูงสุด 256,000 tokens โดย card ได้ระบุกรณีการใช้งานไว้เป็นการจำแนกเจตนา (intent classification) การส่งคำขอไปยังเครื่องมือ การเลือกหลักฐาน และการตรวจสอบเนื้อหา&#xA;ไฟล์ที่ผ่านการ quantize ด้วย GGUF มาถึงเมื่อวันที่ 24 ธันวาคม: Q8 ขนาด 4.502 GB และ Q4_K_M ขนาด 2.763 GB ซึ่งต่างใช้ vision projector แบบ F16 ขนาด 0.672 GB ร่วมกัน พร้อมกันกับ weight แบบ BF16 safetensors และโค้ด inference ของ Python อยู่ใน repository หลัก และมี inference runtime บน GitHub&#xA;บน benchmark Decision Index ของ SenseTime เอง card รายงานคะแนน 79.02 บน Vision Public ซึ่งเป็นอันดับหนึ่งในกลุ่มโมเดลขนาด 4B ตามที่ card อ้าง และ 75.80 บน Text Public ภาพตัวอย่างใน card ประกอบด้วยฉากโต๊ะทำงานที่โมเดลระบุตำแหน่งวัตถุที่ระบุชื่อไว้หกชิ้นด้วย bounding boxes และเดโม video ยาวที่โมเดลพยากรณ์ช่วงเวลาของเหตุการณ์เทียบกับ annotation จริง (ground-truth)</description>
+			</item>
+	</channel>
+</rss>

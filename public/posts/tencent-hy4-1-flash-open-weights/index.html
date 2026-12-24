@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก · เมียร์แคท อัพเดต</title><meta name="description" content="ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash บน Hugging Face, ModelScope และ AtomGit เมื่อวันที่ 24 ธันวาคม 2026 พร้อมรุ่นน้องที่ถูก quantize เป็น INT4 และ image สำหรับ serving ตั้งแต่วันแรกปล่อยออกมาจาก vLLM และ SGLang ซึ่งเป็นการเผยแพร่ประมาณสองวันหลังการทดสอบแบบ public beta สำหรับ whitelist ที่ดำเนินการผ่าน desktop agent WorkBuddy ของ Tencent Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ที่มีพารามิเตอร์รวม 220 billion ซึ่งในจำนวนนี้เป็นตาราง embedding แบบ n-gram ของ Engram อยู่ 63.5 billion โดยกระตุ้นพารามิเตอร์ 12 billion ต่อ token (11.3 billion สำหรับ text และ 0.43 billion สำหรับ vision) บนโครงร่าง (backbone) แบบ 42 ชั้นที่ประกอบด้วยชั้น dense 1 ชั้นและชั้น MoE 41 ชั้น หน้าต่าง context ขนาด 1M token การ attention แบบผสมระหว่าง sparse และ sliding-window และ drafter แบบ DFly2.1 ขนาด 5 ชั้นที่ติดตั้งมาในตัวสำหรับการ speculative decoding ทั้งนี้ weights แบบ BF16 ถูกเผยแพร่เป็นไฟล์ safetensors จำนวน 132 shards รวมทั้งหมด 440.53 GB Tencent เรียกโมเดลนี้ว่าโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และรายงานอัตราความสำเร็จของงาน (task success rate) ที่ 74.9% บน benchmark การใช้งานคอมพิวเตอร์ OSWorld 2.1 ซึ่งสูงกว่า Hy4 Flash อยู่ 6.8 จุด ส่วน Tencent Hy License ที่กำหนดขึ้นเองซึ่งมีที่มาจาก Apache 2.0 ยังคงสิทธิ์มาตรฐานไว้ แต่กำหนดให้มี license เป็นลายลักษณ์อักษรแยกต่างหากสำหรับธุรกิจแบบ Model-as-a-Service ใด ๆ ที่มีรายได้รวมทั่วโลกเกิน 50 million ดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์ซึ่งมีผู้ใช้ใช้งานต่อเดือนเกิน 100 million คน">
+
+<link rel="canonical" href="https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="เมียร์แคท อัพเดต">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก">
+<meta property="og:description" content="ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash บน Hugging Face, ModelScope และ AtomGit เมื่อวันที่ 24 ธันวาคม 2026 พร้อมรุ่นน้องที่ถูก quantize เป็น INT4 และ image สำหรับ serving ตั้งแต่วันแรกปล่อยออกมาจาก vLLM และ SGLang ซึ่งเป็นการเผยแพร่ประมาณสองวันหลังการทดสอบแบบ public beta สำหรับ whitelist ที่ดำเนินการผ่าน desktop agent WorkBuddy ของ Tencent Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ที่มีพารามิเตอร์รวม 220 billion ซึ่งในจำนวนนี้เป็นตาราง embedding แบบ n-gram ของ Engram อยู่ 63.5 billion โดยกระตุ้นพารามิเตอร์ 12 billion ต่อ token (11.3 billion สำหรับ text และ 0.43 billion สำหรับ vision) บนโครงร่าง (backbone) แบบ 42 ชั้นที่ประกอบด้วยชั้น dense 1 ชั้นและชั้น MoE 41 ชั้น หน้าต่าง context ขนาด 1M token การ attention แบบผสมระหว่าง sparse และ sliding-window และ drafter แบบ DFly2.1 ขนาด 5 ชั้นที่ติดตั้งมาในตัวสำหรับการ speculative decoding ทั้งนี้ weights แบบ BF16 ถูกเผยแพร่เป็นไฟล์ safetensors จำนวน 132 shards รวมทั้งหมด 440.53 GB Tencent เรียกโมเดลนี้ว่าโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และรายงานอัตราความสำเร็จของงาน (task success rate) ที่ 74.9% บน benchmark การใช้งานคอมพิวเตอร์ OSWorld 2.1 ซึ่งสูงกว่า Hy4 Flash อยู่ 6.8 จุด ส่วน Tencent Hy License ที่กำหนดขึ้นเองซึ่งมีที่มาจาก Apache 2.0 ยังคงสิทธิ์มาตรฐานไว้ แต่กำหนดให้มี license เป็นลายลักษณ์อักษรแยกต่างหากสำหรับธุรกิจแบบ Model-as-a-Service ใด ๆ ที่มีรายได้รวมทั่วโลกเกิน 50 million ดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์ซึ่งมีผู้ใช้ใช้งานต่อเดือนเกิน 100 million คน">
+<meta property="og:url" content="https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/">
+<meta property="og:locale" content="th"><meta property="og:image" content="https://meerkatupdates.com/images/tencent-hy4-1-flash-open-weights-480_hu_83ae828d9a258bb1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก">
+<meta name="twitter:description" content="ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash บน Hugging Face, ModelScope และ AtomGit เมื่อวันที่ 24 ธันวาคม 2026 พร้อมรุ่นน้องที่ถูก quantize เป็น INT4 และ image สำหรับ serving ตั้งแต่วันแรกปล่อยออกมาจาก vLLM และ SGLang ซึ่งเป็นการเผยแพร่ประมาณสองวันหลังการทดสอบแบบ public beta สำหรับ whitelist ที่ดำเนินการผ่าน desktop agent WorkBuddy ของ Tencent Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ที่มีพารามิเตอร์รวม 220 billion ซึ่งในจำนวนนี้เป็นตาราง embedding แบบ n-gram ของ Engram อยู่ 63.5 billion โดยกระตุ้นพารามิเตอร์ 12 billion ต่อ token (11.3 billion สำหรับ text และ 0.43 billion สำหรับ vision) บนโครงร่าง (backbone) แบบ 42 ชั้นที่ประกอบด้วยชั้น dense 1 ชั้นและชั้น MoE 41 ชั้น หน้าต่าง context ขนาด 1M token การ attention แบบผสมระหว่าง sparse และ sliding-window และ drafter แบบ DFly2.1 ขนาด 5 ชั้นที่ติดตั้งมาในตัวสำหรับการ speculative decoding ทั้งนี้ weights แบบ BF16 ถูกเผยแพร่เป็นไฟล์ safetensors จำนวน 132 shards รวมทั้งหมด 440.53 GB Tencent เรียกโมเดลนี้ว่าโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และรายงานอัตราความสำเร็จของงาน (task success rate) ที่ 74.9% บน benchmark การใช้งานคอมพิวเตอร์ OSWorld 2.1 ซึ่งสูงกว่า Hy4 Flash อยู่ 6.8 จุด ส่วน Tencent Hy License ที่กำหนดขึ้นเองซึ่งมีที่มาจาก Apache 2.0 ยังคงสิทธิ์มาตรฐานไว้ แต่กำหนดให้มี license เป็นลายลักษณ์อักษรแยกต่างหากสำหรับธุรกิจแบบ Model-as-a-Service ใด ๆ ที่มีรายได้รวมทั่วโลกเกิน 50 million ดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์ซึ่งมีผู้ใช้ใช้งานต่อเดือนเกิน 100 million คน">
+<meta property="article:published_time" content="2026-12-24T07:00:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-24T07:00:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="Tencent">
+<meta property="article:tag" content="Hunyuan">
+<meta property="article:tag" content="Hy4.1 Flash">
+<meta property="article:tag" content="Hy4">
+<meta property="article:tag" content="Open Weights">
+<meta property="article:tag" content="Hugging Face">
+<meta property="article:tag" content="MoE">
+<meta property="article:tag" content="Mixture-of-Experts">
+<meta property="article:tag" content="Multimodal">
+<meta property="article:tag" content="1M Context">
+<meta property="article:tag" content="LatentMoE">
+<meta property="article:tag" content="Engram">
+<meta property="article:tag" content="Speculative Decoding">
+<meta property="article:tag" content="DFly2.1">
+<meta property="article:tag" content="VLLM">
+<meta property="article:tag" content="SGLang">
+<meta property="article:tag" content="Tencent Hy License">
+<meta property="article:tag" content="China AI">
+<meta property="article:tag" content="Model Release">
+<meta property="article:tag" content="Computer Use">
+<meta property="article:tag" content="WorkBuddy">
+<meta property="article:tag" content="OSWorld"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"เมียร์แคท อัพเดต"},"dateModified":"2026-12-24T07:00:00+07:00","datePublished":"2026-12-24T07:00:00+07:00","description":"ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash บน Hugging Face, ModelScope และ AtomGit เมื่อวันที่ 24 ธันวาคม 2026 พร้อมรุ่นน้องที่ถูก quantize เป็น INT4 และ image สำหรับ serving ตั้งแต่วันแรกปล่อยออกมาจาก vLLM และ SGLang ซึ่งเป็นการเผยแพร่ประมาณสองวันหลังการทดสอบแบบ public beta สำหรับ whitelist ที่ดำเนินการผ่าน desktop agent WorkBuddy ของ Tencent Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ที่มีพารามิเตอร์รวม 220 billion ซึ่งในจำนวนนี้เป็นตาราง embedding แบบ n-gram ของ Engram อยู่ 63.5 billion โดยกระตุ้นพารามิเตอร์ 12 billion ต่อ token (11.3 billion สำหรับ text และ 0.43 billion สำหรับ vision) บนโครงร่าง (backbone) แบบ 42 ชั้นที่ประกอบด้วยชั้น dense 1 ชั้นและชั้น MoE 41 ชั้น หน้าต่าง context ขนาด 1M token การ attention แบบผสมระหว่าง sparse และ sliding-window และ drafter แบบ DFly2.1 ขนาด 5 ชั้นที่ติดตั้งมาในตัวสำหรับการ speculative decoding ทั้งนี้ weights แบบ BF16 ถูกเผยแพร่เป็นไฟล์ safetensors จำนวน 132 shards รวมทั้งหมด 440.53 GB Tencent เรียกโมเดลนี้ว่าโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และรายงานอัตราความสำเร็จของงาน (task success rate) ที่ 74.9% บน benchmark การใช้งานคอมพิวเตอร์ OSWorld 2.1 ซึ่งสูงกว่า Hy4 Flash อยู่ 6.8 จุด ส่วน Tencent Hy License ที่กำหนดขึ้นเองซึ่งมีที่มาจาก Apache 2.0 ยังคงสิทธิ์มาตรฐานไว้ แต่กำหนดให้มี license เป็นลายลักษณ์อักษรแยกต่างหากสำหรับธุรกิจแบบ Model-as-a-Service ใด ๆ ที่มีรายได้รวมทั่วโลกเกิน 50 million ดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์ซึ่งมีผู้ใช้ใช้งานต่อเดือนเกิน 100 million คน","headline":"Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก","image":["https://meerkatupdates.com/images/tencent-hy4-1-flash-open-weights-480_hu_83ae828d9a258bb1.webp"],"inLanguage":"th","mainEntityOfPage":{"@id":"https://meerkatupdates.com/posts/tencent-hy4-1-flash-open-weights/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"เมียร์แคท อัพเดต"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">เมียร์แคท อัพเดต</span>
+    </a>
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <a href="/">หน้าแรก</a><a href="/categories/ai/">AI</a><a href="/categories/%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5/">เทคโนโลยี</a><a href="/categories/%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AA%E0%B9%8C/">เกมส์</a><a href="/contact/">ติดต่อเรา</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/" method="get"
+            data-search-index="/index.json" data-no-results="ไม่พบบทความ">
+        <label class="visually-hidden" for="search-input">ค้นหา</label>
+        <input id="search-input" name="q" type="search" placeholder="ค้นหาข่าว"
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="ค้นหา">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="สลับโหมด">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="ภาษา"><span aria-current="true" lang="th">ไทย</span><a href="/en/posts/tencent-hy4-1-flash-open-weights/" hreflang="en" lang="en">English</a></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/categories/ai/">AI</a><time datetime="2026-12-24">24 ธันวาคม 2569</time><span data-part="read-time">อ่าน 23 นาที</span></p>
+    <h1>Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก</h1>
+    <p class="lede">ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash บน Hugging Face, ModelScope และ AtomGit เมื่อวันที่ 24 ธันวาคม 2026 พร้อมรุ่นน้องที่ถูก quantize เป็น INT4 และ image สำหรับ serving ตั้งแต่วันแรกปล่อยออกมาจาก vLLM และ SGLang ซึ่งเป็นการเผยแพร่ประมาณสองวันหลังการทดสอบแบบ public beta สำหรับ whitelist ที่ดำเนินการผ่าน desktop agent WorkBuddy ของ Tencent Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ที่มีพารามิเตอร์รวม 220 billion ซึ่งในจำนวนนี้เป็นตาราง embedding แบบ n-gram ของ Engram อยู่ 63.5 billion โดยกระตุ้นพารามิเตอร์ 12 billion ต่อ token (11.3 billion สำหรับ text และ 0.43 billion สำหรับ vision) บนโครงร่าง (backbone) แบบ 42 ชั้นที่ประกอบด้วยชั้น dense 1 ชั้นและชั้น MoE 41 ชั้น หน้าต่าง context ขนาด 1M token การ attention แบบผสมระหว่าง sparse และ sliding-window และ drafter แบบ DFly2.1 ขนาด 5 ชั้นที่ติดตั้งมาในตัวสำหรับการ speculative decoding ทั้งนี้ weights แบบ BF16 ถูกเผยแพร่เป็นไฟล์ safetensors จำนวน 132 shards รวมทั้งหมด 440.53 GB Tencent เรียกโมเดลนี้ว่าโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และรายงานอัตราความสำเร็จของงาน (task success rate) ที่ 74.9% บน benchmark การใช้งานคอมพิวเตอร์ OSWorld 2.1 ซึ่งสูงกว่า Hy4 Flash อยู่ 6.8 จุด ส่วน Tencent Hy License ที่กำหนดขึ้นเองซึ่งมีที่มาจาก Apache 2.0 ยังคงสิทธิ์มาตรฐานไว้ แต่กำหนดให้มี license เป็นลายลักษณ์อักษรแยกต่างหากสำหรับธุรกิจแบบ Model-as-a-Service ใด ๆ ที่มีรายได้รวมทั่วโลกเกิน 50 million ดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์ซึ่งมีผู้ใช้ใช้งานต่อเดือนเกิน 100 million คน</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/tencent-hy4-1-flash-open-weights-480_hu_30eb858ef0d6450e.webp"
+  srcset="/images/tencent-hy4-1-flash-open-weights-480_hu_30eb858ef0d6450e.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">ภาพประกอบข่าว: News illustration from Tencent: chart from the Hy4.1 Flash model card (Internal WorkIndex 2.0 score versus cost per task, source file assets/performance-cost-workindex-en.png).</span><span class="ic-line" data-part="ic-credit">เครดิตภาพ: Original image: Tencent Hy Team (model card asset); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with Tencent</span><span class="ic-line" data-part="ic-terms">การใช้ภาพ: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">ภาพปกสร้างโดย: Resized and cropped from the model card&#39;s original chart image; image content unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://huggingface.co/tencent/Hy4.1-flash" rel="noopener">ที่มาภาพ</a> · <a data-part="ic-terms-link" href="/usage-terms/">ดูเงื่อนไขการใช้งาน</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash เมื่อวันที่ 24 ธันวาคม 2026 บน Hugging Face, ModelScope และ AtomGit พร้อมกันนั้นยังมีโมเดลพี่น้องที่ผ่านการ quantize เป็น INT4 และการรองรับการ serving ตั้งแต่แรกเปิดตัวจาก vLLM และ SGLang การเผยแพร่ครั้งนี้เกิดขึ้นประมาณสองวันหลังจากที่ Tencent เปิด public beta แบบ whitelist ของโมเดลนี้ผ่าน WorkBuddy เอเจนต์ AI บนเดสก์ท็อปของบริษัท ตามรายงานของ TechNode และสื่ออื่น ๆ ที่ลงข่าวเกี่ยวกับการสมัครเข้าร่วม beta ตัว weights เองได้รับการตรวจสอบในรอบนี้เทียบกับรายการไฟล์ของ repository: มี 132 shards ของ safetensors รวมทั้งหมด 440.53 GB ในรูปแบบ bfloat16</p>
+<h2 id="สถาปตยกรรมในไฟลการกำหนดคา">สถาปัตยกรรมในไฟล์การกำหนดค่า</h2>
+<p>Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ตารางสเปกใน model card ระบุจำนวนพารามิเตอร์รวมไว้ที่ 220 พันล้านพารามิเตอร์ ได้แก่ 155.5 พันล้านใน language backbone โดยไม่นับตาราง embedding, vision encoder และ drafter บวกกับ 63.5 พันล้านพารามิเตอร์ของ Engram n-gram embedding, 0.43 พันล้านสำหรับ vision encoder และ 0.85 พันล้านสำหรับ drafter ต่อหนึ่ง token โมเดลจะเปิดใช้งาน 12 พันล้านพารามิเตอร์ คือ 11.3 พันล้านสำหรับ text และ 0.43 พันล้านสำหรับ vision โมเดลนี้รับ input เป็น text และ image และสร้าง output เป็น text บน context window ที่ยาวได้สูงสุดถึง 1M tokens โดยไฟล์ configuration ที่ดึงมาในรอบนี้ยืนยันค่า maximum position embedding เท่ากับ 1,048,576</p>
+<p>backbone มีทั้งหมด 42 ชั้น: ประกอบด้วยชั้น dense feed-forward หนึ่งชั้น ตามด้วยชั้น mixture-of-experts จำนวน 41 ชั้น ตามที่ระบุไว้ใน card และยืนยันได้จากการตั้งค่า first_k_dense_replace ใน configuration แต่ละชั้น MoE จะส่งแต่ละ token ไปยัง 16 จาก 512 routed experts บวกกับ shared expert หนึ่งตัว โดย expert เหล่านี้ทำงานใน latent space มิติ 1,536 (LatentMoE) และข้อมูล residual จะไหลผ่าน identity Hyper-Connections พร้อม residual streams จำนวนสี่สาย</p>
+<p>Attention เป็นแบบ hybrid โดย Sparse attention ซึ่งเลือกได้สูงสุด 2,048 tokens ต่อกลุ่ม และ sliding-window attention ขนาด 512 tokens สลับกันตามอัตราส่วน 1:3 ตลอดทั้ง backbone ตามตารางใน model card คือมี sparse layers 12 ชั้น และ sliding-window layers 30 ชั้น ทั้งสองแบบใช้ Multi-head Latent Attention และโมเดลใช้ MRoPE แบบสลับ (interleaved) สำหรับการเข้ารหัสตำแหน่งแบบมัลติโมดัล</p>
+<p>องค์ประกอบที่โดดเด่นคือ Engram โครงสร้างหลัก (backbone) ถูกเสริมเพิ่มด้วยการแทนค่า (representation) แบบ bigram และ trigram ที่เรียนรู้ ซึ่งดึงข้อมูลมาผ่านการค้นหาแบบ multi-head hash โดยมี 8 hash heads ต่อลำดับ n-gram บนคำศัพท์ 10.3 ล้านรายการต่อ head พร้อม embeddings ขนาด 768 มิติต่อลำดับ ตามตารางข้อมูลจำเพาะของ model card ไฟล์ configuration ก็ยืนยันเช่นกันว่ามีโมดูล Engram อยู่บน 4 ในบรรดา 42 ชั้นของ backbone ส่วน Tencent อธิบายว่าตารางเหล่านี้มีพารามิเตอร์ 63.4 พันล้านตัว ซึ่งระบุไว้ในแถว embedding table ของข้อมูลจำเพาะฉบับเดียวกันนั้น</p>
+<p>vision encoder ที่ปรับแต่งมาจาก SigLIP2-So400m-Patch16-Res512 จำนวน 27 ชั้น พร้อม patch ขนาด 16x16 จะเชื่อมต่อกับ backbone ผ่าน MLP projector</p>
+<h2 id="dfly21-และวธรนโมเดลน">DFly2.1 และวิธีรันโมเดลนี้</h2>
+<p>การให้บริการโมเดล (serving) คือจุดที่การออกแบบของ Tencent แสดงให้เห็นถึงข้อได้เปรียบ Hy4.1 Flash มาพร้อมกับ drafter สำหรับ speculative decoding ที่ติดตั้งมาในตัวชื่อ DFly2.1: โมเดลร่างขนาด 5 ชั้น 0.85 พันล้านพารามิเตอร์ ซึ่งเทรนด้วย toolkit AngelSpec ของ Tencent และใช้ KV cache ของโมเดลเป้าหมายซ้ำ รวมถึงใช้การเลือกตำแหน่งสูงสุด 2,048 ตำแหน่งของ sparse-attention indexer ด้วย ทำให้แต่ละ draft token จะ attend ได้ไม่เกินราว 2,000 คีย์โดยไม่ขึ้นกับความยาวของ context และ drafter ก็ไม่ได้เก็บ KV cache แยกต่างหากไว้ ตามที่ระบุไว้ใน model card</p>
+<p>หน้า recipe ของโปรเจกต์ vLLM เองสำหรับโมเดลนี้ ซึ่งถูกดึงมาทั้งหมดในรอบนี้ ยืนยันการรองรับตั้งแต่วันเปิดตัว โดยมี image สำหรับให้บริการโดยเฉพาะชื่อ vllm/vllm-openai:hy41-flash ที่ผ่านการตรวจสอบแล้วบนโหนด 8x H200 หนึ่งเครื่อง และ tray 4x GB200 หนึ่งเครื่อง ขณะที่ recipe ระบุด้วยว่าตาราง Engram ขนาด 127 GB จะถูกเก็บไว้ใน RAM ของโฮสต์ตามค่าเริ่มต้น recipe นี้ให้บริการ context ยาว 131,072 tokens ซึ่งเป็นความยาวสูงสุดที่ทดสอบมา เทียบกับความสามารถของ checkpoint ที่รองรับได้ถึง 1,048,576 tokens ส่วน SGLang มี image ที่ build ไว้ล่วงหน้ารองรับรุ่นเดียวกัน และ model card ระบุว่าซัพพอร์ตจะถูกรวมเข้า main branch ของ Transformers ในไม่ช้า จนกว่าจะถึงเวลานั้น ให้ดูที่ pull request ที่ยังเปิดอยู่ สำหรับเวอร์ชัน INT4 นั้นใช้ INT4 experts กับ FP8 สำหรับ attention projections และการ quantize แบบ GGUF จากบุคคลที่สามก็ปรากฏบน Hugging Face ภายในไม่กี่ชั่วโมงหลังการเปิดตัว</p>
+<h2 id="สงท-tencent-อาง-และสงทตารางขอมลพนฐานแสดง">สิ่งที่ Tencent อ้าง และสิ่งที่ตารางข้อมูลพื้นฐานแสดง</h2>
+<p>Tencent เรียก Hy4.1 Flash ว่าเป็นโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดจนถึงปัจจุบัน และระบุว่าตั้งราคาไว้เท่ากับ Hy4 Flash บริษัทอธิบายว่าการพัฒนาในด้านงานออฟฟิศมาจากการนำ WorkBuddy Harness เข้ามาไว้ในวงจรการเรียนรู้แบบเสริมกำลัง โดยตาม model card โมเดลนี้เก่งกว่า Hy4 Flash อย่างชัดเจนในการแก้ไขสไลด์ ทำงานกับเอกสาร และจัดการสเปรดชีต และดีกว่า Hy4 โมเดลตัวเรือธงในการเปลี่ยน prompt เดียวให้กลายเป็น frontend ที่ใช้งานได้จริง รวมถึง SVG แอนิเมชัน 2D และการออกแบบด้านภาพ สำหรับความสามารถด้าน computer use ซึ่งเปิดให้ใช้งานใน WorkBuddy แล้วนั้น model card ระบุอัตราความสำเร็จของงานที่ 74.9% บน benchmark OSWorld 2.1 สูงกว่า Hy4 Flash อยู่ 6.8 จุด ขณะที่ระบุว่าการทำงานประสานกันระหว่างหลายแอปพลิเคชันและเวิร์กโฟลว์เฉพาะทางระดับมืออาชีพยังคงเป็นพื้นที่ที่ต้องพัฒนาต่อไป</p>
+<p>ตาราง few-shot ของ base model ใน model card เองก็เปิดเผยอย่างตรงไปตรงมาถึงข้อแลกเปลี่ยนนี้: Hy4.1 Flash Base ได้คะแนนต่ำกว่า Hy4 Base ในหลายแถวที่เกี่ยวกับความรู้และการให้เหตุผล (88.7 เทียบกับ 91.6 บน MMLU และ 71.1 เทียบกับ 73.9 บน MMLU-Pro) ซึ่งถือว่าสมเหตุสมผลสำหรับโมเดลที่กระตุ้นเพียงเศษเสี้ยวของพารามิเตอร์ต่อหนึ่ง token โดยส่วนที่เพิ่มขึ้นนั้นอยู่ในช่วง post-training ไม่ใช่ตัว base เอง model card ยังระบุข้อสงวนของตัวเองไว้ด้วยว่า base model ได้เห็นข้อมูล instruction สังเคราะห์เป็นจำนวนมากในช่วง mid-training ซึ่งอาจทำให้คะแนนรูปแบบคำตอบแบบ few-shot ผิดเพี้ยนได้ Tencent บอกว่ากำลังจะปล่อยอัปเดตสำหรับ Hy4 เรือธงที่จะช่วยลดปัญหาการคิดมากเกินจำเป็น (overthinking) และเพิ่มประสิทธิภาพการใช้ token โดยไม่มีการเปลี่ยนแปลงราคา</p>
+<p>การรายงานข่าวจากแหล่งทุติยภูมิเกี่ยวกับประกาศของ Tencent ซึ่งยังไม่ได้ตรวจสอบยืนยันอย่างอิสระในที่นี้ ได้เพิ่มเติมรายละเอียดด้านเชิงพาณิชย์ ได้แก่ ราคา API ที่ 0.5 RMB ต่อ 1 ล้าน token สำหรับ input และ 2 RMB ต่อ 1 ล้าน token สำหรับ output โดยมีอัตรา cached-hit ที่ 0.02 RMB การเปิดให้บริการผ่าน Tencent Cloud TokenHub และ OpenRouter การเข้าถึง WorkBuddy เป็นเวลาฟรีจนถึงวันที่ 31 มกราคม 2027 อัตราผ่านในการประเมิน WorkIndex ภายในองค์กรที่ 95.24% และข้อเปรียบเทียบที่ทางบริษัทระบุไว้ ซึ่งระบุว่าโมเดลนี้มีต้นทุนต่องานต่ำกว่า DeepSeek&rsquo;s V4.1 Flash ประมาณ 83% ด้วยสมรรถนะโดยรวมที่ใกล้เคียงกัน ส่วนตัวติดตาม leaderboard ที่รายงานโดย aggregator Neural Daily News วางอันดับโมเดลนี้ไว้ในอันดับสิบของโมเดลเปิดบน Code Arena WebDev ที่ต้นทุนมัธยฐาน 0.04 ดอลลาร์สหรัฐต่องาน โดยตัวเลข leaderboard เหล่านี้เป็นข้อมูลจากบุคคลที่สาม และได้ระบุไว้เช่นนั้น</p>
+<h2 id="license-และเกณฑการเรมมผลเชงพาณชยทตำกวาบรรทดฐานแบบ-chinese">license และเกณฑ์การเริ่มมีผลเชิงพาณิชย์ที่ต่ำกว่าบรรทัดฐานแบบ Chinese</h2>
+<p>weights เหล่านี้เผยแพร่ภายใต้ Tencent Hy License เวอร์ชัน 1.0 ซึ่งไฟล์ license ระบุว่าดัดแปลงมาจาก Apache License 2.0 โดยมีข้อกำหนดเชิงพาณิชย์เพิ่มเติมสำหรับธุรกิจ Model-as-a-Service ขนาดใหญ่ใน Section 10 สิทธิ์ตามปกติในการใช้งาน แก้ไข และแจกจ่ายยังคงอยู่ พร้อมข้อความปฏิเสธการรับประกันแบบ Apache</p>
+<p>Section 10 คือส่วนที่มีลักษณะเฉพาะและโดดเด่น และได้รับการดึงมาอ่านอย่างครบถ้วนในรอบนี้ ธุรกิจที่ดำเนินบริการ MaaS ซึ่งหมายถึงการเปิดให้บุคคลภายนอกเข้าถึงการ inference หรือ fine-tuning โมเดลจากระยะไกล ต้องขอรับใบอนุญาตเป็นลายลักษณ์อักษรแยกต่างหากจาก Tencent ก่อนใช้โมเดลหรือผลงานดัดแปลงของโมเดลนั้น หากมีรายได้รวมทั่วโลกเกิน 50 ล้านดอลลาร์สหรัฐในช่วงเวลา 12 เดือนติดต่อกันใด ๆ หรือหากมีผลิตภัณฑ์หรือบริการที่มีผู้ใช้ใช้งานต่อเดือนเกิน 100 ล้านคนในเดือนใดก็ตาม ผลิตภัณฑ์สำหรับผู้ใช้ปลายทางที่ขีดความสามารถของโมเดลถูกจำกัดอยู่เฉพาะฟีเจอร์ใดฟีเจอร์หนึ่ง และบริการที่เพียงส่งต่อคำขอไปยังบริการโมเดลซึ่งดำเนินการโดยผู้ให้บริการอิสระ ล้วนได้รับการยกเว้น เช่นเดียวกับการใช้งานภายในองค์กรล้วน ๆ การขอใบอนุญาตต้องส่งไปที่อยู่อีเมลที่ Tencent เผยแพร่ไว้</p>
+<p>เพื่อเปรียบเทียบ บทความของเว็บไซต์นี้เมื่อวันที่ 23 ธันวาคมเกี่ยวกับ license ของ GLM-5.4 จาก Z.ai ซึ่งได้ดึงข้อมูลและอ่านอย่างครบถ้วนเช่นกัน ได้กำหนดเกณฑ์การตรวจสอบด้านความปลอดภัยสำหรับ Model-as-a-Service ไว้ที่รายได้รวม 1 พันล้านดอลลาร์สหรัฐ ในขณะที่ข้อกำหนดของ Tencent เป็นการกำหนดให้ต้องขอ license แยกต่างหาก โดยมีเกณฑ์รายได้ที่ต่ำกว่าถึง 20 เท่า และเพิ่มเกณฑ์ด้านขนาดผู้ใช้เข้าไปด้วย license ทั้งสองสะท้อนให้เห็นว่าบริษัท AI ในจีนกำลังมีเงื่อนไขที่ตรงกันสำหรับการใช้งานเชิงพาณิชย์บน open weights แม้จะแตกต่างกันในกลไกและเกณฑ์การพิจารณา</p>
+<h2 id="ขอควรระวง">ข้อควรระวัง</h2>
+<p>วันที่เปิดตัว (24 ธันวาคม 2026) อ้างอิงจากสถานะของ repository ต่าง ๆ: commit เนื้อหาแรกของ repository บน Hugging Face มี timestamp เป็น 2026-12-24T04:05:16Z และมีการอัปเดตตามมาในวันเดียวกันเวลา 08:06:30Z ขณะที่ repository บน GitHub ถูก push เมื่อ 2026-12-24T08:06:13Z ทั้งสอง repository ถูกสร้างขึ้นเมื่อวันที่ 22 ธันวาคม 2026 (Hugging Face เวลา 12:27 UTC, GitHub เวลา 07:17 UTC) ซึ่งสอดคล้องกับการเปิด beta แบบ whitelist ในช่วงเวลาเดียวกัน newsroom นี้ไม่สามารถดึงข้อมูล timestamp ทางการเพียงชิ้นเดียวได้ ดังนั้นวันที่ใน front matter จึงใช้รูปแบบระบุเฉพาะวันที่สำหรับ 24 ธันวาคม (เวลา 07:00 ตามเวลากรุงเทพฯ ซึ่งตรงกับเที่ยงคืนของ UTC) ไทม์ไลน์ของ beta (การรับสมัครเปิดเมื่อวันที่ 21 ธันวาคม ปิดรับเมื่อวันที่ 22 ธันวาคม และเข้าถึงผ่าน WorkBuddy) มาจากการรายงานของ TechNode, TokenPost และ BlockBeats เกี่ยวกับการประกาศของ Tencent และระบุไว้ว่าเป็นข้อมูลทุติยภูมิ ราคา API อัตราการผ่านของ WorkIndex การเปรียบเทียบต้นทุนกับ DeepSeek ผลการทดสอบ task ของ OpenCode และรายละเอียดความพร้อมของผลิตภัณฑ์ ล้วนเป็นตัวเลขที่ทางบริษัทระบุไว้ ซึ่งถูกเผยแพร่โดยสื่อทุติยภูมิ (BlockBeats, สรุปข่าวของ OhMyI) และระบุสถานะไว้เช่นนั้นในเนื้อหา ตัวเลขบน leaderboard ของ Code Arena มาจากการรายงานของแหล่งรวบรวมข่าวที่อ้างอิงโพสต์ leaderboard จากบุคคลที่สาม และระบุไว้เช่นกัน ตัวเลขด้านสถาปัตยกรรม การกำหนดค่า 1M-context และ 512 expert ตัวเลข 74.9% บน OSWorld ตาราง benchmark ของ base model และข้อความปฏิเสธความรับผิดชอบที่เกี่ยวข้อง คำอธิบายของ DFly2.1 และข้อความ license รวมถึงเงื่อนไขการทริกเกอร์ที่ 50 ล้านดอลลาร์และผู้ใช้ 100 ล้านคน ล้วนได้รับการตรวจสอบกับ repository บน Hugging Face (model card, ไฟล์ configuration, ไฟล์ license, file tree) และหน้า recipe ของ vLLM ที่ดึงมาในรอบนี้ สถานะการรองรับ transformers เป็นตามที่ model card ระบุไว้ (รอ merge) ภาพปกของบทความนี้คือกราฟเปรียบเทียบประสิทธิภาพต่อต้นทุนของ model card เอง (assets/performance-cost-workindex-en.png) ซึ่งถูกปรับขนาดและครอปให้เข้ากับเลย์เอาต์ของเว็บไซต์ ตามนโยบายภาพปกแบบใช้เฉพาะภาพจากแหล่งที่มาที่กำหนดไว้เมื่อวันที่ 2026-12-20</p>
+<h2 id="แหลงขอมล">แหล่งข้อมูล</h2>
+<ul>
+<li>
+<p><a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face: tencent/Hy4.1-flash model repository</a>: การปล่อย weight จากแหล่งข้อมูลหลัก ซึ่งตรวจสอบครบถ้วนทั้งหมดในรอบนี้ (ตารางสเปกใน model card, ไฟล์ configuration, ไฟล์ BF16 ขนาด 440.53 GB แบบ 132 shard, ลิงก์ serving ตั้งแต่แรกเปิดตัว, และส่วน DFly2.1 กับ license)</p>
+</li>
+<li>
+<p><a href="https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE">Hugging Face: tencent/Hy4.1-flash LICENSE file</a>: ข้อความของ Tencent Hy License เวอร์ชัน 1.0 ที่ดึงมาแบบครบถ้วนทั้งหมด รวมถึงข้อกำหนด Model-as-a-Service ในหมวด 10 ที่จุดทริกเกอร์ 50 ล้านดอลลาร์ และ 100 ล้านผู้ใช้</p>
+</li>
+<li>
+<p><a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">GitHub: Tencent-Hunyuan/Hy4.1-flash</a>: repository ของบริษัท (สร้างเมื่อวันที่ 22 ธันวาคม 2026, push เมื่อ 24 ธันวาคม 2026) ซึ่งมี model card และ license เดียวกัน</p>
+</li>
+<li>
+<p><a href="https://recipes.vllm.ai/tencent/Hy4.1-flash">vLLM recipes: tencent/Hy4.1-flash serving recipe</a>: หน้า recipe ของโปรเจกต์ vLLM เอง ซึ่งดึงมาแบบเต็มในรอบนี้ (image เฉพาะทาง, ฮาร์ดแวร์ที่ผ่านการตรวจสอบแล้ว, ตาราง Engram บน host-RAM ขนาด 127 GB, context ที่ทดสอบแล้ว 131,072 token)</p>
+</li>
+<li>
+<p><a href="https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/">TechNode: &ldquo;Tencent opens Hy4.1 Flash beta, claiming better performance at one-twelfth the cost of Hy4&rdquo;</a>: รายงานเบต้าวันที่ 22 ธันวาคม (แหล่งทุติยภูมิ; WorkBuddy whitelist beta)</p>
+</li>
+<li>
+<p><a href="https://en.theblockbeats.news/flash/384548">BlockBeats: &ldquo;Tencent Hunyuan releases and open-sources Hy4.1 flash&rdquo;</a>: ข่าวประกาศการเปิดตัวเมื่อวันที่ 24 ธันวาคม ซึ่งระบุราคาตามคำแถลงของบริษัท ตัวเลข WorkIndex และตัวเลขเปรียบเทียบต้นทุน (แหล่งทุติยภูมิ; ระบุไว้ใน Caveats)</p>
+</li>
+<li>
+<p><a href="https://neuraldailynews.com/tencent-releases-open-weight-hy4-1-flash-220b-moe-model-vllm-support.html">Neural Daily News: &ldquo;Tencent releases open-weight Hy4.1 Flash 220B MoE model&rdquo;</a>: การรายงานของแหล่งรวมข้อมูล (aggregator) ที่นำตัวเลข leaderboard จากบุคคลที่สามมาแสดง (แหล่งข้อมูลทุติยภูมิ; ระบุไว้ใน Caveats)</p>
+</li>
+</ul>
+<hr>
+<h2 id="เกยวกบบทความน">เกี่ยวกับบทความนี้</h2>
+<p>บทความนี้เรียบเรียงด้วยความช่วยจาก AI (AI-assisted) โดยสรุปและแปลจากแหล่งข้อมูลต้นทางที่ลิงก์ไว้ข้างต้น ข้อเท็จจริงและตัวเลขทั้งหมดอ้างอิงจากรายงานต้นทางเหล่านั้น</p>
+<p>เผยแพร่: 24 ธันวาคม 2026 · อัพเดตล่าสุด: 24 ธันวาคม 2026</p>
+<p><strong>แจ้งแก้ไข:</strong> หากพบข้อผิดพลาดในบทความนี้ กรุณาแจ้งทีมบรรณาธิการของ Meerkat Updates ผ่านช่องทางติดต่อของเว็บไซต์ (อีเมลรับแจ้งแก้ไข: กำลังเตรียมการโดยทีม)</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>แท็ก:</strong> <a href="/tags/tencent/">Tencent</a>, <a href="/tags/hunyuan/">Hunyuan</a>, <a href="/tags/hy4.1-flash/">Hy4.1 Flash</a>, <a href="/tags/hy4/">Hy4</a>, <a href="/tags/open-weights/">Open Weights</a>, <a href="/tags/hugging-face/">Hugging Face</a>, <a href="/tags/moe/">MoE</a>, <a href="/tags/mixture-of-experts/">Mixture-of-Experts</a>, <a href="/tags/multimodal/">Multimodal</a>, <a href="/tags/1m-context/">1M Context</a>, <a href="/tags/latentmoe/">LatentMoE</a>, <a href="/tags/engram/">Engram</a>, <a href="/tags/speculative-decoding/">Speculative Decoding</a>, <a href="/tags/dfly2.1/">DFly2.1</a>, <a href="/tags/vllm/">VLLM</a>, <a href="/tags/sglang/">SGLang</a>, <a href="/tags/tencent-hy-license/">Tencent Hy License</a>, <a href="/tags/china-ai/">China AI</a>, <a href="/tags/model-release/">Model Release</a>, <a href="/tags/computer-use/">Computer Use</a>, <a href="/tags/workbuddy/">WorkBuddy</a>, <a href="/tags/osworld/">OSWorld</a></p>
+    <p class="other-langs"><strong>ภาษาอื่น:</strong> <a href="/en/posts/tencent-hy4-1-flash-open-weights/" hreflang="en" lang="en">English</a></p>
+    <p class="lastmod">แก้ไขล่าสุด: <time datetime="2026-12-24">2026-12-24</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">เมียร์แคท อัพเดต</p>
+      <p class="footer-note">เว็บไซต์แบบ static อ่านเร็ว ไม่มีตัวติดตาม</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/about/">เกี่ยวกับเรา</a></li>
+      <li><a data-footer-link="contact" href="/contact/">ติดต่อเรา</a></li>
+      <li><a data-footer-link="editorial" href="/editorial-policy/">หลักการกองบรรณาธิการ</a></li>
+      <li><a data-footer-link="privacy" href="/privacy/">ความเป็นส่วนตัว</a></li>
+      <li><a data-footer-link="rss" href="/index.xml">ฟีด RSS</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 เมียร์แคท อัพเดต</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>

@@ -67,7 +67,19 @@
 <div class="wrap section">
   
   <div class="entries">
-    <article class="entry" data-part="entry" data-post-url="/posts/ai-benchmark-flaws-husain-saha/">
+    <article class="entry" data-part="entry" data-post-url="/posts/tencent-hy4-1-flash-open-weights/">
+  <a class="entry-media" href="/posts/tencent-hy4-1-flash-open-weights/" tabindex="-1" aria-hidden="true"><img src="/images/tencent-hy4-1-flash-open-weights-480_hu_30eb858ef0d6450e.webp"
+  srcset="/images/tencent-hy4-1-flash-open-weights-480_hu_30eb858ef0d6450e.webp 480w"
+  sizes="(min-width: 641px) 200px, 96px"
+  width="480" height="251"
+  alt="Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก"
+  loading="lazy"
+  decoding="async"
+  class="entry-img"></a>
+  <div class="entry-body">
+    <h2 class="entry-title"><a href="/posts/tencent-hy4-1-flash-open-weights/">Tencent ได้เปิด weights ของ Hy4.1 Flash โมเดล multimodal แบบ mixture-of-experts ขนาด 220 พันล้านพารามิเตอร์ ซึ่ง activate พารามิเตอร์ 12 พันล้านพารามิเตอร์ต่อ token บน context 1M token และมี speculative-decoding drafter ในตัวอยู่ด้วย โดยอยู่ภายใต้ Tencent Hy License ที่กำหนดให้ธุรกิจ Model-as-a-Service ที่มีรายได้เกิน 50 ล้านดอลลาร์ หรือมีผู้ใช้ที่ใช้งานรายเดือนเกิน 100 ล้านคน ต้องขอรับอนุญาตแยกต่างหาก</a></h2>
+    <p class="entry-meta"><a class="badge b1" data-part="badge" href="/categories/ai/">AI</a><time datetime="2026-12-24">24 ธ.ค. 69</time><span data-part="read-time">อ่าน 23 นาที</span></p><p class="entry-summary" data-part="excerpt">ทีม Hunyuan ของ Tencent ได้เผยแพร่ open weights ของ Hy4.1 Flash บน Hugging Face, ModelScope และ AtomGit เมื่อวันที่ 24 ธันวาคม 2026 พร้อมรุ่นน้องที่ถูก quantize เป็น INT4 และ image สำหรับ serving ตั้งแต่วันแรกปล่อยออกมาจาก vLLM และ SGLang ซึ่งเป็นการเผยแพร่ประมาณสองวันหลังการทดสอบแบบ public beta สำหรับ whitelist ที่ดำเนินการผ่าน desktop agent WorkBuddy ของ Tencent Hy4.1 Flash เป็นโมเดล multimodal แบบ mixture-of-experts ที่มีพารามิเตอร์รวม 220 billion ซึ่งในจำนวนนี้เป็นตาราง embedding แบบ n-gram ของ Engram อยู่ 63.5 billion โดยกระตุ้นพารามิเตอร์ 12 billion ต่อ token (11.3 billion สำหรับ text และ 0.43 billion สำหรับ vision) บนโครงร่าง (backbone) แบบ 42 ชั้นที่ประกอบด้วยชั้น dense 1 ชั้นและชั้น MoE 41 ชั้น หน้าต่าง context ขนาด 1M token การ attention แบบผสมระหว่าง sparse และ sliding-window และ drafter แบบ DFly2.1 ขนาด 5 ชั้นที่ติดตั้งมาในตัวสำหรับการ speculative decoding ทั้งนี้ weights แบบ BF16 ถูกเผยแพร่เป็นไฟล์ safetensors จำนวน 132 shards รวมทั้งหมด 440.53 GB Tencent เรียกโมเดลนี้ว่าโมเดล Hy ที่มีความคุ้มค่าต่อต้นทุนมากที่สุดเท่าที่เคยมีมา โดยตั้งราคาเท่ากับ Hy4 Flash และรายงานอัตราความสำเร็จของงาน (task success rate) ที่ 74.9% บน benchmark การใช้งานคอมพิวเตอร์ OSWorld 2.1 ซึ่งสูงกว่า Hy4 Flash อยู่ 6.8 จุด ส่วน Tencent Hy License ที่กำหนดขึ้นเองซึ่งมีที่มาจาก Apache 2.0 ยังคงสิทธิ์มาตรฐานไว้ แต่กำหนดให้มี license เป็นลายลักษณ์อักษรแยกต่างหากสำหรับธุรกิจแบบ Model-as-a-Service ใด ๆ ที่มีรายได้รวมทั่วโลกเกิน 50 million ดอลลาร์สหรัฐในช่วง 12 เดือนติดต่อกันใด ๆ หรือที่มีผลิตภัณฑ์ซึ่งมีผู้ใช้ใช้งานต่อเดือนเกิน 100 million คน</p></div>
+</article><article class="entry" data-part="entry" data-post-url="/posts/ai-benchmark-flaws-husain-saha/">
   <a class="entry-media" href="/posts/ai-benchmark-flaws-husain-saha/" tabindex="-1" aria-hidden="true"><img src="/images/ai-benchmark-flaws-husain-saha-480_hu_18300fc1b7b7ed68.webp"
   srcset="/images/ai-benchmark-flaws-husain-saha-480_hu_18300fc1b7b7ed68.webp 480w"
   sizes="(min-width: 641px) 200px, 96px"

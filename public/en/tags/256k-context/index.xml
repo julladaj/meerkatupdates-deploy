@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>256K Context on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/256k-context/</link>
+		<description>Recent content in 256K Context on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/256k-context/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SenseTime has released SenseNova-Decision-4B, a 4-billion-parameter multimodal decision model that skips prose and answers with structured JSON (option probabilities, bounding boxes and video event timestamps) under Apache 2.0, with quantized GGUF builds following on December 24</title>
+				<link>https://meerkatupdates.com/en/posts/sensenova-decision-4b-decision-model/</link>
+				<pubDate>Wed, 23 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/sensenova-decision-4b-decision-model/</guid>
+				<description>SenseTime has released SenseNova-Decision-4B, a lightweight multimodal decision model that unifies structured prediction, spatial grounding and temporal grounding, on Hugging Face on December 23, 2026 under the Apache 2.0 license, with the repository built on the Qwen3.5-4B base model and carrying Chinese and English support. The model does not generate chat prose: given a context, a question and candidate answers, optionally with an image or one video, it returns JSON containing option probabilities, probabilities for true/false statements, expected scores, bounding boxes for objects in images, and the start and end times of events in videos, over a context window of up to 256,000 tokens; the card frames the use cases as intent classification, routing requests to tools, selecting evidence and verifying content. Quantized GGUF builds arrived on December 24: Q8 at 4.502 GB and Q4_K_M at 2.763 GB, both using a shared 0.672 GB F16 vision projector, alongside the BF16 safetensors weights and Python inference code in the main repository and an inference runtime on GitHub. On SenseTime&amp;rsquo;s own Decision Index benchmark the card reports 79.02 on Vision Public, first among 4B-scale models per the card&amp;rsquo;s claim, and 75.80 on Text Public; the card&amp;rsquo;s showcase images include a desk scene where the model localizes six named objects with bounding boxes and long-video demos where it predicts event time ranges against ground-truth annotations.</description>
+			</item>
+	</channel>
+</rss>
