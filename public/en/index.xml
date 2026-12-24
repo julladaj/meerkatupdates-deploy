@@ -5,9 +5,17 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:07:30 &#43;0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:43:17 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The FCC has retroactively banned the import and marketing of previously authorized rebranded DJI equipment from nine &#39;DJI white-label&#39; companies including Xtra, plus drone components from Guangzhou Xaircraft, giving companies and retailers 60 days to comply while leaving owners&#39; right to keep using what they already bought untouched</title>
+      <link>https://meerkatupdates.com/en/posts/fcc-retroactive-ban-dji-white-label-products/</link>
+      <pubDate>Thu, 24 Dec 2026 18:27:03 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/fcc-retroactive-ban-dji-white-label-products/</guid>
+      <description>The FCC has retroactively banned the import and marketing of rebranded DJI equipment from nine companies it calls &#39;DJI white-label entities&#39; - Anzu Robotics, Cogito Tech, Fikaxo Technology, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact Robot Technology, WaveGo Tech and Xtra Technology - along with drone components from Guangzhou Xaircraft Technology (XAG), according to a public notice (DA 26-1374) the agency&#39;s Public Safety and Homeland Security Bureau and Office of Engineering and Technology released on December 22, 2026. The prohibition covers previously authorized equipment regardless of whether it was already imported, held in inventory or covered by commercial agreements, takes effect 60 days after the notice is published in the Federal Register, and leaves owners free to keep using equipment they already bought; exceptions remain for federal government use and commercial testing and product development. The notice records that the Enforcement Bureau opened investigations into the companies in March and May 2026 after public reporting that they were producing hardware copies of DJI equipment, that eight of them failed to respond to letters of inquiry as directed, that the FCC temporarily deferred their grantee codes on July 10, 2026, and that a filing signatory named &#39;Niki Fang&#39; appears in documents submitted to the FCC by both Xtra and DJI. The agencies concluded the identified equipment is &#39;produced by&#39; DJI under a totality-of-the-circumstances standard, weighing findings such as a Cogito product website describing one drone as &#39;a licensed derivative of the DJI Mini 2 SE&#39; and Anzu&#39;s technology licensing agreement with DJI; The Verge, which reported on several of the companies, notes that banned DJI cameras and an Xtra camera without an FCC ID remained unexpectedly easy to buy.</description>
+      <category>Technology</category>
+    </item>
     <item>
       <title>JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target</title>
       <link>https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/</link>
