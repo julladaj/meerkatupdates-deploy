@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>NCSC-NL on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/ncsc-nl/</link>
+		<description>Recent content in NCSC-NL on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 16:24:16 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/ncsc-nl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>หน่วยงานด้านความมั่นคงปลอดภัยไซเบอร์ในยุโรปเตือนว่า ผู้โจมตีกำลังใช้ประโยชน์จากช่องโหว่ร้ายแรงสามประการใน appliance Trellix HX ซึ่งรวมถึงช่องโหว่ server-side request forgery ที่มีคะแนน CVSS 10.0 ทำให้ผู้โจมตีที่ยังไม่ผ่านการยืนยันตัวตนสามารถรันคำสั่งใดก็ได้บน HX Console โดยผู้ผลิตได้ยืนยันแล้วว่าการโจมตีแบบ zero-day เกิดขึ้นจริงเมื่อวันที่ 5 ธันวาคม 2026</title>
+				<link>https://meerkatupdates.com/posts/trellix-hx-console-zero-day-cve-2026-13403/</link>
+				<pubDate>Thu, 24 Dec 2026 16:24:16 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/trellix-hx-console-zero-day-cve-2026-13403/</guid>
+				<description>ช่องโหว่ร้ายแรงระดับวิกฤตสามรายการใน appliance Trellix HX กำลังถูกใช้โจมตีอยู่จริง ตามประกาศของ Netherlands National Cyber Security Centre (NCSC-2026-0568, 15 ธันวาคม 2026) และอัปเดตความปลอดภัยจากผู้ผลิตที่ The Hacker News รายงานเมื่อวันที่ 24 ธันวาคม ช่องโหว่เหล่านี้อยู่ใน Trellix HX Console 10.0.5 ได้แก่ CVE-2026-13403 (CVSS 10.0) ซึ่งเป็นช่องโหว่ server-side request forgery (SSRF) ใน endpoint สำหรับสร้าง PDF ที่พารามิเตอร์ query ของมันเปิดช่องให้ผู้โจมตีที่ยังไม่ผ่านการยืนยันตัวตนสามารถรันโค้ดใดก็ได้บน console; CVE-2026-107105 (CVSS 9.2) เปิดให้ผู้โจมตีระยะไกลที่ไม่ต้องยืนยันตัวตนส่งข้อมูลที่ถูกจัดเตรียมขึ้นเพื่อข้ามการควบคุมการอนุญาตทั้งหมด และอัปโหลดไฟล์ใดก็ได้ไปยังไดเรกทอรีอัปเดต security content; และ CVE-2026-107101 (CVSS 9.2) เป็นการข้ามการยืนยันตัวตนเนื่องจากการจัดการ host header injection ที่ไม่ถูกต้อง ซึ่งให้สิทธิ์เข้าถึงข้อมูลที่หวงห้าม NCSC-NL ระบุว่าช่องโหว่เหล่านี้สามารถถูกใช้ประโยชน์ได้โดยไม่ต้องยืนยันตัวตน และมีแหล่งข้อมูลที่เชื่อถือได้รายงานว่าถูกใช้ประโยชน์ไปแล้ว ทั้งนี้ การที่ระบบใดระบบหนึ่งสามารถเข้าถึงได้จากอินเทอร์เน็ตนั้นขึ้นอยู่กับสถาปัตยกรรมเครือข่ายและกฎของ firewall และหน่วยงานดังกล่าวแนะนำให้ป้องกัน interface สำหรับจัดการไว้บนเครือข่ายจัดการแยกต่างหาก&#xA;สำหรับ Trellix ตามอัปเดตความปลอดภัยที่ The Hacker News อ้างถึง ได้ปล่อย patch สำหรับ zero-day ที่ซึ่งได้รับรายงานการถูกโจมตีจริงจากลูกค้า HX จำนวนเล็กน้อย ยืนยันการถูกโจมตีเมื่อวันที่ 5 ธันวาคม 2026 และแนะนำลูกค้าให้ตัดการเชื่อมต่อ appliance HX-DMZ จนกว่าจะได้ patch HX-DMZ HF1 ขอรับ indicators of compromise หมุนเวียน PKI keys และติดตั้ง agents ใหม่หากพบการถูกรุกราน รวมทั้งจำกัดการเข้าถึงอินเทอร์เน็ต การเข้าถึง WebUI/SSH และการเข้าถึง management port&#xA;บันทึกของ National Vulnerability Database สำหรับ CVE ทั้งสามรายการเผยแพร่เมื่อวันที่ 14 ธันวาคม 2026 และ The Hacker News รายงานว่าทั้งสามรายการถูกเพิ่มเข้าในแคตตาล็อก known-exploited-vulnerabilities ของ EU เมื่อวันที่ 16 ธันวาคม 2026</description>
+			</item>
+	</channel>
+</rss>

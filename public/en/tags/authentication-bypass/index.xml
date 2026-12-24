@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 21 Dec 2026 10:53:00 +0700</lastBuildDate>
+			<lastBuildDate>Thu, 24 Dec 2026 16:24:16 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/authentication-bypass/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>European cybersecurity agencies warn that attackers are exploiting three critical flaws in Trellix HX appliances, including a CVSS 10.0 server-side request forgery that lets an unauthenticated attacker run arbitrary commands on the HX Console, with zero-day exploitation confirmed by the vendor on December 5, 2026</title>
+				<link>https://meerkatupdates.com/en/posts/trellix-hx-console-zero-day-cve-2026-13403/</link>
+				<pubDate>Thu, 24 Dec 2026 16:24:16 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/trellix-hx-console-zero-day-cve-2026-13403/</guid>
+				<description>Three critical flaws in Trellix HX appliances are under active exploitation, according to an advisory from the Netherlands National Cyber Security Centre (NCSC-2026-0568, December 15, 2026) and a vendor security update reported by The Hacker News on December 24. The flaws sit in Trellix HX Console 10.0.5: CVE-2026-13403 (CVSS 10.0) is a server-side request forgery in a PDF-generation endpoint whose query parameter allows an unauthenticated attacker to execute arbitrary code on the console; CVE-2026-107105 (CVSS 9.2) lets an unauthenticated remote attacker send crafted data that bypasses all authorization controls and upload arbitrary files to the security content update directory; CVE-2026-107101 (CVSS 9.2) is an authentication bypass through mishandled host header injection that grants access to protected information. NCSC-NL says the vulnerabilities can be exploited without authentication and that reliable sources report they were exploited; whether a given system is reachable from the internet depends on its network architecture and firewall rules, and the agency recommends shielding management interfaces on a separate management network. Trellix, per its security update as quoted by The Hacker News, released fixes for a zero-day for which it received reports of active exploitation from a small number of HX customers, confirmed the exploitation on December 5, 2026, and advised customers to disconnect HX-DMZ appliances pending the HX-DMZ HF1 patch, request indicators of compromise, rotate PKI keys and redeploy agents if compromise is found, and limit internet access, WebUI/SSH access and management-port access. The National Vulnerability Database records for the three CVEs were published December 14, 2026, and The Hacker News reports all three were added to the EU known-exploited-vulnerabilities catalog on December 16, 2026.</description>
+			</item>
 			<item>
 				<title>A critical Keycloak authentication flaw, CVE-2026-127227, lets an attacker with any valid brokered account hijack any local account - including realm administrators - without the victim&#39;s password or MFA, and BleepingComputer reports that incident responders are now investigating attacks in which the flaw, for which public exploit code exists, is suspected of providing initial access</title>
 				<link>https://meerkatupdates.com/en/posts/keycloak-cve-2026-127227-auth-bypass/</link>

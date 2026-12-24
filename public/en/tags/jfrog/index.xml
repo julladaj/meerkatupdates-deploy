@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Dec 2026 15:03:02 +0700</lastBuildDate>
+			<lastBuildDate>Thu, 24 Dec 2026 16:24:19 +0700</lastBuildDate>
 		
 			<atom:link href="https://meerkatupdates.com/en/tags/jfrog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target</title>
+				<link>https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/</link>
+				<pubDate>Thu, 24 Dec 2026 16:24:19 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/</guid>
+				<description>JFrog Security Research uncovered a coordinated campaign in which more than 40 Hugging Face repositories were used as a testing lab for attacks on AI model infrastructure, disclosed on December 23, 2026 and reported by The Hacker News on December 24. The campaign targets, per JFrog, the backend infrastructure responsible for downloading and processing Hugging Face-hosted LoRA models, with several indicators pointing to fal.ai as the intended target; the recovered artifacts include malicious pickle payloads that collect environment variables, cloud credentials and Hugging Face tokens and send them to a webhook.site collector, SSRF probes for the AWS instance metadata service, Google Cloud metadata and localhost services on ports associated with Redis, Consul, Prometheus, Nomad and ComfyUI, malformed SafeTensors files exercising parser validation, injection test cases in model metadata, and a commit-history sequence that alternates a .safetensors file between a legitimate tensor fixture and malicious pickle content in a pattern JFrog describes as resembling a time-of-check-to-time-of-use test. Two accounts are involved: reyaelora7976, registered December 20, 2026, which published 40 campaign repositories and a Hugging Face Space with browser-based reconnaissance scripts on that day, and introvoyz041, registered July 30, 2023 with years of unrelated machine-learning publishing, which published campaign artifacts on the same day; shared webhook.site collector identifiers, identical model-card templates and publication times minutes apart connect them, though JFrog cannot distinguish a common operator from an attacker using the established account&amp;rsquo;s credentials. JFrog states it cannot confirm that the suspected target was successfully compromised, and that the injection and parsing artifacts are test cases rather than evidence of successful exploitation.</description>
+			</item>
 			<item>
 				<title>Over 9,000 fake skills for AI coding agents have flooded the top of skills.sh, a skill directory credited to Vercel, in a campaign that uses the directory&#39;s own install-count rankings to push a Windows infostealer through the agents&#39; own install step, according to JFrog research, which has since raised its count to about 9,100 campaign entries after the wave spread from surge.sh sites to 448 GitHub repositories and Vercel answered by delisting the surge.sh sources from the directory, with no victims seen, the attack called ongoing, and the directory&#39;s built-in security audits passed by most of the malicious skills</title>
 				<link>https://meerkatupdates.com/en/posts/skills-sh-fake-agent-skills-infostealer/</link>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target · Meerkat Updates</title><meta name="description" content="JFrog Security Research disclosed on December 23, 2026 a coordinated campaign of more than 40 systematically named Hugging Face repositories that tested multiple attack techniques against AI model ingestion infrastructure: malicious Python pickle payloads disguised as model files, malformed SafeTensors objects, SSRF probes for AWS and Google Cloud metadata and internal services, injection test cases and a Git-LFS file-replacement sequence resembling a time-of-check-to-time-of-use test. The repositories span two Hugging Face accounts, one registered on December 20, 2026 and one with a publishing history back to July 30, 2023, both of which published campaign artifacts on the same day; JFrog says several indicators point to fal.ai, whose model-ingestion backend handles LoRA files, as the intended target, but the company cannot confirm the operator&#39;s identity, whether the account activity was authorized, or whether the target was compromised.">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/jfrog-hf-repos-ai-infrastructure-testing/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target">
+<meta property="og:description" content="JFrog Security Research disclosed on December 23, 2026 a coordinated campaign of more than 40 systematically named Hugging Face repositories that tested multiple attack techniques against AI model ingestion infrastructure: malicious Python pickle payloads disguised as model files, malformed SafeTensors objects, SSRF probes for AWS and Google Cloud metadata and internal services, injection test cases and a Git-LFS file-replacement sequence resembling a time-of-check-to-time-of-use test. The repositories span two Hugging Face accounts, one registered on December 20, 2026 and one with a publishing history back to July 30, 2023, both of which published campaign artifacts on the same day; JFrog says several indicators point to fal.ai, whose model-ingestion backend handles LoRA files, as the intended target, but the company cannot confirm the operator&#39;s identity, whether the account activity was authorized, or whether the target was compromised.">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/">
+<meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/jfrog-hf-repos-ai-infrastructure-testing-480_hu_c868f2e9fceae9fa.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target">
+<meta name="twitter:description" content="JFrog Security Research disclosed on December 23, 2026 a coordinated campaign of more than 40 systematically named Hugging Face repositories that tested multiple attack techniques against AI model ingestion infrastructure: malicious Python pickle payloads disguised as model files, malformed SafeTensors objects, SSRF probes for AWS and Google Cloud metadata and internal services, injection test cases and a Git-LFS file-replacement sequence resembling a time-of-check-to-time-of-use test. The repositories span two Hugging Face accounts, one registered on December 20, 2026 and one with a publishing history back to July 30, 2023, both of which published campaign artifacts on the same day; JFrog says several indicators point to fal.ai, whose model-ingestion backend handles LoRA files, as the intended target, but the company cannot confirm the operator&#39;s identity, whether the account activity was authorized, or whether the target was compromised.">
+<meta property="article:published_time" content="2026-12-24T16:24:19&#43;07:00">
+<meta property="article:modified_time" content="2026-12-24T16:24:19&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="JFrog">
+<meta property="article:tag" content="Hugging Face">
+<meta property="article:tag" content="LoRA">
+<meta property="article:tag" content="Fal.ai">
+<meta property="article:tag" content="Pickle">
+<meta property="article:tag" content="SafeTensors">
+<meta property="article:tag" content="SSRF">
+<meta property="article:tag" content="TOCTOU">
+<meta property="article:tag" content="Webhook.site">
+<meta property="article:tag" content="AI Security">
+<meta property="article:tag" content="Model Supply Chain">
+<meta property="article:tag" content="AI Infrastructure">
+<meta property="article:tag" content="Vulnerability Research">
+<meta property="article:tag" content="Cloud Metadata"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-24T16:24:19+07:00","datePublished":"2026-12-24T16:24:19+07:00","description":"JFrog Security Research disclosed on December 23, 2026 a coordinated campaign of more than 40 systematically named Hugging Face repositories that tested multiple attack techniques against AI model ingestion infrastructure: malicious Python pickle payloads disguised as model files, malformed SafeTensors objects, SSRF probes for AWS and Google Cloud metadata and internal services, injection test cases and a Git-LFS file-replacement sequence resembling a time-of-check-to-time-of-use test. The repositories span two Hugging Face accounts, one registered on December 20, 2026 and one with a publishing history back to July 30, 2023, both of which published campaign artifacts on the same day; JFrog says several indicators point to fal.ai, whose model-ingestion backend handles LoRA files, as the intended target, but the company cannot confirm the operator's identity, whether the account activity was authorized, or whether the target was compromised.","headline":"JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target","image":["https://meerkatupdates.com/images/jfrog-hf-repos-ai-infrastructure-testing-480_hu_c868f2e9fceae9fa.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/jfrog-hf-repos-ai-infrastructure-testing/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/jfrog-hf-repos-ai-infrastructure-testing/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/en/categories/ai/">AI</a><time datetime="2026-12-24">Dec 24, 2026</time><span data-part="read-time">6 min read</span></p>
+    <h1>JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target</h1>
+    <p class="lede">JFrog Security Research disclosed on December 23, 2026 a coordinated campaign of more than 40 systematically named Hugging Face repositories that tested multiple attack techniques against AI model ingestion infrastructure: malicious Python pickle payloads disguised as model files, malformed SafeTensors objects, SSRF probes for AWS and Google Cloud metadata and internal services, injection test cases and a Git-LFS file-replacement sequence resembling a time-of-check-to-time-of-use test. The repositories span two Hugging Face accounts, one registered on December 20, 2026 and one with a publishing history back to July 30, 2023, both of which published campaign artifacts on the same day; JFrog says several indicators point to fal.ai, whose model-ingestion backend handles LoRA files, as the intended target, but the company cannot confirm the operator&#39;s identity, whether the account activity was authorized, or whether the target was compromised.</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/jfrog-hf-repos-ai-infrastructure-testing-480_hu_4ded5d66664c6bcf.webp"
+  srcset="/images/jfrog-hf-repos-ai-infrastructure-testing-480_hu_4ded5d66664c6bcf.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="251"
+  alt="JFrog researchers have uncovered more than 40 Hugging Face repositories used as a testing lab for attacks on AI model infrastructure, with malicious pickle payloads, malformed SafeTensors files and SSRF probes aimed at the backend that ingests LoRA models, and indicators pointing to fal.ai as the intended target"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">News illustration: Hero image accompanying The Hacker News article &#34;Researchers Uncover 40&#43; Hugging Face Repositories Used to Test Attacks on AI Infrastructure&#34; (source file hug-ai.jpg).</span><span class="ic-line" data-part="ic-credit">Image credit: Source: The Hacker News (article hero image); resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with The Hacker News or its original rights holder</span><span class="ic-line" data-part="ic-terms">Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">Cover made by: Cover made by meerkatupdates from the source image: resized to 480/800/900 px widths and converted to WebP; image content unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" rel="noopener">Image source</a> · <a data-part="ic-terms-link" href="/en/usage-terms/">Usage terms</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>JFrog Security Research has disclosed a coordinated campaign that abused more than 40 Hugging Face repositories as a testing lab for attacks on AI model infrastructure: malicious pickle payloads, malformed SafeTensors files, server-side request forgery probes and injection test cases, all published under a systematic naming scheme across two accounts. The investigation, published by JFrog on December 23, 2026 and reported by The Hacker News on December 24, centers on the backend infrastructure that downloads and processes Hugging Face-hosted LoRA models, with several indicators pointing to fal.ai as the intended target.</p>
+<h2 id="two-accounts-one-testing-operation">Two accounts, one testing operation</h2>
+<p>The repositories span two Hugging Face accounts with very different histories. The first, reyaelora7976, was registered on December 20, 2026 and published 40 model repositories the same day, following a systematic naming convention with individual groups dedicated to different attack techniques; the account also hosted a Hugging Face Space named brandkit-site, presented as a conventional branding website but containing browser-based reconnaissance scripts. The second, introvoyz041, was registered on July 30, 2023 and carries years of apparently unrelated machine-learning publishing, including MLX quantization, scientific datasets and robotics content, giving it the appearance of a legitimate contributor. On December 20, 2026, both accounts published artifacts directly connected to the campaign.</p>
+<p>JFrog connects the two through shared infrastructure: an exact webhook.site collector identifier reused across Python and shell pickle payloads and the Space&rsquo;s JavaScript probes, identical fal-lora-probe-1 model cards (normalized SHA-256 393d84e7bca9dfb6d8737627f77aaae7388c875b9fa38302a0dcf1f0faef91c8) published 164 seconds apart, and a pair of repositories carrying the probe44896 marker published 97 seconds apart. The company is careful about what the link means: the evidence establishes a strong connection between the accounts&rsquo; activities but does not establish who controls them, and it cannot distinguish a common operator from an attacker with unauthorized access to the established account&rsquo;s publishing credentials.</p>
+<h2 id="the-test-inventory">The test inventory</h2>
+<p>The 40 repositories under the new account are organized by attack surface rather than variation on one model: pickle deserialization tests (pkl_exec, pkl_ossystem, torchzip_exec), SafeTensors parsing tests (bad_dtype, bad_header_len, bad_offsets, overlap_offsets, huge_header_1mb), file-replacement tests (toctou_swap1, toctou_swap2), SSRF tests (fal-ssrf-meta1, fal-ssrf-kv1, fal-ssrf-ref1, fal-ssrf-ref302), injection tests (SQL-like expressions including a pg_sleep(4) in a model-card field, template markers, CRLF sequences) and internal reconnaissance repositories numbered fal-lora-t43257-01 through -17.</p>
+<p>The SSRF probes target the AWS instance metadata service at 169.254.169.254, Google Cloud metadata at metadata.google.internal, Amazon ECS metadata at 169.254.170.2, and localhost services on ports 3000, 6379, 8500, 9090, 4646 and 8188, which JFrog associates with Redis, Consul, Prometheus, Nomad and ComfyUI. The Space&rsquo;s browser scripts probe the same endpoints and use alternative hostname representations such as 169.254.169.254.sslip.io and 0affff01.sslip.io, the latter encoding an internal IP in hexadecimal, to test whether URL validation recognizes internal destinations reached through indirect DNS names. JFrog notes that browser restrictions limit what such scripts can observe, and that the probes test boundaries rather than demonstrate breaches.</p>
+<p>The pickle payloads are the sharpest edge of the inventory. Four categories were recovered: one collecting 15 selected environment variables plus localhost port probes and an AWS metadata attempt; one collecting the full process environment with process ID, working directory and command-line arguments; internal-service and cloud-metadata reconnaissance payloads; and a shell-based exfiltration payload that uses posix.system to run a curl command, with a Python fallback. All transmit collected information, which in a real environment could include cloud credentials, API keys, database connection details and Hugging Face tokens, to the shared webhook.site collector.</p>
+<h2 id="a-time-of-check-to-time-of-use-experiment-in-the-commit-history">A time-of-check-to-time-of-use experiment in the commit history</h2>
+<p>The most revealing artifact is in a repository&rsquo;s revision history. The fal-lora-46089 repository uses Git LFS for its model files, and on December 20 its .safetensors files alternate, across eight commits between 13:25 and 13:47 UTC, between legitimate tensor fixtures and malicious pickle content, including a switch to an LFS pointer referencing the pickle and back, with the last two commits only 17 seconds apart and commit messages pre-valid and swap-pkl. JFrog reads the sequence as a time-of-check-to-time-of-use test: an ingestion service that validates one file and later loads a different one could be tricked into accepting a malicious pickle in place of a valid SafeTensors file. The company is explicit that the commits demonstrate the operator was investigating that boundary, not that the targeted service has such a race.</p>
+<h2 id="what-is-not-established">What is not established</h2>
+<p>JFrog states plainly what the investigation cannot show: the operator&rsquo;s identity and motivation, whether the activity was an authorized assessment (the repositories carry no authorization context or disclosure reference), and whether the suspected target was compromised. The injection artifacts are test cases, not evidence of successful injection, and the malformed SafeTensors files exercise parser validation without proving a vulnerability. The company&rsquo;s concern is the combination of credential-collecting payloads, external transmission, internal reconnaissance and multiple publishing identities, which carries security implications for any infrastructure that processes such artifacts. JFrog says it monitors malicious content on Hugging Face, works with the platform on model scanning, and surfaces results through Hugging Face Hub file security scans.</p>
+<h2 id="caveats">Caveats</h2>
+<p>The investigation post by JFrog Security Research (Ofri Ouzan) is dated December 23, 2026 and was fetched in full by this newsroom; it carries no publication time, and the carrier report by The Hacker News is timestamped December 24, 2026 09:24 UTC in its feed, which is the timestamp this article&rsquo;s front-matter date follows per the newsroom&rsquo;s convention for carrier-timed stories. The campaign activity itself dates to December 20, 2026 (account registrations and synchronized publications), and the established account&rsquo;s history dates to July 30, 2023. The identification of fal.ai as the intended target rests on JFrog&rsquo;s indicators (fal-lora repository naming, fal.ai-themed training text in model cards) and is reported as an indication, not a confirmed target; JFrog states it cannot confirm compromise. The webhook.site collector UUID, repository names, SHA-256 model-card hash, port list, hostname representations and commit sequence are quoted from the JFrog post; this newsroom did not independently visit the campaign repositories or the collector. The Hacker News article is the carrier for the disclosure and quotes JFrog; both were fetched this run. This article&rsquo;s cover is The Hacker News article&rsquo;s own hero image, resized and converted to WebP, per the 2026-12-20 source-images-only cover policy.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/">JFrog Security Research: &ldquo;Hugging Face&rsquo;s Commit History Exposed an Attacker&rsquo;s AI Infrastructure Testing Lab&rdquo;</a>: the primary-source disclosure by Ofri Ouzan, dated December 23, 2026, fetched in full (repository inventory, account histories, connection indicators, TOCTOU commit sequence, pickle payload categories, indicator tables)</li>
+<li><a href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html">The Hacker News: &ldquo;Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure&rdquo;</a>: the carrier report, December 24, 2026, fetched in full; quotes JFrog and researcher Ofri Ouzan</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 24, 2026 · Last updated: December 24, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/jfrog/">JFrog</a>, <a href="/en/tags/hugging-face/">Hugging Face</a>, <a href="/en/tags/lora/">LoRA</a>, <a href="/en/tags/fal.ai/">Fal.ai</a>, <a href="/en/tags/pickle/">Pickle</a>, <a href="/en/tags/safetensors/">SafeTensors</a>, <a href="/en/tags/ssrf/">SSRF</a>, <a href="/en/tags/toctou/">TOCTOU</a>, <a href="/en/tags/webhook.site/">Webhook.site</a>, <a href="/en/tags/ai-security/">AI Security</a>, <a href="/en/tags/model-supply-chain/">Model Supply Chain</a>, <a href="/en/tags/ai-infrastructure/">AI Infrastructure</a>, <a href="/en/tags/vulnerability-research/">Vulnerability Research</a>, <a href="/en/tags/cloud-metadata/">Cloud Metadata</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/jfrog-hf-repos-ai-infrastructure-testing/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-24">2026-12-24</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>
