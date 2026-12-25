@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Identity Management on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/identity-management/</link>
+		<description>Recent content in Identity Management on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 08:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/identity-management/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ZeroTier says an intruder had unauthorized access to its internal network, databases, limited billing data and potentially its code repositories between December 18 and 22, 2026, may have reached the keys that control ZeroTier-hosted networks, and is telling users to recreate their networks, reset multi-factor authentication and check for unfamiliar devices while the company investigates, will engage independent forensics and says it will report the attack to law enforcement</title>
+				<link>https://meerkatupdates.com/en/posts/zerotier-breach-controller-keys-rebuild-networks/</link>
+				<pubDate>Fri, 25 Dec 2026 08:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/zerotier-breach-controller-keys-rebuild-networks/</guid>
+				<description>ZeroTier has told users to recreate their networks, reset multi-factor authentication and audit their accounts after an intruder spent several days inside the company&amp;rsquo;s systems in December; the company&amp;rsquo;s status-page notice, posted December 25, 2026 at 01:00 UTC and still marked investigating, says unauthorized access was detected on December 21 and that preliminary findings place the access between December 18 and 22, 2026, covering ZeroTier&amp;rsquo;s internal network, databases, limited billing data and potentially code repositories; during the investigation the company determined the threat actor could have accessed ZeroTier-hosted controller keys, and with those keys a sophisticated adversary could modify user network configurations including adding unauthorized devices to a user&amp;rsquo;s network - ZeroTier says it cannot confirm the keys were accessed and has no evidence of that, and is monitoring for indicators; as mitigation it has rotated all ZeroTier credentials and security keys, patched vulnerabilities, deployed new servers and increased security monitoring, and it stresses that traffic passing through ZeroTier networks is end-to-end encrypted and cannot be read by ZeroTier or any device outside the user&amp;rsquo;s network; the affected services are the Legacy Central Dashboard Controller Pool, Identity Management and the New Central Dashboard, and networks created after the notice run on new controller keys and are unaffected; the notice asks users to recreate networks and migrate every device, remove and re-enroll MFA while deleting the old authenticator entry and saving new recovery codes, and look for devices, administrators or settings they do not recognize, recreating networks if anything looks suspicious; the company says it is reaching out directly to customers whose data may have been impacted, will engage independent forensics experts, and will report the attack to law enforcement, with the investigation ongoing and no customer count stated</description>
+			</item>
+	</channel>
+</rss>
