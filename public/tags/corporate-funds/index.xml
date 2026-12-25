@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Corporate Funds on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/corporate-funds/</link>
+		<description>Recent content in Corporate Funds on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/corporate-funds/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Coinbase ระบุว่าผู้โจมตีได้ใช้ช่องโหว่ในกระบวนการประมวลผล deposit ของบริษัทในวันคริสต์มาส เพื่อถอนเงินสดของบริษัทเอง (กระดานเทรด) ออกไปจำนวนเล็กน้อย โดยช่องโหว่ดังกล่าวได้รับการแก้ไขแล้ว เงินและระบบของลูกค้าไม่ถูกแตะต้อง และทางบริษัทกำลังไล่ตามตัวผู้รับผิดชอบและพยายามกู้คืนเงิน ขณะที่เครื่องมือติดตามธุรกรรม on-chain ตรวจพบการถอนเงินราว $85.6 ล้าน ซึ่งทางกระดานเทรดรายนี้ยังไม่ได้ยืนยันหรือปฏิเสธ</title>
+				<link>https://meerkatupdates.com/posts/coinbase-deposit-bug-exploited-corporate-funds/</link>
+				<pubDate>Fri, 25 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/coinbase-deposit-bug-exploited-corporate-funds/</guid>
+				<description>Coinbase ยืนยันเมื่อวันที่ 25 ธันวาคม 2026 ว่า bug ในการประมวลผล deposit ของบริษัทถูกใช้ช่องโหว่ไปเพื่อหยิบเงินสดของบริษัทเองไปเป็นจำนวนเล็กน้อย โดยตอนนี้ได้แก้ไข bug เรียบร้อยแล้ว ไม่มีการเข้าถึงระบบหรือบัญชีใด ๆ และเงินของลูกค้าไม่ได้รับผลกระทบ ตามคำแถลงของ Jeff Lunglhofer หัวหน้าเจ้าหน้าที่รักษาความปลอดภัยของบริษัทบน X ทั้งยังไม่ได้เปิดเผยรายละเอียดทางเทคนิคใด ๆ และกระดานเทรดดังกล่าวกำลังไล่ตามตัวผู้รับผิดชอบและพยายามกู้คืนเงิน โดยจนถึงตอนนี้ยังไม่มีการรายงานว่าการกู้คืนสำเร็จหรือไม่ ตัวติดตาม on-chain ได้แจ้งเตือนการถอนเงินราว 80-86 ล้านดอลลาร์ (ส่วนใหญ่เป็น USDC ที่ถูกแปลงเป็น ether และ DAI ผ่านกระเป๋าสูงสุดถึง 40 ใบ) ซึ่ง Coinbase ไม่ได้ยืนยันหรือปฏิเสธว่าเกี่ยวข้องกับการเกิด bug นี้หรือไม่ โดยเงินสดของบริษัทที่กระดานเทรดกล่าวถึงนั้นถูกเก็บแยกจากเงินของลูกค้า โดยมีเงินสดและสิ่งเทียบเท่าเงินสด 8.6 พันล้านดอลลาร์บนงบการเงิน ณ วันที่ 30 กันยายน เทียบกับเงินของลูกค้าแบบ custodial จำนวน 4.46 พันล้านดอลลาร์</description>
+			</item>
+	</channel>
+</rss>

@@ -5,7 +5,7 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:06:59 &#43;0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:03:34 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -30,6 +30,14 @@
       <pubDate>Fri, 25 Dec 2026 08:00:00 &#43;0700</pubDate>
       <guid isPermaLink="true">https://meerkatupdates.com/en/posts/zerotier-breach-controller-keys-rebuild-networks/</guid>
       <description>ZeroTier has told users to recreate their networks, reset multi-factor authentication and audit their accounts after an intruder spent several days inside the company&#39;s systems in December; the company&#39;s status-page notice, posted December 25, 2026 at 01:00 UTC and still marked investigating, says unauthorized access was detected on December 21 and that preliminary findings place the access between December 18 and 22, 2026, covering ZeroTier&#39;s internal network, databases, limited billing data and potentially code repositories; during the investigation the company determined the threat actor could have accessed ZeroTier-hosted controller keys, and with those keys a sophisticated adversary could modify user network configurations including adding unauthorized devices to a user&#39;s network - ZeroTier says it cannot confirm the keys were accessed and has no evidence of that, and is monitoring for indicators; as mitigation it has rotated all ZeroTier credentials and security keys, patched vulnerabilities, deployed new servers and increased security monitoring, and it stresses that traffic passing through ZeroTier networks is end-to-end encrypted and cannot be read by ZeroTier or any device outside the user&#39;s network; the affected services are the Legacy Central Dashboard Controller Pool, Identity Management and the New Central Dashboard, and networks created after the notice run on new controller keys and are unaffected; the notice asks users to recreate networks and migrate every device, remove and re-enroll MFA while deleting the old authenticator entry and saving new recovery codes, and look for devices, administrators or settings they do not recognize, recreating networks if anything looks suspicious; the company says it is reaching out directly to customers whose data may have been impacted, will engage independent forensics experts, and will report the attack to law enforcement, with the investigation ongoing and no customer count stated</description>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Coinbase says attackers exploited a bug in its deposit processing on Christmas day to take a small amount of the exchange&#39;s own corporate cash - the bug is patched, customer funds and systems were not touched, and the company is pursuing the responsible parties and working to recover the money, while on-chain trackers flagged roughly $85.6 million in withdrawals that the exchange has not confirmed or denied</title>
+      <link>https://meerkatupdates.com/en/posts/coinbase-deposit-bug-exploited-corporate-funds/</link>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/coinbase-deposit-bug-exploited-corporate-funds/</guid>
+      <description>Coinbase confirmed on December 25, 2026 that a bug in its deposit processing was exploited to take a small amount of its own corporate cash; the bug is patched, there was no access to systems or accounts and customer funds were not affected, per chief security officer Jeff Lunglhofer&#39;s statements on X; no technical details have been released and the exchange is pursuing the responsible parties and working to recover the money with no recovery reported so far; on-chain trackers flagged about $80-86 million in withdrawals (mostly USDC swapped into ether and DAI across up to 40 wallets) that Coinbase has neither confirmed nor denied as connected to the bug; the corporate cash the exchange describes is kept separate from customer money, with $8.6 billion in cash and equivalents on the books as of September 30 against $4.46 billion in customer custodial funds</description>
       <category>Technology</category>
     </item>
     <item>
