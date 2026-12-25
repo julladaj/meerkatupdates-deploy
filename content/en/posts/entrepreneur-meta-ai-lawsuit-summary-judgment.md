@@ -1,7 +1,7 @@
 ---
 title: "Entrepreneur magazine's copyright lawsuit against Meta has produced an unredacted motion for partial summary judgment quoting Meta employees on the traffic their AI answers take from publishers - 'we are disintermediating websites' and 'we're benefitting from their content without sharing the benefits($$)' - and alleging Meta used 715,000 pages of its sites to train Llama 4"
 date: 2026-12-24T20:08:03+07:00
-lastmod: 2026-12-24T20:08:03+07:00
+lastmod: 2026-12-25T21:06:28+07:00
 draft: false
 categories: ["AI"]
 tags: ["Meta", "Llama", "Llama 4", "Entrepreneur Media", "copyright", "fair use", "summary judgment", "BitTorrent", "LibGen", "Z-Library", "Anna's Archive", "publishers", "Meta AI"]
@@ -42,9 +42,17 @@ The motion's distribution claim rests on Meta's own torrenting. In 2024 alone, i
 
 The motion also notes Meta's torrents carried 1,204 copies of 408 Entrepreneur titles, that the runs began in late March 2024 while a comparable case against Meta (Kadrey v. Meta Platforms) was pending, and that Meta kept no records of what it sent - its clients could have logged every block they sent, the motion says, with "a few lines of code" and logs that "would easily fit in a thumb drive".
 
+## Update (December 25): the news-licensing number and the book-buying scale
+
+The carrier wave around the same filing - Insider via Yahoo (Lara O'Reilly, December 25, 2026, 11:23 UTC), Business Insider, chipdispatch, currentory, mlq.ai, ppc.land, tldrdailynews and freemalta - highlights two aspects of document 232 that this article had not yet carried. This newsroom re-fetched the motion in full on December 25, 2026 and verified both below against the primary.
+
+First, news licensing. The motion quotes the testimony of Meta's licensing lead to "somewhere north of $100 million in an annual run rate on news deals" (Ex. 60, Venus Tr. at 72:23-73:15, 182:25-183:5), and notes that although Meta describes these deals as being about real-time "grounding", training rights cost extra. The same filing describes Meta's book-buying at scale: "Project Vellum started in H2 2025 to recover the loss of books data" (Ex. 26 at Slide 6); in eight months Meta bought 7.2 million books under a $450 million budget, with the per-book and per-scan prices redacted in the public version (Ex. 26 at Slides 3, 7), and for each book Meta cut off the binding, scanned the pages and destroyed what was left (Ex. 47, Beldock 30(b)(6) Tr. at 186:23-187:18). Meta requested $250 million more for the program (Ex. 24) and described the books it bought as "the highest-quality tokens", with "specialized knowledge that web-crawled data cannot match" (Ex. 26 at Slide 3).
+
+Second, the shadow-library dependence those numbers imply. Meta's analyses found that giving up the shadow-library books would leave it "[u]nable to deliver a SOTA [state-of-the-art] frontier model" for months, and Meta budgeted $450 million to replace them; LibGen, Anna's Archive and Books3 supplied all 6.5 million books in Meta's training data at the time, and Meta estimated that removing those books would cause a "10-20% (DCF - data compute factor) loss in key text benchmarks". The filing also quotes internal lines on the pivot away from licensing: "if we license once [sic] single book, we won't be able to lean into fair use [and] we will have to drop all of the libgen and books datasets" (Ex. 36), and Meta's licensing lead later wrote that the team "went dark on the industry when there was a decision to pivot to fair use" (Ex. 37). Carrier summaries diverge on some figures - one pairs the 7.2 million scanned books with a larger book-license figure than the $450 million budget in this document - so this update uses only the figures verified in the primary.
+
 ## What this newsroom checked
 
-This newsroom fetched in full on December 24, 2026 (Thailand time) the motion itself - document 232 in Entrepreneur Media, LLC v. Meta Platforms, Inc., case 3:25-cv-09579-VC (N.D. Cal.), Plaintiff Entrepreneur Media, LLC's Notice of Motion and Motion for Partial Summary Judgment, filed December 23, 2026 (38 pages, text extracted and read in full via CourtListener's docket entry, including the PDF text layer) - which is the primary source and the source of every fact, figure and quotation above except where attributed to The Verge. The Verge's article "Meta employees knew AI answers might 'drive traffic away from publishers'" (Dominic Preston, published December 24, 2026, 13:08 UTC) was fetched in full; the front-matter date follows this newsroom's carrier-time convention and takes The Verge item's feed timestamp. The filing's analyzed-by-Bluesky post by Jason Kint, linked by The Verge, was not fetched this run.
+This newsroom re-fetched document 232 in full on December 25, 2026 (Thailand time) and verified the December 25 update section's facts, quotations and exhibit citations against the primary; the Insider/Yahoo article and the other carrier items named in the update were read through search results as sourced briefs. This newsroom fetched in full on December 24, 2026 (Thailand time) the motion itself - document 232 in Entrepreneur Media, LLC v. Meta Platforms, Inc., case 3:25-cv-09579-VC (N.D. Cal.), Plaintiff Entrepreneur Media, LLC's Notice of Motion and Motion for Partial Summary Judgment, filed December 23, 2026 (38 pages, text extracted and read in full via CourtListener's docket entry, including the PDF text layer) - which is the primary source and the source of every fact, figure and quotation above except where attributed to The Verge. The Verge's article "Meta employees knew AI answers might 'drive traffic away from publishers'" (Dominic Preston, published December 24, 2026, 13:08 UTC) was fetched in full; the front-matter date follows this newsroom's carrier-time convention and takes The Verge item's feed timestamp. The filing's analyzed-by-Bluesky post by Jason Kint, linked by The Verge, was not fetched this run.
 
 ## Caveats
 
@@ -55,6 +63,8 @@ This is a motion, not a ruling: everything quoted above about Meta's intent, kno
 - [Entrepreneur Media, LLC v. Meta Platforms, Inc., Doc. 232, Plaintiff's Notice of Motion and Motion for Partial Summary Judgment (N.D. Cal., filed December 23, 2026) (CourtListener docket entry with full text)](https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/): case 3:25-cv-09579-VC; fetched in full on December 24, 2026 (38 pages, text extracted); the primary source and the source of every fact, figure and quotation above except where attributed to The Verge
 - [The Verge: "Meta employees knew AI answers might 'drive traffic away from publishers'"](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes): Dominic Preston; published December 24, 2026, 13:08 UTC; fetched in full; the carrier for this story and the source of the front-matter timestamp
 - [CourtListener docket 71883091, Entrepreneur Media, LLC v. Meta Platforms, Inc. (3:25-cv-09579, N.D. Cal.)](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/): the case docket; case number, court and judge attribution; the docket page returns HTTP 403 to direct command-line fetches from this newsroom
+- [Entrepreneur Media, LLC v. Meta Platforms, Inc., Doc. 232, PDF (storage.courtlistener.com)](https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf): fetched in full on December 25, 2026 (38 pages, text extracted); the text used to verify the December 25 update section
+- [Insider, via Yahoo Finance: "Meta is spending 'somewhere north of $100 million' a year to license news content for AI, court filing says" (Lara O'Reilly, December 25, 2026, 11:23 UTC)](https://finance.yahoo.com/technology/ai/articles/meta-spending-somewhere-north-100-112320238.html): read through search results; sourced brief; the carrier for the December 25 update wave and the source of the news-licensing framing above
 
 ---
 
@@ -62,6 +72,6 @@ This is a motion, not a ruling: everything quoted above about Meta's intent, kno
 
 This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
 
-Published: December 24, 2026 · Last updated: December 24, 2026
+Published: December 24, 2026 · Last updated: December 25, 2026
 
 **Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).

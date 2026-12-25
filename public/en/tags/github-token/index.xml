@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>GitHub Token on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/github-token/</link>
+		<description>Recent content in GitHub Token on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/github-token/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, has closed permanently after an attacker stole customers&#39; stored provider API keys on December 18-19, 2026 - with OpenAI and Anthropic keys confirmed decrypted, every stored provider credential treated as compromised, and queries observed in one recovered database copy returning 50,000 user, 50,000 workspace and 50,000 organization records</title>
+				<link>https://meerkatupdates.com/en/posts/promptlayer-shutdown-after-api-key-theft/</link>
+				<pubDate>Tue, 22 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/promptlayer-shutdown-after-api-key-theft/</guid>
+				<description>The AI prompt-management company PromptLayer is shutting down permanently after an attacker stole customers&amp;rsquo; stored API keys for third-party AI providers between December 18 and 19, 2026; the company&amp;rsquo;s incident report says the attacker entered most likely through a vulnerability in its custom provider integration, used excessive permissions on a compromised service account to reach production secrets including database credentials and the encryption key protecting stored customer API keys, then used a compromised GitHub access token to gain elevated infrastructure permissions and create two temporary copies of the production database; forensics found the attacker systematically queried the same five tables containing provider credentials and secrets across both copies, each read in full twice on the more recent copy, with OpenAI and Anthropic keys confirmed decrypted and every stored provider credential treated as compromised; one recovered copy showed queries returning 50,000 user records, 50,000 workspace records and 50,000 organization records including names, email addresses, password hashes and account metadata, all treated as exposed; the company reports no evidence of bulk extraction of request logs or traces and no confirmed extraction of prompts or datasets, but says limited audit records preclude conclusively establishing the full extent of the access; PromptLayer&amp;rsquo;s announcement says the dashboard and API will remain offline permanently, customers should revoke every API key they ever stored and replace it directly with each provider, data-export requests are being processed, and three customer notices were sent between December 19 and 22</description>
+			</item>
+	</channel>
+</rss>

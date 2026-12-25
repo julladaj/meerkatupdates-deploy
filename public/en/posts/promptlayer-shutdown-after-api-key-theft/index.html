@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, has closed permanently after an attacker stole customers&#39; stored provider API keys on December 18-19, 2026 - with OpenAI and Anthropic keys confirmed decrypted, every stored provider credential treated as compromised, and queries observed in one recovered database copy returning 50,000 user, 50,000 workspace and 50,000 organization records · Meerkat Updates</title><meta name="description" content="PromptLayer announced on December 22, 2026 that it is closing permanently and that its dashboard and API will remain offline, three days after an attacker accessed its production infrastructure on December 18-19, most likely through a vulnerability in its custom provider integration and excessive permissions on a compromised service account, stole customer API keys stored for third-party AI providers including keys the company has confirmed it can decrypt for OpenAI and Anthropic, created two temporary copies of its production database, and queried records covering 50,000 users, 50,000 workspaces and 50,000 organizations; the company told customers to revoke and replace every key they ever stored there, is processing data-export requests, and said its forensic review found no confirmed bulk extraction of request logs, traces, prompts or datasets">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/promptlayer-shutdown-after-api-key-theft/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/promptlayer-shutdown-after-api-key-theft/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/promptlayer-shutdown-after-api-key-theft/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, has closed permanently after an attacker stole customers&#39; stored provider API keys on December 18-19, 2026 - with OpenAI and Anthropic keys confirmed decrypted, every stored provider credential treated as compromised, and queries observed in one recovered database copy returning 50,000 user, 50,000 workspace and 50,000 organization records">
+<meta property="og:description" content="PromptLayer announced on December 22, 2026 that it is closing permanently and that its dashboard and API will remain offline, three days after an attacker accessed its production infrastructure on December 18-19, most likely through a vulnerability in its custom provider integration and excessive permissions on a compromised service account, stole customer API keys stored for third-party AI providers including keys the company has confirmed it can decrypt for OpenAI and Anthropic, created two temporary copies of its production database, and queried records covering 50,000 users, 50,000 workspaces and 50,000 organizations; the company told customers to revoke and replace every key they ever stored there, is processing data-export requests, and said its forensic review found no confirmed bulk extraction of request logs, traces, prompts or datasets">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/promptlayer-shutdown-after-api-key-theft/">
+<meta property="og:locale" content="en"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, has closed permanently after an attacker stole customers&#39; stored provider API keys on December 18-19, 2026 - with OpenAI and Anthropic keys confirmed decrypted, every stored provider credential treated as compromised, and queries observed in one recovered database copy returning 50,000 user, 50,000 workspace and 50,000 organization records">
+<meta name="twitter:description" content="PromptLayer announced on December 22, 2026 that it is closing permanently and that its dashboard and API will remain offline, three days after an attacker accessed its production infrastructure on December 18-19, most likely through a vulnerability in its custom provider integration and excessive permissions on a compromised service account, stole customer API keys stored for third-party AI providers including keys the company has confirmed it can decrypt for OpenAI and Anthropic, created two temporary copies of its production database, and queried records covering 50,000 users, 50,000 workspaces and 50,000 organizations; the company told customers to revoke and replace every key they ever stored there, is processing data-export requests, and said its forensic review found no confirmed bulk extraction of request logs, traces, prompts or datasets">
+<meta property="article:published_time" content="2026-12-22T07:00:00&#43;07:00">
+<meta property="article:modified_time" content="2026-12-22T07:00:00&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="PromptLayer">
+<meta property="article:tag" content="Data Breach">
+<meta property="article:tag" content="API Keys">
+<meta property="article:tag" content="OpenAI">
+<meta property="article:tag" content="Anthropic">
+<meta property="article:tag" content="LLM Observability">
+<meta property="article:tag" content="Prompt Management">
+<meta property="article:tag" content="Service Account">
+<meta property="article:tag" content="GitHub Token">
+<meta property="article:tag" content="Company Closure">
+<meta property="article:tag" content="Credential Theft">
+<meta property="article:tag" content="Google Cloud">
+<meta property="article:tag" content="Incident Report"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-22T07:00:00+07:00","datePublished":"2026-12-22T07:00:00+07:00","description":"PromptLayer announced on December 22, 2026 that it is closing permanently and that its dashboard and API will remain offline, three days after an attacker accessed its production infrastructure on December 18-19, most likely through a vulnerability in its custom provider integration and excessive permissions on a compromised service account, stole customer API keys stored for third-party AI providers including keys the company has confirmed it can decrypt for OpenAI and Anthropic, created two temporary copies of its production database, and queried records covering 50,000 users, 50,000 workspaces and 50,000 organizations; the company told customers to revoke and replace every key they ever stored there, is processing data-export requests, and said its forensic review found no confirmed bulk extraction of request logs, traces, prompts or datasets","headline":"PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, has closed permanently after an attacker stole customers' stored provider API keys on December 18-19, 2026 - with OpenAI and Anthropic keys confirmed decrypted, every stored provider credential treated as compromised, and queries observed in one recovered database copy returning 50,000 user, 50,000 workspace and 50,000 organization records","inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/promptlayer-shutdown-after-api-key-theft/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/promptlayer-shutdown-after-api-key-theft/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/en/categories/ai/">AI</a><time datetime="2026-12-22">Dec 22, 2026</time><span data-part="read-time">7 min read</span></p>
+    <h1>PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, has closed permanently after an attacker stole customers&#39; stored provider API keys on December 18-19, 2026 - with OpenAI and Anthropic keys confirmed decrypted, every stored provider credential treated as compromised, and queries observed in one recovered database copy returning 50,000 user, 50,000 workspace and 50,000 organization records</h1>
+    <p class="lede">PromptLayer announced on December 22, 2026 that it is closing permanently and that its dashboard and API will remain offline, three days after an attacker accessed its production infrastructure on December 18-19, most likely through a vulnerability in its custom provider integration and excessive permissions on a compromised service account, stole customer API keys stored for third-party AI providers including keys the company has confirmed it can decrypt for OpenAI and Anthropic, created two temporary copies of its production database, and queried records covering 50,000 users, 50,000 workspaces and 50,000 organizations; the company told customers to revoke and replace every key they ever stored there, is processing data-export requests, and said its forensic review found no confirmed bulk extraction of request logs, traces, prompts or datasets</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      
+    </div>
+    
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>PromptLayer, the prompt-management and observability service that AI applications use to log and version their prompts across OpenAI, Anthropic and other providers, is closing permanently after an attacker stole customers&rsquo; stored API keys for those providers, according to the company&rsquo;s own announcement and incident report dated December 22, 2026. The company said its dashboard and API will remain offline for good, and told every customer to revoke and replace the provider keys they had stored there.</p>
+<h2 id="what-happened">What happened</h2>
+<p>According to the company&rsquo;s incident report, between December 18 and 19, 2026, an attacker gained unauthorized access to PromptLayer&rsquo;s production infrastructure and stole customer API keys stored for third-party model providers. The attacker entered, the report says, most likely through a vulnerability in PromptLayer&rsquo;s custom provider integration - the code that connects the service to each AI provider - where excessive permissions on the compromised service account allowed access to production secrets including database credentials and the encryption key used to protect stored customer API keys.</p>
+<p>On December 19, the attacker used a compromised GitHub access token to obtain elevated infrastructure permissions. Those permissions let the attacker create two temporary copies of the production database and run commands inside the infrastructure; the company recovered both copies with assistance from Google Cloud. PromptLayer notified customers on December 19, sent an urgent follow-up on December 20 advising all customers to revoke their stored API keys, disabled the compromised deployment access, and took the platform offline to contain the incident.</p>
+<h2 id="what-the-attacker-took">What the attacker took</h2>
+<p>The company&rsquo;s forensic investigation found that the attacker systematically queried the same five tables containing provider credentials and secrets across both database copies. On the more recent copy, those were the only application tables with recorded reads, and each was read in full twice. The only provider credentials the company has confirmed decryption of to date are OpenAI and Anthropic API keys, but, given the scope of the access, PromptLayer says it considers all stored provider credentials compromised. The consistency and specificity of the queries, together with reports of unauthorized provider usage, indicate that obtaining customer API keys was the primary objective of the attack.</p>
+<p>One of the recovered database copies showed queries returning 50,000 user records, 50,000 workspace records and 50,000 organization records. The information included names, email addresses, password hashes where applicable, and account metadata such as sign-in methods, account creation dates, multi-factor authentication settings, workspace ownership and data retention settings. The company is treating the affected account and workspace information as exposed.</p>
+<h2 id="what-was-not-taken">What was not taken</h2>
+<p>The company reports no evidence of bulk extraction of request logs or trace data. Request logs are stored in Google Cloud Storage, and, the report says, the auditing configuration in place at the time did not record individual file access or the identity of each reader; Google Cloud Support confirmed that this information could not be recovered retroactively. Comparing observed storage traffic against customer sign-ins, dashboard activity and historical usage patterns, the company says the overall daily volume was consistent with the increase in customer activity during the incident, although it could not attribute every individual traffic increase. Neither recovered database copy showed recorded reads of prompt templates, prompt versions or datasets, and the review found no confirmed extraction of prompts or datasets. The company cannot definitively rule out access to individual customer records, and says the limited availability of audit records precludes conclusively establishing the full extent of unauthorized access.</p>
+<h2 id="the-shutdown-and-what-customers-should-do">The shutdown and what customers should do</h2>
+<p>In the December 22 announcement, PromptLayer said: &ldquo;We have made the difficult decision to close the company. The PromptLayer dashboard and API will remain offline permanently.&rdquo; The site now carries the incident notice in place of the product. Customers can request a copy of their data through the form on the site, with existing requests still being processed; the company advises anyone who stored keys there to revoke every API key they ever stored, directly with each provider, update their applications with new keys, and check usage and billing for unauthorized activity. Three customer notices were sent from the company&rsquo;s address between December 19 and 22 - an urgent security notice on December 19, an urgent &lsquo;revoke all API keys immediately&rsquo; update on December 20, and the incident report and company update on December 22 - and the company offers <a href="mailto:incident-response@promptlayer.com">incident-response@promptlayer.com</a> as the contact for data-export questions, along with a guide for teams that want to build their own version of PromptLayer on their own infrastructure.</p>
+<h2 id="what-this-newsroom-checked">What this newsroom checked</h2>
+<p>This newsroom fetched in full on December 25, 2026 (Thailand time) the company&rsquo;s own announcement page at promptlayer.com - which now carries the security incident report and company update in place of the product site - and the full text of the PromptLayer Security Incident Report dated December 22, 2026, via its public export; together they are the primary sources and the source of every fact, figure and quotation above except where attributed to a carrier. The Last Call entry on the shutdown was fetched in full and supplies the product description and the announcement-timing framing. The Systems Go Down incident record, the i10x report and The Hacker News ThreatsDay digest entry of December 24 were read through search results and the feed entry; they corroborate the December 18-19 window, the custom-provider-integration vector, the database copies and the OpenAI and Anthropic key details. The front-matter date follows this newsroom&rsquo;s date-only convention: the announcement and incident report carry dates without times (December 22, 2026), so the timestamp is set to 07:00:00 Thailand time.</p>
+<h2 id="caveats">Caveats</h2>
+<p>This is the company&rsquo;s own account of its own breach: the forensic findings, the scope claims and the conclusions are self-reported, and the company itself says the limited availability of audit records precludes conclusively establishing the full extent of unauthorized access or excluding the possibility that additional customer information was accessed or transferred; access to individual customer records cannot be definitively ruled out. The attacker&rsquo;s identity and any attribution are not established by the company, and no law-enforcement involvement is named. The 50,000-record figures are the record counts returned by queries observed in one recovered database copy, not a confirmed count of distinct affected people. The product description - a prompt-management and observability service for AI applications across OpenAI, Anthropic and other providers - comes from carrier coverage; the company&rsquo;s own site is now the incident notice and no longer describes the product. The announcement and incident report are date-only documents, so the front-matter timestamp uses this newsroom&rsquo;s date-only convention. No cover image is published: the company&rsquo;s announcement page carries no image, and policy allows only original source images, so this article runs without a cover.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://promptlayer.com">PromptLayer: &ldquo;Security incident report and company update&rdquo; (December 22, 2026)</a>: the primary source; fetched in full on December 25, 2026; the source of the shutdown decision, the permanent-offline statement, the customer-email dates, the data-export and key-revocation instructions, the incident-response contact and the self-hosting guide</li>
+<li><a href="https://docs.google.com/document/u/0/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/mobilebasic">PromptLayer Security Incident Report (December 22, 2026)</a>: the primary source; fetched in full on December 25, 2026 via its public export; the source of the attack timeline, the five-table findings, the confirmed OpenAI and Anthropic decryption, the 50,000-record figures, the request-log, prompt and dataset findings and the forensic limits</li>
+<li><a href="https://lastcall.dev/entries/promptlayer-shutdown">Last Call: &ldquo;PromptLayer shuts down after a security breach exposed customer API keys&rdquo; (December 22, 2026)</a>: fetched in full on December 25, 2026; the carrier; the source of the product description and the announcement-timing framing</li>
+<li><a href="https://systemsgodown.com/incidents/SGD-2026-0651">Systems Go Down: &ldquo;PromptLayer | Unauthorised infrastructure access and credential theft&rdquo; (incident record SGD-2026-0651)</a>: read through search results; sourced brief; corroborates the December 18-19 window and the December 22 confirmation</li>
+<li><a href="https://i10x.ai/news/promptlayer-shuts-down-permanently-breach-customer-ai-api-keys">i10x: &ldquo;PromptLayer Shuts Down Permanently After Breach Steals Customer AI API Keys&rdquo;</a>: read through search results; sourced brief; corroborates the custom-provider-integration vector, the copied production database and the OpenAI and Anthropic keys</li>
+<li><a href="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html">The Hacker News: ThreatsDay digest entry (December 24, 2026)</a>: read through the feed entry and search results; the named-source carrier for the shutdown in this newsroom&rsquo;s sweep</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 22, 2026 · Last updated: December 22, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/promptlayer/">PromptLayer</a>, <a href="/en/tags/data-breach/">Data Breach</a>, <a href="/en/tags/api-keys/">API Keys</a>, <a href="/en/tags/openai/">OpenAI</a>, <a href="/en/tags/anthropic/">Anthropic</a>, <a href="/en/tags/llm-observability/">LLM Observability</a>, <a href="/en/tags/prompt-management/">Prompt Management</a>, <a href="/en/tags/service-account/">Service Account</a>, <a href="/en/tags/github-token/">GitHub Token</a>, <a href="/en/tags/company-closure/">Company Closure</a>, <a href="/en/tags/credential-theft/">Credential Theft</a>, <a href="/en/tags/google-cloud/">Google Cloud</a>, <a href="/en/tags/incident-report/">Incident Report</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/promptlayer-shutdown-after-api-key-theft/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-22">2026-12-22</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>
