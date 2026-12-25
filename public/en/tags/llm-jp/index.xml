@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>LLM-Jp on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/llm-jp/</link>
+		<description>Recent content in LLM-Jp on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/llm-jp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Japan&#39;s economy ministry has selected Tokyo AI lab Sakana AI for a national research program worth up to ¥22 billion (about $136 million) to accelerate AI models for robots and other physical machines, with the company to build a language model and a world model that learns physical behavior from real-world data, both from pretraining up, and to use AI agents working alongside its own researchers to speed up that development</title>
+				<link>https://meerkatupdates.com/en/posts/sakana-ai-meti-nedo-physical-ai-program/</link>
+				<pubDate>Fri, 25 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/sakana-ai-meti-nedo-physical-ai-program/</guid>
+				<description>Sakana AI was selected on December 25, 2026 under Japan&amp;rsquo;s METI/NEDO &amp;lsquo;Post-5G Information and Communications System Infrastructure Strengthening&amp;rsquo; program for up to ¥22 billion (about $136 million) over fiscal 2026-2028 to accelerate AI models for physical AI, per the company&amp;rsquo;s announcement and Economy Minister Akazawa&amp;rsquo;s post-cabinet press conference statement; NEDO took five applications and picked Sakana after review per the carrier; the company will develop from pretraining up a language model meant for agent use and a world model learning physical behavior from real-world data, with researchers and AI agents collaborating on the development itself (agentic AI development), methods settled on small and mid-size models then scaled up, evaluation methods and benchmarks published as papers, and the models combined with Sakana Fugu and Sakana Code into a full stack for Japanese industry and the public sector; the work ties into the Sakana Sawara series announced in October 2026; the same day Sakana announced an NII agreement to build an AI system embedding LLM-jp&amp;rsquo;s domestic LLMs into Sakana Fugu with confidential-data safeguards, trial provision to researchers planned for 2027; the carrier cites the joint press agency reporting outputs will also go to Noetra, the domestic foundation-model effort; a business paper reports defense and other uses are among the intended applications</description>
+			</item>
+	</channel>
+</rss>
