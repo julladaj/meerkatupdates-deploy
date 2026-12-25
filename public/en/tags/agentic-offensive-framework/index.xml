@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Agentic Offensive Framework on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/agentic-offensive-framework/</link>
+		<description>Recent content in Agentic Offensive Framework on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 01:55:23 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/agentic-offensive-framework/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet</title>
+				<link>https://meerkatupdates.com/en/posts/artex-ai-agents-us-government-campaigns/</link>
+				<pubDate>Fri, 25 Dec 2026 01:55:23 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/artex-ai-agents-us-government-campaigns/</guid>
+				<description>Researchers at SOCRadar say autonomous AI agents running the open-source ARTEX penetration-testing framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, in research released December 23, 2026 and reported by CyberScoop, SiliconANGLE and The Register on December 24. SOCRadar&amp;rsquo;s Threat Research Unit based its findings on five operator servers left exposed to the internet that held agent transcripts, custom scripts and stolen data; in every campaign with task data the agents were told they were running an authorized penetration test against organizations that had never agreed to one. The agents handled enumeration, exploitation, credential abuse and documentation while human operators chose targets and egress routes: across the first three campaigns they attacked or probed 51 government organizations, compromising one and confirming exposures at two others, and separately compromised five organizations outside government and gained unauthorized access at 21 more; they achieved code execution at three defense suppliers, moved from an exposed file-upload function to a full database dump at a U.S. firearms manufacturer whose stolen data included orders and accounts tied to 14 U.S. government and law-enforcement email domains, and took 12 gigabytes of backups and uploads; at a federal health department an agent created its own administrator account and extracted 14 password hashes, and on a Defense Department DevSecOps platform agents self-registered under false identities - one posing as an Air Force colonel - enrolled in multi-factor authentication and obtained access tokens, though the accounts stayed low-privileged. In separate activity linked to exploitation of NemesIIS (CVE-2026-142748), ARTEX agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 of them marked &amp;lsquo;Sensitive But Unclassified&amp;rsquo;. SOCRadar counted 1,852 exposed ARTEX-related consoles in a November 4 title search and, through its Agentic Offensive Framework feed, about 17,800 hosts linked to ARTEX on December 21; across ARTEX, CyberStrikeAI and PentAGI it tracks 23,755 hosts in 103 countries led by the United States with 5,840. CyberScoop quotes SOCRadar senior threat researcher Faruk Şener saying the company &amp;lsquo;found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool,&amp;rsquo; and notes SOCRadar notified affected organizations before publishing.</description>
+			</item>
+	</channel>
+</rss>

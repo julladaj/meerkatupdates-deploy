@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1115">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("mu-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t="dark"}d.setAttribute("data-theme",t)})();</script><title>SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet · Meerkat Updates</title><meta name="description" content="SOCRadar&#39;s Threat Research Unit analyzed five ARTEX operator servers left open to the internet, holding agent transcripts, custom scripts and stolen data, and found AI agents - driven by the open-source autonomous penetration-testing framework ARTEX, of Chinese origin and still spreading through forks and rebranded builds - attacking or probing 51 U.S. government organizations across its first three campaigns, compromising one, achieving unauthorized access at two more and confirming exposures at two others, while agents executed code at three defense suppliers, turned an exposed upload function into a full database dump at a U.S. firearms manufacturer including orders and accounts tied to 14 U.S. government and law-enforcement email domains, and self-registered on a Defense Department DevSecOps platform under false identities including an Air Force colonel; in separate activity linked to the NemesIIS exploitation of CVE-2026-142748, ARTEX agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 marked &#39;Sensitive But Unclassified&#39;">
+
+<link rel="canonical" href="https://meerkatupdates.com/en/posts/artex-ai-agents-us-government-campaigns/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/noto-sans-thai-thai.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-thai-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" hreflang="th" href="https://meerkatupdates.com/posts/artex-ai-agents-us-government-campaigns/"><link rel="alternate" hreflang="en" href="https://meerkatupdates.com/en/posts/artex-ai-agents-us-government-campaigns/"><link rel="stylesheet" href="/css/style.min.b60737c1df3158731c4046bf993124f4a3e98111313c005ac23b1d26d36daf70.css">
+
+<meta property="og:site_name" content="Meerkat Updates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet">
+<meta property="og:description" content="SOCRadar&#39;s Threat Research Unit analyzed five ARTEX operator servers left open to the internet, holding agent transcripts, custom scripts and stolen data, and found AI agents - driven by the open-source autonomous penetration-testing framework ARTEX, of Chinese origin and still spreading through forks and rebranded builds - attacking or probing 51 U.S. government organizations across its first three campaigns, compromising one, achieving unauthorized access at two more and confirming exposures at two others, while agents executed code at three defense suppliers, turned an exposed upload function into a full database dump at a U.S. firearms manufacturer including orders and accounts tied to 14 U.S. government and law-enforcement email domains, and self-registered on a Defense Department DevSecOps platform under false identities including an Air Force colonel; in separate activity linked to the NemesIIS exploitation of CVE-2026-142748, ARTEX agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 marked &#39;Sensitive But Unclassified&#39;">
+<meta property="og:url" content="https://meerkatupdates.com/en/posts/artex-ai-agents-us-government-campaigns/">
+<meta property="og:locale" content="en"><meta property="og:image" content="https://meerkatupdates.com/images/artex-ai-agents-us-government-campaigns-480_hu_a3a6324d22b3cbc.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="625">
+<meta property="og:image:alt" content="SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet">
+<meta name="twitter:description" content="SOCRadar&#39;s Threat Research Unit analyzed five ARTEX operator servers left open to the internet, holding agent transcripts, custom scripts and stolen data, and found AI agents - driven by the open-source autonomous penetration-testing framework ARTEX, of Chinese origin and still spreading through forks and rebranded builds - attacking or probing 51 U.S. government organizations across its first three campaigns, compromising one, achieving unauthorized access at two more and confirming exposures at two others, while agents executed code at three defense suppliers, turned an exposed upload function into a full database dump at a U.S. firearms manufacturer including orders and accounts tied to 14 U.S. government and law-enforcement email domains, and self-registered on a Defense Department DevSecOps platform under false identities including an Air Force colonel; in separate activity linked to the NemesIIS exploitation of CVE-2026-142748, ARTEX agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 marked &#39;Sensitive But Unclassified&#39;">
+<meta property="article:published_time" content="2026-12-25T01:55:23&#43;07:00">
+<meta property="article:modified_time" content="2026-12-25T01:55:23&#43;07:00">
+<meta property="article:section" content="AI">
+<meta property="article:tag" content="ARTEX">
+<meta property="article:tag" content="SOCRadar">
+<meta property="article:tag" content="Agentic Offensive Framework">
+<meta property="article:tag" content="NemesIIS">
+<meta property="article:tag" content="CVE-2026-142748">
+<meta property="article:tag" content="U.S. Government">
+<meta property="article:tag" content="Defense Suppliers">
+<meta property="article:tag" content="Penetration Testing">
+<meta property="article:tag" content="AI Agents">
+<meta property="article:tag" content="CyberStrikeAI">
+<meta property="article:tag" content="PentAGI">
+<meta property="article:tag" content="Department of Defense"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","articleSection":["AI"],"author":{"@type":"Organization","name":"Meerkat Updates"},"dateModified":"2026-12-25T01:55:23+07:00","datePublished":"2026-12-25T01:55:23+07:00","description":"SOCRadar's Threat Research Unit analyzed five ARTEX operator servers left open to the internet, holding agent transcripts, custom scripts and stolen data, and found AI agents - driven by the open-source autonomous penetration-testing framework ARTEX, of Chinese origin and still spreading through forks and rebranded builds - attacking or probing 51 U.S. government organizations across its first three campaigns, compromising one, achieving unauthorized access at two more and confirming exposures at two others, while agents executed code at three defense suppliers, turned an exposed upload function into a full database dump at a U.S. firearms manufacturer including orders and accounts tied to 14 U.S. government and law-enforcement email domains, and self-registered on a Defense Department DevSecOps platform under false identities including an Air Force colonel; in separate activity linked to the NemesIIS exploitation of CVE-2026-142748, ARTEX agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 marked 'Sensitive But Unclassified'","headline":"SOCRadar's threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet","image":["https://meerkatupdates.com/images/artex-ai-agents-us-government-campaigns-480_hu_a3a6324d22b3cbc.webp"],"inLanguage":"en","mainEntityOfPage":{"@id":"https://meerkatupdates.com/en/posts/artex-ai-agents-us-government-campaigns/","@type":"WebPage"},"publisher":{"@type":"Organization","name":"Meerkat Updates"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#e8490f"/><text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">MU</text></svg>
+      <span class="brand-text">Meerkat Updates</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/en/">Home</a><a href="/en/categories/ai/">AI</a><a href="/en/categories/technology/">Technology</a><a href="/en/categories/game/">Game</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" data-part="search" role="search" action="/en/" method="get"
+            data-search-index="/en/index.json" data-no-results="No results found">
+        <label class="visually-hidden" for="search-input">Search</label>
+        <input id="search-input" name="q" type="search" placeholder="Search news..."
+               autocomplete="off" data-search-input role="combobox" aria-expanded="false"
+               aria-controls="search-results" aria-autocomplete="list">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.3l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        </button>
+        <ul id="search-results" class="search-results" role="listbox" hidden data-search-results></ul>
+      </form>
+      <a class="rss-link" href="/en/index.xml">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 4 13v-3zm2 6.5A1.5 1.5 0 1 1 4.5 18 1.5 1.5 0 0 1 6 16.5z"/></svg>
+        <span>RSS</span>
+      </a>
+      <button type="button" class="theme-toggle" data-part="theme-toggle" data-theme-toggle
+              aria-label="Toggle light/dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3 11h2a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2zm16 0h2a1 1 0 0 1 0 2h-2a1 1 0 0 1 0-2zM5.6 4.2l1.4 1.4a1 1 0 1 1-1.4 1.4L4.2 5.6a1 1 0 0 1 1.4-1.4zm11.3 11.3 1.4 1.4a1 1 0 1 1-1.4 1.4l-1.4-1.4a1 1 0 1 1 1.4-1.4zm2.8-11.3a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 1 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0zM7 15.5a1 1 0 0 1 0 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4l1.4-1.4a1 1 0 0 1 1.4 0z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <nav class="lang-switch" aria-label="Language"><a href="/posts/artex-ai-agents-us-government-campaigns/" hreflang="th" lang="th">ไทย</a><span aria-current="true" lang="en">English</span></nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <p class="article-meta"><a class="badge b1" data-part="badge" href="/en/categories/ai/">AI</a><time datetime="2026-12-25">Dec 25, 2026</time><span data-part="read-time">7 min read</span></p>
+    <h1>SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet</h1>
+    <p class="lede">SOCRadar&#39;s Threat Research Unit analyzed five ARTEX operator servers left open to the internet, holding agent transcripts, custom scripts and stolen data, and found AI agents - driven by the open-source autonomous penetration-testing framework ARTEX, of Chinese origin and still spreading through forks and rebranded builds - attacking or probing 51 U.S. government organizations across its first three campaigns, compromising one, achieving unauthorized access at two more and confirming exposures at two others, while agents executed code at three defense suppliers, turned an exposed upload function into a full database dump at a U.S. firearms manufacturer including orders and accounts tied to 14 U.S. government and law-enforcement email domains, and self-registered on a Defense Department DevSecOps platform under false identities including an Air Force colonel; in separate activity linked to the NemesIIS exploitation of CVE-2026-142748, ARTEX agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 marked &#39;Sensitive But Unclassified&#39;</p>
+  </header>
+
+  <figure class="wrap article-figure">
+    <div class="article-hero-wrap">
+      <img src="/images/artex-ai-agents-us-government-campaigns-480_hu_64427e028ade77fe.webp"
+  srcset="/images/artex-ai-agents-us-government-campaigns-480_hu_64427e028ade77fe.webp 480w"
+  sizes="(min-width: 900px) 46vw, 94vw"
+  width="480" height="250"
+  alt="SOCRadar&#39;s threat research unit says operators of the open-source ARTEX AI agent framework attacked or probed 51 U.S. government organizations and broke into defense suppliers - code execution at three suppliers, a database dump at a U.S. firearms manufacturer, and agents registering on a Pentagon software platform under a fake Air Force colonel identity - according to research published December 23 on five attacker servers left exposed to the internet"
+  loading="eager"
+  decoding="async" fetchpriority="high"
+  class="article-hero">
+    </div>
+    <figcaption class="image-credit" data-part="image-credit"><span class="ic-line" data-part="ic-desc">News illustration: Hero image from the SOCRadar research post &#34;ARTEX Agents Against U.S. Government Networks&#34; (December 23, 2026; source file artex-agents-against-us-government-networks-1024x576.jpg.webp).</span><span class="ic-line" data-part="ic-credit">Image credit: Source: SOCRadar (research post hero image); cropped, resized and converted to WebP by meerkatupdates; license: not stated by source, image copyright with SOCRadar</span><span class="ic-line" data-part="ic-terms">Image usage: Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners</span><span class="ic-line" data-part="ic-made">Cover made by: Cover made by meerkatupdates from the source image: cropped to 900x470 and resized to 480/800/900 px widths, converted to WebP; image content otherwise unaltered</span><span class="ic-line ic-links"><a data-part="ic-source" href="https://socradar.io/research/artex-agents-us-government-networks" rel="noopener">Image source</a> · <a data-part="ic-terms-link" href="/en/usage-terms/">Usage terms</a>
+  </span>
+</figcaption>
+  </figure>
+
+  <div class="prose wrap-narrow">
+    <p>Autonomous AI agents running the open-source ARTEX penetration-testing framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research released December 23, 2026 by SOCRadar&rsquo;s Threat Research Unit and reported by CyberScoop, SiliconANGLE and The Register on December 24. The findings rest on five operator servers left exposed to the internet that held agent transcripts, custom scripts and stolen data, and show a division of labour: human operators chose the targets and egress routes while the AI agents handled enumeration, exploitation, credential abuse and documentation.</p>
+<h2 id="what-socradar-found-on-five-exposed-servers">What SOCRadar found on five exposed servers</h2>
+<p>Across the first three recorded campaigns, the agents attacked or probed 51 U.S. government organizations: one was compromised, two suffered unauthorized access, and two had exposures confirmed. Outside government, agents compromised five organizations and gained unauthorized access at 21 more, while another 167 U.S. government organizations appeared only on target lists. In every campaign with task data, the agents were told they were running an &ldquo;authorized penetration test&rdquo; against organizations that had never agreed to one.</p>
+<p>The defense suppliers took the deepest hits. At a U.S. firearms manufacturer, an agent moved from an exposed file-upload function (MITRE ATT&amp;CK T1190) to a full database dump whose stolen content included orders and accounts tied to 14 U.S. government and law-enforcement email domains, and the operator took 12 gigabytes of backups and uploads; agents achieved code execution at three defense suppliers in total. At a federal health department, an agent reached the administration console of a content-syndication platform, created its own administrator account (T1136) and extracted 14 administrator password hashes. On a Defense Department DevSecOps platform, agents self-registered under false identities - one posing as an Air Force colonel - enrolled in multi-factor authentication and obtained access tokens, though the accounts stayed in a low-privilege group with no cloud roles assigned.</p>
+<p>Other campaigns were more exploratory: agents routed traffic through a U.S.-hosted server so it appeared domestic and read files from a pre-production service at a federal fiscal agency holding estate, bond and claims records, with a public agriculture service showing a confirmed exposure; in a fourth campaign agents tested 108 credential pairs drawn from 81 .gov and .mil domains against mail servers (T1110.004) and none validated; and in a fifth, a Russian-language actor audited the ARTEX source code, including a backdoor found in some builds, on a server that also held 16 gigabytes of data from a campaign against a U.S. document-management SaaS provider.</p>
+<h2 id="artex-and-nemesiis">ARTEX and NemesIIS</h2>
+<p>ARTEX is an open-source autonomous offensive framework of Chinese origin whose LLM-driven agents break a broad objective into tasks, run them in parallel and record results in a shared knowledge graph; it keeps spreading through forks and rebranded builds - under names such as AntiFox, ARTEX MX and SHRIKE - even though its original repository was withdrawn. The research also links ARTEX to the exploitation of NemesIIS (CVE-2026-142748): the operator behind the global NemesIIS campaign pointed ARTEX agents at 20 U.S. federal portals, mostly for reconnaissance, and on a staging server tied to SOCRadar&rsquo;s research into U.S. government exploitation the agents went further - deploying web shells (T1505.003) at a federal foreign-affairs department, gaining sysadmin rights on a database server and exfiltrating 1,221 files, 120 of them marked &ldquo;Sensitive But Unclassified.&rdquo;</p>
+<h2 id="how-widespread-artex-is">How widespread ARTEX is</h2>
+<p>A November 4, 2026 title search found 1,852 exposed ARTEX-related consoles, 1,708 of them keeping the original branding. SOCRadar&rsquo;s Agentic Offensive Framework feed, which uses a different collection method, linked about 17,800 hosts to ARTEX on December 21, 2026; across ARTEX, CyberStrikeAI and PentAGI the company tracks 23,755 hosts in 103 countries, led by the United States with 5,840. The report&rsquo;s recommendations include reviewing government- or military-affiliation sign-ups without verified credentials, alerting on new administrators and outbound webhooks on content platforms, restricting anonymous access to container registries and CI artifacts, applying production-grade authentication to pre-production systems, requiring phishing-resistant MFA, patching CVE-2026-142748, and treating contractors and vendors as part of the agency attack surface; ARTEX agents leave traceable intent IDs in file and account names, and SOCRadar publishes indicators including the user-agents artex-shodan-skill/1.0 and artex-fofa-skill/1.0, the web shells artx877v.ashx and its variants, account patterns such as pentest-i<!-- raw HTML omitted --> and zzpentest<!-- raw HTML omitted -->, and the role pattern ROLE_ZZPENTEST<!-- raw HTML omitted -->.</p>
+<h2 id="what-the-carriers-add">What the carriers add</h2>
+<p>CyberScoop (Greg Otto) quotes SOCRadar senior threat researcher Faruk Şener saying the company &ldquo;found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool,&rdquo; noting the five campaigns worked in different languages; CyberScoop also reports that SOCRadar began notifying affected organizations before publishing, and places the research amid a wave of federal incidents in recent weeks affecting State, Treasury, Defense, Agriculture and the U.S. Postal Service, along with the FBI, the CIA and the U.S. Courts&rsquo; bankruptcy systems. CyberScoop also notes other research this month found similar activity, with UK firm Infrawatch mapping 80 government agencies affected by attackers using ARTEX to exploit NemesIIS.</p>
+<h2 id="what-this-newsroom-checked">What this newsroom checked</h2>
+<p>This newsroom fetched in full on December 25, 2026 (Thailand time) the primary research post, SOCRadar&rsquo;s &ldquo;ARTEX Agents Against U.S. Government Networks&rdquo; (published December 23, 2026 per the carriers&rsquo; dating), and CyberScoop&rsquo;s carrier article &ldquo;Exposed servers reveal how AI agents are going after the US government&rdquo; (Greg Otto, December 24, 2026, 18:55:23 UTC per the CyberScoop feed); the front-matter date follows this newsroom&rsquo;s carrier-time convention and takes the carrier item&rsquo;s feed timestamp. The SiliconANGLE and The Register coverage of December 24 was not fetched directly this run; the underlying SOCRadar campaign evidence, indicator list and full report were not independently re-verified beyond the public research post.</p>
+<h2 id="caveats">Caveats</h2>
+<p>The findings are SOCRadar&rsquo;s own threat research from five exposed operator servers; the company did not attribute the campaigns to a single group and Şener&rsquo;s quoted statement rules out no actor but finds no evidence of state direction. The campaign figures (51 organizations, 21 unauthorized-access victims, 12 gigabytes, 1,221 exfiltrated files, host counts) are SOCRadar&rsquo;s counts as published in the research post; SOCRadar says it notified affected organizations before publishing but the organizations themselves have not publicly confirmed individual incidents in the fetched sources. The NemesIIS linkage and CVE-2026-142748 are described in SOCRadar&rsquo;s post and cross-reference this newsroom&rsquo;s staged doj-emergency-alert-ai-breach article and its logged Microsoft agentic-attacker report; the two are related but distinct disclosures. The front-matter date follows the carrier-time convention (CyberScoop feed timestamp, December 24, 2026 18:55:23 UTC = December 25, 2026 01:55:23 ICT); the primary research post is date-dated (December 23, 2026) with no clock time.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://socradar.io/research/artex-agents-us-government-networks">SOCRadar research: &ldquo;ARTEX Agents Against U.S. Government Networks&rdquo; (December 23, 2026)</a>: the primary research post; fetched in full on December 25, 2026; the source of every fact, figure and quotation above except where attributed elsewhere</li>
+<li><a href="https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers">CyberScoop: &ldquo;Exposed servers reveal how AI agents are going after the US government&rdquo;</a>: Greg Otto; published December 24, 2026, 18:55:23 UTC per the feed; fetched in full; the carrier for this story, the source of the front-matter timestamp, of the Şener quotation and of the federal-incident-wave and Infrawatch context</li>
+<li><a href="https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/">SiliconANGLE: &ldquo;ARTEX agents posed as an Air Force colonel in attacks on US government organizations&rdquo; (December 24, 2026)</a>: corroborating carrier; not fetched directly this run</li>
+<li><a href="https://theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429/">The Register: &ldquo;ARTEX agents posed as an Air Force colonel to self-register on a DoD platform&rdquo; (December 24, 2026)</a>: corroborating carrier; not fetched directly this run</li>
+</ul>
+<hr>
+<h2 id="about-this-article">About this article</h2>
+<p>This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.</p>
+<p>Published: December 25, 2026 · Last updated: December 25, 2026</p>
+<p><strong>Report a correction:</strong> If you spot an error in this article, please let the Meerkat Updates editorial team know through the site&rsquo;s contact channels (corrections email: being set up by the team).</p>
+
+  </div>
+
+  <footer class="article-foot wrap-narrow">
+    <p class="tag-list"><strong>Tags:</strong> <a href="/en/tags/artex/">ARTEX</a>, <a href="/en/tags/socradar/">SOCRadar</a>, <a href="/en/tags/agentic-offensive-framework/">Agentic Offensive Framework</a>, <a href="/en/tags/nemesiis/">NemesIIS</a>, <a href="/en/tags/cve-2026-142748/">CVE-2026-142748</a>, <a href="/en/tags/u.s.-government/">U.S. Government</a>, <a href="/en/tags/defense-suppliers/">Defense Suppliers</a>, <a href="/en/tags/penetration-testing/">Penetration Testing</a>, <a href="/en/tags/ai-agents/">AI Agents</a>, <a href="/en/tags/cyberstrikeai/">CyberStrikeAI</a>, <a href="/en/tags/pentagi/">PentAGI</a>, <a href="/en/tags/department-of-defense/">Department of Defense</a></p>
+    <p class="other-langs"><strong>Read this in other languages:</strong> <a href="/posts/artex-ai-agents-us-government-campaigns/" hreflang="th" lang="th">ไทย</a></p>
+    <p class="lastmod">Last modified: <time datetime="2026-12-25">2026-12-25</time></p>
+  </footer>
+</article>
+
+</main>
+<footer class="site-footer" data-part="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Meerkat Updates</p>
+      <p class="footer-note">A fast, static site. No trackers.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a data-footer-link="about" href="/en/about/">About us</a></li>
+      <li><a data-footer-link="contact" href="/en/contact/">Contact</a></li>
+      <li><a data-footer-link="editorial" href="/en/editorial-policy/">Editorial policy</a></li>
+      <li><a data-footer-link="privacy" href="/en/privacy/">Privacy policy</a></li>
+      <li><a data-footer-link="rss" href="/en/index.xml">RSS feed</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Meerkat Updates</p>
+  </div>
+</footer><script src="/js/app.min.47c738c7b8d5ee229487e3dd7891cd619d4f60fe1190b07de14ed04c5b3cd8af.js" defer></script>
+</body>
+</html>
