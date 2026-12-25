@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Face Search on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/face-search/</link>
+		<description>Recent content in Face Search on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/face-search/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AI face-search company Nuwa says an intruder downloaded account records for about 95,700 users in a December 18, 2026 breach - roughly half its account base at the time - including older research reports and the prompts that generated them, along with some records showing who ran face searches and when</title>
+				<link>https://meerkatupdates.com/en/posts/nuwa-ai-face-search-breach-95700/</link>
+				<pubDate>Fri, 25 Dec 2026 06:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/nuwa-ai-face-search-breach-95700/</guid>
+				<description>Nuwa World - an AI face-search company whose product finds a person across the public web, including profiles, news and social accounts, from a single uploaded photo - disclosed on December 24, 2026 at 9:09 p.m. Central Time that someone downloaded account details for about 95,700 users, roughly half its account base at the time, in a breach dated December 18, 2026. The company says the account records typically included email addresses, usernames and profile-picture links; some records included wallet addresses; and other downloaded records included plan and credit histories. Beyond account data, Nuwa says the intruder downloaded older research reports and the prompts that generated them, and viewed some records showing who ran face searches and when. The company gave a count for affected accounts and did not say how many records or which additional fields were taken. Nuwa&amp;rsquo;s disclosure follows a December 2026 wave of face-search and biometric exposure stories - including a Cybernews-reported exposed face-search engine holding about 115 million facial biometric records - and lands in the same week the newsroom covered a Singapore healthcare data breach affecting 1.1 million people and a KFC Japan breach touching up to 17.45 million customers. The incident is notable for this newsroom because it involves an AI product whose core function is searching people&amp;rsquo;s faces across the web: the prompts and research reports the intruder took are the company&amp;rsquo;s own AI pipeline artifacts, and the search-history records are evidence about the company&amp;rsquo;s users&amp;rsquo; inquiries</description>
+			</item>
+	</channel>
+</rss>
