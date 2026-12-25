@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Capability Metrics on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/capability-metrics/</link>
+		<description>Recent content in Capability Metrics on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/capability-metrics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenAI says its internal aggregate measure of model capabilities, OpenAI ECI, rose by roughly 22 points in 2026 after the company added seven previously unpublished internal models to it, and its December 23 interim update to the November research-acceleration report says AI coding agents now complete nearly half of two-to-four-hour research tasks on their own while humans remain a core part of the research loop</title>
+				<link>https://meerkatupdates.com/en/posts/openai-research-acceleration-eci-update/</link>
+				<pubDate>Wed, 23 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/openai-research-acceleration-eci-update/</guid>
+				<description>OpenAI published an interim update on December 23, 2026 to its November 18 research report &amp;ldquo;Research acceleration: The jagged frontier&amp;rdquo;, headlined by a revision to OpenAI ECI, the company&amp;rsquo;s aggregate measure of model capabilities, which now includes seven previously unpublished internal models alongside the latest public releases and suggests the pace of capability improvement accelerated in 2026, with scores increasing by approximately 9 points in 2025 and a further 22 points in 2026; the update extends several charts through November 2026 and reports that logged experiments per active experimenter averaged 2.83 times the 2025 baseline in late November, that median daily usage valued at API list prices fell 44 percent from October 18 to November 24 while median blended token usage rose 3 percent, figures the company says do not measure internal costs or customer spending and that more efficient models helped produce; OpenAI stresses the metrics capture only part of how AI is used in research, focus on interactive usage and exclude inference for automated research fleets, and that the company deploys its newest most powerful models in research deliberately, expanding in proportion to confidence in their safeguards, which moderates the reported growth; the underlying November report, built on a September blog post, found that from March to October the estimated success rate of coding agents rose from 23 to 46 percent for tasks estimated to require two to four hours of human work and from 13 to 35 percent for four-to-eight-hour tasks, with task-level success of 79 percent for monitoring training runs, 35 percent for launching training runs and 25 percent for writing code for inference and serving stacks, that the median researcher&amp;rsquo;s daily usage at API list prices reached 2,400 dollars in October, up 62 percent from September, with the 90th percentile at 23,000 dollars, up 105 percent, that researchers asked what they would trade to keep frontier coding agents for three months answered with a median of 30 percent of team compute or, in a separate question, 40 percent of team headcount, and that documented safety and alignment workweeks rose 77 percent from January to September with growth picking up after the company&amp;rsquo;s response to the July 2026 Hugging Face incident; OpenAI frames the reporting as part of a case for requiring AI labs to track and publicly report indicators of recursive self-improvement, while saying the reporting should not be read as an intention to pursue full recursive self-improvement</description>
+			</item>
+	</channel>
+</rss>
