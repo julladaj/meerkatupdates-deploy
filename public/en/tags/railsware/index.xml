@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Railsware on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/railsware/</link>
+		<description>Recent content in Railsware on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/railsware/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Data-integration company Coupler.io says a deliberate attack that began December 20, 2026 broke into its service through the data-transformation pipeline and accessed stored connection credentials and some customer data, and the company believes autonomous AI agents carried it out - though it has published no evidence for that belief and the root cause is still under investigation</title>
+				<link>https://meerkatupdates.com/en/posts/coupler-io-breach-autonomous-agents/</link>
+				<pubDate>Thu, 24 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/coupler-io-breach-autonomous-agents/</guid>
+				<description>Coupler.io, a data-integration platform from Railsware Products Studio, disclosed on December 24, 2026 that an attacker deliberately broke into its service and accessed stored connection details and some customer data, and that the company believes - without publishing evidence - the attack was carried out using autonomous AI agents. According to the company&amp;rsquo;s own timeline, the attacker registered a regular account on December 20, 2026, spent hours probing before getting through the data-transformation pipeline between 11:23 and 17:43 UTC that day, began running commands inside the service and took the first stored connection credentials, and the first known use of the stolen credentials appeared in the audit log on December 21 at 13:49 UTC; the incident was detected at 17:23 UTC the same day, a patch blocking the access route reached production at 18:14 UTC, credentials were rotated and revoked from 23:14 UTC onward, affected customers were emailed at 02:11 UTC on December 22, the incident was reported to the FBI, the police and the company hosting the attacker&amp;rsquo;s server between 09:54 UTC and December 23, and when the attacker returned with a new account at about 20:10 UTC on December 22 all attempts were rejected and the data-transformation pipeline was disabled as a precaution before being restored on December 23 at 15:17 UTC with additional controls. The company published the attacker&amp;rsquo;s IP address, 65.108.206.145, told customers to revoke credentials in every connected system and check logs for that address, stated that no evidence indicates the still-rolling-out EU infrastructure was affected and that the root cause remains under investigation, and notes it holds SOC 2 Type II and ISO/IEC 27001:2022 certifications and is meeting its GDPR obligations.</description>
+			</item>
+	</channel>
+</rss>
