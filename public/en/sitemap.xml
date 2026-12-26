@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://meerkatupdates.com/en/categories/ai/</loc>
-    <lastmod>2026-12-26T09:00:00+07:00</lastmod>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link
                 rel="alternate"
@@ -16,8 +16,22 @@
                 href="https://meerkatupdates.com/en/categories/ai/"
                 />
   </url><url>
+    <loc>https://meerkatupdates.com/en/tags/ai-assisted-attacks/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/ai-assisted-attacks/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/ai-assisted-attacks/"
+                />
+  </url><url>
     <loc>https://meerkatupdates.com/en/posts/</loc>
-    <lastmod>2026-12-26T09:00:00+07:00</lastmod>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link
                 rel="alternate"
@@ -28,6 +42,272 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/posts/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/bank-enterprise-direct-connect/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/bank-enterprise-direct-connect/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/bank-enterprise-direct-connect/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/caixin/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/caixin/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/caixin/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/categories/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/categories/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/china/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/china/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/china/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/cyberattack/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/cyberattack/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/cyberattack/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/erp/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/erp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/erp/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/financial-systems/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/financial-systems/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/financial-systems/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/fourth-party-provider/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/fourth-party-provider/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/fourth-party-provider/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/huifu-tianxia/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/huifu-tianxia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/huifu-tianxia/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/kingdee/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/kingdee/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/kingdee/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/posts/china-payment-firms-ai-erp-attacks/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/posts/china-payment-firms-ai-erp-attacks/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/posts/china-payment-firms-ai-erp-attacks/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/oa/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/oa/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/oa/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/payment-fraud/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/payment-fraud/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/payment-fraud/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/regulator-warning/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/regulator-warning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/regulator-warning/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/third-party-payment/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/third-party-payment/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/third-party-payment/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/unionpay/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/unionpay/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/unionpay/"
+                />
+  </url><url>
+    <loc>https://meerkatupdates.com/en/tags/yonyou/</loc>
+    <lastmod>2026-12-26T17:56:42+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="th"
+                href="https://meerkatupdates.com/tags/yonyou/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://meerkatupdates.com/en/tags/yonyou/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/anthropic/</loc>
@@ -84,20 +364,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/bluenoroff/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/categories/</loc>
-    <lastmod>2026-12-26T09:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/categories/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/chatgpt/</loc>
@@ -254,20 +520,6 @@
                 href="https://meerkatupdates.com/en/tags/malware/"
                 />
   </url><url>
-    <loc>https://meerkatupdates.com/en/</loc>
-    <lastmod>2026-12-26T09:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/"
-                />
-  </url><url>
     <loc>https://meerkatupdates.com/en/tags/north-korea/</loc>
     <lastmod>2026-12-26T09:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -350,20 +602,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/supply-chain/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/</loc>
-    <lastmod>2026-12-26T09:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/unc1069/</loc>
@@ -686,20 +924,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/credentials/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/cyberattack/</loc>
-    <lastmod>2026-12-25T18:21:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/cyberattack/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/cyberattack/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/data-breach/</loc>
@@ -1054,20 +1278,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/pre-auth-rce/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/ai-assisted-attacks/</loc>
-    <lastmod>2026-12-25T14:44:10+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/ai-assisted-attacks/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/ai-assisted-attacks/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/credential-stuffing/</loc>
@@ -14932,20 +15142,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://meerkatupdates.com/en/tags/blade-act/"
-                />
-  </url><url>
-    <loc>https://meerkatupdates.com/en/tags/china/</loc>
-    <lastmod>2026-12-22T05:00:00+07:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="th"
-                href="https://meerkatupdates.com/tags/china/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://meerkatupdates.com/en/tags/china/"
                 />
   </url><url>
     <loc>https://meerkatupdates.com/en/tags/chip-security-act/</loc>
