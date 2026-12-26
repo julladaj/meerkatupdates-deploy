@@ -5,7 +5,7 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:10:10 &#43;0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:11:27 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -46,6 +46,14 @@
       <pubDate>Fri, 25 Dec 2026 07:00:00 &#43;0700</pubDate>
       <guid isPermaLink="true">https://meerkatupdates.com/en/posts/coinbase-deposit-bug-exploited-corporate-funds/</guid>
       <description>Coinbase confirmed on December 25, 2026 that a bug in its deposit processing was exploited to take a small amount of its own corporate cash; the bug is patched, there was no access to systems or accounts and customer funds were not affected, per chief security officer Jeff Lunglhofer&#39;s statements on X; no technical details have been released and the exchange is pursuing the responsible parties and working to recover the money with no recovery reported so far; on-chain trackers flagged about $80-86 million in withdrawals (mostly USDC swapped into ether and DAI across up to 40 wallets) that Coinbase has neither confirmed nor denied as connected to the bug; the corporate cash the exchange describes is kept separate from customer money, with $8.6 billion in cash and equivalents on the books as of September 30 against $4.46 billion in customer custodial funds</description>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Japan&#39;s cabinet has approved a growth strategy action plan targeting about ¥160 trillion (about $990 billion) in public and private investment over five years across 17 strategic industries, with ¥39.4 trillion for semiconductors and a goal of lifting domestic chip sales to ¥15 trillion by 2030, ¥21.9 trillion for cloud computing, data centers and batteries, ¥4.6 trillion for physical AI, and a new special account meant to channel about ¥20 trillion of Bank of Japan ETF-sale profits into crisis-management and growth investment</title>
+      <link>https://meerkatupdates.com/en/posts/japan-growth-strategy-plan-160-trillion-yen/</link>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/japan-growth-strategy-plan-160-trillion-yen/</guid>
+      <description>Japan&#39;s cabinet approved the &#39;Japan Growth Strategy Implementation Plan&#39; on December 25, 2026, targeting about ¥160 trillion (about $990 billion) in public and private investment over five years across 17 strategic industries, with the government spending some ¥38 trillion of the total, per Kyodo News and the Seoul Economic Daily; the sector figures include ¥39.4 trillion for semiconductors with a goal of ¥15 trillion in domestic chip sales by 2030, ¥21.9 trillion for cloud, data centers and batteries, ¥16.9 trillion for games and animation content, ¥4.6 trillion for physical AI and ¥6.2 trillion for critical minerals; a new special account aims to channel about ¥20 trillion of Bank of Japan ETF-sale profits into crisis-management and growth investment, with legislation due in parliament next year; Prime Minister Sanae Takaichi says the plan gives companies the predictability needed to invest; the plan is the first phase of the July 2026 growth strategy targeting more than ¥370 trillion through fiscal 2040</description>
       <category>Technology</category>
     </item>
     <item>
