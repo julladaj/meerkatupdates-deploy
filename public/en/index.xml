@@ -5,7 +5,7 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:10:46 &#43;0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:10:36 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -63,6 +63,14 @@
       <guid isPermaLink="true">https://meerkatupdates.com/en/posts/sakana-ai-meti-nedo-physical-ai-program/</guid>
       <description>Sakana AI was selected on December 25, 2026 under Japan&#39;s METI/NEDO &#39;Post-5G Information and Communications System Infrastructure Strengthening&#39; program for up to ¥22 billion (about $136 million) over fiscal 2026-2028 to accelerate AI models for physical AI, per the company&#39;s announcement and Economy Minister Akazawa&#39;s post-cabinet press conference statement; NEDO took five applications and picked Sakana after review per the carrier; the company will develop from pretraining up a language model meant for agent use and a world model learning physical behavior from real-world data, with researchers and AI agents collaborating on the development itself (agentic AI development), methods settled on small and mid-size models then scaled up, evaluation methods and benchmarks published as papers, and the models combined with Sakana Fugu and Sakana Code into a full stack for Japanese industry and the public sector; the work ties into the Sakana Sawara series announced in October 2026; the same day Sakana announced an NII agreement to build an AI system embedding LLM-jp&#39;s domestic LLMs into Sakana Fugu with confidential-data safeguards, trial provision to researchers planned for 2027; the carrier cites the joint press agency reporting outputs will also go to Noetra, the domestic foundation-model effort; a business paper reports defense and other uses are among the intended applications</description>
       <category>AI</category>
+    </item>
+    <item>
+      <title>Nexi, the Italian digital-payments group at the centre of much of Italy&#39;s card-payment infrastructure, has disclosed that unknown attackers stole payment card data linked to about 42,000 transactions - around 0.0001% of the roughly 42 billion transactions the group processes each year - with the card verification value (CVV) compromised in a limited number of cases and contact details in an even smaller number, after an unauthorized access to one of its systems that it detected on 10 December 2026, and the company says it contained the incident, informed all affected customers and the payment schemes, notified Italy&#39;s data-protection authority and urged customers to watch for and report suspicious transactions</title>
+      <link>https://meerkatupdates.com/en/posts/nexi-breach-42000-transactions-card-data/</link>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/nexi-breach-42000-transactions-card-data/</guid>
+      <description>Italian digital-payments group Nexi says unknown attackers stole payment card data linked to about 42,000 transactions - around 0.0001% of the roughly 42 billion transactions it processes each year - after an unauthorized access to one of its systems that it detected on 10 December 2026; in a 25 December 2026 clarification the company said the card verification value (CVV) was involved in a limited number of cases and contact details in an even smaller number, that strong customer authentication means the data alone is not enough to complete transactions, that it contained the incident and intensified anti-fraud controls, and that it informed all affected customers, the payment schemes and Italy&#39;s data-protection authority, the Garante; Nexi has not named the attacker, and The Hacker News reported the story on 26 December 2026</description>
+      <category>Technology</category>
     </item>
     <item>
       <title>AI face-search company Nuwa says an intruder downloaded account records for about 95,700 users in a December 18, 2026 breach - roughly half its account base at the time - including older research reports and the prompts that generated them, along with some records showing who ran face searches and when</title>

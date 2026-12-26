@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Italian Data Protection Authority on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/italian-data-protection-authority/</link>
+		<description>Recent content in Italian Data Protection Authority on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/italian-data-protection-authority/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nexi, the Italian digital-payments group at the centre of much of Italy&#39;s card-payment infrastructure, has disclosed that unknown attackers stole payment card data linked to about 42,000 transactions - around 0.0001% of the roughly 42 billion transactions the group processes each year - with the card verification value (CVV) compromised in a limited number of cases and contact details in an even smaller number, after an unauthorized access to one of its systems that it detected on 10 December 2026, and the company says it contained the incident, informed all affected customers and the payment schemes, notified Italy&#39;s data-protection authority and urged customers to watch for and report suspicious transactions</title>
+				<link>https://meerkatupdates.com/en/posts/nexi-breach-42000-transactions-card-data/</link>
+				<pubDate>Fri, 25 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/nexi-breach-42000-transactions-card-data/</guid>
+				<description>Italian digital-payments group Nexi says unknown attackers stole payment card data linked to about 42,000 transactions - around 0.0001% of the roughly 42 billion transactions it processes each year - after an unauthorized access to one of its systems that it detected on 10 December 2026; in a 25 December 2026 clarification the company said the card verification value (CVV) was involved in a limited number of cases and contact details in an even smaller number, that strong customer authentication means the data alone is not enough to complete transactions, that it contained the incident and intensified anti-fraud controls, and that it informed all affected customers, the payment schemes and Italy&amp;rsquo;s data-protection authority, the Garante; Nexi has not named the attacker, and The Hacker News reported the story on 26 December 2026</description>
+			</item>
+	</channel>
+</rss>
