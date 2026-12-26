@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>KghRtc on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/kghrtc/</link>
+		<description>Recent content in KghRtc on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/kghrtc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>รีเทลเลอร์แฟชั่นของออสเตรเลีย Supré ซึ่งอยู่ภายใต้ Cotton On Group เปิดเผยว่ามีลูกค้าสูงสุด 32,462 คนที่อาจถูกขโมยข้อมูลบัตรเครดิตและข้อมูลส่วนบุคคลไปจากการโจมตีแบบ card-skimming บนเว็บไซต์ของบริษัท ซึ่งกินเวลาถึงหกสัปดาห์ ตั้งแต่วันที่ 10 พฤศจิกายน ถึง 24 ธันวาคม 2026 ครอบคลุมช่วงการลดราคา Black Friday และ Cyber Monday โดยบริษัทได้แจ้งลูกค้าที่อาจได้รับผลกระทบทุกคนโดยตรง แจ้งต่อ Office of the Australian Information Commissioner และ Australian Cyber Security Centre ปิดใช้งานบริการวิเคราะห์ข้อมูล (analytics) ของเว็บไซต์ที่ถูกโจมตี และขออภัย ขณะที่นักวิจัยระบุว่า skimmer ตัวนี้คือมัลแวร์ KghRtc ของกลุ่ม QuickFetch ซึ่งซ่อนข้อมูลบัตรเครดิตที่ถูกขโมยไว้ภายในช่องทางการวิดีโอคอลที่เข้ารหัสของเบราว์เซอร์ จึงไม่เคยปรากฏในบันทึก log ของเว็บตามปกติเลย</title>
+				<link>https://meerkatupdates.com/posts/supre-card-skimming-32462-customers/</link>
+				<pubDate>Thu, 24 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/supre-card-skimming-32462-customers/</guid>
+				<description>แบรนด์แฟชั่นออสเตรเลีย Supré ซึ่งอยู่ภายใต้การดูแลของ Cotton On Group เปิดเผยเมื่อวันที่ 24 ธันวาคม 2026 ว่าลูกค้าอาจมีข้อมูลบัตรเครดิตและข้อมูลส่วนบุคคลถูกขโมยไปสูงถึง 32,462 ราย จากการโจมตีแบบ card-skimming บนเว็บไซต์ของบริษัทเป็นระยะเวลาหกสัปดาห์ (10 พฤศจิกายน ถึง 24 ธันวาคม ครอบคลุมช่วง Black Friday และ Cyber Monday) ตามคำแถลงของบริษัทที่ ABC News และ 7NEWS นำเสนอ โดยหน้าต่างการชำระเงินที่เลียนแบบของจริง เก็บข้อมูลหมายเลขบัตรเครดิตฉบับเต็ม วันหมดอายุ รหัสความปลอดภัย และข้อมูลส่วนบุคคล ซึ่งมุ่งเป้าไปที่การเข้าชมเว็บไซต์ราว 30 เปอร์เซ็นต์ ตามการวิเคราะห์โค้ดของ Dvuln และแทรกเข้ามาผ่านบริการวิเคราะห์ข้อมูลของบุคคลที่สามซึ่ง ABC News และ The Hacker News ระบุว่าคือ SkyGlue (โดย Supré ไม่ได้ระบุชื่อไว้เอง) บริษัทได้ปิดใช้งานบริการดังกล่าว แจ้งลูกค้าที่ได้รับผลกระทบทั้งหมดโดยตรงเมื่อวันที่ 24 ธันวาคม แจ้ง OAIC และ Australian Cyber Security Centre และขออภัย นักวิจัย Scott Helme และ Sansec เป็นกลุ่มแรกที่บันทึกการโจมตีนี้เมื่อวันที่ 23 ธันวาคม และรายงานของ Sansec เชื่อมโยง Supré เข้ากับกลุ่ม QuickFetch ซึ่งมัลแวร์ KghRtc ของกลุ่มนี้ The Hacker News รายงานว่า Ohey และ Sansec ระบุว่าซ่อนข้อมูลบัตรที่ขโมยมาได้ไว้ในช่องทางวิดีโอคอล WebRTC ที่เข้ารหัสของเบราว์เซอร์ ส่วนการชำระเงินผ่านดิจิทัลวอลเล็ตไม่มีสัญญาณว่าได้รับผลกระทบในลักษณะเดียวกัน การเปิดเผยครั้งนี้เกิดขึ้นในช่วงที่มีคลื่นการโจมตีทางไซเบอร์ในออสเตรเลีย และยังมี skimmer อีกตัวชื่อ RTCGnaw ที่โจมตีเว็บไซต์ออสเตรเลียของ Electrolux Group ห้าเว็บไซต์เป็นระยะเวลาเกือบสี่เดือน</description>
+			</item>
+	</channel>
+</rss>

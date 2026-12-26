@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>E-Skimming on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/e-skimming/</link>
+		<description>Recent content in E-Skimming on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 07:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/e-skimming/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Australian fashion retailer Supré, part of the Cotton On Group, has disclosed that up to 32,462 customers may have had their credit card details and personal information stolen by a card-skimming attack on its website that ran for six weeks from 10 November to 24 December 2026, covering the Black Friday and Cyber Monday sale periods, with the company notifying every potentially affected customer directly, telling the Office of the Australian Information Commissioner and the Australian Cyber Security Centre, disabling the compromised website analytics service and apologising, while researchers attribute the skimmer to the QuickFetch group&#39;s KghRtc malware, which hides stolen card data inside the browser&#39;s encrypted video-call channel so it never appears in ordinary web logs</title>
+				<link>https://meerkatupdates.com/en/posts/supre-card-skimming-32462-customers/</link>
+				<pubDate>Thu, 24 Dec 2026 07:00:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/supre-card-skimming-32462-customers/</guid>
+				<description>Australian fashion brand Supré, part of the Cotton On Group, disclosed on 24 December 2026 that up to 32,462 customers may have had their credit card details and personal information stolen in a six-week card-skimming attack on its website (10 November to 24 December, covering Black Friday and Cyber Monday), per the company&amp;rsquo;s statement carried by ABC News and 7NEWS; a look-alike payment window harvested full card numbers, expiry dates, security codes and personal details, targeting 30 per cent of the site&amp;rsquo;s traffic per Dvuln&amp;rsquo;s code analysis, and entered through a third-party analytics service that ABC News and The Hacker News name as SkyGlue (Supré did not name it); the company disabled the service, notified all affected customers directly on 24 December, notified the OAIC and the Australian Cyber Security Centre, and apologised; researchers Scott Helme and Sansec first documented the attack on 23 December, and Sansec&amp;rsquo;s report ties Supré to the QuickFetch group, whose KghRtc malware The Hacker News reports Ohey and Sansec say hides stolen card data in the browser&amp;rsquo;s encrypted WebRTC video-call channel; digital-wallet payments show no indication of being affected the same way; the disclosure lands amid a wave of Australian cyberattacks and a separate RTCGnaw skimmer that hit five Electrolux Group Australian sites for almost four months</description>
+			</item>
+	</channel>
+</rss>
