@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MIT License on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/mit-license/</link>
+		<description>Recent content in MIT License on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 26 Dec 2026 02:44:32 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/mit-license/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>inclusionAI แห่ง Ant Group เปิดซอร์สโค้ด Ling-3.3-flash โมเดล multimodal แบบ mixture-of-experts ขนาด 560B พารามิเตอร์ ภายใต้สัญญาอนุญาต MIT พร้อม context window ขนาด 1M โทเคน</title>
+				<link>https://meerkatupdates.com/posts/ling-3-3-flash-open-weights-mit/</link>
+				<pubDate>Sat, 26 Dec 2026 02:44:32 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/ling-3-3-flash-open-weights-mit/</guid>
+				<description>Ling-3.3-flash ได้คะแนน 41 บน Artificial Analysis Intelligence Index v5.1.1 สูงขึ้น 11 คะแนนจากคะแนน 30 ของรุ่นก่อนหน้า Ling-3.2-flash ที่อยู่ในสเกลพารามิเตอร์เดียวกัน และโมเดลการ์ดของผู้พัฒนาแจ้งว่ามีการดีขึ้นในการให้เหตุผลเชิงวิทยาศาสตร์ (Terminal-Bench-Science 0.1 เพิ่มจาก 19.1 เป็น 39.0 เปอร์เซ็นต์) การทำความเข้าใจเอกสาร (GDP.pdf เพิ่มจาก 24.8 เป็น 38.0 เปอร์เซ็นต์ของงานที่ผ่านทุกข้อกำหนด) และการลดอัตราการหลอน (hallucination) บน AA-Omniscience ลง 40 เปอร์เซ็นต์ โครงสร้างเป็นแบบ hybrid-linear MoE ที่มี 72 เลเยอร์ 512 routed experts และ 8 active experts โดยมีสูตรการให้บริการ (serving recipe) สำหรับใช้งานตั้งแต่วันแรกปล่อยออกมาให้ SGLang พร้อมโมเดล draft สำหรับ speculative decoding ของ DSpark และให้ vLLM ด้วย น้ำหนักโมเดลเปิดให้เข้าถึงสาธารณะภายใต้สัญญาอนุญาต MIT แต่ยังไม่มี endpoint แบบโฮสต์ให้บริการ และ API ยังเป็นเพียงคำสัญญา</description>
+			</item>
+	</channel>
+</rss>

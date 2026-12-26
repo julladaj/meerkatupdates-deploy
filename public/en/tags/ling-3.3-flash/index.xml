@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ling-3.3-Flash on Meerkat Updates</title>
+		<link>https://meerkatupdates.com/en/tags/ling-3.3-flash/</link>
+		<description>Recent content in Ling-3.3-Flash on Meerkat Updates</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 26 Dec 2026 02:44:32 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/en/tags/ling-3.3-flash/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ant Group&#39;s inclusionAI open-sources Ling-3.3-flash, a 560B-parameter multimodal mixture-of-experts model under the MIT license with a 1M-token context window</title>
+				<link>https://meerkatupdates.com/en/posts/ling-3-3-flash-open-weights-mit/</link>
+				<pubDate>Sat, 26 Dec 2026 02:44:32 +0700</pubDate>
+				<guid>https://meerkatupdates.com/en/posts/ling-3-3-flash-open-weights-mit/</guid>
+				<description>Ling-3.3-flash scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from the 30 scored by its Ling-3.2-flash predecessor at the same parameter scale, and the vendor&amp;rsquo;s model card reports gains on scientific reasoning (Terminal-Bench-Science 0.1 from 19.1 to 39.0 percent), document understanding (GDP.pdf from 24.8 to 38.0 percent of tasks with every requirement met) and a 40 percent cut in the AA-Omniscience hallucination rate; the architecture is a hybrid-linear MoE with 72 layers, 512 routed experts and 8 active experts, and day-zero serving recipes ship for SGLang with a DSpark speculative-decoding draft model and for vLLM; the weights are public under MIT but no hosted endpoint exists yet and the API is only a promise.</description>
+			</item>
+	</channel>
+</rss>
