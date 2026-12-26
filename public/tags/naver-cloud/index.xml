@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Naver Cloud on เมียร์แคท อัพเดต</title>
+		<link>https://meerkatupdates.com/tags/naver-cloud/</link>
+		<description>Recent content in Naver Cloud on เมียร์แคท อัพเดต</description>
+		<generator>Hugo</generator>
+		<language>th</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 18:21:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://meerkatupdates.com/tags/naver-cloud/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Naver Cloud ผู้ให้บริการคลาวด์ที่ใหญ่ที่สุดของเกาหลีใต้ และเป็นผู้ครองตลาดหลักในส่วนของคลาวด์ภาครัฐของประเทศ ได้ยืนยันการโจมตีทางไซเบอร์ที่ทำให้ข้อมูลลูกค้ารั่วไหล หลังจากผู้โจมตีซึ่งบริษัทระบุว่าได้ขโมย access key ไปโดยวิธีที่ไม่ทราบสาเหตุ และเจาะเข้าไปในบริการ managed Kubernetes ที่บริษัทดำเนินการให้แก่องค์กรภาครัฐ โดยบริษัทระบุว่าความเสียหายจำกัดอยู่เพียงบัญชีผู้ดูแลระบบของลูกค้าบางราย ขณะที่อีเมลของลูกค้าฉบับหนึ่งซึ่งสถานี MBC นำออกอากาศเมื่อวันที่ 25 ธันวาคม 2026 ระบุว่าข้อมูลที่ถูก leak นั้นกว้างกว่านั้น คือเป็นข้อมูลการยืนยันตัวตน (authentication) ของลูกค้า และผู้ให้บริการได้ยกเลิก temporary access key ทุกใบสำหรับลูกค้ากว่า 65,000 รายทั้งหมดตั้งแต่นั้นมา</title>
+				<link>https://meerkatupdates.com/posts/naver-cloud-public-sector-nks-breach/</link>
+				<pubDate>Fri, 25 Dec 2026 18:21:00 +0700</pubDate>
+				<guid>https://meerkatupdates.com/posts/naver-cloud-public-sector-nks-breach/</guid>
+				<description>Naver Cloud ผู้ให้บริการคลาวด์รายใหญ่ที่สุดของเกาหลีใต้ และเป็นผู้ครองตลาดหลักในส่วนของคลาวด์ภาครัฐของประเทศ ประกาศว่าการโจมตีทางไซเบอร์ครั้งหนึ่งได้ทำให้ข้อมูลลูกค้ารั่วไหล หลังจากผู้โจมตีขโมย access key ได้ด้วยวิธีที่ไม่ทราบสาเหตุ และเจาะเข้าไปในบริการ managed Kubernetes ที่บริษัทดำเนินการให้แก่องค์การภาครัฐ โดยบริษัทระบุว่าความเสียหายจำกัดเพียงอีเมลและหมายเลขโทรศัพท์ของบัญชีผู้ดูแลระบบ (administrator account) ของลูกค้าบางราย โดยไม่มีผู้ใช้งานปลายทางได้รับผลกระทบ ขณะที่อีเมลของลูกค้าฉบับหนึ่งซึ่ง MBC เผยแพร่เมื่อวันที่ 25 ธันวาคม 2026 ได้บรรยายการรั่วไหลครั้งนี้ในวงกว้างกว่า โดยระบุว่าเป็นข้อมูลการยืนยันตัวตนของลูกค้า อีเมล และหมายเลขโทรศัพท์ Naver Cloud ได้ยกเลิก temporary access key ทุกใบของลูกค้าทั้งหมดกว่า 65,000 ราย จำกัดฟังก์ชันที่เกี่ยวข้องกับคีย์ แจ้งต่อหน่วยงานกำกับดูแล และอยู่ระหว่างตรวจสอบข้อเท็จจริง โดยไม่ได้ระบุชื่อผู้โจมตีไว้</description>
+			</item>
+	</channel>
+</rss>
