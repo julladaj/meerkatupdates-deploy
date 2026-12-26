@@ -5,9 +5,17 @@
     <link>https://meerkatupdates.com/en/</link>
     <description>Site news, meerkat stories and the latest updates, collected in one tidy, fast place.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:03:34 &#43;0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:10:10 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
     <atom:link href="https://meerkatupdates.com/en/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>North Korean hackers used American AI tools, including Google&#39;s Gemini, Anthropic&#39;s Claude, OpenAI&#39;s ChatGPT and xAI&#39;s Grok, at nearly every step of a cryptocurrency theft scheme the FBI calls FaceStealer and ties to more than $400 million in stolen funds and over 1,400 victims, according to a Wall Street Journal investigation of a trove of the operatives&#39; own servers, web history and AI chat titles</title>
+      <link>https://meerkatupdates.com/en/posts/facestealer-north-korea-ai-crypto-theft/</link>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 &#43;0700</pubDate>
+      <guid isPermaLink="true">https://meerkatupdates.com/en/posts/facestealer-north-korea-ai-crypto-theft/</guid>
+      <description>North Korean hackers used four major American AI chatbots - Google&#39;s Gemini, Anthropic&#39;s Claude, OpenAI&#39;s ChatGPT and xAI&#39;s Grok - at nearly every step of a cryptocurrency theft scheme the FBI calls FaceStealer, according to a Wall Street Journal investigation published December 25, 2026 that worked from a trove of the operatives&#39; own server data, web history and AI chat titles; the FBI ties the campaign to more than $400 million stolen over 18 months and more than 1,400 victims, and its FLASH report describes a social-engineering scheme that lures targets into imposter video meetings using hijacked accounts and prerecorded webcam videos of previous victims before a fake &#39;technical fix&#39; installs malware; the FBI and the Department of Justice announced a disruption of the scheme&#39;s cloud infrastructure in November 2026 and seized more than 900 victim webcam videos, but the servers the Journal examined kept running until December 12 and added more than 50 new victims in their final week, and Anthropic and OpenAI said they had banned accounts tied to the operation earlier this year</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>Adminer has released version 6.3.4 to close a critical flaw that let any visitor without an account run code on the web server through the login page - a NUL byte in the database name of the PostgreSQL PDO connection turns the username typed at the login form into connection options that make OpenSSL load an uploaded file as a program library - rated 9.8 with a working proof of concept in the advisory, while the official Docker image, downloaded more than 100 million times, was still shipping an affected version</title>
       <link>https://meerkatupdates.com/en/posts/adminer-preauth-rce-634-fix-docker-image-lags/</link>
