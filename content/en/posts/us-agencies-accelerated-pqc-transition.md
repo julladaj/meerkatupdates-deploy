@@ -7,6 +7,13 @@ categories: ["Technology"]
 tags: ["post-quantum cryptography", "PQC", "NSA", "CISA", "NIST", "ODNI", "ONCD", "encryption", "elliptic curve", "Diffie-Hellman", "DSA", "Google Chrome", "Anthropic", "OpenAI", "cryptography", "cybersecurity"]
 description: "Five US agencies say mathematical discoveries by frontier AI labs pose a risk to some traditional public-key cryptography, name the algorithms to replace on an accelerated timeline, and urge a faster move to post-quantum standards; Google says Chrome will block ECDSA P-256 certificate chains from March 15, 2027."
 summary: "The Office of the Director of National Intelligence, the Office of the National Cyber Director, the NSA, CISA and NIST issued a follow-up joint statement on December 30, 2026 saying that mathematical discoveries by US frontier AI labs threaten some traditional public-key encryption, listing DSA, deprecated Diffie-Hellman groups, pairing-based and certain prime-field elliptic-curve algorithms for accelerated replacement with NIST post-quantum standards, while Google sets a March 15, 2027 deadline for ECDSA P-256 certificate chains in Chrome."
+images: ["images/us-agencies-accelerated-pqc-transition-480.webp", "images/us-agencies-accelerated-pqc-transition-800.webp", "images/us-agencies-accelerated-pqc-transition-900.webp"]
+image_credit:
+  description: "News illustration from bleepingcomputer.com: original image from the source article page"
+  credit: "Original image: bleepingcomputer.com; modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with bleepingcomputer.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original image; image content unaltered"
+  source: "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
 ---
 
 Five US federal agencies said on December 30, 2026 that mathematical discoveries by US frontier AI labs have revealed findings that pose a risk to some traditional public-key cryptography, and they are calling on organizations to accelerate their move to post-quantum cryptography (PQC) with greater urgency. The joint statement was issued by the Office of the Director of National Intelligence (ODNI), the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST), and follows an earlier December 2, 2026 statement from the same agencies.
