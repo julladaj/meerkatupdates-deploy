@@ -7,6 +7,13 @@ categories: ["Technology"]
 tags: ["Zoho", "data breach", "social engineering", "customer data", "SaaS", "security incident", "invoice fraud"]
 description: "Zoho said two of its employees fell victim to a social engineering attack that compromised their work accounts, and one of the accounts was used to copy information from the system where the company keeps its customer records; the business software maker confirmed the stolen information but said login credentials, card and bank account numbers and the business data customers store in its applications were not exposed."
 summary: "Zoho confirmed that hackers stole customer data after compromising the work accounts of two of its employees through a social engineering attack, and used one of the accounts to copy information from the system where the business software maker keeps its customer records; the company has shut off that access and secured both accounts, and says the exposed information may include customer names, job titles, contact details, subscription, invoice and contract records, and sales and support interaction histories, but not the business data customers store in its applications, card or bank account numbers, or login credentials."
+images: ["images/zoho-customer-data-breach-480.webp", "images/zoho-customer-data-breach-800.webp", "images/zoho-customer-data-breach-900.webp"]
+image_credit:
+  description: "News illustration from thehackernews.com: original image from the source article page"
+  credit: "Original image: thehackernews.com; modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with thehackernews.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original image; image content unaltered"
+  source: "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
 ---
 
 Zoho confirmed that hackers stole customer data after compromising the work accounts of two of its employees through a social engineering attack, and used one of the accounts to copy information from the system where the business software maker keeps its customer records. The company said it has completely shut off that access and secured both employee accounts.
