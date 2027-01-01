@@ -53,23 +53,23 @@ Grok 5 ยังเป็นเพียง closed beta ไม่ใช่กา
 
 ## แหล่งข้อมูล
 
-- [SpaceX Super Intelligence - "Introducing Grok 5" (December 31, 2026)](https://spacexsi.com/news/grok-5)- ประกาศดังกล่าว; ดึงข้อมูลมาฉบับเต็มแล้ว
+- [SpaceX Super Intelligence - "Introducing Grok 5" (December 31, 2026)](https://spacexsi.com/news/grok-5) - ประกาศดังกล่าว; ดึงข้อมูลมาฉบับเต็มแล้ว
 
-- [Artificial Analysis - Grok 5 models, intelligence, performance and cost](https://artificialanalysis.ai/models/grok-5)- การประเมินแบบอิสระ; ดึงข้อมูลมาแล้ว (คะแนน Intelligence Index v5.1.1 เท่ากับ 60, AA-Briefcase, context 500k, ตัวเลขเรื่องการเกิด hallucination และความถูกต้องตามข้อเท็จจริง)
+- [Artificial Analysis - Grok 5 models, intelligence, performance and cost](https://artificialanalysis.ai/models/grok-5) - การประเมินแบบอิสระ; ดึงข้อมูลมาแล้ว (คะแนน Intelligence Index v5.1.1 เท่ากับ 60, AA-Briefcase, context 500k, ตัวเลขเรื่องการเกิด hallucination และความถูกต้องตามข้อเท็จจริง)
 
-- [SiliconANGLE - "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests" (December 31, 2026)](https://siliconangle.com/2026-12-31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests)- ดึงข้อมูลมาได้ครบถ้วน; การเข้าซื้อ xAI และการเปลี่ยนชื่อเป็น SpaceXSI, ดีลด้าน compute กับ Anthropic ที่ Colossus, GNC 94.8%, Grok Build จาก Cursor
+- [SiliconANGLE - "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests" (December 31, 2026)](https://siliconangle.com/2026-12-31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests) - ดึงข้อมูลมาได้ครบถ้วน; การเข้าซื้อ xAI และการเปลี่ยนชื่อเป็น SpaceXSI, ดีลด้าน compute กับ Anthropic ที่ Colossus, GNC 94.8%, Grok Build จาก Cursor
 
-- [ai.info - "SpaceXSI opens Grok 5 beta to Ultra subscribers and testers" (December 31, 2026)](https://ai.info/news/spacexsi-grok-5-limited-beta)- อ้างอิงผ่านดัชนีการค้นหา; สิทธิ์เข้าถึงแผน Ultra, Grok Build, TeslaBench 85.3%
+- [ai.info - "SpaceXSI opens Grok 5 beta to Ultra subscribers and testers" (December 31, 2026)](https://ai.info/news/spacexsi-grok-5-limited-beta) - อ้างอิงผ่านดัชนีการค้นหา; สิทธิ์เข้าถึงแผน Ultra, Grok Build, TeslaBench 85.3%
 
-- [9to5Mac - "Grok 5 beta launches with faster replies in Grok Bot" (December 31, 2026)](https://www.9to5mac.com/)- อ้างอิงผ่านดัชนีการค้นหา (ผ่าน ai.info); ความเร็วของ Grok Bot
+- [9to5Mac - "Grok 5 beta launches with faster replies in Grok Bot" (December 31, 2026)](https://www.9to5mac.com/) - อ้างอิงผ่านดัชนีการค้นหา (ผ่าน ai.info); ความเร็วของ Grok Bot
 
-- [Officechai - "SpaceXAI Launches Grok 5 Beta, Beats Opus 5.6, GPT 6.3 Astra On Many Benchmarks" (December 31, 2026)](https://officechai.com/ai/spacexai-launches-grok-5-beta-beats-opus-5-6-gpt-6-3-astra-on-many-benchmarks/)- อ้างอิงผ่านดัชนีการค้นหา; สรุปผลแบบแยกตาม benchmark แต่ละตัว (Grok 5 นำหน้า Opus 5.6 ใน 6 จาก 13 แบบทดสอบที่ใช้ร่วมกัน) และหมายเหตุว่า benchmark ด้านวิศวกรรมเป็นของภายใน
+- [Officechai - "SpaceXAI Launches Grok 5 Beta, Beats Opus 5.6, GPT 6.3 Astra On Many Benchmarks" (December 31, 2026)](https://officechai.com/ai/spacexai-launches-grok-5-beta-beats-opus-5-6-gpt-6-3-astra-on-many-benchmarks/) - อ้างอิงผ่านดัชนีการค้นหา; สรุปผลแบบแยกตาม benchmark แต่ละตัว (Grok 5 นำหน้า Opus 5.6 ใน 6 จาก 13 แบบทดสอบที่ใช้ร่วมกัน) และหมายเหตุว่า benchmark ด้านวิศวกรรมเป็นของภายใน
 
-- [iamag.it - "Grok 5 scores 60 on Artificial Analysis: price, benchmarks" (December 31, 2026)](https://iamag.it/en/news/grok-5-benchmarks-artificial-analysis-pricing)- อ้างอิงผ่านดัชนีการค้นหา; รายละเอียดของ Artificial Analysis และจุดอ่อนด้านความถูกต้องตามข้อเท็จจริง
+- [iamag.it - "Grok 5 scores 60 on Artificial Analysis: price, benchmarks" (December 31, 2026)](https://iamag.it/en/news/grok-5-benchmarks-artificial-analysis-pricing) - อ้างอิงผ่านดัชนีการค้นหา; รายละเอียดของ Artificial Analysis และจุดอ่อนด้านความถูกต้องตามข้อเท็จจริง
 
-- [hol.org - "Grok 5 is also being beta tested, and this one is in third place, not first" (December 31, 2026)](https://hol.org/blog/grok-5-beta)- อ้างอิงผ่านดัชนีการค้นหา; อันดับของ Intelligence Index ความไม่ตรงกันของ context window และ TeslaBench
+- [hol.org - "Grok 5 is also being beta tested, and this one is in third place, not first" (December 31, 2026)](https://hol.org/blog/grok-5-beta) - อ้างอิงผ่านดัชนีการค้นหา; อันดับของ Intelligence Index ความไม่ตรงกันของ context window และ TeslaBench
 
-- [dev.to (kartaltoai) - "Grok 5 Has a Price and a Waiting List; River-1-Base Has 5.32 TB and No Rate" (December 31, 2026)](https://dev.to/kartalioai/grok-5-has-a-price-and-a-waiting-list-river-1-base-has-532-tb-and-no-rate-5cnf)- อ้างอิงผ่านดัชนีการค้นหา; ตัวเลข context ทั้งสามค่าและราคา beta
+- [dev.to (kartaltoai) - "Grok 5 Has a Price and a Waiting List; River-1-Base Has 5.32 TB and No Rate" (December 31, 2026)](https://dev.to/kartalioai/grok-5-has-a-price-and-a-waiting-list-river-1-base-has-532-tb-and-no-rate-5cnf) - อ้างอิงผ่านดัชนีการค้นหา; ตัวเลข context ทั้งสามค่าและราคา beta
 
 - โพสต์ของ Elon Musk บน X ที่เอ่ยถึงชื่อ Grok 5 และเปิด beta ให้ผู้ใช้บางกลุ่ม (30 ธันวาคม 2026 เวลา 8:01 pm ET / 31 ธันวาคม 01:01:31 UTC) - ไม่สามารถดึงข้อมูลได้; อ้างอิงผ่านผู้ให้บริการเครือข่าย (carriers) โดยมี timestamp ที่คำนวณได้จาก snowflake อยู่ด้วย
 
