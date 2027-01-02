@@ -1,0 +1,63 @@
+---
+title: "AlmaLinux resets the passwords of every account that ever signed in to its public bug tracker after attackers exploited a suspected MantisBT zero-day to compromise the site, with the breach reported to the project by Anthropic's security team"
+date: 2027-01-02T19:00:00+07:00
+lastmod: 2027-01-02T19:00:00+07:00
+draft: false
+categories: ["Technology"]
+tags: ["AlmaLinux", "MantisBT", "zero-day", "bug tracker", "data breach", "Anthropic", "credential reset", "open source security", "incident response"]
+description: "AlmaLinux, the community-run enterprise Linux distribution, has reset the passwords of every account that has ever signed in to its public bug tracker, bugs.almalinux.org, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, according to a security update the project posted on January 1, 2027; those users must set a new password before they can sign in to their central accounts.almalinux.org account again, the credential for their account across the project's whole infrastructure, and the project has emailed every affected user directly; none of the tracker's user accounts show signs of compromise and the attackers do not appear to have moved beyond that server, with the project's analysis limiting the access and impact to only the bugs.almalinux.org system; the warning came from AI company Anthropic, which contacted the project's security team with evidence of the breach, and its analysis included significant detail of a systematic attempt to compromise more systems from that server; AlmaLinux privately reported the flaw to MantisBT's team and believes the attackers used it as a zero-day, with no CVE identifier yet and nothing matching the flaw in the maintainers' advisory index, whose newest entries date from November 22, 2026; the tracker will remain offline until the system is rebuilt next week, while git.almalinux.org is cleared and back online, and build.almalinux.org and openqa.almalinux.org appear clear but stay offline during review; the breach concerns the project's infrastructure, not the AlmaLinux operating system, and no OS release or distributed package is affected"
+summary: "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, bugs.almalinux.org, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, according to a security update the community-run enterprise Linux distribution posted on January 1, 2027; users who had signed in must set a new password before they can sign in to their central AlmaLinux account again, because the reset reaches each affected user's accounts.almalinux.org password - the credential for their account across the project's whole infrastructure - and the project has directly emailed all impacted users; none of the tracker's user accounts show signs of compromise, and the attackers do not appear to have moved beyond that server, with the project's analysis still limiting the access and impact of the compromise to only the bugs.almalinux.org system; the warning came from AI company Anthropic, which contacted the project's security team with evidence of the breach, and the project said Anthropic's analysis included significant detail of a systematic attempt to compromise more systems from that server, prompting AlmaLinux to temporarily block public access to four systems while it reviewed them; AlmaLinux has privately disclosed the MantisBT flaw to the maintainers' team and believes the attackers used it as a zero-day - a flaw exploited before the maintainers knew it existed - saying the flaw had not yet been reported to them and therefore could not have been patched, and the project will not describe how the attack worked until a patch is released; the flaw has no CVE identifier yet, no MantisBT versions have been specified, and nothing matching it appeared in the maintainers' advisory index, whose newest entries date from November 22, 2026, leaving administrators of other MantisBT installations with little to go on; bugs.almalinux.org will remain offline until the system is rebuilt next week, with bug reports going to the development channel on the project's community chat meanwhile, git.almalinux.org is cleared of potential compromise and back online, build.almalinux.org is cleared but offline while known weaknesses are patched with a final review planned for Monday, and openqa.almalinux.org appears clear but stays offline until next week; the update does not say when the attack took place or whether the attackers viewed or copied anything on the tracker, and the breach concerns the project's infrastructure rather than the AlmaLinux operating system, with no OS release or distributed package identified as affected and no action required from users who never signed in to the tracker"
+images: ["images/almalinux-bug-tracker-mantisbt-zero-day-480.webp", "images/almalinux-bug-tracker-mantisbt-zero-day-800.webp", "images/almalinux-bug-tracker-mantisbt-zero-day-900.webp"]
+image_credit:
+  description: "News illustration from thehackernews.com: original image from the source article page"
+  credit: "Original image: thehackernews.com (article-page illustration); modified by meerkatupdates only by resizing and cropping to the site layout; license: not stated by source, image copyright with thehackernews.com"
+  terms: "Used as news illustration with attribution; no endorsement or affiliation implied; company names, logos and product names are trademarks of their respective owners"
+  made: "Resized and cropped from the source article's original illustration; image content unaltered"
+  source: "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+---
+
+AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said in a security update posted on January 1, 2027. Those users must set a new password before they can sign in to their central AlmaLinux account again. None of the tracker's user accounts show signs of compromise, and the attackers do not appear to have moved beyond that server, according to the project.
+
+## What happened
+
+The reset still reaches each affected user's accounts.almalinux.org password, the credential for their account across the project's whole infrastructure. The project's status update says it decided to randomize the accounts.almalinux.org password for all accounts that had logged in to bugs.almalinux.org, even though there was no indication that any user account on the tracker server was compromised in any way, and that it directly emailed all users who were impacted; anyone who has signed in to the tracker can set a new password through the accounts portal. The update does not say when the attack took place, or whether the attackers viewed or copied anything on the tracker.
+
+## How Anthropic's report reached the project
+
+The warning came from AI company Anthropic, which contacted the project's security team with evidence of the breach. "Their analysis included significant detail of a systematic attempt to compromise more systems from that server," the project said. AlmaLinux responded by temporarily blocking public access to four systems, including the tracker's server, while it reviewed them. The project's analysis still limits the access and impact of this compromise to only the bugs.almalinux.org system, its update says, and it does not indicate that the attackers were able to move laterally beyond that server.
+
+## The suspected zero-day
+
+AlmaLinux has privately reported the flaw to MantisBT's team and believes the attackers used it as a zero-day, meaning a flaw that was exploited before the software's maintainers knew it existed. "At this time, we believe that it has not yet been reported to them and therefore couldn't have been patched," the update reads. The project will not describe how the attack worked until a patch for the flaw is released. It has not specified the MantisBT versions involved, and the flaw has no CVE identifier yet. That leaves administrators of other MantisBT installations with little to go on. Nothing matching the flaw appeared in the maintainers' advisory index as of January 2, 2027, and the newest entries there date from November 22, 2026. Under MantisBT's security policy, only the latest stable 2.x release receives security fixes, so that is where a fix would land.
+
+## Where the four systems stand
+
+According to the project's update: bugs.almalinux.org, the tracker itself, will remain offline until the system is rebuilt next week, and while it is down, bug reports go to the development channel on the project's community chat; git.almalinux.org is cleared of potential compromise and back online; build.almalinux.org is cleared but offline while the team patches a couple of known weaknesses in it, with a final review planned for Monday; and openqa.almalinux.org appears clear of potential compromise but stays offline until next week, since it does not need to be online. The project also says it has more work to do to patch known vulnerabilities in the build system and will keep it inaccessible until Monday, when it will do its final review.
+
+## What this does - and does not - concern
+
+The breach concerns the project's infrastructure, not the AlmaLinux operating system. The update identifies no OS release or distributed package as affected, and calls for no action from users who never signed in to the tracker.
+
+## What remains unknown
+
+The project has not disclosed when the attack took place, how the attackers exploited the MantisBT flaw, or whether anything on the tracker was viewed or copied. It has not specified the affected MantisBT versions, and the flaw carries no CVE identifier until details are released. The number of accounts whose passwords were reset has not been stated.
+
+## Sources
+
+- [Systems offline for investigation - AlmaLinux status](https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d) - AlmaLinux incident update on its Cachet status page (primary; fetched in full; the update identifies the MantisBT flaw, the private disclosure to the maintainers, the Anthropic report, the password randomization for all accounts that logged in to bugs.almalinux.org, the per-system status, and the plan to keep the build system offline until Monday)
+- [Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html) - The Hacker News (carrier; fetched in full, January 2, 2027)
+- [mantisbt/mantisbt security advisories](https://github.com/mantisbt/mantisbt/security/advisories) - MantisBT maintainers' advisory index (primary; fetched in full, January 2, 2027: no advisory matching this flaw; the newest entries date from November 22, 2026)
+
+## Caveats
+
+The project's status page carries relative timestamps ("20 hours ago" and similar) at fetch time; from those, the initial disclosure - the Anthropic contact - falls on January 1, 2027 UTC (just after midnight ICT on January 2), and The Hacker News reported the story on January 2, 2027. The front-matter timestamp is The Hacker News's publication time (January 2, 2027 17:30 IST = 19:00 ICT); the project's own update was posted January 1, 2027 UTC without a stated clock time. The MantisBT advisory-index check (nothing matching the flaw, newest entry November 22, 2026) was verified against the live index on January 2, 2027. Whether the attackers viewed or copied anything on the tracker, when the attack took place, the affected MantisBT versions and the number of reset accounts are all undisclosed. The cover image is The Hacker News article-page illustration, used per the source-images-only policy because the AlmaLinux status page carries no article-specific image.
+
+---
+
+## About this article
+
+This article was produced with AI assistance, summarising and translating from the primary sources linked above. All facts and figures come from those sources.
+
+Published: January 2, 2027 · Last updated: January 2, 2027
+
+**Report a correction:** If you spot an error in this article, please let the Meerkat Updates editorial team know through the site's contact channels (corrections email: being set up by the team).
